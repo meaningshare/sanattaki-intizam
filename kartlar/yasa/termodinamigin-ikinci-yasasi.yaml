@@ -1,0 +1,67 @@
+id: yasa.termodinamigin-ikinci-yasasi
+tur: yasa
+
+ad:
+  tr: "Termodinamiğin ikinci yasası (entropi)"
+  en: "Second law of thermodynamics (entropy)"
+
+denklem:
+  latex: '\Delta S \geq 0, \qquad S = k_B \ln \Omega'
+  aciklama: >-
+    S: entropi. Yalıtılmış bir sistemde entropi azalmaz; tersinir süreçte sabit kalır, gerçek
+    (tersinmez) süreçlerde artar. İstatistiksel tanımda Ω, sistemin aynı makroskopik hâline
+    karşılık gelen mikroskopik durumların sayısıdır; k_B Boltzmann sabitidir.
+
+oz:
+  tr: >-
+    Yalıtılmış bir sistemin entropisi zamanla azalmaz; ısı kendiliğinden soğuktan sıcağa akmaz.
+  en: >-
+    The entropy of an isolated system never decreases over time; heat does not flow spontaneously
+    from cold to hot.
+
+etiketler:
+  alan: [termodinamik, istatistiksel_fizik]
+  statu: temel_ilke
+  olcek: [molekul, organizma, evren]
+  kalip: [istatistiksel, ekstremum]
+
+calisma_prensibi: >-
+  Bir kutunun bir yarısına toplanmış gaz molekülleri, aradaki bölme kalkınca bütün kutuya yayılır
+  ve kendiliğinden bir yarıya geri toplanmaz. Bunun sebebi bir yasak değil, olasılıktır:
+  moleküllerin her yere yayıldığı düzenlemelerin sayısı, bir yarıda toplandıkları düzenlemelerden
+  akıl almaz derecede fazladır. Entropi bu düzenleme sayısının ölçüsüdür ve sistem kendiliğinden
+  en olası hâle, dengeye gider. Isı makineleri bu yüzden ısının tamamını işe çeviremez (Carnot
+  sınırı); süreçlerin kendiliğinden işlediği bir yön, zamanın bir yönü vardır.
+
+gecerlilik: >-
+  Çok sayıda parçacıktan oluşan sistemler için istatistiksel bir yasadır; birkaç moleküllük
+  sistemlerde entropinin kısa süreli azalmaları gözlenebilir (dalgalanma teoremleri). Açık
+  sistemlerde (canlılar, buzdolabı) yerel entropi azalabilir; çevreye daha fazla entropi
+  verildiği için toplam yine artar.
+
+kesif:
+  kim: ["Sadi Carnot", "Rudolf Clausius", "William Thomson (Lord Kelvin)", "Ludwig Boltzmann"]
+  yil: 1850
+  nasil: >-
+    Carnot (1824) ısı makinelerinin verimini inceledi. Clausius (1850) ve Kelvin (1851) yasayı iki
+    farklı biçimde ifade etti; Clausius 1865'te entropi kavramını tanımladı. Boltzmann entropiyi
+    mikroskopik durumların sayısına bağladı.
+
+kullanim:
+  - "Motor, buzdolabı ve ısı pompalarının verim sınırları"
+  - "Kimyasal tepkimelerin kendiliğinden olup olmayacağının belirlenmesi"
+  - "Bilgi kuramı ve hesaplamanın enerji maliyeti"
+
+kavramlar: []
+
+kaynaklar: [carnot1824, clausius1865, reif1965]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

@@ -1,0 +1,79 @@
+# Çizge (K-072): İkinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+# Metin aynı olguları iki nazarla okur; satırların yan yana konması ve sırası ekibindir.
+id: cizge.sozler.02
+bolum: sozler/2
+ad: {tr: "İkinci Söz", en: "The Second Word"}
+durum: taslak
+sorumlu: danisman
+maksad_notu: maksat bağlamda anılmıyor
+nazarlar:
+  - {id: kufur, ad: "Kâfir ya da fâsık, gâfil nazarında", metin_id: sozler/2/c034..c035}
+  - {id: iman, ad: "Hâlık'ı tanıyan mü'min nazarında", esma: [Hâlık], metin_id: sozler/2/c041..c042}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Îmânda büyük saâdet, ni'met, lezzet ve rahat var",
+     alt: "Açılış: gayba îmân edenler", ayet: "Bakara 3", metin_id: sozler/2/c002..c003}
+  - {id: yolcu, ust: kok, tur: temsil, etiket: "İki yolcu, iki nazar", duzen: ic,
+     alt: "Biri bir tarafa, öbürü öbür tarafa gider; her biri nazarında bir memlekete düşer", metin_id: sozler/2/c004..c005}
+  - {id: hodbin, ust: yolcu, tur: temsil, etiket: "Hodbîn: bütün memleket mâtemhâne; zorbalar, cenazeler, yetimler; herkes düşman; sarhoşlukla unutmaya çalışır, vicdanı azapta",
+     metin_id: sozler/2/c006..c013}
+  - {id: hudabin, ust: yolcu, tur: temsil, etiket: "Hudâbîn: her yerde şenlik ve zikirhâne; herkes dost; terhis şenliği, askere alma davulu; ticaret eder, şükreder",
+     metin_id: sozler/2/c014..c021}
+  - {id: melik, ust: yolcu, tur: temsil, etiket: "Âdil, merhametli, muktedir, intizamlı bir Melik'in memleketi vehmin gösterdiği gibi olamaz; bedbaht aklını başına alır",
+     metin_id: sozler/2/c022..c032}
+  - {id: iki-nazar, ust: kok, tur: cozum, etiket: "Aynı olgular, iki nazar", duzen: karsilastirma, metin_id: sozler/2/c033..c051}
+  - id: o-dunya
+    ust: iki-nazar
+    tur: olgu
+    etiket: "Dünya"
+    okunuslar:
+      - {nazar: kufur, etiket: "Mâtemhâne-i umumî", metin_id: sozler/2/c036}
+      - {nazar: iman, etiket: "Rahmân'ın zikirhânesi, insanın ve hayvanın talimgâhı, imtihan meydanı", esma: [Rahmân], metin_id: sozler/2/c043}
+    metin_id: [sozler/2/c036, sozler/2/c043]
+  - id: o-olum
+    ust: iki-nazar
+    tur: olgu
+    olgu: olum
+    etiket: "Ölüm"
+    okunuslar:
+      - {nazar: kufur, etiket: "Hayvan ve insan ecel pençesiyle parçalanan kimsesiz başıbozuklar", metin_id: sozler/2/c038}
+      - {nazar: iman, etiket: "Terhis: vazifesini bitiren başka âleme gider, yeniye yer açılır", metin_id: sozler/2/c044..c046}
+    metin_id: [sozler/2/c038, sozler/2/c044..c046]
+  - id: o-dogum
+    ust: iki-nazar
+    tur: olgu
+    olgu: dogum-ve-nesil
+    etiket: "Doğum"
+    okunuslar:
+      - {nazar: iman, etiket: "Askere alınma, vazife başına gelme", metin_id: sozler/2/c047}
+    metin_id: sozler/2/c047
+  - id: o-canli
+    ust: iki-nazar
+    tur: olgu
+    etiket: "Canlılar"
+    okunuslar:
+      - {nazar: kufur, etiket: "Firâk ve zevâl sillesiyle ağlayan yetimler", metin_id: sozler/2/c037}
+      - {nazar: iman, etiket: "Vazifeli, memnun askerler ve memurlar", metin_id: sozler/2/c048}
+    metin_id: [sozler/2/c037, sozler/2/c048]
+  - id: o-ses
+    ust: iki-nazar
+    tur: olgu
+    etiket: "Canlıların sesleri"
+    okunuslar:
+      - {nazar: iman, etiket: "Vazife başında zikir ve tesbih, paydosta şükür, çalışma neşesi", metin_id: sozler/2/c049}
+    metin_id: sozler/2/c049
+  - id: o-varlik
+    ust: iki-nazar
+    tur: olgu
+    etiket: "Varlıklar"
+    okunuslar:
+      - {nazar: kufur, etiket: "Dağlar, denizler gibi büyükleri rûhsuz, müdhiş cenazeler", metin_id: sozler/2/c039}
+      - {nazar: iman, etiket: "Hepsi mûnis hizmetkâr, dost memur, şirin kitap", esma: [Seyyid-i Kerîm, Mâlik-i Rahîm], metin_id: sozler/2/c050}
+    metin_id: [sozler/2/c039, sozler/2/c050]
+  - {id: evham, ust: iki-nazar, tur: hakikat, nazar: kufur, etiket: "Küfürden doğan evhâm onu manen azap eder", metin_id: sozler/2/c040}
+  - {id: tatli, ust: iki-nazar, tur: hakikat, nazar: iman, etiket: "Îmândan nice latif, tatlı hakikatler tecellî eder", metin_id: sozler/2/c051}
+  - {id: netice, ust: kok, tur: netice, etiket: "Îmân manevî bir Tûbâ-i Cennet çekirdeği taşır; küfür manevî bir Zakkum-u Cehennem tohumu saklar",
+     metin_id: sozler/2/c052..c053}
+  - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen",
+     alt: "Selâmet ve emniyet yalnız İslâmiyet'te ve îmânda; daima İslâm dini ve îmânın kemâli için hamd etmeliyiz", metin_id: sozler/2/c054..c055}

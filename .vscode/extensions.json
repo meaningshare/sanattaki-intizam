@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "redhat.vscode-yaml",
+    "ms-vscode-remote.remote-ssh",
+    "ms-python.python",
+    "quarto.quarto"
+  ]
+}

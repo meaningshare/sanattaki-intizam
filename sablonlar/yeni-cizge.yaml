@@ -1,0 +1,32 @@
+# Yeni çizge (K-072, K-073). Kopyala: cizgeler/<eser>/<no>.yaml (ör. cizgeler/sozler/03.yaml).
+#
+# Çalışma düzeni:
+#  1. Bölümü baştan sona oku (Risale-i Nur eklentisi: read_section).
+#  2. Kolları metin kendisi ilan eder (ör. "tükenmez bir kuvvet, bitmez bir bereket"); kalıp hazır konmaz.
+#  3. Her kolda metnin akışı: hakikat → temsil → çözüm → olgu → netice / bize düşen; metinde olmayan halka yazılmaz.
+#  4. İçerik metne bağlı: her düğüm dayandığı cümlelerin kimliğini taşır (metin_id); bir cümle iki düğüme bölünmez.
+#     Etiket ekip sözüyle kısa özdür, alıntı değildir. Hâşiyeler de okunur (olgu bakımından zengin).
+#  5. Sıralama, gruplama, eşleştirme ve tertip ekibindir; okunaklı ve metnin mantığına uygun dizilir.
+#  6. Olguya metnin vurguladığı özelliği yaz (ozellik); olgu sözlükte varsa kimliğini (olgu) ver.
+#  7. İsimler (esma) metnin o bağlamda andığı adlarıyla; maksat metnin anış sözüyle (K-067).
+#  8. Bütün kimlikleri eklentiyle denetle (cite); python araclar/dogrula.py temiz geçmeli.
+#  9. Çizgeyi önce danışmana göster; onaydan sonra dosyaya yaz.
+id: cizge.sozler.00
+bolum: sozler/0
+ad: {tr: "", en: ""}
+durum: taslak
+sorumlu: danisman
+maksad:                                  # ya da: maksad_notu: maksat bağlamda anılmıyor
+  - {maksad: tevhid, ifade: "", metin_id: sozler/0/c001, dugum: kok}
+gruplar: {}                              # olgu grupları: kimlik → başlık (isteğe bağlı)
+dugumler:
+  - id: kok
+    tur: hakikat                         # hakikat | temsil | cozum | olgu | ister | eksik | netice | sahit | vazife | soru | not
+    etiket: ""
+    duzen: sutunlar                      # sutunlar | secmeli | akis | karsilastirma | ic (yazılmazsa alt alta)
+    metin_id: sozler/0/c001
+  - {id: kol-1, ust: kok, tur: hakikat, etiket: "", metin_id: sozler/0/c002}
+  - {id: temsil-1, ust: kol-1, tur: temsil, etiket: "", alt: "", metin_id: sozler/0/c003..c010}
+  - {id: cozum-1, ust: kol-1, tur: cozum, etiket: "", metin_id: sozler/0/c011}   # esma: [Kadîr]
+  - {id: o-1, ust: kol-1, tur: olgu, etiket: "", ozellik: "", metin_id: sozler/0/c012}
+dogrulama_notlari: []

@@ -1,0 +1,56 @@
+id: ayet.fetih.28
+tur: ayet
+
+ad:
+  tr: "Peygamberini hidayet ve hak din ile gönderen"
+  en: "He who sent His Messenger with guidance and the true religion"
+
+oz:
+  tr: >-
+    Âyet, Peygamberini bütün dinlerden üstün kılmak üzere doğruluk rehberi ve hak din ile gönderenin Allah olduğunu ve şahit olarak Allah'ın yettiğini bildirir.
+  en: >-
+    The verse declares that it is God who sent His Messenger with guidance and the true religion to make it prevail over all religions, and that God suffices as witness.
+
+sure:
+  numara: 48
+  ad: Fetih
+
+ayetler:
+  baslangic: 28
+  bitis: 28
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin tevhidin konuşan burhanı diye açıkladığı risalet (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Peygamberini, doğruluk rehberi Kuran ve hak din ile gönderen"
+    arapca: ['48:28:3-7']
+
+konu: [peygamberler, tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Otuzikinci Pencere bu âyetle ve A'râf 158 ile açılır: bu pencere Hz. Muhammed'in (a.s.m.) penceresidir; tevhidin konuşan bir burhanı olan Zât-ı Ahmediye, risalet ve velâyet kanatlarıyla, kendinden önceki bütün peygamberlerin ve sonraki bütün evliyanın tevatürünü içeren bir kuvvetle bütün hayatında Vahdâniyeti ilan etmiş, İslâmiyet âlemi gibi geniş bir pencereyi marifetullaha açmıştır; metin bunun için Mi'râc Risalesi'ne, Ondokuzuncu Söz'e ve Ondokuzuncu Mektûb'a gönderir.
+    metin_id: sozler/33/pencere-32/c001..c005
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir bölümünü onunla açtığı ayet için açıldı (K-069, K-070: Otuzüçüncü Söz, Otuzikinci Pencere).

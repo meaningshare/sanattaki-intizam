@@ -1,0 +1,58 @@
+id: ayet.hud.56-57
+tur: ayet
+
+ad:
+  tr: "Her canlıya el koyan, her şeyi koruyan Rab"
+  en: "The Lord who holds every creature and guards all things"
+
+oz:
+  tr: >-
+    Âyetlerde Hûd, kendisinin de kavminin de Rabbi olan Allah'a güvendiğini, O'nun el koymadığı hiçbir canlı bulunmadığını ve Rabbinin her şeyi koruduğunu söyler.
+  en: >-
+    In these verses Hud says that he trusts in God, his Lord and theirs, that there is no creature He does not hold, and that his Lord guards all things.
+
+sure:
+  numara: 11
+  ad: Hûd
+
+ayetler:
+  baslangic: 56
+  bitis: 57
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin Ondördüncü Pencere'de andığı iki cümle: her şeyin her şeyinde tek bir Hâlık'a muhtaç olması (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Hiçbir canlı yoktur ki Allah ona el koymamış bulunsun"
+    arapca: ['11:56:7-13']
+  - meal: "Rabbim herşeyi koruyandır"
+    arapca: ['11:57:17-21']
+
+konu: [tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Ondördüncü Pencere bu âyetlerin ve Mü'minûn 88, Hicr 21'in sırlarınca açılır: her şey, her şeyinde ve her işinde tek bir Hâlık-ı Zülcelâl'e muhtaçtır. Mevcudatta mutlak zaaf ve acz içinde mutlak kuvvet ve kudret (tohum ve köklerin uyanması), mutlak fakr içinde mutlak gına (kıştan bahara geçen toprak ve ağaçlar), mutlak cümud içinde hayat (câmid unsurların canlı maddeye dönüşmesi), mutlak cehil içinde kuşatıcı bir şuur (zerrelerden yıldızlara hikmetli hareket) görünür.
+    metin_id: sozler/33/pencere-14/c001..c008
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir bölümünü onların sırrınca açtığı ayetler için açıldı (K-069, K-070: Otuzüçüncü Söz). Risale Hûd 56'nın ikinci cümlesini ve Hûd 57'nin son cümlesini anar; Diyanet meali Hûd 54-57'yi tek cümleyle çevirdiği için gösterilen meal o aralığın tamamıdır.

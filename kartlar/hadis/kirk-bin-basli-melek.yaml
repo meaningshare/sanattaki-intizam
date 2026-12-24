@@ -1,0 +1,42 @@
+id: hadis.kirk-bin-basli-melek
+tur: hadis
+
+ad:
+  tr: Kırk bin başlı melek
+  en: The angel with forty thousand heads
+
+oz:
+  tr: >-
+    Risale, kırk bin başlı, her başında kırk bin ağız ve her ağzında kırk bin dil ile tesbih eden melek rivayetinin
+    mânâsını meleklerin ibadetinin muntazam ve küllî oluşu, sûretini de yeryüzü ve bir badem ağacı gibi binlerce baş
+    ve dille tesbih eden büyük mahlûkat diye açıklar.
+  en: >-
+    The Risale explains the narration of the angel with forty thousand heads, each with forty thousand mouths and each
+    mouth with forty thousand tongues glorifying God, as meaning that the angels' worship is orderly and universal, and
+    its form as great creatures, like the earth or an almond tree, glorifying with thousands of heads and tongues.
+
+risale_yeri:
+  eser: Sözler
+  bolum: Yirmidokuzuncu Söz › Birinci Maksad › Dördüncü Esâs
+  metin_id: sozler/29/maksad-01/esas-04/c022..c027
+
+yerler:
+  - {bolum: 'Yirmidokuzuncu Söz › Birinci Maksad › Dördüncü Esâs', metin_id: sozler/29/maksad-01/esas-04/c028..c035}
+
+risale_kaynagi: null
+sunnah: null
+
+olgular:
+  - {olgu: yer, metin_id: sozler/29/maksad-01/esas-04/c029, ozellik: "Yeryüzü tek bir mahlûk iken yüz bin baş, her başta yüz binlerce ağız ve her ağızda yüz binlerce dil ile tesbih eder.", rol: dayanak, esma: [{isimler: [rabb], ifade: "vazife-i ubûdiyet ve tesbihât-ı Rabbâniye’yi yapıyor", metin_id: sozler/29/maksad-01/esas-04/c029}]}
+  - {olgu: agacin-dallanmasi, metin_id: sozler/29/maksad-01/esas-04/c031..c035, ozellik: "Orta boy bir badem ağacında kırka yakın büyük dal, her dalda kırka yakın küçük dal, her küçük dalda kırk çiçek, her çiçekte kırka yakın ince püskül vardır; her biri ayrı bir ismi okutur.", rol: dayanak, esma: [{isimler: [sani, celil, hakim, cemil], ifade: "Sâni'‑i Zülcelâl’i ve Hakîm-i Zülcemâl’i", metin_id: sozler/29/maksad-01/esas-04/c035}]}
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Rivayetin e-Risale'de kaynak dipnotu yok (Risale "Muhbir-i Sâdık fermân etmiş" diye anıyor, c021–c024); kaynak
+    ve sunnah.com kimliği araştırılmalı. Sıhhat hükmü verilmez (K-024).

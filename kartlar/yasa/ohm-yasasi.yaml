@@ -1,0 +1,65 @@
+id: yasa.ohm-yasasi
+tur: yasa
+
+ad:
+  tr: "Ohm yasası"
+  en: "Ohm's law"
+
+denklem:
+  latex: 'V = I\,R \qquad (\vec J = \sigma \vec E)'
+  aciklama: >-
+    V: iletkenin uçları arasındaki gerilim (V); I: akım (A); R: direnç (Ω). Yerel biçimde akım
+    yoğunluğu J, elektrik alanıyla, yani potansiyelin gradyanıyla orantılıdır; σ iletkenliktir.
+
+oz:
+  tr: >-
+    Sabit sıcaklıktaki bir iletkenden geçen akım, uçları arasındaki gerilimle doğru, iletkenin
+    direnciyle ters orantılıdır.
+  en: >-
+    The current through a conductor at constant temperature is proportional to the voltage across
+    it and inversely proportional to its resistance.
+
+etiketler:
+  alan: [elektromanyetizma, muhendislik]
+  statu: ampirik_baginti
+  olcek: [organizma]
+  kalip: [aki_gradyan]
+
+calisma_prensibi: >-
+  Gerilim yükleri iten bir basınç gibidir, direnç ise yolun darlığı. Gerilim iki katına çıkınca
+  akım iki katına çıkar; direnç iki katına çıkınca akım yarıya iner. Metalde elektronlar alanla
+  hızlanır ama atomlarla sürekli çarpışır; sonuçta alanla orantılı ortalama bir sürüklenme hızına
+  ulaşırlar. Isı iletimindeki Fourier yasası ve difüzyondaki Fick yasası da aynı kalıptadır: akı,
+  itici büyüklüğün gradyanıyla orantılıdır.
+
+gecerlilik: >-
+  Metaller ve birçok iletken için, sıcaklık sabitken geniş bir aralıkta geçerlidir (ohmik
+  iletkenler). Diyot, transistör ve gaz deşarjı gibi ohmik olmayan elemanlarda akım gerilimle
+  doğrusal değişmez; süperiletkenlerde direnç sıfırdır; direnç sıcaklıkla değişir.
+
+kesif:
+  kim: ["Georg Simon Ohm"]
+  yil: 1827
+  nasil: >-
+    Ohm, farklı uzunluktaki tellerden geçen akımı kararlı bir termoelektrik kaynak ve burulma
+    galvanometresiyle ölçtü; sonuçlarını 1827'de Die galvanische Kette, mathematisch bearbeitet
+    adlı kitabında yayımladı.
+
+kullanim:
+  - "Devre tasarımı ve direnç hesapları"
+  - "Sigorta ve kablo kesiti seçimi"
+  - "Ölçü aletleri (ampermetre, voltmetre, ohmmetre)"
+
+kavramlar: []
+
+kaynaklar: [ohm1827, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

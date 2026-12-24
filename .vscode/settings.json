@@ -1,0 +1,16 @@
+{
+  "yaml.schemas": {
+    "./sema/yasa.schema.json": "kartlar/yasa/*.yaml",
+    "./sema/ayet.schema.json": "kartlar/ayet/*.yaml",
+    "./sema/hadis.schema.json": "kartlar/hadis/*.yaml",
+    "./sema/baglanti.schema.json": "baglantilar/*.yaml"
+  },
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "editor.rulers": [100],
+  "[yaml]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true
+  }
+}

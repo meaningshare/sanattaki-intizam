@@ -1,0 +1,56 @@
+id: ayet.bakara.255
+tur: ayet
+
+ad:
+  tr: "Âyetü'l-Kürsî"
+  en: "The Throne Verse"
+
+oz:
+  tr: >-
+    Allah'tan başka ilâh yoktur; Hayy ve Kayyûm olan O'nun hükümranlığı gökleri ve yeri kaplar, onları korumak O'na ağır gelmez.
+  en: >-
+    There is no god but God, the Ever-Living, the Self-Subsisting; His dominion embraces the heavens and the earth and guarding them does not weary Him.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 255
+  bitis: 255
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin a'zamî tecellilerin kaynağını hülâsa ettiğini söylediği fezleke (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "O yücedir, büyüktür"
+    arapca: ['2:255:48-50']
+
+konu: [tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, ayetin geniş bir kesrete Rubûbiyet hükümlerini serip sonra bir vahdet bağıyla birleştirdiğini söyler: Âyetü'l-Kürsî on cümleyle on tabaka tevhidi ispat eder, şefaat cümlesiyle şirki keser; İsm-i A'zam'ın mazharı olduğundan a'zamî bir tasarrufu ve göklerle yere şâmil bir hafîziyeti anar, sonra 've O yücedir, büyüktür' ile bu tecellilerin kaynağını hülâsa eder.
+    metin_id: sozler/25/sule-02/nur-02/nukte-06/c001..c005
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Altıncı Nükte).

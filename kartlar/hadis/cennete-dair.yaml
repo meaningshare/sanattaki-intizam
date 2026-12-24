@@ -1,0 +1,68 @@
+id: hadis.cennete-dair
+tur: hadis
+
+ad:
+  tr: Cennet'e dair rivayetler
+  en: Narrations about Paradise
+
+oz:
+  tr: 'Cennet''e dair akla uzak görünen rivayetler dünyadaki benzerleriyle akla yaklaştırılır.'
+  en: 'Narrations about Paradise that seem far-fetched are brought near to reason through their likenesses in this world.'
+
+# Yirmisekizinci Söz'ün kendisinin açıkladığı rivayetler (K-046, K-069); maddi olgusu olanlar veçhe (K-050). Hadis
+# metni karta yazılmaz, sıhhat hükmü verilmez (K-024). İsimler Risale'nin rivayeti açıkladığı yerden (K-064);
+# 'ifade'ler eklentiden birebir (e-Risale; cite ile denetlendi).
+risale_yeri:
+  eser: Sözler
+  bolum: 'Yirmisekizinci Söz'
+  metin_id: sozler/28/c008..c011
+
+vecheler:
+  - id: kisi-sevdigiyle
+    ad: Kişi sevdiğiyle beraberdir
+    oz:
+      tr: "Dost dostuyla Cennet'te beraberdir; her biri istidadına göre hissesini alır, Cennetlerin tabakaları birbirini görmeye mâni olmaz."
+      en: "Friend is with friend in Paradise; each receives his share according to his capacity, and the levels of Paradise do not keep them from seeing one another."
+    yerler:
+      - {bolum: 'Üçüncü Suâl', metin_id: sozler/28/3/c001..c003}
+      - {bolum: 'Üçüncü Suâl', metin_id: sozler/28/3/c016..c020}
+      - {bolum: 'Otuzikinci Söz › Üçüncü Mevkıf › Altıncı İşâret', metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-06/c001..c002}
+    olgular:
+      - {olgu: daglar, ozellik: "Koni biçimli bir dağın etrafındaki iç içe, birbirinden yüksek surlu daireler birbirinin Güneş'i görmesine mâni olmaz, birbirine bakar.", rol: ornek, esma: [{isimler: [rahman, rahim], ifade: "sofra-i Rahmânürrahîm’den", metin_id: sozler/28/3/c016}]}
+  - id: kazuratsizlik
+    ad: Cennet ehlinin kazuratsızlığı
+    oz:
+      tr: "Cennet'te lüzumsuz ve kabuklu maddeler olmadığından ehl-i Cennet yiyip içtikten sonra kazurat çıkarmaz; dünyada ağaçlar bile çok beslenip kazuratsızdır."
+      en: "Since Paradise has no useless or husk-like matter, its people produce no waste after eating and drinking; even trees in this world feed much yet leave no waste."
+    yerler:
+      - {bolum: 'Dördüncü Suâl', metin_id: sozler/28/4/c009..c010}
+    olgular:
+      - {olgu: agaclarin-atiksiz-beslenmesi, ozellik: "Hayatın en aşağı tabakasındaki ağaçlar çok beslendikleri hâlde kazuratsızdır; en yüksek tabakadaki Cennet ehli de kazuratsız olur.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - id: dunya-kadar-mulk
+    ad: Dünya kadar mülk, bir anda yüz bin yerde bulunmak
+    oz:
+      tr: "Nihayetsiz istidat ve arzulara sahip insana ebedî Cennet'te dünya kadar mülk verilmesi ve nurani bir zâtın bir anda çok yerde bulunabilmesi haktır."
+      en: "That a human with boundless capacities and desires should be given a domain as large as the world in eternal Paradise, and that a luminous being can be in many places at once, is true."
+    yerler:
+      - {bolum: 'Beşinci Suâl', metin_id: sozler/28/5/c001..c005}
+      - {bolum: 'Beşinci Suâl', metin_id: sozler/28/5/c008..c010}
+      - {bolum: 'Beşinci Suâl', metin_id: sozler/28/5/c015..c016}
+      - {bolum: 'Otuzikinci Söz › Üçüncü Mevkıf › Sekizinci İşâret', metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-08/c007..c011}
+    olgular:
+      - {olgu: bal-arisi, ozellik: "Bir avuç yeme sahip her arı ve serçe bütün bağları kendi seyrangâhı sayabilir; başkalarının ortaklığı bunu bozmaz.", rol: ornek, esma: [{isimler: [allah], ifade: "ihsânat-ı İlâhiye’ye mazhariyeti", metin_id: sozler/28/5/c005}]}
+      - {olgu: gunesin-aksi, ozellik: "Güneş bir anda pek çok aynada aynen bulunur; nurani bir zât da bir anda çok yerde bulunabilir.", rol: ornek, esma: [{isimler: [allah], ifade: "ihsânat-ı İlâhiye’ye mazhariyeti", metin_id: sozler/28/5/c005}]}
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır. "Kişi sevdiğiyle beraberdir" rivayetinin e-Risale dipnotu "Buhari, Edeb: 96;
+    Müslim, Birr: 165; Tirmizi, Zühd: 50, Daavât: 98; Dârimî, Rikak: 71; Müsned, 1:392, 3:104, 110, 159, 165, 167,
+    168, 172"; öteki rivayetlerin dipnotu yok. sunnah.com kimlikleri yazılmadı (K-062: sayfada ravi ve hâdiseyle
+    karşılaştırılarak yazılmalı).
+  - >-
+    Dördüncü Suâl'deki hûrilerin yetmiş hullesi rivayeti maddi olgu taşımadığından veçhe yapılmadı (K-050);
+    Risale onu bütün duyguların ayrı ayrı zevk alması diye açıklıyor (4/c001–c008).

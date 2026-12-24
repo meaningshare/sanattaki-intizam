@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Keşif adayları için inceleme kararları",
+  "description": "adaylar/kararlar.yaml. Keşif yöntemlerinin önerdiği bağlantı adaylarından reddedilen veya ertelenenler burada tutulur; kabul edilen aday bir bağlantı dosyasına 'aday' alanıyla eklenir (K-023). Yöntemlerin isabeti bu kararlardan ölçülür.",
+  "type": "object",
+  "properties": {
+    "kararlar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "aday": { "$ref": "#/$defs/aday_kimligi" },
+          "karar": { "enum": ["reddedildi", "ertelendi"] },
+          "gerekce": { "type": "string", "minLength": 1 },
+          "karar_veren": { "type": "string", "minLength": 1 },
+          "tarih": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        },
+        "required": ["aday", "karar", "gerekce", "karar_veren", "tarih"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["kararlar"],
+  "additionalProperties": false,
+  "$defs": {
+    "aday_kimligi": {
+      "type": "string",
+      "pattern": "^[a-z_]+:(yasa|ayet|hadis)\\.[a-z0-9.-]+~(yasa|ayet|hadis)\\.[a-z0-9.-]+$",
+      "description": "yontem:kart1~kart2 (kartlar alfabetik sırada). Ör. ortak_kavram:yasa.larmor~yasa.manyetik-rezonans"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+id: ayet.nas.1-3
+tur: ayet
+
+ad:
+  tr: "Üç ünvanla istiâze"
+  en: "Seeking refuge by three titles"
+
+oz:
+  tr: >-
+    İnsanların Rabbine, insanların Hükümranına ve insanların Tanrısına sığınılır.
+  en: >-
+    Refuge is sought with the Lord of people, the King of people and the God of people.
+
+sure:
+  numara: 114
+  ad: Nâs
+
+ayetler:
+  baslangic: 1
+  bitis: 3
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: üç ünvan; Birinci Dal'ın açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "insanların Rabbi"
+    arapca: ['114:1:3-4']
+  - meal: "insanların Hükümranı"
+    arapca: ['114:2:1-2']
+  - meal: "insanların Tanrısı"
+    arapca: ['114:3:1-2']
+
+konu: [tevhid, insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Dal: çok isimlere mazhar, çok vazifelerle mükellef ve çok düşmanlara müptela olan insan münâcâtında ve istiâzesinde çok isimleri zikreder; Cevşenü'l-Kebîr'de binbir isimle dua edilir. Bu sırdandır ki Nâs Sûresi üç ünvanla istiâzeyi emreder, Besmele de üç ismiyle istiâneyi gösterir.
+    metin_id: sozler/24/dal-01/c071..c073
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Birinci Dal sûrenin üç ünvanının sırrını açıklar).

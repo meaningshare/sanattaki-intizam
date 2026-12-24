@@ -1,0 +1,143 @@
+id: ayet.yasin.77-83
+tur: ayet
+
+ad:
+  tr: Çürümüş kemikleri kim diriltecek?
+  en: Who will revive decayed bones?
+
+oz:
+  tr: >-
+    Nutfeden yaratıldığını unutup çürümüş kemiklerin dirilmesini soran insana, onları ilk defa yaratanın, yaş ağaçtan
+    ateş çıkaranın ve gökleri ve yeri yaratanın onları yeniden yaratacağı cevabı verilir.
+  en: >-
+    To man who forgets that he was made from a drop and asks who will revive decayed bones, the answer is that He who
+    first made them, brings fire out of green trees and created the heavens and the earth will create them again.
+
+sure:
+  numara: 36
+  ad: Yâsîn
+
+ayetler:
+  baslangic: 77
+  bitis: 83
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [e_lem_yerav]
+
+# Vurgu: Risale'nin dünyadaki nazîrelerini gösterdiği şeyler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "bir nutfeden"
+    arapca: ['36:77:6-7']
+  - meal: "Çürümüş kemikleri"
+    arapca: ['36:78:9-11']
+  - meal: "Onları ilk defa yaratan"
+    arapca: ['36:79:3-6']
+  - meal: "Yaş ağaçtan size ateş"
+    arapca: ['36:80:3-7']
+  - meal: "Gökleri ve yeri yaratan"
+    arapca: ['36:81:3-5']
+  - meal: "Her şeyin hükümranlığı elinde olan"
+    arapca: ['36:83:2-6']
+
+konu: [insan ve nefs, ahiret, bitki ve canlılar]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayetleri anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Söz'ün Zeylinin Dördüncü Parçası bu ayetlerle açılır: bir günde büyük bir ordu kuran zâtın dağılmış bir
+      taburu boru ile toplayacağını inkâr etmek nasıl divaneliktir, her baharda yüz binler ordu-misâl canlı türünü
+      icâd eden Kadîr-i Alîm'in çürümüş kemikleri bir sayha ile toplamasını istib'âd etmek de öyledir.
+    metin_id: sozler/10/parca-04/c002..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Kur'an bu ayetlerde haşri yedi-sekiz yoldan isbât eder: nutfeden insan hilkatine uzanan ilk neşeyi gösterir; yaş
+      ağaçtan ateş çıkaran nimetle insanın başıboş bırakılmayacağını, ölmüş ağaçların yeşillenmesiyle kemiklerin
+      dirilmesini, gökleri ve yeri yaratanın onların meyvesi insanı terk etmeyeceğini hatırlatır.
+    metin_id: sozler/10/parca-04/c013..c020
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Haşirde ihyâ edecek Zât'a bütün kâinât emirber nefer gibidir; bir baharı halketmek bir çiçek kadar, bütün
+      hayvanatı icâd etmek bir sinek kadar kolaydır. Her şeyin dizgini elinde olan, gece ve gündüzü, kış ve yazı kitap
+      sahifeleri gibi çeviren Kadîr-i Zülcelâl dünya ve âhireti de iki menzil gibi kapayıp açar.
+    metin_id: sozler/10/parca-04/c022..c029
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Ondördüncü Söz, Dördüncü Mes'ele: 82. ayet ve benzerlerinin ifade ettiği hakikat şudur: Kâdir-i Mutlak eşyayı
+      öyle sühûlet ve süratle, külfetsiz yaratır ki yalnız bir emirle icad eder gibi görünür; O eşyaya nihayetsiz
+      yakın, eşya O'ndan nihayetsiz uzaktır. Güneş'in şeffaf şeylere yakınlığı ve zerre ile seyyareye eşit işlemesi
+      bunun nazîresidir.
+    metin_id: sozler/14/bes-mesele/c016..c018
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onaltıncı Söz 82-83. ayetlerle açılır ve onların nurundan dört şuâ gösterir: Ehadiyetle külliyet-i ef'âlin
+      birleşmesi, eşyanın bir emirle def'î ve san'atla tedrîcî vücûdu, kurbiyet ile bu'diyetin birlikte bulunması ve
+      namazın bir mi'râç oluşu.
+    metin_id: sozler/16/c002..c003
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onaltıncı Söz, İkinci Şuâ: 82. ayet kudretin kemâlini ve haşrin kudrete nisbeten külfetsizliğini ilân eder; bir
+      emirle işler yaptığını söylemesi, eşyanın emrine musahhar ve münkad oluşunu ve icâdındaki mutlak sühûleti
+      anlatır. Bir kısım ayetler ilk icâddaki san'atı, diğer kısmı iâdedeki sühûlet ve sürati beyan eder.
+    metin_id: sozler/16/sua-02/c032..c035
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onaltıncı Söz, Üçüncü Şuâ: "Her şeyin melekûtu O'nun elindedir" ile "O'na döndürüleceksiniz" kurbiyet ile
+      bu'diyeti birlikte gösterir: Zât-ı Zülcelâl her şeye her şeyden yakındır, her şey O'ndan nihayetsiz uzaktır;
+      vâsıtalar O'nun yardımcısı değil, izzet ve azamet perdesidir.
+    metin_id: sozler/16/sua-03/c023..c029
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Beşinci Nokta: ayet isbat makamının îcazlı ve i'cazlı misalidir. Bir günde
+      yeniden büyük bir ordu kuran zatın, dağılmış bir taburu boruyla toplayabileceğini inkâr etmek divaneliktir;
+      her baharda yeryüzünde yüz binlerce canlı türünü hiçten icat eden Kadîr-i Alîm, bir cesedin asli zerrelerini
+      Sûr-u İsrâfil ile nasıl toplayabilir denilemez.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c041..c047
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, yeşil ağaçtan ateş çıkaran kelâmının haşir davasına birçok yönden baktığını gösterir: önce ağaçtan
+      meyve ve ateş, ottan rızık veren ihsan silsilesini hatırlatır; insan vazifesiz kalıp kabirde uyandırılmamak
+      üzere yatamaz.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-03/c019..c026
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Sonra kışta ölmüş ağaçların baharda dirilmesini, ağaç gibi kesif bir maddeden ateş gibi latif bir maddenin
+      çıkmasını ve yeşil iki dalın sürtülünce ateş vermesini haşre delil gösterir.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-03/c027..c033
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidokuzuncu Söz, İkinci Maksad, İkinci Esâs, Onuncu Medâr: 79. âyet kıyâs-ı temsîlî taşır. Vücudu tavırdan
+      tavıra muntazam geçiren, her sene bir libas gibi değiştiren ve rızık zerrelerini muntazam bir sevkle her
+      hücreye dağıtan Sâni'-i Zülcelâl neş'e-i uhrâyı yapamaz denilemez; âyet hikmetli neş'e-i ûlâyı gösterip
+      haşirdeki neş'e-i uhrâyı ona temsil ederek istib'âdı giderir.
+    metin_id: sozler/29/maksad-02/esas-02/medar-10/c022..c024
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirminci Pencere bu âyetle (Hicr 21-22 ile birlikte) açılır: cüz'î neticelerde kemâl-i hikmet
+      ve cemâl-i san'at göründüğü gibi, tesadüfî ve karışık sanılan küllî unsurlar da hikmet ve san'atla vaziyet
+      alır; ziyanın parlaması yeryüzündeki ilahî san'at eserlerini sergiler, demek ziya bir Sâni'-i Hakîm tarafından
+      istihdam edilir.
+    metin_id: sozler/33/pencere-20/c001..c008
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayetler için açıldı (K-069): Zeylin Dördüncü Parçası 78-79 ile açılır, 77'yi "tâ, sûrenin
+    âhirine kadar" diye anar ve 80, 81, 82, 83'ü sırayla anlatır. Onuncu Söz'ün asıl metninde 78-79 yalnız anılıyordu
+    (notlar/risale-taramasi.md).
+  - >-
+    Diyanet meali 77-78'i tek cümlede çevirir; vurguların Arapça kelime eşlemesi ekip okumasıdır.

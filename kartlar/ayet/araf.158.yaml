@@ -1,0 +1,56 @@
+id: ayet.araf.158
+tur: ayet
+
+ad:
+  tr: "Ben hepiniz için gönderilmiş peygamberim"
+  en: "I am the Messenger sent to you all"
+
+oz:
+  tr: >-
+    Âyet, Peygamber'e kendisinin göklerin ve yerin hükümranı, dirilten ve öldüren Allah'ın bütün insanlara gönderdiği peygamber olduğunu söylemesini ve insanları Allah'a ve O'nun peygamberine inanıp ona uymaya çağırmasını emreder.
+  en: >-
+    The verse commands the Prophet to say that he is the Messenger of God, Sovereign of the heavens and the earth who gives life and death, sent to all people, and to call them to believe in God and His Prophet and follow him.
+
+sure:
+  numara: 7
+  ad: A'râf
+
+ayetler:
+  baslangic: 158
+  bitis: 158
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin Hz. Muhammed'in (a.s.m.) penceresi diye açtığı umumî risalet (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "hepiniz için gönderdiği peygamberiyim"
+    arapca: ['7:158:4-8']
+
+konu: [peygamberler, tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Otuzikinci Pencere bu âyetle ve Fetih 28 ile açılır: bu pencere Hz. Muhammed'in (a.s.m.) penceresidir; tevhidin konuşan bir burhanı olan Zât-ı Ahmediye, risalet ve velâyet kanatlarıyla bütün hayatında Vahdâniyeti ilan etmiş, İslâmiyet âlemi gibi geniş bir pencereyi marifetullaha açmıştır.
+    metin_id: sozler/33/pencere-32/c001..c005
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir bölümünü onunla açtığı ayet için açıldı (K-069, K-070: Otuzüçüncü Söz, Otuzikinci Pencere).

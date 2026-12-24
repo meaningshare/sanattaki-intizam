@@ -1,0 +1,93 @@
+id: ayet.nebe.6-16
+tur: ayet
+
+ad:
+  tr: "Beşik yer, direk dağlar"
+  en: "The earth a cradle, the mountains pegs"
+
+oz:
+  tr: >-
+    Yeryüzü beşik, dağlar direk, gece örtü, gündüz geçim vakti kılınmış; Güneş lamba yapılmış, bulutlardan yağmur indirilip taneler, bitkiler, bahçeler yetiştirilmiştir.
+  en: >-
+    The earth was made a cradle, the mountains pegs, night a covering and day for livelihood; the sun a lamp, and rain sent from the clouds to raise grain, plants and gardens.
+
+sure:
+  numara: 78
+  ad: Nebe'
+
+ayetler:
+  baslangic: 6
+  bitis: 16
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Üçüncü Nokta'nın kıyamete delil olarak açıkladığı nimetler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "yeryüzünü bir beşik"
+    arapca: ['78:6:3-4']
+  - meal: "dağları da onun için birer direk"
+    arapca: ['78:7:1-2']
+  - meal: "Geceyi bir örtü"
+    arapca: ['78:10:2-3']
+  - meal: "Parlak ışık veren güneşi"
+    arapca: ['78:13:2-3']
+  - meal: "yoğunlaşmış bulutlardan bol yağmur yağdırdık"
+    arapca: ['78:14:1-5']
+
+konu: [nazar, yer, ahiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Üçüncü Nokta: Nebe' Sûresi'nin başı kıyamet gününü isbat için der: size zemini serilmiş bir beşik, dağları hayatınıza hazineli direk, sizi çift, geceyi örtü, gündüzü geçim meydanı, Güneş'i ısıtıcı bir lamba yaptım, bulutlardan su akıttım, basit sudan bütün erzakınızı kolayca icat ederiz; öyleyse yevm-i fasl sizi bekliyor, onu getirmek bize ağır gelmez.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c015..c021
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Ardından kıyamette dağların dağılmasına, göklerin parçalanmasına, Cehennem'in hazırlanmasına ve Cennet ehline bağ ve bostan verilmesine gizlice işaret eder: gözünüz önünde dağ ve zeminde bu işleri yapan âhirette de benzerlerini yapar; sûrenin başındaki dağ kıyametteki dağlara, bağ âhiretteki bahçeye bakar.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c022..c025
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, dağları kazık yaptık kelâmının herkese ayrı bir hisse verdiğini gösterir: âmî yere çakılmış
+      kazıklar gibi duran dağların menfaatini düşünür; şâir gök kubbesi çadırının kazıklarını, çadır ehli edip
+      toprak örtüsünü kaldıran direkleri, coğrafyacı edip havada yüzen yer gemisinin muvâzene direklerini görür.
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c004..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Medeniyet hakîmi dağları suyun mahzeni, havanın tarağı ve toprağın hâmîsi olarak hayatın direği bilir; tabiat
+      feylesofu zelzelelerin dağların zuhuruyla dindiğini ve zeminin mihverdeki istikrarına dağların sebep olduğunu
+      anlar.
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c012..c016
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, bu ayetlerin Cenâb-ı Hakk'ın büyük fiillerini ve azîm eserlerini sayıp netice olarak yevm-i fasl
+      olan haşri zikrettiğini söyler; Kur'an eserlerden bazen isim çıkarır, bazen haşir ve tevhid gibi asıl
+      maksatları ispat eder.
+    metin_id: sozler/25/sule-02/nur-02/c018..c022
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmiikinci Pencere bu âyetlerle (Nebe 6-8) ve Rûm 50 ile açılır: Küre-i Arz yüz bin ağızlı,
+      her ağzında yüz bin lisan olan bir kafadır ve her lisanı bir Zât-ı Zülcelâl'in vücuduna ve vahdetine şehadet
+      eder. Yerin ilk yaratılışında akışkan bir maddeden taş, taştan toprak yaratılmıştır; akışkan kalsaydı üzerinde
+      oturulamaz, demir gibi sert kalsaydı faydalanılamazdı.
+    metin_id: sozler/33/pencere-22/c001..c008
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

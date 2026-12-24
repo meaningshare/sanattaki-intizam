@@ -1,0 +1,64 @@
+id: ayet.tur.29-43
+tur: ayet
+
+ad:
+  tr: "On beş 'em' ile ilzam"
+  en: "Silencing with fifteen questions"
+
+oz:
+  tr: >-
+    Peygamber'e öğüt vermesi emredilir ve inkârcıların her bahanesi 'yoksa' diye başlayan sorularla reddedilir.
+  en: >-
+    The Prophet is told to keep reminding, and every pretext of the deniers is refuted by questions beginning 'or is it'.
+
+sure:
+  numara: 52
+  ad: Tûr
+
+ayetler:
+  baslangic: 29
+  bitis: 43
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Beşinci Nokta'nın açıkladığı ilzam (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "ne kahinsin ne de delisin"
+    arapca: ['52:29:6-8']
+  - meal: "yaratan olmaksızın mı yaratıldılar"
+    arapca: ['52:35:1-5']
+  - meal: "Yoksa Allah'tan başka bir tanrıları mı vardır?"
+    arapca: ['52:43:1-5']
+
+konu: [peygamberler, tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Beşinci Nokta, İkinci Misâl: 'em, em' lafzıyla on beş tabaka inkârî ve taaccübî soru ile ehl-i dalâletin bütün kısımlarını susturur, şüphelerin bütün kaynaklarını kapatır; her fıkrada bir tâifenin küfrî fikrini ya kısa bir tabirle iptal eder ya bedahete havale eder ya da başka ayetlerde tafsil edildiği için işaret eder.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c002..c007
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Son fıkra iki ilâh tevehhüm eden Mecûsîler ve esbaba ulûhiyet veren sanemperestler içindir; bir köyde iki müdür, bir şehirde iki vali bulunsa intizam bozulur; sinek kanadından gök kandillerine kadar o kadar ince intizam gözetilmiştir ki şirke sinek kanadı kadar yer bırakılmamıştır.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c081..c087
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

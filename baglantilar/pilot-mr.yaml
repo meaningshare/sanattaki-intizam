@@ -1,0 +1,9 @@
+# MR pilotu: alanlar arası bağlantılar (yasa ↔ ayet, hadis)
+# Her bağlantı: kimin kurduğu (kuran), dayanağı, güven düzeyi ve hakem onayları.
+# Yasa ile yasa dışı bir kart arasındaki bağlantı, biri 'bilim' biri 'ilahiyat' veya 'risale'
+# alanından iki hakem onayı almadan onaylı sayılmaz.
+# Yasalar arası bağlantılar (turetilir, ayni_kalip) yasalar.yaml dosyasındadır.
+#
+# Bağlantı aşaması henüz açılmadı (K-040): Maddi ve Manevi kartların inşası tamamlanınca
+# bağlantılar kurulacak; öneriler
+# notlar/baglanti-onerileri.md içinde.

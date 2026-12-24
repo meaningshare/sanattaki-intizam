@@ -1,0 +1,222 @@
+# Çizge (K-072): Onuncu Söz'ün Zeyli
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-21). Etiketler ekip sözüdür, alıntı değildir.
+# Zeyl beş parçadır; her parça bir kapı. Parçanın kapısı bütün kısmını kapsar, içindeki kutular parçalarını.
+# Onuncu Söz'ün asıl kısmı ayrı çizgededir (cizge.sozler.10); ikisi de sozler/10 bölümündedir.
+id: cizge.sozler.10-zeyl
+bolum: sozler/10
+ad: {tr: "Onuncu Söz'ün Zeyli", en: "Addendum to the Tenth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: hasir, ifade: "Haşr’i isbât eden", metin_id: sozler/10/parca-01/c003, dugum: kok}
+  - {maksad: nubuvvet, ifade: "risaletine delâlet eden", metin_id: sozler/10/parca-01/nokta-02/c003, dugum: r-resul}
+  - {maksad: tevhid, ifade: "vücûduna ve vahdetine şehâdet eden", metin_id: sozler/10/parca-01/nokta-02/c043, dugum: r-allah}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Rûm Sûresi'nin âyetleri îmânın bir kutbunu gösterir ve haşri isbat eder", duzen: secmeli,
+     ayet: "Rûm 17-27", metin_id: sozler/10/parca-01/c002..c003}
+
+  # Birinci Parça: haşrin hayata lüzumu ve rükünlerin şehadeti (Dokuzuncu Şuâ'nın Mukaddimesi)
+  - {id: p1, ust: kok, tur: hakikat, kisa: "Birinci Parça",
+     etiket: "Haşir inancı insan hayatına zaruridir ve îmânın bütün rükünleri haşre şehadet eder",
+     metin_id: [sozler/10/parca-01/c004..c010, sozler/10/parca-01/mukaddime/c001, sozler/10/parca-01/nokta-01/c001..c008, sozler/10/parca-01/nokta-01/delil-02/c001..c004, sozler/10/parca-01/nokta-01/delil-03/c001..c003, sozler/10/parca-01/nokta-01/delil-04/c001..c018, sozler/10/parca-01/nokta-02/c001..c103]}
+  - {id: p1-not, ust: p1, tur: not,
+     etiket: "Eski Said'in Muhâkemât'ın sonunda yazamadığı iki âyetin tefsiri: birincisi (Rûm 50) Onuncu ve Yirmidokuzuncu Söz, ikincisi bu risale: Dokuzuncu Şuâ'nın Dokuz Makamı ve Mukaddimesi",
+     ayet: "Rûm 50", esma: [Hâlık, Rahîm], metin_id: sozler/10/parca-01/c004..c010}
+  - {id: n1, ust: p1, tur: hakikat, baslik: "Birinci Nokta", etiket: "Âhiret inancı şahsî ve içtimaî hayatın temelidir; yüzlerce delilinden dördü",
+     duzen: sutunlar, metin_id: [sozler/10/parca-01/mukaddime/c001, sozler/10/parca-01/nokta-01/c001]}
+  - {id: d-cocuk, ust: n1, tur: hakikat, etiket: "Çocuklar",
+     alt: "İnsanlığın yarısı; etraflarındaki ölümlere ancak Cennet fikriyle dayanırlar: kardeşim öldü, Cennet'in kuşu oldu. Yoksa ağlar, dîvâne olurlar",
+     metin_id: sozler/10/parca-01/nokta-01/c002..c008}
+  - {id: d-ihtiyar, ust: n1, tur: hakikat, etiket: "İhtiyarlar",
+     alt: "Yakınlarındaki kabre ve sönen hayatlarına ancak bâkî hayat ümidiyle tahammül ederler. Yoksa dünya onlara karanlık bir zindan olur",
+     metin_id: sozler/10/parca-01/nokta-01/delil-02/c001..c004}
+  - {id: d-genc, ust: n1, tur: hakikat, etiket: "Gençler",
+     alt: "Coşkun hislerini ve hevâlarını zulümden durduran Cehennem fikridir. Yoksa 'güçlü haklıdır' der, zayıfları ezer, dünyayı Cehenneme çevirirler",
+     metin_id: sozler/10/parca-01/nokta-01/delil-03/c001..c003}
+  - {id: d-aile, ust: n1, tur: hakikat, etiket: "Aile",
+     alt: "Dünya hayatının merkezi; samimi hürmet ve merhamet ebedî bir beraberlik fikriyle olur: ihtiyarlamış eşine hûri gibi bakar. Yoksa hürmet sun'î, merhamet hayvanî kalır",
+     metin_id: sozler/10/parca-01/nokta-01/delil-04/c001..c010}
+  - {id: n1-netice, ust: p1, tur: netice, olgu: istah, ozellik: "ihtiyaç, karşılığının varlığına şehadet eder",
+     etiket: "Haşrin gerçekleşmesi insanlığın yüksek hakikati ve külli ihtiyacı derecesinde kesindir; midedeki ihtiyacın yemeğin varlığına şehadetinden daha açıktır. Yoksa insaniyet bir lâşeye döner; içtimaiyatçılar, siyasetçiler, ahlakçılar bu boşluğu neyle dolduracak?",
+     metin_id: sozler/10/parca-01/nokta-01/delil-04/c011..c018}
+  - {id: n2, ust: p1, tur: hakikat, baslik: "İkinci Nokta", etiket: "Îmânın öteki rükünlerinin şehadetinden çıkan bir burhan",
+     metin_id: sozler/10/parca-01/nokta-02/c001..c002}
+  - {id: r-resul, ust: n2, tur: hakikat, baslik: "Peygamberler",
+     etiket: "Hz. Muhammed'in (asm) risaletini isbat eden bütün mucizeler haşre şehadet eder: bütün davaları vahdaniyetten sonra haşirde toplanır; bütün peygamberlerin mucizeleri de aynı hakikate şehadet eder",
+     metin_id: sozler/10/parca-01/nokta-02/c003..c005}
+  - {id: r-kitap, ust: n2, tur: hakikat, baslik: "Kitaplar",
+     etiket: "Kur'an'ın hakkaniyet delilleri haşre şehadet eder: Kur'an'ın üçte biri haşirdir; kısa surelerinin başları kuvvetli haşir âyetleridir",
+     ayet: "Tekvîr 1, Hac 1, Zilzâl 1, İnfitâr 1, İnşikâk 1, Nebe 1, Gâşiye 1", metin_id: sozler/10/parca-01/nokta-02/c006..c014}
+  - {id: r-kitap-sultan, ust: r-kitap, tur: temsil,
+     etiket: "Bir sultanın tek işareti yalan çıkmasın diye ordu harekete geçer; on üç asır hükmeden manevî Sultan'ın binlerce tasrihini tanımayana Cehennem ayn-ı adalettir",
+     metin_id: sozler/10/parca-01/nokta-02/c015..c018}
+  - {id: r-kitap-suhuf, ust: r-kitap, tur: hakikat, etiket: "Bütün semavî kitaplar haşri asırlarına göre perdeli ve kısa anlatıp Kur'an'ın davasını binlerce imzayla tasdik eder",
+     metin_id: sozler/10/parca-01/nokta-02/c019}
+  - {id: r-munacat, ust: n2, tur: hakikat, baslik: "Münâcât'tan",
+     etiket: "Bütün kitaplar, peygamberler, velîler ve sıddıklar; isimlerin bu dünyada görülen cilvelerinin ebedde daha parlak devam edeceğine ve ebedî saâdete ittifakla şehadet eder",
+     esma: [Rab, Rahîm], metin_id: sozler/10/parca-01/nokta-02/c020..c026}
+  - {id: r-munacat-hak, ust: r-munacat, tur: hakikat,
+     etiket: "Bu kadar sadık dostu ve va'di yalancı çıkarmaktan münezzehsin; haşir hakikati Hak isminin en büyük şuâıdır",
+     esma: [Kadîr, Hakîm, Rahmân, Rahîm, Kerîm, Kahhâr, Celîl, Hak], metin_id: sozler/10/parca-01/nokta-02/c027..c037}
+  - {id: r-munacat-dua, ust: r-munacat, tur: vazife, etiket: "Duâ: onların dersi hürmetine bize ve Risale-i Nur talebelerine kâmil îmân ve güzel bir son ver",
+     esma: [Rab], metin_id: sozler/10/parca-01/nokta-02/c038..c041}
+  - {id: r-allah, ust: n2, tur: hakikat, baslik: "Allah'a îmân", duzen: ic,
+     etiket: "Allah'ın varlığına ve birliğine şehadet eden deliller âlem-i bekâya da şehadet eder: varlığı, sıfatları, isimleri; Rubûbiyet, Ulûhiyet, rahmet, hikmet, adalet âhireti ister",
+     esma: [Allah, Rab], metin_id: sozler/10/parca-01/nokta-02/c042..c044}
+  - {id: r-allah-1, ust: r-allah, tur: hakikat, etiket: "Ezelî ve ebedî Allah var; Ulûhiyet saltanatının sermedî medarı âhiret de var", esma: [Allah], metin_id: sozler/10/parca-01/nokta-02/c045}
+  - {id: r-allah-2, ust: r-allah, tur: hakikat, etiket: "Haşmetli, hikmetli, şefkatli bir Rubûbiyet görünüyor; onu çöküşten, abesten ve zulümden kurtaran ebedî bir saâdet yurdu olacak",
+     esma: [Rab], metin_id: sozler/10/parca-01/nokta-02/c046..c047}
+  - {id: r-allah-3, ust: r-allah, tur: hakikat, etiket: "Görünen hadsiz nimetler perde arkasındaki Rahmân-ı Rahîm'i gösterir; nimeti nimet yapan bâkî bir âlem olacak",
+     esma: [Rahmân, Rahîm], metin_id: sozler/10/parca-01/nokta-02/c048..c049}
+  - {id: r-allah-4, ust: r-allah, tur: olgu, olgu: baharda-canlanma, ozellik: "yüz bin kitap birbiri içinde hatasız yazılır",
+     etiket: "Baharda zeminin dar sahifesinde yüz bin kitabı birbiri içinde hatasız yazan kudret kalemi, geniş bir yerde ölümsüz bir kitap yazacağını va'detmiş",
+     metin_id: sozler/10/parca-01/nokta-02/c050..c053}
+  - {id: r-allah-5, ust: r-allah, tur: hakikat, etiket: "Vahdet ve Ehadiyet ile bütün kâinat bir Zât'ın emirber neferi; âhiret gelmezse kemâl, adalet, hikmet, rahmet ve kudret zıddına döner",
+     esma: [Vâhid, Ehad], metin_id: sozler/10/parca-01/nokta-02/c072..c076}
+  - {id: r-zincir, ust: n2, tur: olgu, olgu: yer, baslik: "Arz, insan ve Habîb", duzen: akis, ozellik: "küçüklüğüyle göklere denk tutulan merkez",
+     etiket: "Arz, canlıların meskeni ve mahşeri olarak kâinatın kalbi, merkezi; küçüklüğüyle göklere denk tutulur",
+     ayet: "Ra'd 16", metin_id: sozler/10/parca-01/nokta-02/c054..c055}
+  - {id: r-zincir-1, ust: r-zincir, tur: hakikat, etiket: "İnsan arzın halifesi: fen ve san'atlarıyla Sâni'in mucizeli san'atlarını teşhir eder; bu hizmeti için isyanına rağmen dünyada bırakılır",
+     esma: [Sâni'], metin_id: sozler/10/parca-01/nokta-02/c056}
+  - {id: r-zincir-2, ust: r-zincir, tur: olgu, olgu: yer, ozellik: "insan için maden mahzeni, yiyecek ambarı, dükkân",
+     etiket: "Zayıf ve muhtaç insan için koca arzı maden mahzeni, yiyecek ambarı ve dükkân yapan bir Mutasarrıf var",
+     metin_id: sozler/10/parca-01/nokta-02/c057}
+  - {id: r-zincir-3, ust: r-zincir, tur: hakikat,
+     etiket: "İnsanı seven bâkî Rab'bin saltanatı bu kısa ömürde yerleşmez; zulümler cezasız kalır; mutlak adalet zalimle mazlumun ölümde eşit olmasına izin vermez",
+     esma: [Rab], metin_id: sozler/10/parca-01/nokta-02/c058..c061}
+  - {id: r-zincir-4, ust: r-zincir, tur: hakikat,
+     etiket: "Peygamberleri, onlardan Muhammed'i (asm) seçti; milyonlarca senelik hizmetine altmış üç sene ömür verildi; O dirilmesin mi? Hâşâ; bütün kâinat dirilmesini ister",
+     metin_id: sozler/10/parca-01/nokta-02/c062..c071}
+  - {id: r-netice, ust: n2, tur: netice,
+     etiket: "Bu hakikatler gereği kıyamet kopacak, haşir olacak: arzın ve insanın ehemmiyeti gerçekleşsin, Hâlık'ın adaleti ve rahmeti yerleşsin, dostlar ebedî yokluktan kurtulsun, en büyük dost mükâfatını görsün. Elhâsıl: Allah var, elbette âhiret var",
+     esma: [Hâlık, Rab, Allah], metin_id: sozler/10/parca-01/nokta-02/c077..c084}
+  - {id: r-melek, ust: n2, tur: hakikat, baslik: "Melekler",
+     etiket: "Meleklerin varlığını isbat eden deliller rûhlar âlemine, âhirete, Cennet ve Cehenneme de delalet eder: melekler o âlemleri görür, insanlarla görüşenler haber verir",
+     metin_id: sozler/10/parca-01/nokta-02/c085..c090}
+  - {id: r-melek-amerika, ust: r-melek, tur: temsil, etiket: "Görmediğimiz Amerika'yı oradan gelenlerin haberiyle bildiğimiz gibi", metin_id: sozler/10/parca-01/nokta-02/c091..c092}
+  - {id: r-kader, ust: n2, tur: hakikat, baslik: "Kader", etiket: "Kadere îmânın delilleri haşre, sahifelerin açılmasına ve amellerin tartılmasına delalet eder",
+     metin_id: sozler/10/parca-01/nokta-02/c093}
+  - {id: r-kader-kayit, ust: r-kader, tur: olgu, olgu: [hafiza, tohumun-agaci-tasimasi], ozellik: "hayat macerası hafızada ve çekirdekte yazılır",
+     etiket: "Her şeyin takdiri nizam ve mizan levhalarında kaydedilir, her canlının hayat macerası hafızasına ve çekirdeklerine yazılır; haşir gelmezse bu ince kayıt manasız, kâinat kitabının manaları bozulur",
+     metin_id: sozler/10/parca-01/nokta-02/c094..c098}
+  - {id: n2-netice, ust: p1, tur: netice, etiket: "Îmânın beş rüknü haşre şehadet eder; bu yüzden Kur'an'ın üçte biri haşir ve âhirettir, bütün hakikatlerinin temel taşıdır",
+     metin_id: sozler/10/parca-01/nokta-02/c099..c103}
+
+  # İkinci Parça: hayat ve îmânın rükünleri
+  - {id: p2, ust: kok, tur: hakikat, kisa: "İkinci Parça", etiket: "Hayat îmânın altı rüknüne bakar ve onları isbat eder",
+     metin_id: [sozler/10/parca-02/c001..c002, sozler/10/parca-02/remiz-04/c001..c070]}
+  - {id: p2-not, ust: p2, tur: not, ayet: "Rûm 17-19",
+     etiket: "Rûm 17-19'daki haşir fermanının Birinci Makamı henüz yazılmamış; hayat meselesi haşre münasebeti için buraya girmiş, sonundaki kader işareti ince ve derindir",
+     metin_id: [sozler/10/parca-02/c001..c002, sozler/10/parca-02/c002/h1/c001, sozler/10/parca-02/remiz-04/h1/c001..c002]}
+  - {id: h-ahiret, ust: p2, tur: hakikat, baslik: "Âhiret", etiket: "Kâinatın en mühim neticesi hayattır; bu kısa ve elemli dünya hayatına münhasır değil, meyvesi ebedî hayattır",
+     metin_id: sozler/10/parca-02/remiz-04/c001..c004}
+  - {id: h-serce, ust: h-ahiret, tur: olgu, olgu: hayvan-davranisi, ozellik: "cihazı az, hayatından memnun",
+     etiket: "Yoksa sermayesi ve cihazları serçeden yirmi derece fazla insan, hayat saâdetinde ondan yirmi derece aşağı düşer; akıl geçmişin hüznü ve geleceğin korkusuyla belâ olur",
+     metin_id: sozler/10/parca-02/remiz-04/c005..c007}
+  - {id: h-bahar, ust: h-ahiret, tur: olgu, olgu: baharda-canlanma, ozellik: "her baharda haşrin üç yüz binden fazla numunesi",
+     etiket: "Dünya hayatı âhireti isbat eder; her bahar haşrin üç yüz binden fazla numunesini gösterir", metin_id: sozler/10/parca-02/remiz-04/c008}
+  - {id: h-mide, ust: h-ahiret, tur: olgu, olgu: istah, ozellik: "midenin duâsı yemekle kabul edilir",
+     etiket: "Midenin yaşama duâsını işitip lezzetli yemeklerle kabul eden Mutasarrıf-ı Kadîr, insanın arşı çınlatan bekâ duâsını işitmez mi? Hâşâ",
+     esma: [Kadîr], metin_id: sozler/10/parca-02/remiz-04/c009..c013}
+  - {id: h-sinek, ust: h-ahiret, tur: temsil, etiket: "Bir neferi özenle donatıp orduya bakmasın; zerreyi görsün, güneşi görmesin; sivrisineğin sesini işitsin, gök gürültüsünü işitmesin? Hâşâ",
+     metin_id: sozler/10/parca-02/remiz-04/c014..c019}
+  - {id: h-sevgi, ust: h-ahiret, tur: hakikat, etiket: "Kendini sevenleri seven Kadîr-i Hakîm, kendini seven rûhu ebedî ölümle küstürmez; mutlak cemâl ve rahmet böyle bir çirkinlikten münezzehtir",
+     esma: [Kadîr, Hakîm], metin_id: sozler/10/parca-02/remiz-04/c020..c022}
+  - {id: h-ahiret-netice, ust: h-ahiret, tur: netice, etiket: "Mâdem dünyada hayat var, hayatın sırrını anlayıp onu kötüye kullanmayanlar Cennette bâkî hayata mazhar olacak",
+     metin_id: sozler/10/parca-02/remiz-04/c023..c024}
+  - {id: h-allah, ust: p2, tur: olgu, olgu: [dogum-ve-nesil, olum], baslik: "Allah", ozellik: "parlayıp gizlenir, arkadan gelene yer verir",
+     etiket: "Muhyî isminin cilvesiyle karada ve denizde canlıların parlayıp 'Yâ Hayy' deyip gizlenmesi Hayy-ı Kayyûm'un hayatına şehadet eder; bütün sıfatların delilleri de",
+     esma: [Hayy, Kayyûm, Muhyî], metin_id: sozler/10/parca-02/remiz-04/c026}
+  - {id: h-kabarcik, ust: h-allah, tur: olgu, olgu: gunesin-aksi, ozellik: "gelip giden parıltılar bir güneşi gösterir",
+     etiket: "Yeryüzündeki parlak şeylerin ve deniz kabarcıklarının güneşin aksiyle parlayıp sönmesi, arkadan gelenlerin de ayna olması bir güneşi gösterir",
+     metin_id: sozler/10/parca-02/remiz-04/c025}
+  - {id: h-sifat, ust: h-allah, tur: hakikat, etiket: "Görmek, işitmek, söylemek ve irade nerede varsa hayat vardır; kâinattaki kudret, irade ve ilim Hayy-ı Kayyûm'un sermedî hayatına şehadet eder",
+     esma: [Hayy, Kayyûm], metin_id: sozler/10/parca-02/remiz-04/c027..c031}
+  - {id: h-melek, ust: p2, tur: hakikat, baslik: "Melekler", etiket: "Yerden daha latif ve nurlu gök cisimleri ölü kalamaz; onları şenlendiren, hitaba mazhar sakinleri meleklerdir",
+     metin_id: sozler/10/parca-02/remiz-04/c032..c037}
+  - {id: h-curuyen, ust: h-melek, tur: olgu, olgu: [curuyen-maddede-canlilar, canli-turleri], ozellik: "en çürük maddede bile kesretle canlı",
+     etiket: "Yeryüzü canlı türleriyle dolup boşalır; en değersiz, çürümüş maddelerde bile kesretle canlı yaratılır; şuur, akıl ve rûh bolca halk olunur",
+     metin_id: sozler/10/parca-02/remiz-04/c033..c035}
+  - {id: h-resul, ust: p2, tur: hakikat, baslik: "Peygamberler ve kitaplar",
+     etiket: "Kâinat hayat için yaratılmış; ezelî hayat peygamberlerin gönderilmesi ve kitapların indirilmesiyle bilinir, bir adamın konuşmasıyla diri olduğunun anlaşılması gibi",
+     metin_id: sozler/10/parca-02/remiz-04/c038..c046}
+  - {id: h-resul-ruh, ust: h-resul, tur: hakikat, etiket: "Risalet-i Muhammediye (asm) kâinatın şuurunun şuuru, Kur'an kâinat hayatının rûhu ve aklıdır",
+     metin_id: sozler/10/parca-02/remiz-04/c047..c051}
+  - {id: h-resul-yok, ust: h-resul, tur: hakikat, etiket: "Risaletin nuru çıksa kâinat ölür; Kur'an gitse kâinat dîvâne olur, yerküre başını bir gezegene çarpar", metin_id: sozler/10/parca-02/remiz-04/c052..c054}
+  - {id: h-kader, ust: p2, tur: hakikat, baslik: "Kader", etiket: "Hayat Rabbânî faaliyetin programıdır; geçmiş ve gelecek mahlûkatın da manevî bir hayatı olmalıdır",
+     metin_id: sozler/10/parca-02/remiz-04/c055..c057}
+  - {id: h-cekirdek, ust: h-kader, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "geçmiş ve gelecek tohumlar hayat kanunlarını taşır",
+     etiket: "Ağacın asıl çekirdeği, kökü ve meyvelerindeki çekirdekler ağaç gibi hayata mazhar, daha ince kanunlar taşır; geçen güzün tohumları ve gelecek baharın çekirdekleri de hayatın cilvesini taşır",
+     metin_id: sozler/10/parca-02/remiz-04/c058..c060}
+  - {id: h-kader-ilim, ust: h-kader, tur: hakikat,
+     etiket: "Kâinat ağacının her dalının geçmişi ve geleceği ilm-i İlâhî'de canlı bir vücuttur; levh-i kaza ve kader vasıtasıyla mukadderat olarak görünür. Yoksa her âlem büyük bir cenaze olurdu",
+     metin_id: sozler/10/parca-02/remiz-04/c061..c070}
+
+  # Üçüncü Parça: haşir bir anda
+  - {id: p3, ust: kok, tur: soru, kisa: "Üçüncü Parça", etiket: "Kur'an haşrin bir anda olacağını söyler; dar akıl görülen bir misal ister",
+     ayet: "Yâsîn 29, Nahl 77", metin_id: [sozler/10/parca-03/c001..c003, sozler/10/parca-03/mesele-01/c001..c003, sozler/10/parca-03/mesele-02/c001..c002, sozler/10/parca-03/mesele-03/c001..c006, sozler/10/parca-03/mesele-04/c001..c002]}
+  - {id: p3-cevap, ust: p3, tur: hakikat, etiket: "Haşirde rûhların cesetlere gelmesi, cesetlerin diriltilmesi ve inşası var", duzen: sutunlar, metin_id: sozler/10/parca-03/c004..c007}
+  - {id: m1, ust: p3-cevap, tur: temsil, etiket: "Rûhların cesede gelmesi",
+     alt: "Dağılmış muntazam bir ordu yüksek bir borazanla toplanır; Elest hitabına 'Belâ' diyen rûhlar ondan çok daha itaatlidir; zerreler de bir ordudur",
+     ayet: "A'râf 172", metin_id: sozler/10/parca-03/mesele-01/c001..c003}
+  - {id: m2, ust: p3-cevap, tur: olgu, olgu: elektrik-lambalari, etiket: "Cesetlerin diriltilmesi", ozellik: "bir merkezden bir anda yanar",
+     alt: "Şenlik gecesinde bir merkezden yüz bin lamba bir anda yanar; Hakk'ın bir hizmetkârı elektrik bunu yaparsa büyük haşir göz açıp kapayıncaya kadar olur",
+     esma: [Hak, Hâlık], metin_id: sozler/10/parca-03/mesele-02/c001..c002}
+  - {id: m3, ust: p3-cevap, tur: olgu, olgu: [baharda-canlanma, sinekler, tohumun-curuyup-filizlenmesi], etiket: "Cesetlerin inşası", ozellik: "birkaç günde bin kat fazlası inşa edilir",
+     alt: "Baharda birkaç günde bütün ağaçların yaprak, çiçek ve meyveleri geçen baharın aynı olarak inşa edilir; tohumlar ve kökler uyanır, ağaç cenazeleri dirilir; bir yılda çıkan sinekler Âdem'den beri gelen insanlardan fazladır",
+     metin_id: sozler/10/parca-03/mesele-03/c001}
+  - {id: m4, ust: p3-cevap, tur: olgu, olgu: [kuyruklu-yildiz, gezegenler], etiket: "Dünyanın ölümü", ozellik: "bir anda çarpıp harap edebilir",
+     alt: "Bir gezegenin ya da kuyruklu yıldızın emirle yerküreye çarpması bu evi bir anda harap edebilir; on senede yapılan saray bir dakikada yıkılır",
+     metin_id: sozler/10/parca-03/mesele-04/c001..c002}
+  - {id: p3-hikmet, ust: p3, tur: hakikat,
+     etiket: "Dünya hikmet yurdu: Hakîm, Mürettib, Müdebbir, Mürebbî isimleriyle işler tedricîdir; âhiret kudret yurdu: madde ve zaman beklemeden bir anda inşa edilir",
+     ayet: "Nahl 77", esma: [Hakîm, Mürettib, Müdebbir, Mürebbî], metin_id: sozler/10/parca-03/mesele-03/c002..c004}
+  - {id: p3-not, ust: p3, tur: not, etiket: "Haşrin gelişini gelecek baharın gelişi gibi kesin anlamak istersen Onuncu ve Yirmidokuzuncu Söz'e bak",
+     metin_id: sozler/10/parca-03/mesele-03/c005..c006}
+
+  # Dördüncü Parça: Yâsîn'in sonu ve Tekvîr
+  - {id: p4, ust: kok, tur: hakikat, kisa: "Dördüncü Parça", etiket: "Çürümüş kemikleri kim diriltecek? İlk defa yaratan diriltecek",
+     ayet: "Yâsîn 78-79", metin_id: sozler/10/parca-04/c001..c060}
+  - {id: p4-ordu, ust: p4, tur: temsil, etiket: "Gözümüz önünde bir günde koca bir ordu kuran, dağılmış bir taburu boruyla toplayamaz mı? İnanmamak dîvâneliktir",
+     metin_id: sozler/10/parca-04/c004..c006}
+  - {id: p4-bahar, ust: p4, tur: olgu, olgu: baharda-canlanma, ozellik: "yüz binlerce ordu gibi canlı yoktan kurulur",
+     etiket: "Her baharda yeryüzünde yüz binlerce ordu gibi canlıyı yoktan, zerrelerini 'Ol' emriyle yerleştirerek kuran Zât'a cesetleri toplamak uzak görülür mü?",
+     ayet: "Bakara 117", metin_id: sozler/10/parca-04/c007..c009}
+  - {id: p4-uslup, ust: p4, tur: hakikat, duzen: ic,
+     etiket: "Kur'an âhiretteki harika fiilleri dünyadaki nazireleriyle kabul ettirir; Yâsîn'in sonunda haşri yedi-sekiz tarzla isbat eder",
+     ayet: "Yâsîn 77", metin_id: sozler/10/parca-04/c010..c013}
+  - {id: u-nutfe, ust: p4-uslup, tur: olgu, olgu: insanin-sekillenmesi, ozellik: "nutfeden insana aşama aşama",
+     etiket: "İlk yaratılış: nutfeden alakaya, mudğaya, insana kadar görüyorsunuz; ikinciyi nasıl inkâr edersiniz? O daha kolaydır", metin_id: sozler/10/parca-04/c014..c016}
+  - {id: u-ates, ust: p4-uslup, tur: olgu, olgu: yanma, ozellik: "yeşil ağaçtan ateş çıkar",
+     etiket: "Yeşil ağaçtan ateş çıkaran ihsan sahibi sizi başıboş bırakmaz", ayet: "Yâsîn 80", metin_id: sozler/10/parca-04/c017}
+  - {id: u-agac, ust: p4-uslup, tur: olgu, olgu: baharda-canlanma, ozellik: "kuru ağaç yeniden yeşerir",
+     etiket: "Ölmüş ağaçların dirilip yeşillendiğini görürsünüz de odun gibi kemiklerin dirilmesini uzak görürsünüz", metin_id: sozler/10/parca-04/c018}
+  - {id: u-meyve, ust: p4-uslup, tur: hakikat, olgu: agacin-meyveye-yonelmesi, ozellik: "ağacın neticesi meyvesidir", etiket: "Gökleri ve yeri yaratan onların meyvesi insanın dirilişinden âciz kalır mı? Koca ağacı idare eden meyvesini başkasına bırakır mı?",
+     metin_id: sozler/10/parca-04/c019..c021}
+  - {id: u-kolay, ust: p4-uslup, tur: hakikat, etiket: "Bütün kâinat O'nun emirber neferi; bir baharı yaratmak bir çiçek, bütün hayvanları yaratmak bir sinek kadar kolaydır",
+     ayet: "Bakara 117", metin_id: sozler/10/parca-04/c022..c026}
+  - {id: u-sahife, ust: p4-uslup, tur: olgu, olgu: [gece-gunduz, mevsimler], ozellik: "kitap sahifesi gibi kolayca çevrilir",
+     etiket: "Her şeyin dizgini elinde: gece ve gündüzü, kış ve yazı kitap sahifesi gibi çevirir, dünya ve âhireti iki menzil gibi kapar ve açar; O'na döndürüleceksiniz",
+     ayet: "Yâsîn 83", esma: [Kadîr, Celîl], metin_id: sozler/10/parca-04/c027..c029}
+  - {id: u-hazir, ust: p4-uslup, tur: netice, etiket: "Bu âyetler dünyadaki nazirelerini göstererek zihni ve kalbi haşri kabule hazırladı", metin_id: sozler/10/parca-04/c030..c032}
+  - {id: p4-nazir, ust: p4, tur: hakikat, duzen: sutunlar,
+     etiket: "Kur'an âhiret fiillerini dünyadaki nazirelerini hissettirerek anlatır: Tekvîr, İnfitâr ve İnşikâk'taki büyük inkılaplar güzde ve baharda görülen nazireleriyle kolayca kabul edilir",
+     ayet: "Tekvîr 1, İnfitâr 1, İnşikâk 1", metin_id: sozler/10/parca-04/c033..c040}
+  - {id: o-suhuf, ust: p4-nazir, tur: olgu, olgu: tohumun-agaci-tasimasi, etiket: "Sahifeler açıldığında", ozellik: "amelleri çekirdeğe yazılır, baharda neşredilir",
+     alt: "Her meyveli ağacın ve çiçekli otun amelleri hayat tarihiyle çekirdeklerine yazılır; başka bir baharda dal, yaprak, çiçek ve meyveyle amel sahifesini neşreder",
+     ayet: "Tekvîr 10", esma: [Hakîm, Hafîz, Müdebbir, Mürebbî, Latîf], metin_id: sozler/10/parca-04/c041..c048}
+  - {id: o-tekvir, ust: p4-nazir, tur: olgu, olgu: [gunes, gunes-lekeleri, gece-gunduz, bulut-ve-yagmur, ay], etiket: "Güneş dürüldüğünde", ozellik: "ışığını yayar ve toplar; yüzündeki lekeler büyüyebilir",
+     alt: "Dünyayı aydınlatan pırlanta gibi lamba perdelerine sarılıp kaldırılacak; ışık metaını yayan bir memur gibi bulut ve Ay perde olur; yüzündeki büyüyen iki lekeyle ışığını geri sarıp memuriyetinden azledilir",
+     ayet: "Tekvîr 1", metin_id: sozler/10/parca-04/c049..c060}
+
+  # Beşinci Parça: âhiretin kesinliği
+  - {id: p5, ust: kok, tur: hakikat, kisa: "Beşinci Parça", olgu: [baharda-canlanma, canli-turleri, zayif-canlilarin-beslenmesi], ozellik: "her baharda üç yüz bin nevi haşredilir; muhtaçlar beslenir",
+     etiket: "Peygamberlerin ve velîlerin ittifakı, isimlerin cilveleri, bahardaki haşir numuneleri, her canlıyı besleyen rahmet ve insandaki bekâ aşkıyla âhiret dünyanın varlığı kadar kesindir",
+     ayet: "Bakara 117", esma: [Hâlık, Sâni', Hakîm], metin_id: [sozler/10/parca-05/c001..c003, sozler/10/parca-05/c001/h1/c001..c009]}
+  - {id: p5-bahce, ust: p5, tur: temsil,
+     etiket: "Var demek kolay, yok demek zordur: süt konservesi meyveli bir bahçe var diyen bir yerini göstermekle isbat eder, inkâr eden bütün yeryüzünü gezmeli; Cenneti inkâr eden hadsiz kâinatı ve zamanı görmeli",
+     metin_id: sozler/10/parca-05/c001/h1/c001..c006}
+  - {id: p5-vazife, ust: p5, tur: vazife, etiket: "Bize düşen",
+     alt: "İhtiyar kardeşler, âhiret îmânının kuvvetini anlayın: yüz bin ihtiyarlığa karşılık teselli bu îmândadır; kemâl-i îmân için hamd edip ihtiyarlığımıza sevinmeliyiz",
+     metin_id: [sozler/10/parca-05/c001/h1/c007..c009, sozler/10/parca-05/c002..c003]}

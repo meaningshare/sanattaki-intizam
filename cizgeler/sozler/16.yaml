@@ -1,0 +1,116 @@
+# Çizge (K-072): Onaltıncı Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-22). Etiketler ekip sözüdür, alıntı değildir.
+# Kolları metin kendisi ilan eder: Yâsîn 82-83'ün nurundan "Dört Şuâ"; sonunda küçük bir zeyl. Her şuâ nefsin bir
+# suâliyle açılır, temsille çözülür. İkinci Şuâ'da ilk icad ve iade yan yana konuldu (tertip ekibin).
+id: cizge.sozler.16
+bolum: sozler/16
+ad: {tr: "Onaltıncı Söz", en: "The Sixteenth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "Ehadiyet-i Zât-ı İlâhiye", metin_id: sozler/16/sua-01/c002, dugum: s1-soru}
+  - {maksad: hasir, ifade: "haşir ve kıyâmet gayet sehl", metin_id: sozler/16/sua-02/c032, dugum: s2-netice}
+  - {maksad: namaz, ifade: "namazın hakikati", metin_id: sozler/16/sua-04/c002, dugum: s4-namaz}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Yâsîn 82-83",
+     etiket: "Bir şeyi dilediğinde O'nun işi yalnız 'Ol' demektir, o da oluverir; her şeyin melekûtu elinde olan Zât münezzehtir: bu âyetin nurundan dört şuâ, kör nefse basiret vermek için",
+     metin_id: sozler/16/c002..c003}
+
+  # Birinci Şuâ
+  - {id: s1, ust: kok, tur: hakikat, kisa: "Her yerde hazır", etiket: "Birinci Şuâ: tek iken her yerde hazır, her şeye yakın", metin_id: sozler/16/sua-01/c001..c055}
+  - {id: s1-soru, ust: s1, tur: soru, esma: [Ehad, Vâhid, Rab, Ferd],
+     etiket: "Ehadiyetiyle fiillerinin külliyeti, Vahdetiyle yardımcısız umumi Rubûbiyet'i, mekândan münezzehken her yerde hazır, nihayetsiz yüceliğiyle her şeye yakın olması Kur'an'ın hakikatlerindendir; Kur'an hakîmdir, aklın kabul etmeyeceğini yüklemez; akıl ise zahirde bir çelişki görüyor",
+     metin_id: sozler/16/sua-01/c001..c006}
+  - {id: s1-gunes, ust: s1, tur: olgu, olgu: [gunesin-aksi, isigin-renkleri], ozellik: "tek iken şeffaf şeylerle her yerde; her damla ziyayı ve yedi rengi saklar", esma: [Nûr],
+     etiket: "Nur ismi çok müşkülü halletti: bir tek zat çeşitli aynalarla külliyet kazanır. Güneş tek bir cüz'î iken şeffaf şeylerle yeryüzünü akisleriyle doldurur; her şeffaf şey sıcaklığını, ziyasını ve yedi rengini göz bebeğinde saklar: vâhidiyetle her şeyi kuşatır, ehadiyetle her şeyde bulunur",
+     metin_id: sozler/16/sua-01/c007..c016}
+  - {id: s1-uc, ust: s1, tur: hakikat, duzen: sutunlar, etiket: "Temessülün üç nev'i", metin_id: sozler/16/sua-01/c017}
+  - {id: s1-kesif, ust: s1-uc, tur: olgu, olgu: aynalarda-aks, ozellik: "aksi suretten başka bir hassa taşımaz", etiket: "Kesif maddenin aksi",
+     alt: "Ne aynısı, ne canlı; suretten başka hassası yok: aynalar mahzenine giren bir Said binler Said olur, canlı yalnız odur", metin_id: sozler/16/sua-01/c018..c023}
+  - {id: s1-nurani, ust: s1-uc, tur: olgu, olgu: [gunesin-aksi, isigin-renkleri], ozellik: "her aksinde sıcaklık, ziya ve yedi renk bulunur", etiket: "Maddi nuraninin aksi",
+     alt: "Aynısı değil, gayrı da değil; ekser hassalarına malik: güneşin her aynadaki aksinde sıcaklık, ziya ve yedi renk var. Güneş şuurlu olsaydı her aynayı bir arş ve telefon yapar, birbirine mani olmadan bize bizden yakın olurdu",
+     metin_id: sozler/16/sua-01/c024..c034}
+  - {id: s1-ruh, ust: s1-uc, tur: hakikat, etiket: "Nurani ruhun aksi",
+     alt: "Hem canlı hem aynı, ama aynanın kabiliyeti kadar: Cebrail Dihye suretinde huzurdayken Arş önünde secde eder; Peygamber (asm) bütün ümmetinin salavatını birden işitir; ebdal bir anda çok yerde görülür; hava, esir ve âlem-i misal ruhanilere ayna ve şimşek hızında binek olur",
+     metin_id: sozler/16/sua-01/c035..c045}
+  - {id: s1-cozum, ust: s1, tur: cozum, esma: [Ehad],
+     etiket: "Güneş gibi âciz ve musahhar mahluklar, madde ile kayıtlı ruhaniler nuraniyet sırrıyla bir yerde iken çok yerde bulunabiliyorsa: maddeden mücerred, bütün nurlar isimlerinin kesif gölgesi, bütün varlık cemalinin yarı-şeffaf aynası olan Zât-ı Akdes'in teveccüh-ü Ehadiyet'inden hangi şey saklanabilir, hangi iş ağır gelir?",
+     metin_id: sozler/16/sua-01/c046..c049}
+  - {id: s1-yakin, ust: s1, tur: olgu, olgu: gunes, ozellik: "kayıtsız nuruyla göz bebeğinden yakın, kayıtlıya uzak", esma: [Celîl, Cemîl],
+     etiket: "Güneş kayıtsız nuruyla sana göz bebeğinden yakın, sen kayıtlı olduğun için ondan pek uzaksın; yanaşmak için yer kadar büyüyüp ay kadar yükselmek gerekir. Öyle de Celîl-i Zülcemâl, Cemîl-i Zülkemâl sana gayet yakın, sen O'ndan gayet uzaksın",
+     metin_id: sozler/16/sua-01/c050..c055}
+
+  # İkinci Şuâ
+  - {id: s2, ust: kok, tur: hakikat, kisa: "Bir emirle", etiket: "İkinci Şuâ: hem bir emirle hem san'atla", metin_id: sozler/16/sua-02/c001..c035}
+  - {id: s2-soru, ust: s2, tur: soru, ayet: "Yâsîn 82, Yâsîn 53, Neml 88, Secde 7",
+     etiket: "Bir kısım âyetler eşyanın sırf bir emirle ve birden var olduğunu, bir kısmı ilim içinde büyük kudretle, hikmet içinde ince san'atla tedricen olduğunu gösteriyor; nasıl uzlaşır?",
+     metin_id: sozler/16/sua-02/c001..c003}
+  - {id: s2-cevap, ust: s2, tur: hakikat, duzen: sutunlar,
+     etiket: "Çelişki yok: mevcudattaki kolaylık, hız, çokluk ve genişlik içinde nihayet intizam ve san'at, iki kısmın da hakikatine şahittir; yalnız hikmeti sorulabilir",
+     metin_id: [sozler/16/sua-02/c004..c005, sozler/16/sua-02/c008..c010]}
+  - {id: s2-ilk, ust: s2-cevap, tur: hakikat, etiket: "İlk icad", alt: "Bilhassa ilk yaratılışta güzel san'at ve kemâl-i hikmet", metin_id: [sozler/16/sua-02/c006, sozler/16/sua-02/c034]}
+  - {id: s2-iade, ust: s2-cevap, tur: hakikat, etiket: "İade", alt: "Bilhassa mislini tekrar yaratmada kolaylık, hız, itaat ve külfetsizlik", metin_id: [sozler/16/sua-02/c007, sozler/16/sua-02/c035]}
+  - {id: s2-terzi, ust: s2, tur: temsil,
+     etiket: "Terzi gibi bir san'atkâr ilk eseri külfet ve maharetle yapar, bir model yapar; sonra benzerlerini külfetsiz, çabuk yapar; öyle kolaylaşır ki güya emreder, yapılır; saat gibi bir emrin dokunmasıyla işler",
+     metin_id: sozler/16/sua-02/c011..c014}
+  - {id: s2-cozum, ust: s2-terzi, tur: cozum, duzen: ic, esma: [Sâni', Hakîm, Alîm],
+     etiket: "Sâni'-i Hakîm, Nakkaş-ı Alîm âlem sarayını yaptıktan sonra küllî ve cüz'î her şeye kaderî bir nizam ve muayyen bir miktarla bir model vermiştir",
+     metin_id: sozler/16/sua-02/c015}
+  - {id: c-zaman, ust: s2-cozum, tur: olgu, olgu: [gece-gunduz, mevsimler], ozellik: "her asır, sene ve gün yeni bir âlemin modeli",
+     etiket: "Her asrı bir model yapıp taze bir âlem giydirir, her seneyi bir ölçü edip taze bir kâinat diker, her günü bir satır yapıp yeni mevcudatı yazar", metin_id: sozler/16/sua-02/c016..c018}
+  - {id: c-yer, ust: s2-cozum, tur: olgu, olgu: degisip-gecme, ozellik: "bir âlem alınıp öbürü getirilir", esma: [Kadîr],
+     etiket: "Yeryüzünü, her dağı ve sahrayı, bağı ve ağacı birer model yapmış; vakit vakit taze bir kâinat kurar, bir âlemi alıp öbürünü getirir", metin_id: sozler/16/sua-02/c019..c021}
+  - {id: c-bahar, ust: s2-cozum, tur: olgu, olgu: [baharda-canlanma, mevsimler], ozellik: "her baharda her ağaca taze bir çarşaf ve yıldız gibi meyveler",
+     etiket: "Mevsim mevsim her bağda taze mucizeler: yeni bir hikmet kitabı, taze bir rahmet mutfağı; her baharda her ağaca ipek gibi bir çarşaf giydirir, inci gibi süsler, yıldız gibi rahmet hediyeleriyle ellerini doldurur",
+     metin_id: sozler/16/sua-02/c022..c028}
+  - {id: s2-netice, ust: s2, tur: netice, ayet: "Yâsîn 82, Nahl 77", esma: [Kadîr, Hakîm, Basîr, Alîm, Celîl],
+     etiket: "Zaman ipine takılı gezici âlemleri tam intizamla değiştiren Zât elbette Kadîr, Hakîm, Basîr, Alîm'dir; tesadüf karışamaz. 'Ol der, olur' ve 'kıyamet göz açıp kapayıncaya kadar' diyerek kudretini ve haşrin O'na kolaylığını ilan eder: eşya emrine musahhar, mübaşeretsiz yarattığı için sırf bir emirle iş görür",
+     metin_id: sozler/16/sua-02/c029..c033}
+
+  # Üçüncü Şuâ
+  - {id: s3, ust: kok, tur: hakikat, kisa: "Yakınlık ve uzaklık", etiket: "Üçüncü Şuâ: O bize yakın, biz O'ndan uzak", metin_id: sozler/16/sua-03/c001..c031}
+  - {id: s3-soru, ust: s3, tur: soru, ayet: "Yâsîn 83, Hûd 56, Kâf 16, Meâric 4",
+     etiket: "Bir kısım âyetler nihayet yakınlığı gösterir, şahdamarından yakınız der; bir kısmı ve hadisteki yetmiş bin perde ve mi'rac nihayet uzaklığımızı gösterir: bu derin sırrı anlamaya yaklaştıran bir izah",
+     metin_id: sozler/16/sua-03/c001..c005}
+  - {id: s3-gunes, ust: s3, tur: olgu, olgu: [gunes, gunesin-aksi, isigin-renkleri], ozellik: "yalnız akisleri, renkleri ve şualarıyla görüşülür", esma: [Celîl, Cemîl, Vâcibü'l-Vücûd, Mûcid],
+     etiket: "Güneş kayıtsız nuruyla sana göz bebeğinden yakın, sen ondan uzaksın: yalnız akisleriyle, renk ve şualarıyla görüşebilirsin; zatıyla görüşmek için yer kadar büyüyüp hava gibi yayılıp ay kadar yükselmek gerekir. Öyle de O Celîl-i Pür-kemâl, Cemîl-i Bî-misâl, Vâcibü'l-Vücûd sana senden yakın, sen O'ndan nihayetsiz uzaksın",
+     metin_id: sozler/16/sua-03/c006..c013}
+  - {id: s3-kumandan, ust: s3, tur: temsil, ayet: "Nahl 60",
+     etiket: "Pâdişahın 'Kumandan' ismi seraskerlikten onbaşılığa iç içe dairelerde görünür; nefer onbaşıdaki cüz'î cilveyle temas eder, asıl ismiyle görüşmek için seraskerliğe çıkmalı. Pâdişah ismiyle, kanunuyla, ilmiyle, telefonuyla nefere yakın; nefer binlerce mertebe ötede. Bazen merhamet edip bir neferi huzuruna alır",
+     metin_id: sozler/16/sua-03/c014..c022}
+  - {id: s3-cozum, ust: s3-kumandan, tur: cozum, olgu: [gunes, yildizlar], ozellik: "emir neferi gibi musahhar güneşler ve yıldızlar", ayet: "Bakara 117", esma: [Hâlık, Celîl],
+     etiket: "Öyle de 'Ol' emrine malik, güneşler ve yıldızlar emir neferi olan Zât her şeye yakın, her şey O'ndan uzak: perdesiz huzura girmek için yetmiş bin perdeden geçmek gerekir. Hâlık ismiyle yanaşmak isteyen 'senin', 'bütün insanların', 'bütün canlıların', 'bütün mevcudatın Hâlık'ı' unvanlarından geçmeli; yoksa gölgede kalır",
+     metin_id: sozler/16/sua-03/c023..c026}
+  - {id: s3-ihtar, ust: s3, tur: hakikat, baslik: "İhtar", esma: [Kadîr, Rab],
+     etiket: "Temsildeki pâdişah aczinden vasıtalar koyar; Kâdir-i Mutlak vasıtalardan müstağnidir: vasıtalar izzet ve azamet perdesi, Rubûbiyet saltanatının dellalları ve seyircileridir; yardımcı ve ortak olamazlar",
+     metin_id: sozler/16/sua-03/c027..c031}
+
+  # Dördüncü Şuâ
+  - {id: s4, ust: kok, tur: hakikat, kisa: "Namaz ve Hac", etiket: "Dördüncü Şuâ: bir nev'i mi'rac olan namaz", metin_id: sozler/16/sua-04/c001..c020}
+  - {id: s4-namaz, ust: s4, tur: hakikat, ayet: "Fâtiha 5", esma: [Celîl, Cemîl],
+     etiket: "Namazın hakikati, temsildeki neferin lütufla huzura alınması gibi, rahmetle Ma'bûd-u Cemîl'in huzuruna kabuldür: 'Allâhu Ekber' deyip iki cihandan geçmek, küllî bir ubûdiyet mertebesine çıkıp 'yalnız Sana kulluk ederiz' hitabına mazhar olmak; her tekbir bir mi'rac basamağı",
+     metin_id: sozler/16/sua-04/c001..c006}
+  - {id: s4-hac, ust: s4, tur: hakikat, esma: [Rab, Allah],
+     etiket: "Hac'da çok tekbir bu sırdandır: Hac herkes için küllî bir ubûdiyettir; bayramda pâdişahın bayramına giden nefer gibi, hacı da ne kadar avam olsa 'bütün yeryüzünün Rabb-i Azîm'i' unvanıyla Rabbine yönelir; açılan küllî mertebelerin verdiği hayret ve heybet 'Allâhu Ekber' ile teskin edilir",
+     metin_id: sozler/16/sua-04/c007..c012}
+  - {id: s4-sear, ust: s4, tur: netice, etiket: "Bu mana bayram, yağmur, husuf ve küsuf namazlarında ve cemaatle kılınan namazda da bulunur: şeâir-i İslâmiye'nin, sünnet de olsa, ehemmiyeti bu sırdandır",
+     metin_id: sozler/16/sua-04/c013..c014}
+  - {id: s4-dua, ust: s4, tur: vazife, ayet: "Yâsîn 83, Bakara 32, Bakara 286, Âl-i İmrân 8", etiket: "Tesbih, tenzih, istiğfar duaları ve salavat",
+     metin_id: sozler/16/sua-04/c015..c020}
+
+  # Küçük Bir Zeyl
+  - {id: zeyl, ust: kok, tur: hakikat, kisa: "Âdet ve harika", etiket: "Küçük bir zeyl: kanun ve kanunun dışındakiler", metin_id: sozler/16/zeyl/c001..c009}
+  - {id: z-hakikat, ust: zeyl, tur: hakikat, esma: [Kadîr, Alîm, Sâni', Hakîm, Rab],
+     etiket: "Kadîr-i Alîm, Sâni'-i Hakîm kanun şeklindeki âdetlerinin nizamıyla kudretini, hikmetini ve tesadüfün karışmadığını gösterir; kanunun istisnaları, âdetin harikaları, suret ve şahsiyet farkları, zuhur zamanının değişmesiyle de iradesini, ihtiyarını, hiçbir kayıt altında olmadığını gösterir: yeknesaklık perdesini yırtıp nazarları sebeplerden Müsebbibü'l-Esbâb'a çevirir",
+     metin_id: sozler/16/zeyl/c001}
+  - {id: z-misal, ust: zeyl, tur: hakikat, duzen: ic, etiket: "Kur'an'ın beyanı bu esasa bakar", metin_id: sozler/16/zeyl/c002}
+  - {id: z-meyve, ust: z-misal, tur: olgu, olgu: meyvenin-aksamasi, ozellik: "sebepler hazırken bir yıl verir, öbür yıl vermez",
+     etiket: "Meyveli ağaçlar bir sene meyve verir; öbür sene bütün zahirî sebepler hazırken vermez", metin_id: sozler/16/zeyl/c003..c004}
+  - {id: z-yagmur, ust: z-misal, tur: olgu, olgu: bulut-ve-yagmur, ozellik: "yağış vakti değişkendir, gaybî beşe dahil", esma: [Mün'im, Muhyî, Rahmân, Rahîm, Celîl],
+     etiket: "Yağmurun yağma vakti o kadar değişkendir ki gaybî beşe dahil olmuş: hayatın kaynağı ve sırf rahmet olduğu için yeknesak kaideye girmez; Mün'im, Muhyî, Rahmân ve Rahîm doğrudan elinde tutar, dua ve şükür kapısı açık kalsın",
+     metin_id: sozler/16/zeyl/c005..c007}
+  - {id: z-rizik, ust: z-misal, tur: olgu, olgu: [simalarin-farkliligi, canli-turleri], ozellik: "rızık ve kendine has sima ummadık tarzda verilir", esma: [Rab],
+     etiket: "Rızık ve kendine has bir sima, hususi bir ihsan gibi ummadık tarzda verilir: Rabbânî irade ve ihtiyarı gösterir", metin_id: sozler/16/zeyl/c008}
+  - {id: z-hava, ust: z-misal, tur: olgu, olgu: [ruzgar, bulut-ve-yagmur], ozellik: "rüzgârın değiştirilmesi, bulutların emre verilmesi",
+     etiket: "Rüzgârların değiştirilmesi ve bulutların emre musahhar kılınması gibi İlâhî işler de böyledir", metin_id: sozler/16/zeyl/c009}

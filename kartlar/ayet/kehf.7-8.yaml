@@ -1,0 +1,62 @@
+id: ayet.kehf.7-8
+tur: ayet
+
+ad:
+  tr: "Yeryüzündekileri onun süsü yaptık"
+  en: "We made what is on the earth an adornment for it"
+
+oz:
+  tr: >-
+    Yeryüzünde olanların, insanların hangisinin daha iyi iş yapacağı sınansın diye yeryüzünün süsü yapıldığı ve onların kupkuru bir toprak haline getirilebileceği bildirilir.
+  en: >-
+    It is declared that what is on the earth was made its adornment so that people may be tried as to which of them is best in deeds, and that it can be turned into barren dust.
+
+sure:
+  numara: 18
+  ad: Kehf
+
+ayetler:
+  baslangic: 7
+  bitis: 8
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Onyedinci Söz'ün bayram ve firâk olarak açıkladığı süs ve zevâl (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "yeryüzünde olan şeyleri, yeryüzünün süsü yaptık"
+    arapca: ['18:7:2-7']
+  - meal: "kupkuru bir toprak"
+    arapca: ['18:8:5-6']
+
+konu: [yer ve mekân, insan ve nefs, ahiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onyedinci Söz bu ayetlerle ve En'âm 32 ile açılır; iki makam ve bir zeylden ibarettir.
+    metin_id: sozler/17/c002..c003
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Makam: Hàlık-ı Rahîm dünyayı rûhlar için bir bayram ve şehr-âyin olarak bütün esmâsının nakışlarıyla süsler, her rûha bir ceset giydirip temâşâya gönderir; bu bayramdaki Rahmân ve Muhyî tecellîlerine karşı Kahhâr ve Mümît isimleri firâk ve ölümle çıkar. Bu, rahmetin genişliğine zâhiren uymasa da hakikatte uyar: her tâifenin resm-i geçidi bitince merhametle dünyadan usandırılıp başka âleme şevk verilir.
+    metin_id: sozler/17/makam-01/c001..c008
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Onyedinci Söz bu ayetlerle açılır ve Birinci Makam'da dünyanın süsünü ve zevâlini açıklar).

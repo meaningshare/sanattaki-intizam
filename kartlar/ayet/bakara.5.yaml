@@ -1,0 +1,56 @@
+id: ayet.bakara.5
+tur: ayet
+
+ad:
+  tr: "Kurtuluşa erenler"
+  en: "Those who will prosper"
+
+oz:
+  tr: >-
+    Rablerinden bir hidayet üzere olanlar, kurtuluşa erenlerin ta kendileridir.
+  en: >-
+    Those who follow guidance from their Lord are the ones who will prosper.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 5
+  bitis: 5
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin sükûtunu açıkladığı kelime (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "saadete erişenler"
+    arapca: ['2:5:8']
+
+konu: [insan ve nefs, ahiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Risale, müflihûn kelimesinde neye kurtuluş bulacaklarının söylenmediğini, bu sükûtun herkes istediğini içinde bulsun diye olduğunu söyler: kimi ateşten kurtulmayı, kimi Cennet'i, kimi saadet-i ebediyeyi, kimi rızâ-yı İlâhîyi, kimi rü'yet-i İlâhiyeyi umar.
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c038..c045
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Birinci Lem'a sükûtun vecihlerini açıklar).

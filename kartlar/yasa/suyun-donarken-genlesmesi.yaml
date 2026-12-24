@@ -1,0 +1,80 @@
+id: yasa.suyun-donarken-genlesmesi
+tur: yasa
+
+ad:
+  tr: Suyun donarken genleşmesi
+  en: Expansion of water on freezing
+
+denklem:
+  latex: '\frac{V_{\text{buz}}}{V_{\text{su}}} = \frac{\rho_{\text{su}}}{\rho_{\text{buz}}} \approx \frac{1{,}000}{0{,}917} \approx 1{,}09'
+  aciklama: >-
+    Aynı kütlenin hacim oranı, yoğunlukların ters oranıdır. 0 °C'de normal buzun (buz Ih)
+    yoğunluğu ≈ 0,917 g/cm³, suyunki ≈ 1,000 g/cm³; buna göre donan su yaklaşık %9 genleşir.
+    Sıvı su en yoğun hâline yaklaşık 4 °C'de ulaşır.
+
+oz:
+  tr: >-
+    Su donarken hacmi yaklaşık %9 artar; bu yüzden buz suda yüzer ve kapalı bir kapta donan su,
+    kabı çatlatabilecek bir basınç doğurur.
+  en: >-
+    Water expands by about 9% when it freezes; this is why ice floats and why water freezing in a
+    closed container can build up enough pressure to crack it.
+
+etiketler:
+  alan: [termodinamik, kimya]
+  statu: ampirik_baginti
+  olcek: [molekul]
+  kalip: []
+
+calisma_prensibi: >-
+  Buzda su molekülleri hidrojen bağlarıyla açık, altıgen bir kristal kafes kurar: her molekül dört
+  komşusuna dört yüzlü (tetrahedral) bir düzende bağlanır. Bu düzen, sıvıdaki daha sıkışık ve
+  düzensiz yerleşimden daha fazla boşluk içerir; bu yüzden aynı kütle buz olarak daha fazla hacim
+  kaplar. Kapalı bir kapta donan suyun genleşmesine yer olmadığında kabın çeperine büyük bir basınç
+  uygulanır. Aynı nedenle basınç arttıkça buzun erime sıcaklığı düşer: erime eğrisinin eğimi
+  negatiftir (Clausius-Clapeyron bağıntısı).
+
+gecerlilik: >-
+  Normal basınçta oluşan altıgen buz (buz Ih) için geçerlidir. Yüksek basınçta oluşan bazı buz
+  fazları (ör. buz III, V, VI) sıvı sudan daha yoğundur. Maddelerin çoğu donarken büzülür;
+  silisyum, germanyum, galyum ve bizmut gibi az sayıda madde su gibi genleşir.
+
+kesif:
+  kim: [Latimer ve Rodebush, Bernal ve Fowler, Pauling]
+  yil: 1920'ler-1930'lar (moleküler açıklama)
+  nasil: >-
+    Buzun suda yüzmesi çok eskiden beri bilinen bir gözlemdir. Olgunun moleküler açıklaması,
+    hidrojen bağı kavramı (Latimer ve Rodebush, 1920), suyun dört yüzlü yapısı (Bernal ve Fowler,
+    1933) ve buzun kristal yapısı üzerine çalışmalarla (Pauling, 1935) 20. yüzyılın ilk yarısında
+    yapıldı.
+
+kullanim:
+  - Göl ve denizlerin üstten donması; altında suyun sıvı kalması ve yaşamın kışın sürmesi
+  - Kayaların donma-çözülmeyle ufalanması (don kaması) ve toprak kabarması
+  - Su borularının ve motor bloklarının donarak çatlaması; antifriz kullanımı
+  - Hücre ve dokuların dondurulmasında buz kristali hasarı (kriyobiyoloji)
+
+kaynaklar: [petrenko1999, eisenberg1969]
+
+tefekkur_notu:
+  metin: >-
+    Risale, "latîf" suyun donma emrini alınca demiri parçalamasını itaat sırrının kuvvetine
+    örnek gösterir: nâzik bir meyil, emre uyunca demirden güçlü olur.
+  yazan: ekip
+  durum: taslak
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-06'
+
+dogrulama_notlari:
+  - >-
+    Yoğunluk değerleri (buz Ih ≈ 0,917 g/cm³; su en yoğun ≈ 4 °C'de) petrenko1999 veya
+    eisenberg1969'dan kontrol edilecek.
+  - >-
+    Keşif bilgisindeki atıflar (Latimer ve Rodebush 1920, Bernal ve Fowler 1933, Pauling 1935)
+    cilt ve sayfa doğrulanarak kaynakçaya eklenecek.
+  - >-
+    Donarken genleşen öteki maddeler (Si, Ge, Ga, Bi) listesi bir malzeme kaynağıyla
+    doğrulanacak.
+  - Kart danışman tarafından açıldı; öğrenci gözden geçirecek (K-011).

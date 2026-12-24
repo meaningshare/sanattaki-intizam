@@ -1,0 +1,180 @@
+# Çizge (K-072): Ondokuzuncu Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-22). Etiketler ekip sözüdür, alıntı değildir; Arapça beyit, salavat
+# ve dualar tercüme edilmedi.
+# Kolları metin kendisi ilan eder: Rabbimizi tarif eden üç muarrif (kâinat, Hâtemü'l-Enbiyâ, Kur'an); bu Söz ikinciyi
+# (Birinci–Onüçüncü Reşha) ve üçüncüyü (Ondördüncü Reşha) anlatır. Hâtemü'l-Enbiyâ kısmı metnin kendi akışıyla
+# dörde ayrıldı (tertip ekibin): imzalar; Asr-ı Saâdet'e hayalî ziyaret; doğru haber; dua ve haşir (metin "Haşir
+# mes'elesinde geçen şu sırrı tekrar ederiz" der). Ondördüncü Reşha'da Kur'an ile felsefe iki sütunda.
+id: cizge.sozler.19
+bolum: sozler/19
+ad: {tr: "Ondokuzuncu Söz", en: "The Nineteenth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "bürhân‑ı Tevhid", metin_id: sozler/19/resha-02/c001, dugum: p1-tasdik}
+  - {maksad: nubuvvet, ifade: "risaleti cihetiyle", metin_id: sozler/19/resha-06/c002, dugum: r6-risalet}
+  - {maksad: hasir, ifade: "Haşr’in ve saâdet-i ebediyenin", metin_id: sozler/19/resha-12/c001, dugum: r12}
+nazarlar:
+  - {id: kuran, ad: "Kur'ân-ı Hakîm", metin_id: sozler/19/resha-14/c038}
+  - {id: felsefe, ad: "Felsefe (ilm-i hikmet)", metin_id: sozler/19/resha-14/c042}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli,
+     etiket: "Bu Söz güzeldir, ama onu güzelleştiren güzellerin güzeli Muhammed (asm)'ın vasıflarıdır. Rabbimizi bize tarif eden üç büyük, küllî muarrif var: kâinat kitabı, onun en büyük âyeti Hâtemü'l-Enbiyâ ve Kur'ân-ı Azîmüşşan; şimdi ikinci konuşan bürhanı tanımalı, dinlemeliyiz",
+     metin_id: [sozler/19/c001..c004, sozler/19/resha-01/c001..c005]}
+
+  # Birinci ve İkinci Reşha
+  - {id: p1, ust: kok, tur: hakikat, kisa: "Bürhan ve imzalar", etiket: "Birinci ve İkinci Reşha: o konuşan bürhanın şahs-ı manevîsi ve onu tasdik eden imzalar",
+     metin_id: [sozler/19/resha-01/c006..c010, sozler/19/resha-02/c001..c002, sozler/19/resha-02/c002/h1/c001..c002]}
+  - {id: p1-mescid, ust: p1, tur: temsil,
+     etiket: "Yeryüzü bir mescit, Mekke mihrap, Medine minber; Peygamberimiz (asm) bütün ehl-i îmâna imam, bütün insanlara hatip, bütün peygamberlere reis, bütün velilere seyyid, bütün peygamber ve velilerden oluşan bir zikir halkasının başı",
+     metin_id: sozler/19/resha-01/c006}
+  - {id: p1-secere, ust: p1, tur: temsil,
+     etiket: "Bütün peygamberler hayatlı kökleri, bütün veliler taze meyveleri olan nurani bir ağaç: mucizelerine dayanan peygamberler ve kerametlerine dayanan veliler O'nun her davasını tasdik edip imzalar. O 'Lâ ilâhe illallah' der; geçmiş ve gelecek saflarındaki nurani zâkirler aynı kelimeyi tekrarlayıp icma ile manen tasdik ederler: bu hesapsız imzalarla teyit edilen davaya hangi vehim karışabilir?",
+     metin_id: sozler/19/resha-01/c007..c010}
+  - {id: p1-tasdik, ust: p1, tur: hakikat,
+     etiket: "O nurani tevhid bürhanı iki kanadın icma ve tevatürüyle teyit edildiği gibi Tevrat ve İncil gibi semavi kitapların yüzlerce işaretiyle (hâşiye: Hüseyin-i Cisrî yüz on dört işaret çıkarmış; tahriften sonra bu kadarsa önce çok açık ifadeler vardı), irhasatın binlerce remziyle, hâtiflerin meşhur müjdeleri, kâhinlerin mütevatir şahitlikleri, Şakk-ı Kamer gibi binlerce mucizesi ve şeriatın hakkaniyetiyle teyit edilir. Zatındaki kâmil ahlakı, vazifesindeki yüksek seciyeleri ve emniyeti, takvası, ubudiyeti, ciddiyeti ve metaneti davasında son derece sadık olduğunu güneş gibi gösterir",
+     metin_id: [sozler/19/resha-02/c001..c002, sozler/19/resha-02/c002/h1/c001..c002]}
+
+  # Üçüncü–Sekizinci Reşha
+  - {id: p2, ust: kok, tur: hakikat, kisa: "Asr-ı Saâdet", etiket: "Üçüncü–Sekizinci Reşha: hayalen Asr-ı Saâdet'e gidip O'nu vazife başında görmek",
+     metin_id: [sozler/19/resha-03/c001..c007, sozler/19/resha-04/c001..c005, sozler/19/resha-05/c001..c006, sozler/19/resha-06/c001..c004, sozler/19/resha-07/c001..c005, sozler/19/resha-08/c001..c008]}
+  - {id: r3, ust: p2, tur: hakikat,
+     etiket: "Asr-ı Saâdet'e, Arap Yarımadası'na gidip O'nu hayalen vazife başında görüyoruz: siret güzelliği ve suret cemaliyle seçkin bir Zât; elinde mucize gösteren bir kitap, dilinde hakikatleri bilen bir hitap, bütün insanlara, cin ve meleğe, belki bütün mevcudata ezelî bir hutbe tebliğ ediyor. Âlemin yaratılış muammasını çözüp kâinatın tılsımını açarak bütün mevcudattan sorulan üç müşkül suale (Necisin? Nereden geliyorsun? Nereye gidiyorsun?) ikna edici cevap veriyor",
+     metin_id: sozler/19/resha-03/c001..c007}
+  - {id: r4, ust: p2, tur: hakikat, duzen: sutunlar, etiket: "Öyle bir hakikat ziyası neşreder ki", metin_id: sozler/19/resha-04/c001..c005}
+  - {id: r4-haric, ust: r4, tur: hakikat, etiket: "O'nun nur dairesinin dışından", olgu: olum, ozellik: "zeval ve firak sillesiyle ağlayan canlılar",
+     alt: "Kâinat umumi bir matemhâne; mevcudat birbirine yabancı, belki düşman; cansızlar dehşetli cenazeler; bütün canlılar zeval ve firak sillesiyle ağlayan yetimler", metin_id: sozler/19/resha-04/c002}
+  - {id: r4-nur, ust: r4, tur: hakikat, etiket: "O'nun nuruyla",
+     alt: "Matemhâne şevk ve cezbe içinde bir zikirhâneye döndü; yabancı ve düşman mevcudat dost ve kardeş; ölü ve sessiz cansızlar birer munis memur, musahhar hizmetkâr; ağlayan kimsesiz yetimler tesbih içinde zâkir ya da vazifeden terhis olup şâkir", metin_id: sozler/19/resha-04/c003..c005}
+  - {id: r5, ust: p2, tur: hakikat, olgu: degisip-gecme, ozellik: "kâinattaki hareket, çeşitlenme, değişme ve başkalaşmalar", esma: [Rab, Allah, Samed],
+     etiket: "O nurla kâinattaki hareketler, çeşitlenmeler, değişmeler ve başkalaşmalar manasızlıktan, abesiyetten ve tesadüf oyuncaklığından çıkıp birer Rabbânî mektup, birer tekvinî âyetler sayfası, İlâhî isimlerin aynaları oldu; âlem de Samedânî hikmetin kitabı mertebesine çıktı",
+     metin_id: sozler/19/resha-05/c001}
+  - {id: r5-insan, ust: p2, tur: hakikat,
+     etiket: "İnsanı bütün hayvanların altına düşüren hadsiz zaaf, acz, fakr ve ihtiyaçlar ile onu hüzün ve elemin taşıyıcısı yapan akıl o nurla nurlanınca insan bütün mahlukatın üstüne çıkar: nurlanmış acz, fakr ve akılla niyazla nazenin bir sultan, yalvarışla nazdar bir halife-i zemin olur",
+     metin_id: sozler/19/resha-05/c002..c003}
+  - {id: r5-lazim, ust: p2, tur: netice,
+     etiket: "Demek o nur olmasa kâinat da insan da her şey de hiçe iner; böyle bedi' bir kâinatta böyle bir Zât lazımdır, yoksa kâinat ve felekler olmamalıydı",
+     metin_id: sozler/19/resha-05/c004..c006}
+  - {id: r6, ust: p2, tur: hakikat, duzen: sutunlar, esma: [Rab, Allah],
+     etiket: "O Zât ebedî saadetin haberci ve müjdecisi, nihayetsiz rahmetin kâşifi ve ilancısı, Rubûbiyet saltanatının güzelliklerinin dellalı ve seyircisi, İlâhî isimlerin hazinelerinin keşşafı ve göstericisidir; iki cihetle bakılır",
+     metin_id: sozler/19/resha-06/c001..c002}
+  - {id: r6-ubudiyet, ust: r6, tur: hakikat, etiket: "Ubûdiyeti cihetiyle",
+     alt: "Bir muhabbet misali, bir rahmet timsali, insanlığın şerefi, hilkat ağacının en nurani meyvesi", metin_id: sozler/19/resha-06/c001}
+  - {id: r6-risalet, ust: r6, tur: hakikat, etiket: "Risaleti cihetiyle", esma: [Hak],
+     alt: "Hakkın bürhanı, hakikatin kandili, hidayetin güneşi, saadetin vesilesi", metin_id: sozler/19/resha-06/c002}
+  - {id: r6-netice, ust: p2, tur: netice,
+     etiket: "Nuru şimşek gibi doğudan batıya yayıldı; yeryüzünün yarısı ve insanlığın beşte biri hidayet hediyesini kabul edip canına muska etti. Nefsimize ve şeytanımıza ne oluyor ki böyle bir Zât'ın bütün davalarının esası olan 'Lâ ilâhe illallah'ı bütün mertebeleriyle kabul etmesin?",
+     metin_id: sozler/19/resha-06/c003..c004}
+  - {id: r7, ust: p2, tur: hakikat,
+     etiket: "Bu geniş yarımadada vahşi, adetlerine mutaassıp ve inatçı çeşitli kavimlerin kötü adet ve ahlakını birden söküp atarak onları bütün güzel ahlakla donattı; bütün âleme muallim, medeni milletlere üstat yaptı. Zahirî bir hakimiyet değil, akılları, ruhları, kalpleri ve nefisleri fethedip teshir ediyor: kalplerin sevgilisi, akılların muallimi, nefislerin terbiyecisi, ruhların sultanı oldu",
+     metin_id: sozler/19/resha-07/c001..c005}
+  - {id: r8, ust: p2, tur: temsil,
+     etiket: "Sigara gibi küçük bir âdeti küçük bir kavimde büyük bir hâkim ancak büyük bir himmetle ve devamlı çalışarak kaldırabilir",
+     metin_id: sozler/19/resha-08/c001}
+  - {id: r8-cozum, ust: r8, tur: cozum,
+     etiket: "Bu Zât ise inatçı ve mutaassıp büyük kavimlerin büyük ve çok âdetlerini zahiren küçük bir kuvvetle, az zamanda kaldırıp yerlerine kanlarına karışmış gibi sabit yüksek seciyeler yerleştirdi. Asr-ı Saâdet'i görmeyenlerin gözüne Arap Yarımadası'nı sokuyoruz: yüz feylesof gidip yüz sene çalışsa, O'nun o zamana nisbetle bir senede yaptığının yüzde birini yapabilir mi?",
+     metin_id: sozler/19/resha-08/c002..c008}
+
+  # Dokuzuncu–Onbirinci Reşha
+  - {id: p3, ust: kok, tur: hakikat, kisa: "Doğru haber", etiket: "Dokuzuncu–Onbirinci Reşha: sözlerinde hile yok; haber verdiği hakikatler",
+     metin_id: [sozler/19/resha-09/c001..c007, sozler/19/resha-10/c001..c013, sozler/19/resha-11/c001..c005]}
+  - {id: r9, ust: p3, tur: temsil,
+     etiket: "Küçük bir adam küçük bir cemaatte, küçük bir meselede, münazaralı bir davada, düşmanları yanında küçük ama utandırıcı bir yalanı telaş göstermeden söyleyemez",
+     metin_id: sozler/19/resha-09/c001}
+  - {id: r9-cozum, ust: r9, tur: cozum, ayet: "Necm 4",
+     etiket: "Bu Zât ise pek büyük bir vazifede, pek büyük cemaat ve husumet karşısında, pek büyük davalarda pervasız, tereddütsüz, telaşsız, samimi ve ciddi konuşuyor: sözlerinde hiç hilaf, hile bulunabilir mi? Asla; o ancak vahyedilen bir vahiydir. Hak aldatmaz, hakikati gören aldanmaz; hak olan mesleği hileden müstağnidir",
+     metin_id: sozler/19/resha-09/c002..c007}
+  - {id: r10, ust: p3, tur: hakikat,
+     etiket: "Ne kadar merak uyandıran, cazip, lüzumlu ve dehşetli hakikatleri gösterir. İnsanı en çok harekete geçiren meraktır: yarı ömrünü ve malını versen Ay'dan ya da Müşteri'den biri gelip oranın hâlini ve senin geleceğini doğru olarak haber verecek dense, merakın varsa verirsin",
+     metin_id: sozler/19/resha-10/c001..c006}
+  - {id: r10-sultan, ust: p3, tur: olgu, olgu: [ay, yerkurenin-hareketi, yorungeler, gunes, yildizlar],
+     ozellik: "Ay Dünya'nın, Dünya Güneş'in etrafında döner; Güneş binlerce kandilden biri",
+     etiket: "Bu Zât ise öyle bir Sultan'ın haberlerini söylüyor ki memleketinde Ay bir sinek gibi bir pervanenin etrafında döner; o pervane olan Dünya bir lambanın etrafında uçar; o lamba olan Güneş, Sultan'ın binlerce menzilinden bir misafirhanesindeki binlerce kandilden biridir",
+     metin_id: sozler/19/resha-10/c007..c008}
+  - {id: r10-kiyamet, ust: p3, tur: hakikat, ayet: "Tekvîr 1, İnfitâr 1, Kâria 1",
+     etiket: "Öyle acayip bir âlemden ve öyle bir inkılaptan haber veriyor ki binlerce yerküre bomba olup patlasa o kadar acayip olmaz: Güneş'in dürülmesini, göğün yarılmasını, Kâria'yı anlatan sureleri O'nun dilinden işit. Öyle bir gelecekten haber veriyor ki dünyevi gelecek ona nisbetle bir damla serap; öyle bir saadetten haber veriyor ki bütün dünya saadeti ona nisbetle sönen bir şimşeğin ebedî bir güneşe nisbeti gibi",
+     metin_id: sozler/19/resha-10/c009..c013}
+  - {id: r11, ust: p3, tur: hakikat, esma: [Allah],
+     etiket: "Bu acayip ve muammalı kâinatın zahirî perdesi altında elbette böyle acayiplikler bizi bekliyor; bunları haber verecek harika, mucize gösteren bir Zât lazımdır. Gidişatından görünüyor ki O görmüş, görüyor ve gördüğünü söylüyor; bizi nimetleriyle besleyen göklerin ve yerin İlâh'ının bizden ne istediğini, rızasının ne olduğunu sağlam ders veriyor. Her şeyi bırakıp O'na koşmak gerekirken insanların çoğu sağır, kör, belki divane olmuş: bu hakkı görmüyor, bu hakikati işitmiyorlar",
+     metin_id: sozler/19/resha-11/c001..c005}
+
+  # Onikinci ve Onüçüncü Reşha
+  - {id: p4, ust: kok, tur: hakikat, kisa: "Dua ve haşir", etiket: "Onikinci ve Onüçüncü Reşha: O'nun duası haşrin bürhanıdır",
+     metin_id: [sozler/19/resha-12/c001..c018, sozler/19/resha-13/c001..c024]}
+  - {id: r12, ust: p4, tur: hakikat, esma: [Hâlık],
+     etiket: "Bu Zât, Hâlık'ın vahdaniyetinin hakkaniyeti derecesinde konuşan bir bürhan, sadık bir delil olduğu gibi haşrin ve ebedî saadetin de kat'î bürhanı, parlak delilidir: hidayetiyle ebedî saadetin elde edilmesine sebep olduğu gibi, duası ve niyazıyla o saadetin var olmasına ve icadına vesiledir. Haşir meselesinde geçen sır burada tekrar edilir",
+     metin_id: sozler/19/resha-12/c001..c003}
+  - {id: r12-dua, ust: p4, tur: hakikat, duzen: ic, etiket: "O'nun duası", metin_id: sozler/19/resha-12/c004..c014}
+  - {id: d1, ust: r12-dua, tur: hakikat, etiket: "Öyle büyük bir namazda dua ediyor ki güya bu yarımada, belki yeryüzü O'nun namazıyla namaz kılar, niyaz eder", metin_id: sozler/19/resha-12/c004..c005}
+  - {id: d2, ust: r12-dua, tur: hakikat, etiket: "Öyle büyük bir cemaatle niyaz ediyor ki güya Âdem'den kıyamete kadar bütün nurani kâmil insanlar O'na uyup duasına âmin diyorlar", metin_id: sozler/19/resha-12/c006..c007}
+  - {id: d3, ust: r12-dua, tur: hakikat, etiket: "Öyle umumi bir ihtiyaç için dua ediyor ki yerdekiler, göktekiler, belki bütün mevcudat 'Evet Rabbimiz, ver, biz de istiyoruz' deyip iştirak ediyor; öyle fakirane, hazin, sevgiyle, iştiyakla ve yalvararak niyaz ediyor ki bütün kâinatı ağlatıp duasına iştirak ettiriyor", metin_id: sozler/19/resha-12/c008..c010}
+  - {id: d4, ust: r12-dua, tur: hakikat, etiket: "Öyle bir maksat için dua ediyor ki insanı, âlemi, belki bütün mahlukatı en aşağı derekeden, düşüşten, kıymetsizlikten en yükseğe, yani kıymete, bekaya, ulvi vazifeye çıkarıyor", metin_id: sozler/19/resha-12/c011..c012}
+  - {id: d5, ust: r12-dua, tur: hakikat, etiket: "Öyle yüksek bir yardım dilenişi ve tatlı bir merhamet niyazıyla yalvarıyor ki güya bütün mevcudata, göklere ve Arş'a işittirip duasına âmin dedirtiyor", metin_id: sozler/19/resha-12/c013..c014}
+  - {id: r12-veren, ust: p4, tur: hakikat, olgu: [zayif-canlilarin-beslenmesi, gunluk-ihtiyaclar], ozellik: "en gizli canlının en gizli ihtiyacı, lisan-ı hâlle de olsa, işitilip verilir",
+     esma: [Semî', Kerîm, Kadîr, Basîr, Rahîm, Alîm],
+     etiket: "Öyle Semî', Kerîm bir Kadîr'den, öyle Basîr, Rahîm bir Alîm'den istiyor ki en gizli bir canlının en gizli ihtiyacını ve niyazını görür, işitir, kabul eder, merhamet eder; lisan-ı hâlle de olsa istediğini verir. Hakimane, basirane, rahimane verişi şüphe bırakmaz: bu terbiye ve tedbir öyle bir Semî' ve Basîr'e, öyle bir Kerîm ve Rahîm'e mahsustur",
+     metin_id: sozler/19/resha-12/c015..c018}
+  - {id: r13, ust: p4, tur: hakikat, esma: [Allah],
+     etiket: "Bütün insanların faziletlilerini arkasına alıp yeryüzünde Arş-ı A'zam'a yönelip el kaldıran insan nev'inin şerefi, kâinatın fahri ne istiyor? Ebedî saadet, beka, likâ, Cennet istiyor; mevcudatın aynalarında hükümlerini ve güzelliklerini gösteren bütün kudsî İlâhî isimlerle beraber istiyor",
+     metin_id: sozler/19/resha-13/c001..c004}
+  - {id: r13-bahar, ust: p4, tur: olgu, olgu: baharda-canlanma, ozellik: "baharın icadı kudrete kolay gelir",
+     etiket: "Rahmet, inayet, hikmet, adalet gibi hesapsız sebepler olmasa da O'nun tek duası, baharımızın icadı kadar kudretine kolay gelen Cennet'in binasına sebep olurdu",
+     metin_id: sozler/19/resha-13/c005}
+  - {id: r13-iki-dar, ust: p4, tur: hakikat,
+     etiket: "Risaleti bu imtihan dünyasının açılmasına sebep olduğu gibi ubudiyeti de öteki dünyanın açılmasına sebeptir",
+     metin_id: sozler/19/resha-13/c006}
+  - {id: r13-cemal, ust: p4, tur: hakikat, esma: [Rab],
+     etiket: "Akıl ve tahkik ehline 'imkân dairesinde bundan daha mükemmeli yoktur' dedirten bu görünen üstün intizam, rahmet içindeki kusursuz san'at güzelliği ve misilsiz Rubûbiyet cemali hiç böyle bir çirkinliği, merhametsizliği ve intizamsızlığı kabul eder mi: en cüzî arzuları, sesleri ehemmiyetle işitip yerine getirsin de en ehemmiyetli, en lüzumlu arzuları işitmesin, yapmasın? Hâşâ, yüz bin defa hâşâ: böyle bir cemal böyle bir çirkinliği kabul etmez",
+     metin_id: sozler/19/resha-13/c007..c010}
+  - {id: r13-donus, ust: p4, tur: hakikat,
+     etiket: "Ey hayalî arkadaşım, şimdilik yeter, geri dönmeliyiz: yüz sene kalsak O'nun acayip icraatının ve vazifelerinin yüzde birini kuşatıp seyrine doyamayız. Üstünden döneceğimiz her asır O hidayet güneşinden aldığı feyizle çiçek açmış: Ebû Hanîfe, Şâfiî, Bayezid-i Bistâmî, Şah-ı Geylânî, Şah-ı Nakşibend, İmam-ı Gazâlî, İmam-ı Rabbânî gibi milyonlarca nurlu meyve vermiş",
+     metin_id: sozler/19/resha-13/c011..c017}
+  - {id: r13-salavat, ust: p4, tur: vazife,
+     etiket: "Gördüklerimizin ayrıntısını başka vakte bırakıp O mucize gösteren, hidayet eden Zât'a, bir kısım kat'î mucizelerine işaret eden Arapça bir salavat getirmeliyiz",
+     metin_id: sozler/19/resha-13/c018..c019}
+  - {id: r13-not, ust: p4, tur: not,
+     etiket: "Nübüvvet-i Ahmediye'nin delilleri Şuââtü Mârifeti'n-Nebî'de ve Ondokuzuncu Mektûb'da, Kur'an'ın kırk i'caz vechi Lemeât'ta ve Yirmibeşinci Söz'de, nazımdaki belagati İşârâtü'l-İ'caz'da anlatılmıştır",
+     metin_id: sozler/19/resha-13/c020..c024}
+
+  # Ondördüncü Reşha
+  - {id: p5, ust: kok, tur: hakikat, kisa: "Kur'an", etiket: "Ondördüncü Reşha: mucizeler mahzeni ve en büyük mucize Kur'ân-ı Hakîm", metin_id: sozler/19/resha-14/c001..c066}
+  - {id: k-isbat, ust: p5, tur: hakikat,
+     etiket: "Mucizelerin mahzeni ve en büyük mucize Kur'ân-ı Hakîm, Nübüvvet-i Ahmediye'yi ve İlâhî vahdaniyeti öyle kat'î isbat ediyor ki başka bürhana ihtiyaç bırakmıyor; onun tarifine ve tenkide konu olmuş bir iki i'caz parıltısına işaret edilir",
+     metin_id: sozler/19/resha-14/c001..c002}
+  - {id: k-tarif, ust: p5, tur: hakikat, esma: [Rab, Rahmân, Allah],
+     etiket: "Rabbimizi bize tarif eden Kur'ân-ı Hakîm: kâinat kitabının ezelî tercümesi; yer ve göğün sayfalarında gizli İlâhî isim hazinelerinin keşşafı; hâdiseler satırları altındaki hakikatlerin anahtarı; gayb âleminden gelen Rahmânî iltifatların ve ezelî hitapların hazinesi; İslâm'ın manevi âleminin güneşi, temeli, hendesesi; uhrevî âlemlerin haritası; İlâhî zât, sıfat ve şuunatın açıklayıcı sözü, açık tefsiri, konuşan bürhanı; insanlık âleminin terbiyecisi, hakiki hikmeti, mürşidi. Hikmet ve şeriat, dua ve ubudiyet, emir ve davet, zikir ve marifet kitabı; bütün manevi ihtiyaçlara karşı birer kitap, her meşrebe uygun birer risale veren mukaddes bir kütüphane",
+     metin_id: sozler/19/resha-14/c003..c010}
+  - {id: k-tekrar, ust: p5, tur: hakikat, duzen: ic, etiket: "Kusur sanılan tekrarlarındaki i'caz parıltısı", metin_id: sozler/19/resha-14/c011..c032}
+  - {id: t1, ust: k-tekrar, tur: hakikat, etiket: "Kur'an hem zikir, hem dua, hem davet kitabıdır: zikrin şanı tekrarla nurlandırmak, duanın şanı tekrarla yerleştirmek, emir ve davetin şanı tekrarla pekiştirmektir; tekrar güzel, belki gerekli ve en beliğdir", metin_id: sozler/19/resha-14/c011..c015}
+  - {id: t2, ust: k-tekrar, tur: hakikat, etiket: "Herkes her vakit bütün Kur'an'ı okuyamaz, bir sureyi okuyabilir: en mühim maksatlar uzun surelerin çoğuna konup her sure küçük bir Kur'an olmuş; kimse mahrum kalmasın diye tevhid, haşir ve Mûsâ kıssası gibi maksatlar tekrar edilmiş", metin_id: sozler/19/resha-14/c016..c019}
+  - {id: t3, ust: k-tekrar, tur: hakikat, olgu: gunluk-ihtiyaclar, ozellik: "cisim her nefes havaya muhtaçtır",
+     etiket: "Cismanî ihtiyaç gibi manevi ihtiyaçlar da farklıdır: bazısına her nefes muhtaç olunur, cisme hava, ruha Hû gibi; bazısına her saat, Bismillah gibi: âyetin tekrarı ihtiyacın tekrarından gelir, ihtiyacı uyandırıp iştiyakı harekete geçirir", metin_id: sozler/19/resha-14/c020..c023}
+  - {id: t4, ust: k-tekrar, tur: hakikat, etiket: "Kur'an kurucudur: apaçık bir dinin esasları, İslâm âleminin temelleri; içtimai hayatı değiştirip farklı tabakaların tekrar eden suallerine cevap verir: kurucu sabitleştirmek için tekrara, pekiştirmek için yinelemeye muhtaçtır", metin_id: sozler/19/resha-14/c024..c028}
+  - {id: t5, ust: k-tekrar, tur: hakikat, etiket: "Öyle büyük meselelerden ve ince hakikatlerden bahsediyor ki umumun kalbine yerleşmesi için çok defa farklı suretlerde tekrar lazımdır", metin_id: sozler/19/resha-14/c029}
+  - {id: t6, ust: k-tekrar, tur: hakikat, etiket: "Suret itibarıyla tekrardır; manen her âyetin çok manası, faydası, vechi ve tabakası var, her makamda ayrı bir mana ve maksat için zikredilir", metin_id: sozler/19/resha-14/c030..c032}
+  - {id: k-icmal, ust: p5, tur: hakikat,
+     etiket: "Kur'an'ın kâinat meselelerinin bazısında kapalı ve özet bırakması irşadî bir i'caz parıltısıdır, ilhad ehlinin sandığı gibi kusur değildir. Neden felsefe gibi bahsetmeyip bazısını özet bırakıyor, bazısını umumun nazarına uygun sade bir zahirle söylüyor denirse: felsefe hakikatin yolunu şaşırmıştır",
+     metin_id: sozler/19/resha-14/c033..c037}
+  - {id: k-iki, ust: p5, tur: hakikat, duzen: karsilastirma, kisa: "Konu", etiket: "Kur'an ile felsefe mevcudattan nasıl bahseder", metin_id: sozler/19/resha-14/c038..c059}
+  - {id: s-bakis, ust: k-iki, tur: hakikat, etiket: "Bakışı", metin_id: [sozler/19/resha-14/c038..c040, sozler/19/resha-14/c042],
+     okunuslar: [{nazar: kuran, etiket: "Kâinattan Zât, Sıfât ve Esmâ-i İlâhiye'yi bildirmek için bahseder: kâinat kitabının manasını anlatıp Hâlık'ını tanıtmak için; mevcudata kendileri için değil, Mûcidleri için bakar", esma: [Allah, Hâlık], metin_id: sozler/19/resha-14/c038..c040},
+                 {nazar: felsefe, etiket: "Mevcudata mevcudat için bakar", metin_id: sozler/19/resha-14/c042}]}
+  - {id: s-muhatap, ust: k-iki, tur: hakikat, etiket: "Muhatabı", metin_id: [sozler/19/resha-14/c041, sozler/19/resha-14/c043],
+     okunuslar: [{nazar: kuran, etiket: "Umuma hitap eder", metin_id: sozler/19/resha-14/c041},
+                 {nazar: felsefe, etiket: "Hususan fen ehline hitap eder", metin_id: sozler/19/resha-14/c043}]}
+  - {id: s-delil, ust: k-iki, tur: hakikat, etiket: "Delili", metin_id: sozler/19/resha-14/c044..c047,
+     okunuslar: [{nazar: kuran, etiket: "Mevcudatı delil ve bürhan yapar; delil zahirî ve umuma çabuk anlaşılır olmalı. Bütün tabakalara hitap eder, en kalabalığı avamdır: irşat ister ki lüzumsuzu özet bıraksın, inceyi temsille yaklaştırsın, zahirî nazarda bedihî olanı lüzumsuz, belki zararlı biçimde değiştirmesin", metin_id: sozler/19/resha-14/c044..c047}]}
+  - {id: s-gunes, ust: k-iki, tur: hakikat, etiket: "Güneş", ayet: "Yâsîn 38, Nûh 16",
+     olgu: [gunes, gece-gunduz, mevsimler, yorungeler, gunes-sisteminin-olusumu],
+     ozellik: "Kur'an'da dönen kandil, kış-yaz ve gece-gündüz devri; felsefede ateşli kütle ve ondan ayrılmış gezegenler",
+     metin_id: sozler/19/resha-14/c048..c059,
+     okunuslar: [{nazar: kuran, etiket: "Güneş'e 'döner bir kandil, bir lamba' der: Güneş'ten Güneş için değil, bir intizamın zembereği ve nizamın merkezi olduğu, intizam da Sâni'i tanıtan bir ayna olduğu için bahseder. 'Güneş döner' (Yâsîn 38) tabiriyle kış-yaz, gece-gündüz devrindeki muntazam kudret tasarruflarını hatırlatıp Sâni'in azametini anlatır; dönmenin hakikati ne olursa olsun maksut olan, örülmüş ve görünen intizama tesir etmez. 'Güneşi kandil yaptı' (Nûh 16) tabiriyle âlemi bir saray, içindekileri insana ve canlılara hazırlanmış süs, yiyecek ve levazımat, Güneş'i musahhar bir mumdar gösterip Hâlık'ın rahmet ve ihsanını anlatır",
+                  esma: [Sâni', Hâlık], metin_id: sozler/19/resha-14/c048..c054},
+                 {nazar: felsefe, etiket: "Güneş büyük, sıvı ve ateşli bir kütledir; ondan fırlamış gezegenleri etrafında döndürür; büyüklüğü şu kadar, mahiyeti şöyledir der: ruha dehşet ve hayretten başka ilmî bir kemal vermez", metin_id: sozler/19/resha-14/c055..c059}]}
+  - {id: k-netice, ust: p5, tur: netice,
+     etiket: "Buna kıyasla içi kof, dışı tantanalı felsefi meselelerin kıymetini anlarsın: onun suri parlaklığına aldanıp Kur'an'ın mucizane beyanına hürmetsizlik etme",
+     metin_id: sozler/19/resha-14/c060..c061}
+  - {id: k-not, ust: p5, tur: not,
+     etiket: "Arapça bir dua ve salavat. İhtar: Arabî Risaletü'n-Nur'da Ondördüncü Reşha'nın altı katresi, bilhassa Dördüncü Katre'nin altı nüktesi Kur'an'ın kırk kadar i'caz çeşidinden on beşini anlatır; burada ona iktifa edilip kısaltıldı",
+     metin_id: sozler/19/resha-14/c062..c066}

@@ -1,0 +1,60 @@
+id: ayet.nisa.103
+tur: ayet
+
+ad:
+  tr: "Namaz vakitleri belli bir farzdır"
+  en: "The prayer is a duty at set times"
+
+oz:
+  tr: >-
+    Namazdan sonra da Allah'ın her hâlde anılması, emniyete kavuşulunca namazın gereğince kılınması emredilir; namaz müminlere belli vakitlerde farz kılınmıştır.
+  en: >-
+    God is to be remembered in every posture after the prayer, and the prayer is to be performed properly once in safety; it has been prescribed for the believers at set times.
+
+sure:
+  numara: 4
+  ad: Nisâ
+
+ayetler:
+  baslangic: 103
+  bitis: 103
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Yirmibirinci Söz'ün Birinci Makamı'nın açıldığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Namaz şüphesiz, inananlara belirli vakitlerde farz kılınmıştır"
+    arapca: ['4:103:14-20']
+
+konu: [ibadet, zaman]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibirinci Söz'ün Birinci Makamı bu ayetle açılır: yaşlı bir zatın 'Namaz iyidir, fakat her gün beş defa kılmak çoktur; bitmediğinden usanç veriyor' sözü, tembellik kulağıyla şeytandan ders alan bütün emmâre nefislerin sözüdür; Söz buna karşı nefse beş îkaz verir.
+    metin_id: sozler/21/makam-01/c002..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Îkaz: her gün yenen ekmek, içilen su ve teneffüs edilen hava, ihtiyaç tekrar ettiğinden usanç değil lezzet verir; kalbin gıdâsı, rûhun âb-ı hayatı ve latîfe-i Rabbâniye'nin havası olan namaz da usandırmamalıdır; o latîfe ancak namazın penceresiyle nefes alabilir.
+    metin_id: sozler/21/makam-01/ikaz-02/c002..c008
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Birinci Makam bu ayetle açılır).

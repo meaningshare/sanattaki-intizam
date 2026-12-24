@@ -1,0 +1,249 @@
+# Çizge (K-072): Onüçüncü Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-21). Etiketler ekip sözüdür, alıntı değildir.
+# Söz iki makamdır. İkinci Makam gençlere iki ders, mahpuslara hâşiye, bir zeyl, Meyve'nin Altıncı Mes'elesi ve Hüve
+# Nüktesi'nden oluşur; her parça bir kapı. Fenlerin karşılaştırmasında satırlar metnin "Nasıl ki … Öyle de" çiftleridir.
+id: cizge.sozler.13
+bolum: sozler/13
+ad: {tr: "Onüçüncü Söz", en: "The Thirteenth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "parlak bir bürhân‑ı vahdâniyet", metin_id: sozler/13/makam-02/mesele-06/c023, dugum: f-netice}
+  - {maksad: hasir, ifade: "Âhiret’e inanmayan", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c010, dugum: yol-3}
+  - {maksad: namaz, ifade: "tek bir saatini beş farz namazına sarfetse", metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c019, dugum: hm-namaz}
+nazarlar:
+  - {id: misal, ad: "Misal", metin_id: sozler/13/makam-02/mesele-06/c003}
+  - {id: kainat, ad: "Kâinatta", metin_id: sozler/13/makam-02/mesele-06/c003}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "İsrâ 82, Yâsîn 69",
+     etiket: "Kur'an'dan mü'minlere şifa ve rahmet olanı indiririz; Peygamber'e şiir öğretilmedi, O'na yakışmaz da", metin_id: sozler/13/makam-01/c002..c003}
+
+  # Birinci Makam
+  - {id: m1, ust: kok, tur: hakikat, kisa: "Birinci Makam", etiket: "Kur'an ile felsefe ilimlerinin hikmetlerini, ibret derslerini, ilim derecelerini muvâzene",
+     metin_id: sozler/13/makam-01/c004..c046}
+  - {id: m1-adet, ust: m1, tur: hakikat, duzen: sutunlar, etiket: "Kur'an'ın ilim ve marifette zenginliği, felsefenin iflası: âdet perdesi", metin_id: sozler/13/makam-01/c012}
+  - {id: m1-kuran, ust: m1-adet, tur: hakikat, etiket: "Kur'an", alt: "Âdi denen, her biri birer kudret mucizesi olan mevcudatın üstündeki alışkanlık perdesini yırtar, harikaları akla açıp tükenmez bir ilim hazinesi verir",
+     metin_id: sozler/13/makam-01/c005}
+  - {id: m1-felsefe, ust: m1-adet, tur: hakikat, etiket: "Felsefe", alt: "Harikaları âdet perdesinde saklayıp lâkayt geçer; yalnız düzenden ve fıtratın kemâlinden çıkmış nadir fertleri ibret diye gösterir",
+     metin_id: sozler/13/makam-01/c006..c007}
+  - {id: m1-insan, ust: m1-felsefe, tur: olgu, olgu: insanin-sekillenmesi, ozellik: "en câmi kudret mucizesi",
+     etiket: "İnsanın yaratılışını âdi deyip geçer; üç ayaklı ya da iki başlı bir insanı hayretle teşhir eder", metin_id: sozler/13/makam-01/c008..c009}
+  - {id: m1-yavru, ust: m1-felsefe, tur: olgu, olgu: zayif-canlilarin-beslenmesi, ozellik: "bütün yavruların gaybın hazinesinden düzenle beslenmesi",
+     etiket: "Bütün yavruların gaybın hazinesinden düzenle beslenmesini âdi görüp küfran perdesi çeker; denizin dibinde yeşil bir yaprakla beslenen yalnız bir böcek için balıkçıları ağlatır",
+     metin_id: [sozler/13/makam-01/c010..c011, sozler/13/makam-01/c011/h1/c001]}
+  - {id: m1-siir, ust: m1, tur: hakikat,
+     etiket: "Kur'an parlak hakikatleri topladığından şiirin hayallerine muhtaç değil; manzum olmayışının bir sebebi: her âyet vezin kaydına girmeyip öteki âyetlere bakan bir göz, bir merkez olur; Kur'an içinde binler Kur'an var, her meşrebe birini verir",
+     metin_id: sozler/13/makam-01/c013..c018}
+  - {id: m1-yildiz, ust: m1-siir, tur: olgu, olgu: yildizlar, ozellik: "düzensiz görünüp her biri ötekilere bağ uzatır",
+     etiket: "Gökteki yıldızlar gibi: düzensiz görünür, her biri kayıt altına girmeyip ötekilere bakan bir merkez olur; düzensizlik içinde tam düzen", metin_id: sozler/13/makam-01/c019..c021}
+  - {id: m1-hayal, ust: m1-siir, tur: hakikat,
+     etiket: "Şiir küçük hakikatleri büyük hayallerle süsler; Kur'an'ın hakikatleri öyle büyüktür ki en büyük hayal yanında küçük kalır: göğün dürülmesi, gecenin gündüzü kovalaması, bir sayha ile herkesin toplanması",
+     ayet: "Yâsîn 69, Enbiyâ 104, A'râf 54, Yâsîn 53", metin_id: sozler/13/makam-01/c022..c025}
+  - {id: m1-tesbih, ust: m1, tur: hakikat, olgu: yildizlar, ozellik: "karanlık gökte câmid ateş parçaları tesbih kelimelerine döner",
+     etiket: "Cahiliyet karanlığında 'yusebbihu' sesiyle ölü ya da uyur sanılan mevcudat dirilip zikreder: gökyüzü bir ağız, yıldızlar hikmetli kelimeler, yer bir baş, kara ve deniz birer dil, bitki ve hayvan tesbih kelimeleri olur",
+     ayet: "Cum'a 1, İsrâ 44", metin_id: sozler/13/makam-01/c026..c030}
+  - {id: m1-agac, ust: m1, tur: temsil, olgu: uzuvlarin-tenasubu, ozellik: "ağacın her parçası bütünün mahiyetine göre şekil alır",
+     etiket: "Gayb perdesi altında gizli, yüksek ve yayılmış bir ağaç: dalı, yaprağı, meyvesi arasında tenasüp lazım; görünmeyen bu ağacın her uzvunu uygun resmeden, onu gaybı bilen bir nazarla görmüştür",
+     metin_id: sozler/13/makam-01/c031..c036}
+  - {id: m1-secere, ust: m1-agac, tur: cozum,
+     etiket: "Kur'an da dünyanın başından âhiretin sonuna, zerreden güneşe uzanan yaratılış ağacının her uzvuna lâyık bir suret verir; muhakkikler 'Kâinatın tılsımını açan yalnız sensin' demiş",
+     metin_id: sozler/13/makam-01/c037}
+  - {id: m1-tuba, ust: m1-agac, tur: cozum,
+     etiket: "Ezelden ebede uzanan nurânî bir Tûbâ ağacı gibi isimleri, sıfatları ve fiilleri de, kalple kişi arasına girmekten göklerin dürülmesine kadar, öyle tenasüple anlatır ki ehl-i keşif 'Sübhânallah' der",
+     ayet: "Nahl 60, Enfâl 24, En'âm 95, Âl-i İmrân 6, Zümer 67, A'râf 54, Ra'd 2", metin_id: sozler/13/makam-01/c038..c040}
+  - {id: m1-iman, ust: m1-agac, tur: cozum, etiket: "Îmânın altı rüknü ve İslâm'ın beş rüknü en ince dallarına kadar tenasüple anlatılır; İslâm şeriatının intizamı buna şahittir",
+     metin_id: sozler/13/makam-01/c041..c042}
+  - {id: m1-netice, ust: m1, tur: netice, ayet: "Kehf 1",
+     etiket: "Kur'an'ın beyanı bir ümmînin cüz'î ilmine dayanamaz; her şeyi birden gören, ezel ve ebed arasındaki bütün hakikatleri bir anda müşahede eden bir Zât'ın kelâmıdır",
+     metin_id: sozler/13/makam-01/c043..c046}
+
+  # İkinci Makam: gençlere
+  - {id: cf, ust: kok, tur: hakikat, kisa: "Kabrin üç yolu", etiket: "Cazibeli bir fitne içinde aklını kaybetmeyen gençlerle bir konuşma", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c002..c040}
+  - {id: cf-soru, ust: cf, tur: soru, etiket: "Gençler aldatıcı eğlence ve heveslerin hücumu karşısında 'âhiretimizi nasıl kurtaracağız' diye Risale-i Nur'dan medet istedi",
+     metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c002..c003}
+  - {id: cf-kabir, ust: cf, tur: hakikat, duzen: sutunlar, etiket: "Kabir var, herkes girecek; girmenin üç yolu var", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c004..c006}
+  - {id: yol-1, ust: cf-kabir, tur: hakikat, etiket: "Ehl-i îmâna", alt: "Bu dünyadan daha güzel bir âlemin kapısı", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c007}
+  - {id: yol-2, ust: cf-kabir, tur: hakikat, etiket: "Âhireti tasdik edip sefahette gidene", alt: "İnandığı gibi yaşamadığından ebedî hapis, dostlarından ayrı tek kişilik bir hücre", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c008..c009}
+  - {id: yol-3, ust: cf-kabir, tur: hakikat, etiket: "Âhirete inanmayana", alt: "Ebedî idam: kendisini ve bütün sevdiklerini asan bir darağacı; öyle bildiği için aynını görür", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c010..c012}
+  - {id: cf-ecel, ust: cf, tur: olgu, olgu: olum, ozellik: "vakti gizli, genç-ihtiyar ayırmaz",
+     etiket: "Bu iki şık gözle görülür; ecel gizli, ölüm her an gelebilir, genç-ihtiyar farkı yok: kabir kapısını ebedî saadete açılan bir kapıya çevirmek insanın dünya kadar büyük meselesidir",
+     metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c013..c017}
+  - {id: cf-haber, ust: cf, tur: sahit,
+     etiket: "Mucizeli 124 bin peygamber, keşif ve şuhudla 124 milyon velî, sayısız muhakkik akli delillerle ittifakla haber veriyor: ebedî idam ve zindandan kurtuluş yalnız îmân ve itaatle",
+     metin_id: [sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c018, sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c018/h1/c001]}
+  - {id: cf-yuzde, ust: cf, tur: hakikat,
+     etiket: "Yüzde bir tehlike ihtimali olan yolda tek bir muhbirin sözü bile iştahı kaçırır; yüz binlerin yüzde yüz haberi karşısında îmân ve ubûdiyeti olmayanın bu elemini bütün dünya saltanatı kaldırabilir mi?",
+     metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c019..c020}
+  - {id: cf-iki, ust: cf, tur: hakikat, duzen: sutunlar, etiket: "İki hâl", metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c021}
+  - {id: cf-dalalet, ust: cf-iki, tur: hakikat, olgu: yaslanma, ozellik: "ihtiyarlık, hastalık ve ölümler o elemi deşer",
+     etiket: "Ehl-i dalâlet ve sefâhet", alt: "İhtiyarlık, hastalık, musibet ve ölümler o elemi deşer; yüz bin lezzet alsa da kalbinde manevî bir Cehennem yanar; kalın gaflet geçici olarak hissettirmez",
+     metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c021..c023}
+  - {id: cf-iman, ust: cf-iki, tur: hakikat, etiket: "Ehl-i îmân ve itaat",
+     alt: "Kabri ebedî bir hazinenin kapısı bilir; ezelî mukadderat piyangosundan îmân vesikasıyla ona bir bilet çıkmış; 'gel biletini al' beklemesinin lezzeti tecessüm etse hususi bir Cennet olurdu. Onu bırakıp zehirli bal gibi gayrimeşru bir lezzeti seçen hayvandan yüz derece aşağı düşer",
+     metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c024..c025}
+  - {id: cf-muslim, ust: cf, tur: hakikat,
+     etiket: "Müslüman ecnebi dinsizler gibi olamaz: onlar Peygamber'i inkâr etse ötekileri, peygamberleri bilmese Allah'ı tanıyabilir; Müslüman ise hepsini Muhammed-i Arabî (asm) vasıtasıyla bilir; O'nun terbiyesini bırakan hiçbir nur bulamaz, mutlak düşüşe mahkûmdur",
+     esma: [Allah], metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c026..c034}
+  - {id: cf-vazife, ust: cf, tur: vazife, etiket: "Bize düşen",
+     alt: "Dünyanın lezzetini isterseniz meşru dairedeki keyif yeter; gayrimeşru lezzette bin elem var. Elli sene sonrası bir sinemayla gösterilse ehl-i sefahet bugün güldüğüne ağlardı. Dünya ve âhirette daimî sürur isteyen îmân dairesindeki terbiye-i Muhammediye'yi rehber etmeli",
+     metin_id: sozler/13/makam-02/cazibedar-bir-fitne-icinde-bulunan/c035..c040}
+
+  # İkinci Makam: gençliğe ihtar
+  - {id: bg, ust: kok, tur: hakikat, kisa: "Gençlik", etiket: "Birkaç genç gençliğin ve heveslerin tehlikelerinden sakınmak için tesirli bir ihtar istedi", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c001..c053}
+  - {id: bg-genclik, ust: bg, tur: olgu, olgu: omrun-evreleri, ozellik: "gençlik kat'iyen gider", duzen: sutunlar, etiket: "Sizdeki gençlik kat'iyen gidecek", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c001..c003}
+  - {id: bg-zayi, ust: bg-genclik, tur: hakikat, etiket: "Meşru dairede kalmazsanız", alt: "Zayi olur; dünyada, kabirde, âhirette lezzetinden çok daha fazla bela ve elem getirir", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c004}
+  - {id: bg-baki, ust: bg-genclik, tur: hakikat, etiket: "İslâm terbiyesiyle", alt: "Şükür olarak iffet, namus ve taatte harcanırsa manen baki kalır, ebedî bir gençlik kazandırır", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c005..c006}
+  - {id: bg-hayat, ust: bg, tur: olgu, olgu: hayvan-davranisi, ozellik: "hazır lezzetini geçmişin hüznü, geleceğin korkusu bozmaz",
+     etiket: "Îmânsız hayat kısa bir lezzetle binlerce elem verir: insan akıl ile geçmiş ve gelecekle alakadardır; fikri olmayan hayvanın hazır lezzetini geçmişin hüznü ve geleceğin korkusu bozmaz; dalâletteki insanın lezzeti acılaşır, gayrimeşru ise zehirli bir bal olur: hayvandan yüz derece aşağı düşer",
+     metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c007..c013}
+  - {id: bg-zaman, ust: bg, tur: hakikat, duzen: sutunlar, etiket: "Geçmiş ve gelecek", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c014}
+  - {id: bg-dalalet, ust: bg-zaman, tur: hakikat, etiket: "Dalâletle", alt: "Hayatı, varlığı, kâinatı bulunduğu gündür; geçmiş ve gelecek ölüdür, yokluktan gelen ebedî ayrılıklar hayatına karanlık verir",
+     metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c014..c018}
+  - {id: bg-iman, ust: bg-zaman, tur: hakikat, etiket: "Îmânla", alt: "Îmân hayata hayat olursa geçmiş ve gelecek îmânın nuruyla ışıklanır, ruha ve kalbe manevî zevkler verir (İhtiyar Risalesi, Yedinci Ricâ)",
+     metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c019..c021}
+  - {id: bg-vazife, ust: bg, tur: vazife, etiket: "Hayatın lezzetini isterseniz hayatınızı îmânla hayatlandırın, farzlarla süsleyin, günahlardan çekinerek koruyun", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c022..c023}
+  - {id: bg-t, ust: bg, tur: temsil, duzen: sutunlar,
+     etiket: "Gözümüz önünde bir darağacı, yanında büyük ikramiye veren bir piyango dairesi; on kişi ister istemez oraya çağrılacağız, vakti gizli. Kapıya iki kişi geldi",
+     metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c024..c028}
+  - {id: bg-kadin, ust: bg-t, tur: temsil, etiket: "Aldatıcı bir kadın", alt: "Görünüşte tatlı, zehirli bir helva yedirmek istiyor", metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c029}
+  - {id: bg-ciddi, ust: bg-t, tur: temsil, etiket: "Aldatmaz ve aldanmaz ciddi bir adam",
+     alt: "Size bir tılsım getirdim: helvayı yemezseniz darağacından kurtulur, ikramiye biletini alırsınız. Bal yiyenler karın sancısıyla darağacına giriyor; bileti alanlar da çıkar görünür ama asılmaz, ikramiye dairesine basamak yapar: milyonlar şahit, büyük memurlar ilan ediyor",
+     metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c030..c038}
+  - {id: bg-cozum, ust: bg-t, tur: cozum, olgu: olum, ozellik: "darağacı gibi görünür; îmânla ikramiye dairesine basamak olur",
+     etiket: "Zehirli bal gayrimeşru gençlik zevkleridir; ebedî hazinenin bileti îmândır; onu kaybeden darağacı hükmündeki ölüme ve kabrin karanlığına düşer, ecel gizli her an gelebilir. Heveslerini bırakıp Kur'an tılsımı îmânı ve farzları elde eden ebedî saadet biletini alır",
+     metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c039..c041}
+  - {id: bg-netice, ust: bg, tur: netice,
+     etiket: "Gençlik gidecek: sefahette gittiyse hastanelerden, hapishanelerden, kabristanlardan sorun; çoğunun hastalığı, taşkınlığı ve azabı gençliğin sû-i istimalindendir",
+     metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c042..c045}
+  - {id: bg-ihtiyar, ust: bg, tur: netice,
+     etiket: "İhtiyarlar ve hastalar 'gençliğimizi zayi ettik, bizim gibi yapmayın' diyecek; beş-on senelik gayrimeşru zevk için ömür boyu gam, berzahta azap, âhirette Cehennem çeken zarara razı olduğu için acınmaya lâyık olmaz. Allah bizi bu zamanın fitnesinden korusun",
+     metin_id: sozler/13/makam-02/birkac-bicare-genclere-verilen-bir/c046..c053}
+
+  # Hâşiye: mahpuslara
+  - {id: mahpus, ust: kok, tur: hakikat, kisa: "Mahpuslara", etiket: "Hâşiye: mahpuslar Risale-i Nur'un hakiki tesellisine çok muhtaçtır",
+     metin_id: [sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c002..c042, sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/c002..c003, sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-01/c001..c005, sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c001..c018, sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-03/c001..c006, sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c002..c030, sozler/13/makam-02/hasiye/bu-hapsi-bir-mubarek-dershaneye/c002..c011]}
+  - {id: hm-genclik, ust: mahpus, tur: hakikat, duzen: ic, etiket: "Gençlik damarı akıldan çok hissi dinler; his ve heves kördür, âkıbeti görmez", metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c004..c005}
+  - {id: hm-g1, ust: hm-genclik, tur: hakikat, etiket: "Bir dirhem hazır lezzeti ilerideki bir batman lezzete tercih eder: bir dakikalık intikam için seksen bin saat hapis, bir saatlik sefahet için binlerce gün sıkıntı",
+     metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c006..c009}
+  - {id: hm-g2, ust: hm-genclik, tur: hakikat, etiket: "Şimalde koca bir devlet gençliğin heveslerini elde edip asrı sarsıyor; namus ehlinin kızlarını ve zenginlerin mallarını mubah sayıyor",
+     metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c010..c013}
+  - {id: hm-g3, ust: hm-genclik, tur: hakikat, etiket: "İslâm ve Türk gençleri Risale-i Nur'un 'Meyve' ve 'Gençlik Rehberi' gibi keskin kılıçlarıyla mukabele etmeli; yoksa hastanelere, hapishanelere düşer, ihtiyarlığında ağlar",
+     metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c014..c017}
+  - {id: hm-g4, ust: hm-genclik, tur: hakikat, etiket: "Kur'an terbiyesi ve Nur'un hakikatleriyle korunursa kahraman bir genç, mükemmel bir insan, mesut bir Müslüman olur", metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c018}
+  - {id: hm-namaz, ust: mahpus, tur: hakikat, duzen: ic, etiket: "Hapiste her gün bir saatini beş farz namaza harcayıp günahlardan tevbe eden genç, fâni gençlikle ebedî parlak bir gençlik kazanır",
+     metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c019}
+  - {id: hm-n1, ust: hm-namaz, tur: hakikat, etiket: "Gençlik nimetine istikamet ve taatle şükredilirse artar, bakileşir, lezzetlenir; yoksa belalı ve elemli olup gider", metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c020..c022}
+  - {id: hm-n2, ust: hm-namaz, tur: hakikat, etiket: "Zulmen mahkûm olan farz namazını kılarsa her saati bir gün ibadet olur; hapis bir uzlet çilehanesi olur", metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c023}
+  - {id: hm-n3, ust: hm-namaz, tur: hakikat, etiket: "Fakir, ihtiyar, hasta ise her saati yirmi saat ibadet; hapis bir dershane olur; çıktığında tevbekâr ve terbiyeli bir adam çıkar: on beş hafta Nur dersi on beş sene hapisten çok ıslah eder",
+     metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c024..c028}
+  - {id: hm-olum, ust: mahpus, tur: olgu, olgu: olum, ozellik: "kafile kafile kabre girilir; vakti gizli",
+     etiket: "Ölüm ölmüyor, ecel gizli, kabir kapanmıyor; ölüm ehl-i îmâna terhis tezkeresi, ehl-i dalâlete ebedî idamdır: en bahtiyar, sabır içinde şükredip Nurların dersini alan ve îmânına ve Kur'an'a hizmete çalışandır",
+     metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c029..c031}
+  - {id: hm-zevk, ust: mahpus, tur: sahit, etiket: "Yetmiş beş yaşımda binlerce tecrübeyle bildim: hakiki zevk, elemsiz lezzet ve hayattaki saadet yalnız îmândadır; dünyevi lezzet bir üzüm tanesi yedirip on tokat vurur",
+     metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c032..c036}
+  - {id: hm-istifade, ust: mahpus, tur: vazife, etiket: "Dünyanız ağlıyor, âhiretiniz ağlamasın: düşman karşısında bir saat nöbet bir sene ibadet olabildiği gibi, bu ağır şartlardaki her saat ibadet zahmeti rahmete döner",
+     metin_id: sozler/13/makam-02/hasiye/risale-i-nurdaki-hakiki-teselliye-mahpuslar/c037..c042}
+  - {id: hu, ust: mahpus, tur: hakikat, duzen: sutunlar, etiket: "Mahpuslara ve onlara yardım edenlere üç noktada teselli", metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/c002..c003}
+  - {id: hu-1, ust: hu, tur: hakikat, etiket: "Birinci Nokta", alt: "Hapisteki her gün on gün ibadet kazandırabilir, fâni saatleri baki saatlere çevirir, beş-on sene cezayla ebedî hapisten kurtarır; şartı farz namaz, tevbe ve sabır içinde şükür",
+     metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-01/c001..c005}
+  - {id: hu-2, ust: hu, tur: hakikat, etiket: "İkinci Nokta",
+     alt: "Lezzetin zevali elem, elemin zevali lezzettir; geçmiş musibet saatleri yok olmuş, gelecek günler henüz yok, yoktan elem gelmez: sabrı geçmişe ve geleceğe dağıtmayıp bugüne tutsa sıkıntı ondan bire iner",
+     metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c001..c018}
+  - {id: hu-3, ust: hu, tur: hakikat, etiket: "Üçüncü Nokta", alt: "Mahpuslara şefkatle yardım edip rızıklarını vermek, gardiyanların ve çalışanların defterine sadaka olarak yazılır; şartı farz namaz ve minnetsiz, sevinçle yardım",
+     metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-03/c001..c006}
+  - {id: sulh, ust: mahpus, tur: hakikat, duzen: ic, ayet: "İsrâ 44", etiket: "Dünya ve âhiret azabından kurtaracak bir hakikat: hakikat ve maslahat sulhtur",
+     metin_id: [sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c002..c006, sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c012]}
+  - {id: su-1, ust: sulh, tur: hakikat, etiket: "Bir dakikalık intikamla işlenen katl milyonlarca dakika kalp sıkıntısı ve hapis azabı çektirir; maktulün yakınları da intikam endişesiyle hayatın lezzetini kaybeder",
+     metin_id: sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c007..c010}
+  - {id: su-2, ust: sulh, tur: hakikat, etiket: "Tek çare Kur'an'ın emrettiği barışmaktır: ecel birdir, maktul ecelinden fazla kalmayacaktı, katil kazaya vasıta oldu; barışılmazsa iki taraf da korku ve intikam azabı çeker",
+     metin_id: [sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c011, sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c013..c016]}
+  - {id: su-3, ust: sulh, tur: hakikat, etiket: "İslâm üç günden fazla küsmemeyi emreder; barışıp katil tevbe etse ve maktule dua etse iki taraf kardeş olur, kazaya teslim olup affeder",
+     metin_id: sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c017..c022}
+  - {id: su-4, ust: sulh, tur: hakikat, etiket: "Nur dersini dinleyenler küslüğü bırakmalı: Denizli hapsinde düşman mahpuslar kardeş oldu; burada bir kişi yüzünden yüz kişi teneffüse çıkamıyor",
+     metin_id: sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c023..c030}
+  - {id: dershane, ust: mahpus, tur: vazife, etiket: "Bu hapsi bir mübarek dershaneye çevirin",
+     alt: "Buraya girmemizin bir sebebi sizsiniz: Nurlar sizi teselli etsin. Denizli mahpusları gibi kardeş olun; elimize mavzer de verilse musibetzede arkadaşlarımıza dokunmayacağız deyin",
+     metin_id: sozler/13/makam-02/hasiye/bu-hapsi-bir-mubarek-dershaneye/c002..c011}
+
+  # Zeyl
+  - {id: zeyl, ust: kok, tur: hakikat, kisa: "Zeyl", etiket: "Leyle-i Kadir'de ihtar edilen mühim bir mesele", metin_id: sozler/13/makam-02/zeyl/c001..c009}
+  - {id: z-beser, ust: zeyl, tur: hakikat,
+     etiket: "Son dünya harbinin zulmü, tahribatı, dünya hayatının fâniliği ve medeniyetin aldatıcılığı görülünce beşer fıtratının asıl sevdiği baki hayatı arayacak; baki hayatı binlerce âyetle müjdeleyen Kur'an'ı büyük kıtalar ve hükümetler arayıp sarılacak",
+     metin_id: sozler/13/makam-02/zeyl/c002..c004}
+  - {id: z-misil, ust: zeyl, tur: hakikat, etiket: "Bu hakikat noktasında Kur'an'ın misli yoktur; hiçbir şey bu en büyük mucizenin yerini tutamaz", metin_id: sozler/13/makam-02/zeyl/c005..c006}
+  - {id: z-nur, ust: zeyl, tur: hakikat,
+     etiket: "Risale-i Nur bu mucizenin elinde elmas bir kılıç: Kur'an'dan başka kaynağı yok; Tabiat Risalesi ile tabiat kalesini parçaladı, Meyve'nin Altıncı Mes'elesi ile gafleti dağıtıp tevhid nurunu gösterdi",
+     metin_id: sozler/13/makam-02/zeyl/c007..c009}
+
+  # Meyve Risalesi, Altıncı Mes'ele: fenler
+  - {id: fen, ust: kok, tur: hakikat, kisa: "Fenler", etiket: "Meyve'nin Altıncı Mes'elesi: îmân-ı billâh rüknünün bir bürhanı", metin_id: sozler/13/makam-02/mesele-06/c001..c033}
+  - {id: f-soru, ust: fen, tur: soru, etiket: "Kastamonu'da lise talebeleri: 'Bize Hâlık'ımızı tanıttır, muallimlerimiz Allah'tan bahsetmiyor'", esma: [Hâlık], metin_id: sozler/13/makam-02/mesele-06/c001..c002}
+  - {id: f-cevap, ust: fen, tur: hakikat, duzen: karsilastirma, kisa: "Fen", etiket: "Okuduğunuz her fen kendi diliyle Allah'tan bahseder, Hâlık'ı tanıttırır; muallimleri değil, onları dinleyin",
+     esma: [Hâlık], metin_id: sozler/13/makam-02/mesele-06/c003..c004}
+  - {id: f-tib, ust: f-cevap, tur: hakikat, etiket: "Tıb", olgu: canli-turleri, ozellik: "dört yüz bin bitki ve hayvan, hayat veren macun kavanozları", metin_id: sozler/13/makam-02/mesele-06/c005..c007,
+     okunuslar: [{nazar: misal, etiket: "Her kavanozunda hassas terazilerle alınmış hayat verici macunlar bulunan bir eczane, mahir bir eczacıyı gösterir", metin_id: sozler/13/makam-02/mesele-06/c005..c006},
+                 {nazar: kainat, etiket: "Yeryüzü eczanesindeki dört yüz bin bitki ve hayvan kavanozu, eczacısı Hakîm-i Zülcelâl'i kör gözlere de gösterir", esma: [Hakîm, Celîl], metin_id: sozler/13/makam-02/mesele-06/c007}]}
+  - {id: f-makine, ust: f-cevap, tur: hakikat, etiket: "Makine", olgu: yer, ozellik: "her başında yüz binlerce fabrika bulunan seyyar bir makine", metin_id: sozler/13/makam-02/mesele-06/c008..c009,
+     okunuslar: [{nazar: misal, etiket: "Basit bir maddeden binlerce çeşit kumaş dokuyan harika bir fabrika, fabrikatörünü ve makinistini tanıttırır", metin_id: sozler/13/makam-02/mesele-06/c008},
+                 {nazar: kainat, etiket: "Yüz binlerce başlı, her başında yüz binlerce fabrika bulunan seyyar Rabbânî makine yeryüzü, ustasını ve sahibini tanıttırır", esma: [Rab], metin_id: sozler/13/makam-02/mesele-06/c009}]}
+  - {id: f-iase, ust: f-cevap, tur: hakikat, etiket: "İaşe", olgu: [yerkurenin-hareketi, mevsimler, baharda-canlanma, zayif-canlilarin-beslenmesi], ozellik: "yıllık yolculuğunda mevsimlere uğrayıp baharın erzakını kışın tükenenlere getirir",
+     metin_id: sozler/13/makam-02/mesele-06/c010..c011,
+     okunuslar: [{nazar: misal, etiket: "Binbir çeşit erzakı düzenle istif eden bir depo, erzakın sahibini bildirir", metin_id: sozler/13/makam-02/mesele-06/c010},
+                 {nazar: kainat, etiket: "Bir senede yirmi dört bin senelik yolu gezip mevsimlere uğrayan, baharı bir vagon gibi doldurup kışın erzakı tükenen canlılara getiren Rahmânî ambar yeryüzü; Sahibini, Mutasarrıf'ını, Müdebbir'ini tanıttırır, sevdirir",
+                  esma: [Rahmân, Müdebbir], metin_id: sozler/13/makam-02/mesele-06/c011}]}
+  - {id: f-asker, ust: f-cevap, tur: hakikat, etiket: "Askerî", olgu: [baharda-canlanma, canli-turleri], ozellik: "her nev'e ayrı elbise, erzak ve silah, hiç şaşırmadan", metin_id: sozler/13/makam-02/mesele-06/c012..c013,
+     okunuslar: [{nazar: misal, etiket: "Dört yüz bin milletli bir orduya her milletin erzakını, silahını, elbisesini unutmadan veren mucizekâr bir kumandan", metin_id: sozler/13/makam-02/mesele-06/c012},
+                 {nazar: kainat, etiket: "Her baharda silah altına alınan dört yüz bin bitki ve hayvan nev'ine elbise, erzak, silah ve terhisi tek bir kumandan veriyor: Hâkim'ini, Rabbini, Müdebbir'ini tanıttırır",
+                  esma: [Hâkim, Rab, Müdebbir], metin_id: sozler/13/makam-02/mesele-06/c013}]}
+  - {id: f-elektrik, ust: f-cevap, tur: hakikat, etiket: "Elektrik", olgu: [elektrik-lambalari, yildizlar, gunes], ozellik: "büyük ve hızlı yıldızlar çarpışmadan, yakıtsız yanar", metin_id: sozler/13/makam-02/mesele-06/c014..c018,
+     okunuslar: [{nazar: misal, etiket: "Yakıtı tükenmeyen milyonlarca hareketli elektrik lambası, mucizekâr bir elektrikçiyi tanıttırır", metin_id: sozler/13/makam-02/mesele-06/c014..c015},
+                 {nazar: kainat, etiket: "Dünya sarayının damındaki yıldızlar yerden bin defa büyük, top güllesinden yetmiş defa hızlı gezer, çarpışmaz, sönmez; güneşimiz yakıtsız yanar: Sultan'ını, Münevvir'ini, Müdebbir'ini, Sâni'ini tanıttırır",
+                  esma: [Münevvir, Müdebbir, Sâni'], metin_id: sozler/13/makam-02/mesele-06/c016..c018}]}
+  - {id: f-kitap, ust: f-cevap, tur: hakikat, etiket: "Hikmetü'l-eşya, kırâat, kitâbet", olgu: [baharda-canlanma, tohumun-agaci-tasimasi], ozellik: "üç yüz bin tür birbiri içinde hatasız yazılır; çekirdekte bir kitabın fihristi",
+     metin_id: sozler/13/makam-02/mesele-06/c019..c021,
+     okunuslar: [{nazar: misal, etiket: "Bir satırında bir kitap, her kelimesinde bir sûre yazılmış harika bir kitap, kâtibini ve müellifini tanıttırır", metin_id: sozler/13/makam-02/mesele-06/c019..c020},
+                 {nazar: kainat, etiket: "Tek sahifesi yeryüzü, tek forması bahar olan kâinat kitabında üç yüz bin bitki ve hayvan taifesi birbiri içinde hatasız yazılır; ağaçta bir kaside, çekirdekte bir kitabın fihristi: Nakkaş'ını, Kâtib'ini tanıttırır",
+                  metin_id: sozler/13/makam-02/mesele-06/c021}]}
+  - {id: f-netice, ust: fen, tur: netice, ayet: "Ra'd 16, Hadîd 4",
+     etiket: "Yüzlerce fennin her biri kendi ölçüsü ve aynasıyla kâinatın Hâlık-ı Zülcelâl'ini isimleriyle bildirir; Kur'an bu vahdaniyet bürhanını ders vermek için 'göklerin ve yerin Rabbi', 'gökleri ve yeri yarattı' âyetlerini çok tekrar eder",
+     esma: [Hâlık, Celîl, Rab], metin_id: sozler/13/makam-02/mesele-06/c022..c023}
+  - {id: f-intisab, ust: fen, tur: hakikat, olgu: olum, ozellik: "ecelin idam ilanı terhis tezkeresine döner",
+     etiket: "Gençler kabul edip şükretti. Binlerce elemle müteellim, âciz ve fakir, zeval tokatları yiyen insan îmân ve ubûdiyetle Kadîr ve Rahîm bir Pâdişah'a intisap edip ecelin idam ilanını terhis tezkeresine çevirse ne kadar iftihar eder",
+     esma: [Kadîr, Rahîm], metin_id: sozler/13/makam-02/mesele-06/c024..c027}
+  - {id: f-mahpus, ust: fen, tur: netice, ayet: "Bakara 32",
+     etiket: "O'nu tanıyan zindanda da bahtiyar, unutan sarayda da zindandadır: bir mazlum idam olunurken 'ben terhisle saadete gidiyorum, sizi ebedî idama mahkûm görüyorum' deyip kelime-i tevhidle ruhunu teslim eder",
+     metin_id: sozler/13/makam-02/mesele-06/c028..c033}
+
+  # Hüve Nüktesi
+  - {id: huve, ust: kok, tur: hakikat, kisa: "Hüve Nüktesi", ayet: "İsrâ 44, Âl-i İmrân 18, Tevbe 129, Hûd 14, İhlâs 1",
+     etiket: "'Hû' lafzında, hava sahifesinin mütalaasında görünen bir tevhid nüktesi: îmân yolu son derece kolay, şirk ve dalâlet yolu binlerce muhal",
+     metin_id: sozler/13/makam-02/huve-nuktesi/c002..c037}
+  - {id: hv-giris, ust: huve, tur: hakikat, etiket: "Îmân yolu vücub derecesinde kolay, şirk ve dalâlet yolu binlerce muhaldir", metin_id: sozler/13/makam-02/huve-nuktesi/c002..c006}
+  - {id: hv-toprak, ust: huve, tur: olgu, olgu: topraktan-bitkiler, ozellik: "bir avuç toprak nöbetle yüzlerce çiçeğe saksılık eder",
+     etiket: "Yüzlerce çiçeğe nöbetle saksılık eden bir avuç toprak tabiata verilse, ya içinde çiçekler sayısınca manevi fabrika bulunmalı ya her zerresi bütün çiçekleri yapmayı bilmeli: bir ilah gibi",
+     metin_id: sozler/13/makam-02/huve-nuktesi/c007..c008}
+  - {id: hv-hava, ust: huve, tur: olgu, olgu: [ses, uzaktan-haberlesme], ozellik: "havanın her parçası sayısız konuşmayı aynı anda taşır",
+     etiket: "'Hû' lafzındaki havada bütün telefon, telgraf ve radyoların merkezleri bulunmalı ya da her zerresi bütün konuşanlar kadar şahsiyet taşımalı: tabiatçıların yolunda zerreler sayısınca muhal",
+     metin_id: sozler/13/makam-02/huve-nuktesi/c009..c012}
+  - {id: hv-sani, ust: huve, tur: hakikat, etiket: "Sâni'-i Zülcelâl'e verilse hava bütün zerreleriyle O'nun emir neferi olur: hadsiz vazifeleri bir zerrenin vazifesi kadar kolay, şimşek hızında yapılır; hava kudret kaleminin sahifesi, zerreleri kader kaleminin uçları olur",
+     esma: [Sâni', Celîl, Hâlık], metin_id: sozler/13/makam-02/huve-nuktesi/c013..c017}
+  - {id: hv-tevhid, ust: huve, tur: hakikat, etiket: "'Hû'nun lafzında bir Vâhidiyet lem'ası, manasında bir Ehadiyet cilvesi ve kuvvetli bir tevhid hücceti var: Kur'an ve ehl-i zikir tevhid makamında bu kelimeyi çok tekrar eder",
+     esma: [Vâhid, Ehad], metin_id: sozler/13/makam-02/huve-nuktesi/c018}
+  - {id: hv-zerre, ust: huve, tur: olgu, olgu: ses, ozellik: "sayısız kelimeyi karıştırmadan, şaşırmadan taşır",
+     etiket: "Kâğıtta noktalar karışır, insan çok işte şaşırır, küçük canlı yük altında ezilir, kulak aynı anda çok kelimede karışır; havanın her zerresi ise binlerce harfi karıştırmaz, çok işte şaşırmaz, ağır yükte zayıflamaz; fırtına ve şimşek içinde de intizamı bozulmaz",
+     metin_id: sozler/13/makam-02/huve-nuktesi/c019..c023}
+  - {id: hv-netice, ust: huve, tur: netice,
+     etiket: "Ya havanın her zerresinde nihayetsiz ilim, irade ve kudret bulunmalı, bu zerreler sayısınca muhaldir; ya da hava sahifesi Zât-ı Zülcelâl'in kudret ve kader kaleminin yazıp bozduğu bir levh-i mahv-isbattır",
+     esma: [Celîl], metin_id: sozler/13/makam-02/huve-nuktesi/c024..c027}
+  - {id: hv-ars, ust: huve, tur: olgu, olgu: [ruzgar, solunum], ozellik: "sesle aynı anda elektriği, çekimi, ışığı taşır; canlılara solunum ve aşılanma yetiştirir",
+     etiket: "Hava sesleri naklederken aynı anda elektrik, cazibe, itme ve ışığı da taşır; bütün bitki ve hayvanlara teneffüs ve aşılanma için lazım olanı yetiştirir: emir ve irade-i İlâhiye'nin bir arşıdır; tesadüf ve kör kuvvet karışamaz",
+     metin_id: sozler/13/makam-02/huve-nuktesi/c028..c030}
+  - {id: hv-misal, ust: huve, tur: hakikat,
+     etiket: "Her zerre hâl diliyle 'Lâ ilâhe illâ Hû' der; hava da âlem-i misale bir anahtar oldu: âlem-i misal dünya hâdiselerini karıştırmadan alan sonsuz fotoğraflar, Cennet ehline dünya maceralarını gösterecek büyük bir fotoğraf makinesidir",
+     metin_id: [sozler/13/makam-02/huve-nuktesi/c031..c033, sozler/13/makam-02/huve-nuktesi/c033/h1/c001]}
+  - {id: hv-hafiza, ust: huve, tur: olgu, olgu: hafiza, ozellik: "mercimek kadar yerde bir kütüphane kadar bilgi, karışmadan",
+     etiket: "Levh-i Mahfûz'un ve âlem-i misalin iki küçük numunesi: mercimek kadar hafıza ve hayal kuvveti, karışmadan bir kütüphane kadar bilgiyi taşır", metin_id: sozler/13/makam-02/huve-nuktesi/c034}
+  - {id: hv-su, ust: huve, tur: olgu, olgu: insanin-sekillenmesi, ozellik: "nutfe suyunda kader ve kudret kalemiyle yazılır",
+     etiket: "Hava ve su unsurları, hele nutfelerin suyu, topraktan çok daha fazla hikmet ve iradeyle yazılır; tesadüfün karışması yüz derece muhal: Hakîm-i Zülcelâl'in kader ve hikmet kaleminin sahifesidir",
+     esma: [Hakîm, Celîl], metin_id: sozler/13/makam-02/huve-nuktesi/c035..c037}

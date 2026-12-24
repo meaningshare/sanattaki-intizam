@@ -1,0 +1,58 @@
+id: ayet.murselat.15
+tur: ayet
+
+ad:
+  tr: "O gün yalanlayanların vay haline"
+  en: "Woe that Day to those who deny"
+
+oz:
+  tr: >-
+    Âyet, o gün yalanlamış olanların vay haline olduğunu bildirir; Mürselât Sûresi'nde tekrar edilir.
+  en: >-
+    The verse declares woe that Day to those who denied; it is repeated throughout Surat al-Mursalat.
+
+sure:
+  numara: 77
+  ad: Mürselât
+
+ayetler:
+  baslangic: 15
+  bitis: 15
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin küfür ve zulme karşı tehdit diye açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "vay haline"
+    arapca: ['77:15:1']
+  - meal: "yalanlamış olanların"
+    arapca: ['77:15:3']
+
+konu: [tehdit, âhiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Mes'ele: Mürselât'ta tekrar edilen bu âyet, Rahmân Sûresi'ndeki 'Rabbinizin nimetlerinden hangisini yalanlarsınız' âyetiyle birlikte, cin ve insanın kâinatı kızdıran, yaratılışın neticelerini bozan küfür, küfran ve zulümlerini ve bütün mahlûkatın haklarına tecavüzlerini asırlara ve göklerle yere tehditkârane haykırır; binlerce defa tekrar edilse yine lüzum vardır.
+    metin_id: sozler/25/mesele-10/c027
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz, Onuncu Mes'ele).

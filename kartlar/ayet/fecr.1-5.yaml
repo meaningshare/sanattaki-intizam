@@ -1,0 +1,76 @@
+id: ayet.fecr.1-5
+tur: ayet
+
+ad:
+  tr: Tan yerine, on geceye, çifte ve teke yemin
+  en: By the dawn, the ten nights, the even and the odd
+
+oz:
+  tr: >-
+    Tan ağarması, on gece, çift ile tek ve geçip giden gece üzerine yemin edilerek bunun akıl
+    sahibi için yeterli bir yemin olduğu vurgulanır.
+  en: >-
+    An oath is sworn by the dawn, ten nights, the even and the odd and the departing night,
+    stressing that this is oath enough for one of understanding.
+
+sure:
+  numara: 89
+  ad: Fecr
+
+ayetler:
+  baslangic: 1
+  bitis: 5
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [kasem]
+
+vurgu:
+  - meal: 'Tanyerinin ağarmasına'
+    arapca: ['89:1:1']
+  - meal: 'Zilhicce ayının ilk on gecesine'
+    arapca: ['89:2:1-2']
+  - meal: 'Herşeyin çiftine'
+    arapca: ['89:3:1']
+  - meal: 'tekine'
+    arapca: ['89:3:2']
+  - meal: 'Gelip geçen geceye'
+    arapca: ['89:4:1-3']
+
+anahtar_kelimeler:
+  - kelime: el-fecr
+    anlam: tan ağarması
+  - kelime: leyâlin aşr
+    anlam: on gece
+  - kelime: eş-şef' ve'l-vetr
+    anlam: çift ve tek
+  - kelime: el-leyl izâ yesr
+    anlam: geçip giden gece
+
+konu: [kasem, zaman, akıl]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Kastamonu Lâhikası: 've'l-fecr ve leyâlin aşr' kasemiyle kıymeti tahakkuk eden mübarek geceler ve seherler.
+    metin_id: kastamonu-lahikasi/1-105-mektuplar/7/c005
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gunun-vakitleri, arapca: ['89:1:1'], ozellik: "Fecir ve seher, kasemle kıymeti tahakkuk eden mübarek vakitlerdir.", rol: dayanak, esma: [{isimler: [rahman], ifade: "Rahmet-i Rahmân’dan", metin_id: kastamonu-lahikasi/1-105-mektuplar/7/c005}]}
+  - {olgu: gece-gunduz, arapca: ['89:4:1-3'], ozellik: "On gece, kasemle kıymeti tahakkuk eden mübarek gecelerdir.", rol: dayanak, esma: [{isimler: [rahman], ifade: "Rahmet-i Rahmân’dan", metin_id: kastamonu-lahikasi/1-105-mektuplar/7/c005}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
+  - On gecenin ve çift-tek'in yorumları Risale'de anılıyorsa ondan kontrol edilecek (K-044).

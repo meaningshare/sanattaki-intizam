@@ -1,0 +1,21 @@
+# Keşif adayları için inceleme kararları (K-023)
+#
+# Keşif yöntemleri (araclar/kesif.py) kartlar arasında bağlantı ADAYLARI önerir; adaylar git'e
+# girmez, her derlemede veritabanına (ciktilar/nizam.db, 'aday' tablosu) ve
+# ciktilar/adaylar.html sayfasına yeniden üretilir. İnceleyen kişi her aday için:
+#
+#   * kabul → bağlantıyı ilgili dosyaya (baglantilar/*.yaml) normal kurallarla ekler ve
+#             'aday: {kimlik, yontem, skor}' alanını yazar (tür ve dayanak kararı insanındır);
+#   * ret / erteleme → buraya bir kayıt ekler; aday bir daha "bekliyor" olarak görünmez.
+#
+# Yöntemlerin isabeti (kabul / (kabul + ret)) bu kayıtlardan ölçülür (veritabanında
+# 'yontem_basarisi' görünümü).
+#
+# Örnek:
+#   - aday: metin_benzerligi:ayet.mulk.3-4~yasa.larmor
+#     karar: reddedildi          # reddedildi | ertelendi
+#     gerekce: Benzerlik yalnız ortak genel kelimelerden geliyor.
+#     karar_veren: danisman
+#     tarih: '2026-12-06'
+
+kararlar: []

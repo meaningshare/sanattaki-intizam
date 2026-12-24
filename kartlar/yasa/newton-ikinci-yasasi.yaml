@@ -1,0 +1,66 @@
+id: yasa.newton-ikinci-yasasi
+tur: yasa
+
+ad:
+  tr: "Newton'un ikinci yasası (F = ma)"
+  en: "Newton's second law (F = ma)"
+
+denklem:
+  latex: '\vec F = m\,\vec a = \frac{d\vec p}{dt}'
+  aciklama: >-
+    F: net kuvvet (N); m: kütle (kg); a: ivme (m/s²); p = m·v: momentum. Genel biçimi kuvveti
+    momentumun değişim hızına eşitler; kütle sabitse F = m·a olur.
+
+oz:
+  tr: >-
+    Bir cismin ivmesi, ona etki eden net kuvvetle doğru, kütlesiyle ters orantılıdır ve kuvvetle
+    aynı yöndedir.
+  en: >-
+    The acceleration of a body is proportional to the net force on it, inversely proportional to
+    its mass, and in the direction of the force.
+
+etiketler:
+  alan: [mekanik]
+  statu: temel_ilke
+  olcek: [organizma, gezegen]
+  kalip: []
+
+calisma_prensibi: >-
+  Aynı kuvvetle itilen hafif bir araba hızla, ağır bir araba yavaşça hızlanır: ivme kuvvetle
+  artar, kütleyle azalır. Kuvvetler vektör olarak toplanır; ivmeyi belirleyen net kuvvettir. Bir
+  cismin konumunu, hızını ve üzerine etki eden kuvvetleri bilirsek yasa onun gelecekteki
+  hareketini hesaplamamızı sağlar: mekaniğin hareket denklemidir. Birinci yasa, net kuvvetin
+  sıfır olduğu özel durumudur.
+
+gecerlilik: >-
+  Eylemsiz referans çerçevelerinde ve ışık hızından çok küçük hızlarda geçerlidir; yüksek
+  hızlarda momentum p = γmv alınır (özel görelilik). Atom ve altı ölçekte kuantum mekaniği
+  gerekir. Kütlesi değişen sistemlerde (roket) F = dp/dt biçimi, sistemin sınırları dikkatle
+  seçilerek kullanılır.
+
+kesif:
+  kim: ["Isaac Newton"]
+  yil: 1687
+  nasil: >-
+    Newton, Principia'da (1687) hareketin ikinci kanununu, hareket miktarındaki değişimin uygulanan
+    kuvvetle orantılı ve onun doğrultusunda olduğu biçiminde yazdı; F = m·a gösterimi sonradan
+    yerleşti.
+
+kullanim:
+  - "Araç, köprü ve makine tasarımında kuvvet hesapları"
+  - "Uydu ve roket yörüngelerinin hesaplanması"
+  - "Bilgisayar benzetimleri ve oyun fiziği"
+
+kavramlar: []
+
+kaynaklar: [newton1687, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

@@ -1,0 +1,228 @@
+# Çizge (K-072): Yirminci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-22). Etiketler ekip sözüdür, alıntı değildir; Arapça âyet, tesbih ve
+# dualar tercüme edilmedi (âyetlerin manası yayıncının Diyanet mealinden).
+# Kolları metin kendisi ilan eder: "İki Makamdır". Birinci Makam vesvese ve üç nükte (Üçüncü Nükte uzun olduğu için
+# ayrı kapı); İkinci Makam: Kitab-ı Mübîn ve iki cihet, peygamber mucizeleri, ta'lim-i esmâ, iki suâl (kapılara
+# ayırış ekibin). Taşların üç fıkrası âyetteki sırayla dizildi (metin ikinci, üçüncü, birinci diye anlatır).
+# Birinci suâlde beşerin hârikaları ile Rubûbiyet dairesindeki karşılıkları iki sütunda.
+id: cizge.sozler.20
+bolum: sozler/20
+ad: {tr: "Yirminci Söz", en: "The Twentieth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "şevâhid-i vahdâniyetini", metin_id: sozler/20/makam-01/nukte-03/c050, dugum: f1}
+  - {maksad: nubuvvet, ifade: "dîvân-ı Nübüvvet’in fâtihası", metin_id: sozler/20/makam-02/mukaddime/c149, dugum: p5-adem}
+  - {maksad: adalet-ibadet, ifade: "ubûdiyet-i külliye-i insaniyedir", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c024, dugum: p5-elhasil}
+nazarlar:
+  - {id: beser, ad: "Beşerin hârikası", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c007}
+  - {id: rububiyet, ad: "Rubûbiyet dairesindeki karşılığı", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c008}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli,
+     etiket: "İki makamdır: Birinci Makam'da Kur'an'daki cüzî hâdiselerin arkasında saklı küllî düsturlar; İkinci Makam'da peygamber mucizelerinin yüzünde parlayan bir i'caz parıltısı",
+     metin_id: [sozler/20/makam-01/c001..c018, sozler/20/makam-01/nukte-01/c001..c006, sozler/20/makam-01/nukte-02/c001..c008, sozler/20/makam-01/nukte-03/c001..c057, sozler/20/makam-02/c001..c019, sozler/20/makam-02/cihet-01/c001, sozler/20/makam-02/kisim-01/c001..c002, sozler/20/makam-02/kisim-02/c001..c004, sozler/20/makam-02/mukaddime/c001..c157, sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c001..c034, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c001..c021, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c001..c021]}
+
+  # Birinci Makam
+  - {id: p1, ust: kok, tur: hakikat, kisa: "Cüzî hâdise", etiket: "Birinci Makam: iblisin vesvesesine karşı Kur'an'ın feyzinden üç nükte",
+     metin_id: [sozler/20/makam-01/c001..c018, sozler/20/makam-01/nukte-01/c001..c006, sozler/20/makam-01/nukte-02/c001..c008]}
+  - {id: p1-vesvese, ust: p1, tur: soru, ayet: "Bakara 34, 67, 74; Yâsîn 68",
+     etiket: "Vesvese: Kur'an mucize, nihayetsiz belagatte ve her vakit umuma hidayet ise bazı cüzî hâdiseleri tarih gibi ısrarla tekrar etmekte ne mana var? Bir ineğin kesilmesi gibi cüzî bir vakıayı bu kadar ehemmiyetle anıp büyük bir sureye Bakara adını vermekte ne münasebet var? Âdem'e secde sırf gaybî bir emirdir, akıl yol bulamaz; Kur'an ise çok yerde akla havale eder. Taşların tesadüfî bazı tabiî hâllerini ehemmiyetle anlatmakta ne hidayet var?",
+     metin_id: sozler/20/makam-01/c001..c018}
+  - {id: p1-n1, ust: p1, tur: hakikat, ayet: "Bakara 31", esma: [Hâlık],
+     etiket: "Birinci Nükte: Kur'an'daki cüzî hâdiselerin her birinin arkasında küllî bir düstur saklıdır, umumi bir kanunun ucu olarak gösterilir. Âdem'e isimlerin öğretilmesi, insan nev'ine istidadının câmiiyetiyle öğretilen hadsiz ilimlerin, kâinatı kuşatan fenlerin ve Hâlık'ın şuunatına dair marifetlerin ucudur: bu ona emanet-i kübrayı yüklenmede göklere, yere ve dağlara karşı üstünlük verip onu yeryüzünün manevi halifesi yapar. Meleklerin secdesi ve şeytanın secde etmemesi de görülen geniş bir düsturun ucudur",
+     metin_id: sozler/20/makam-01/nukte-01/c001..c004}
+  - {id: p1-n1-secde, ust: p1-n1, tur: hakikat,
+     etiket: "Kâinatın maddi çeşitleri ve onların manevi temsilcileri insan nev'ine musahhar, duyularının istifadesine hazırdır; istidadını bozan şerli maddeler ve temsilcileri ise kemal yolunda büyük bir engel, müthiş bir düşmandır: Kur'an bir tek Âdem'le konuşurken bütün kâinatla ve bütün insanlıkla konuşur",
+     metin_id: sozler/20/makam-01/nukte-01/c005..c006}
+  - {id: p1-n2, ust: p1, tur: olgu, olgu: irmaklarin-kaynagi, ozellik: "Nil'in feyziyle çöl komşuluğunda bereketli bir tarla",
+     etiket: "İkinci Nükte: Büyük Sahra'nın bir parçası olan Mısır, Nil'in feyziyle çok verimli bir tarla olmuş; cehennem gibi çöl komşuluğunda bu cennet gibi yer çiftçiliği ahalisine çok sevdirmiş, ziraatı ve onun aracı olan ineği ve öküzü kutsal, belki mabud derecesine çıkarmış; Benî İsrail de o terbiyeden hisse almış, buzağı meselesi bunu gösterir",
+     metin_id: sozler/20/makam-01/nukte-02/c001..c003}
+  - {id: p1-n2-zebh, ust: p1-n2, tur: cozum, ayet: "Bakara 67",
+     etiket: "Kur'an, Mûsâ (as)'ın risaletiyle o milletin seciyesine işlemiş inekperestlik fikrini bir ineğin kesilmesiyle kesip öldürdüğünü anlatır: cüzî bir hâdiseyle her vakit herkese lüzumlu küllî bir hikmet dersi. Kur'an'da tarihî hâdise suretinde anılan cüzî hâdiseler küllî düsturların uçlarıdır; Mûsâ kıssasının yedi cümlesi Lemeât'ta anlatılmıştır",
+     metin_id: sozler/20/makam-01/nukte-02/c004..c008}
+
+  # Üçüncü Nükte
+  - {id: p2, ust: kok, tur: hakikat, kisa: "Taşlar", etiket: "Üçüncü Nükte: kalpleri taştan katı olanlara taşların itaati",
+     metin_id: [sozler/20/makam-01/nukte-03/c001..c057, sozler/20/makam-01/nukte-03/c011/h1/c001..c005, sozler/20/makam-01/nukte-03/c051/h1/c001..c009]}
+  - {id: n3-soru, ust: p2, tur: soru, ayet: "Bakara 74",
+     etiket: "Kalpleriniz taş gibi, belki daha katı oldu; taşlardan öylesi var ki ırmaklar çağlar, öylesi yarılır su çıkar, öylesi Allah korkusundan yuvarlanır âyetini okurken vesvese: herkesçe bilinen taşların bazı tabiî hâllerini büyük meseleler gibi anlatmakta ne mana, ne ihtiyaç var?",
+     metin_id: sozler/20/makam-01/nukte-03/c001..c003}
+  - {id: n3-cevap, ust: p2, tur: hakikat,
+     etiket: "Münasebet de ihtiyaç da var: muazzam bir hakikat Kur'an'ın mucizane îcazı ve irşadının lütfuyla basitleştirilmiş. Muhatapların çoğunu teşkil eden avama küllî hakikatler alışılmış cüzî suretlerle, yalnız uçlarıyla gösterilir; âdet perdesi altında ve yerin altındaki hârika İlâhî tasarruflar icmalen gösterilir",
+     metin_id: sozler/20/makam-01/nukte-03/c004..c008}
+  - {id: n3-tas, ust: p2, tur: olgu, olgu: [pinar, koklerin-tasi-delmesi], ozellik: "sert taşlarda su damarları akar, köklerin nazik damarları engel görmeden yayılır",
+     etiket: "Ey Benî İsrail ve ey insanlar, kalpleriniz taştan katı mı oldu? Toprak altında büyük bir tabaka teşkil eden sert taşlar İlâhî emirlere o kadar itaatkâr ve yumuşaktır ki havada ağaçların teşkili ne kolaylıkla cereyan ediyorsa yer altında da taşlarda, kan damarlarındaki deveran gibi muntazam su kanalları ve damarları mukavemet görmeden akar; havada dalların yayılışı gibi köklerin nazik damarları da yer altındaki taşlarda engel görmeden yayılır",
+     metin_id: sozler/20/makam-01/nukte-03/c009..c012}
+  - {id: n3-hasiye, ust: p2, tur: olgu, olgu: [yer-kabugunun-olusumu, irmaklarin-kaynagi], ozellik: "taş tabakası toprağı yetiştirir, suların dolaşımına ve pınarların devamına hizmet eder",
+     etiket: "Hâşiye: yeryüzü denen seyyar sarayın temel taşı olan taş tabakasının Fâtır-ı Zülcelâl'in verdiği üç vazifesi: toprak bitkilere analık ettiği gibi taş da toprağa dadılık edip yetiştirir; yerin bedeninde kan dolaşımı gibi suların muntazam dolaşımına hizmet eder; pınar ve ırmakların mizanla çıkıp devamına hazinedarlık eder. Taşlar akıttıkları hayat suyuyla vahdaniyet delillerini yeryüzüne yazar",
+     esma: [Fâtır, Celîl], metin_id: sozler/20/makam-01/nukte-03/c011/h1/c001..c005}
+  - {id: n3-itaat, ust: p2, tur: hakikat, olgu: koklerin-tasi-delmesi, ozellik: "en sert taşlar latif sulara ve nazik köklere direnmez",
+     esma: [Hakîm, Celîl],
+     etiket: "Ey Benî İsrail, zaaf ve acziniz içinde nasıl bir kalple O Zât'ın emirlerine katılıkla direniyorsunuz? Sert taş tabakası O'nun emirleri önünde tam bir inkıyadla karanlıkta nazik vazifelerini yerine getiriyor; toprak üstündeki canlılara hayat suyuyla beraber geçim vesilelerinde hazinedarlık edip adaletle taksime, hikmetle dağıtıma vesile oluyor: Hakîm-i Zülcelâl'in kudret elinde bal mumu gibi, belki hava gibi yumuşak ve secdededir. Toprak üstündeki intizamlı tasarruflar yer altında da aynen, hatta daha acip cereyan eder: en sert taşlar latif sulara, nazik köklere, ipek gibi damarlara direnmez, güya bir âşık gibi onların temasıyla kalbini parçalayıp yollarında toprak olur",
+     metin_id: sozler/20/makam-01/nukte-03/c013..c022}
+  - {id: n3-dag, ust: p2, tur: olgu, olgu: [daglar, sarsinti, yer-kabugunun-olusumu], ozellik: "sudan donmuş taşlardan oluşan dağlar zelzeleyle parçalanır, ufalanıp toprak olur, taşları ovalara yuvarlanır",
+     ayet: "Bakara 74", esma: [Hakîm, Kadîr],
+     etiket: "Allah korkusundan yuvarlananlar fıkrası muazzam bir hakikatin ucunu gösterir: talep-i rü'yet hâdisesinde dağın tecelliyle parçalanması gibi, aslı sudan donmuş yekpare taşlar olan dağlar zelzele ve yer hâdiseleri suretindeki Celâlî tecellilerle parçalanır; bir kısmı ufalanıp toprak olur, bitkilere menşe olur; bir kısmı taş kalıp derelere, ovalara yuvarlanır, meskenlerde ve birçok işte hizmet eder. Bu haşyetle yüksek yeri terk edip alçak yerleri seçmeleri boşuna ve tesadüfî değildir: dağın cesedine giydirilen çiçek ve meyve işlemeli gömleklerin intizamı Hakîm-i Kadîr'in tasarrufuna şahittir",
+     metin_id: sozler/20/makam-01/nukte-03/c023..c026}
+  - {id: n3-uc, ust: p2, tur: hakikat, duzen: sutunlar,
+     etiket: "Bu üç âyet hikmet nazarında çok kıymetlidir: Kur'an bu büyük hakikatlerin uçlarını üç fıkrada üç meşhur vakıa ile gösterir, ibret verici üç hâdiseyi hatırlatır",
+     metin_id: sozler/20/makam-01/nukte-03/c027..c051}
+  - {id: f1, ust: n3-uc, tur: olgu, olgu: irmaklarin-kaynagi, ozellik: "ırmakların bol ve kesintisiz kaynaması dağların ve yağmurun karşılayamayacağı kadardır",
+     esma: [Fâtır, Celîl], etiket: "Irmakların çağladığı taşlar",
+     alt: "Dağlardan kaynayan Nil, Dicle ve Fırat gibi ırmakları hatırlatır: dağlar tamamen su olsa birkaç ay ancak dayanır, bir metre toprağa sızan yağmur bu masrafa yetmez; demek bu kaynamalar tabiî ve tesadüfî değil, Fâtır-ı Zülcelâl onları gayb hazinesinden akıtıyor (Cennet'ten damla rivayeti). Kudret mucizelerini ve vahdaniyet şahitlerini kâinatın kalbine verir; güneşin ziyası güneşi gösterdiği gibi Fâtır-ı Zülcelâl'i gösterir",
+     metin_id: sozler/20/makam-01/nukte-03/c039..c051}
+  - {id: f2, ust: n3-uc, tur: olgu, olgu: pinar, ozellik: "taşın yarılıp on iki çeşme akıtması", etiket: "Yarılıp su çıkan taşlar",
+     alt: "Mûsâ (as)'ın asasına karşı yarılıp on iki gözden on iki çeşme akıtan taşa işaret eder: tek bir mucizeye karşı koca taşlar yumuşar, ağlar; siz bütün Mûsevî mucizelere karşı nasıl katı kalırsınız?",
+     metin_id: sozler/20/makam-01/nukte-03/c029..c033}
+  - {id: f3, ust: n3-uc, tur: olgu, olgu: daglar, ozellik: "Celâlî tecelliyle parçalanan dağ", etiket: "Allah korkusundan yuvarlanan taşlar",
+     alt: "Tûr-i Sînâ'daki münacatta Celâlî tecelli heybetinden dağın parçalanmasını hatırlatır: dağlar O'nun haşyetinden ezilirken, Tûr üstünüzde tutulmuşken ne cesaretle titremiyorsunuz?",
+     metin_id: sozler/20/makam-01/nukte-03/c034..c038}
+  - {id: n3-arz, ust: p2, tur: olgu, olgu: [irmaklarin-kaynagi, yer-kabugunun-olusumu], ozellik: "akışkan madde donup taş, taş toprak olur; ırmaklar dağ eteklerinden kaynar",
+     esma: [Hakîm, Rahîm],
+     etiket: "Hâşiye: Nil Cebel-i Kamer'den, Dicle'nin önemli bir kolu Van'da bir kaya mağarasından, Fırat'ın bir kolu Diyadin'de bir dağ eteğinden çıkar. Dağların aslı yaratılışta sıvı bir maddeden donmuş taşlardır: su gibi bir madde emirle donup taş, taş izinle toprak olur; su çok yumuşak, taş çok sert olduğu için Hakîm-i Rahîm toprağı taş üstüne serip canlılara karargâh eder",
+     metin_id: sozler/20/makam-01/nukte-03/c051/h1/c001..c009}
+  - {id: n3-netice, ust: p2, tur: netice, ayet: "Bakara 32",
+     etiket: "Bu üç hakikate giydirilen belagate bak: hangi katılık bu hararetli irşada dayanabilir? Kur'an'ın irşadî bir i'caz parıltısını gör, Allah'a şükret; Arapça bir dua ve salavatla biter",
+     metin_id: sozler/20/makam-01/nukte-03/c052..c057}
+
+  # İkinci Makam: Kitab-ı Mübîn ve iki cihet
+  - {id: p3, ust: kok, tur: hakikat, kisa: "Kitab-ı Mübîn", etiket: "İkinci Makam: peygamber mucizelerinin yüzünde parlayan bir i'caz parıltısı",
+     metin_id: [sozler/20/makam-02/c001..c019, sozler/20/makam-02/cihet-01/c001, sozler/20/makam-02/kisim-01/c001..c002, sozler/20/makam-02/kisim-02/c001..c004, sozler/20/makam-02/kisim-02/c002/h1/c001..c003, sozler/20/makam-02/kisim-02/c003/h1/c001, sozler/20/makam-02/mukaddime/c001..c015]}
+  - {id: p3-ayet, ust: p3, tur: hakikat, ayet: "En'âm 59",
+     etiket: "Yaş ve kuru ne varsa apaçık bir kitaptadır: İşârâtü'l-İ'caz'daki bir bahsin Türkçe izahı (sondaki iki suâle dikkat). Bir kavle göre Kitab-ı Mübîn Kur'an'dır; her şey içinde bulunur, ama herkes göremez, çünkü muhtelif derecelerde bulunur: bazen çekirdekleri, nüveleri, icmalleri, düsturları, alametleri; sarahaten, işareten, remzen, ibhamen ya da ihtar tarzında; ihtiyaca, Kur'an'ın maksadına ve makamın iktizasına göre",
+     metin_id: sozler/20/makam-02/c001..c014}
+  - {id: p3-iki, ust: p3, tur: hakikat, duzen: sutunlar,
+     etiket: "Beşerin san'at ve fen terakkilerinin neticesi tayyare, elektrik, şimendifer, telgraf gibi hârikalar maddi hayatta en büyük yeri almış; bütün insanlığa hitap eden Kur'an bunları ihmal etmez, iki cihetle işaret eder",
+     metin_id: [sozler/20/makam-02/c015..c019, sozler/20/makam-02/cihet-01/c001, sozler/20/makam-02/kisim-01/c001..c002, sozler/20/makam-02/kisim-02/c001..c004, sozler/20/makam-02/kisim-02/c002/h1/c001..c003, sozler/20/makam-02/kisim-02/c003/h1/c001]}
+  - {id: p3-mucize, ust: p3-iki, tur: hakikat, etiket: "Peygamber mucizeleri suretinde",
+     alt: "Bu kısımdan bazı numuneler misal olarak anlatılır", metin_id: [sozler/20/makam-02/cihet-01/c001, sozler/20/makam-02/kisim-01/c001..c002]}
+  - {id: p3-tarih, ust: p3-iki, tur: hakikat, etiket: "Tarihî hâdiseler suretinde", ayet: "Burûc 4-8, Yâsîn 41-42, Nûr 35",
+     olgu: elektrik-lambalari, ozellik: "Nûr âyeti elektriğe de remzeder",
+     alt: "Ashab-ı Uhdud âyeti şimendifere işaret eder (hâşiye: âlem-i İslâm'ı esir alan, kâfirlerin İslâm'ı onunla yendiği şimendifer); dolu gemiler ve benzeri binekler âyeti de şimendifere; Nur âyeti pek çok nur ve sırla beraber elektriğe remzeder (hâşiye: 'ateş dokunmasa da yağı ışık verecek' cümlesi o remzi aydınlatır). Bu kısım çok izaha muhtaç olduğundan kapısı açılmaz",
+     metin_id: [sozler/20/makam-02/kisim-02/c001..c004, sozler/20/makam-02/kisim-02/c002/h1/c001..c003, sozler/20/makam-02/kisim-02/c003/h1/c001]}
+  - {id: p3-ustabasi, ust: p3, tur: hakikat,
+     etiket: "Kur'an peygamberleri insanlara manevi terakkide öncü ve imam gönderdiği gibi maddi terakkide de ellerine bazı hârikalar verip ustabaşı ve üstat yapmış, onlara mutlak ittibayı emretmiş; mucizelerinden bahsi onların benzerine yetişmeye teşviki ima eder. Maddi kemalâtı da ilk önce mucize eli hediye etmiştir: Nuh (as)'ın gemisini, Yusuf (as)'ın saatini; san'atkârlar her san'atta bir peygamberi pîr edinir: gemiciler Nuh'u, saatçiler Yusuf'u, terziler İdris'i",
+     metin_id: sozler/20/makam-02/mukaddime/c001..c007}
+  - {id: p3-hudut, ust: p3, tur: hakikat,
+     etiket: "Her âyetin çok irşadî vechi olduğundan Kur'an'ın en parlak âyetleri olan mucize âyetleri tarih hikâyesi değil, çok irşadî mana taşır: fen ve san'atın son hududunu çizer, en ileri gayelerine parmak basar, en son hedeflerini tayin eder, beşerin arkasına teşvik eli vurup o gayeye sevk eder. Geçmiş geleceğin tohumlarının mahzeni ve aynasıdır, gelecek de geçmişin tarlası ve aynasıdır",
+     metin_id: sozler/20/makam-02/mukaddime/c008..c015}
+
+  # Mucizeler
+  - {id: p4, ust: kok, tur: hakikat, kisa: "Mucizeler", duzen: ic, etiket: "Peygamber mucizelerinden numuneler: mucize → beşere işaret ettiği hudut",
+     metin_id: sozler/20/makam-02/mukaddime/c016..c147}
+  - {id: m-suleyman, ust: p4, tur: hakikat, ayet: "Sebe 12", etiket: "Hz. Süleyman: rüzgârın teshiri, bir günde havada iki aylık yol (Sebe 12)", metin_id: sozler/20/makam-02/mukaddime/c016}
+  - {id: m-suleyman-i, ust: m-suleyman, tur: hakikat, olgu: [havada-yolculuk, ruzgar], ozellik: "havada kısa zamanda uzun mesafe",
+     etiket: "Beşere havada böyle mesafeyi kat'a yol açık: hevâ-yı nefsini terk eden kulu havaya bindirdi; nefsin tembelliğini bırakıp âdet kanunlarından istifade etseniz siz de binebilirsiniz", metin_id: sozler/20/makam-02/mukaddime/c017..c022}
+  - {id: m-musa, ust: p4, tur: hakikat, ayet: "Bakara 60", etiket: "Hz. Mûsâ: asasını taşa vurunca on iki pınar fışkırdı (Bakara 60)", metin_id: sozler/20/makam-02/mukaddime/c023}
+  - {id: m-musa-i, ust: m-musa, tur: hakikat, olgu: pinar, ozellik: "yer altındaki sular basit bir aletle çıkarılabilir",
+     etiket: "Yer altındaki rahmet hazinelerinden basit aletlerle istifade edilebilir, taş gibi sert yerde bir asa ile hayat suyu çekilebilir; kendisine itimat eden kuluna öyle bir asa verdi, siz de rahmet kanunlarına dayanarak benzer bir alet elde edebilirsiniz. Vurulunca su fışkırtan aletin icadı mühim bir terakkidir; âyet ondan daha ileri hududu çizer, evvelki âyetin tayyareden ileri hududu çizdiği gibi", metin_id: sozler/20/makam-02/mukaddime/c024..c034}
+  - {id: m-isa, ust: p4, tur: hakikat, ayet: "Âl-i İmrân 49", etiket: "Hz. Îsâ: anadan doğma körü ve alacalıyı iyileştirmek, ölüleri diriltmek (Âl-i İmrân 49)", metin_id: sozler/20/makam-02/mukaddime/c035}
+  - {id: m-isa-i, ust: m-isa, tur: hakikat, olgu: iyilesme, ozellik: "en müzmin dertlere derman bulunabilir",
+     etiket: "Yüksek ahlakına açıkça, elindeki yüksek san'ata ve Rabbânî tıbba remzen teşvik: en müzmin dertlere derman bulunabilir, ümitsiz olmayın, arayın bulun; ölüme bile geçici bir hayat rengi vermek mümkün. Dünyayı Allah için terk eden kuluna manevi dertlerin dermanını ve maddi dertlerin ilacını verdi; siz de hikmet eczanesinde her derde deva bulabilirsiniz: tıbbın bugünkünden çok ileri hududu", metin_id: sozler/20/makam-02/mukaddime/c036..c051}
+  - {id: m-davud, ust: p4, tur: hakikat, ayet: "Sebe 10, Sâd 20, Sebe 12", etiket: "Hz. Dâvud: demirin yumuşatılması, hikmet ve faslü'l-hitab; Hz. Süleyman: erimiş bakır kaynağı (Sebe 10, Sâd 20, Sebe 12)", metin_id: sozler/20/makam-02/mukaddime/c052..c053}
+  - {id: m-davud-i, ust: m-davud, tur: hakikat, olgu: madenlerin-erimesi, ozellik: "demiri hamur gibi yumuşatmak ve bakırı eritmek bütün sanayinin aslı",
+     etiket: "Demiri hamur gibi yumuşatmak, bakırı eritmek, madenleri bulup çıkarmak bütün maddi sanayinin aslı ve anasıdır; bir resule hem dilinde hikmet hem elinde san'at verilmiş: emirlerine itaat eden kulunun elinde demir bal mumu gibi; siz de tekvinî emirlerine itaat etseniz o hikmet ve san'at size de verilebilir. Beşerin san'atta en ileri gitmesi ve maddi kuvveti demirin yumuşatılması ve bakırın eritilmesiyledir", metin_id: sozler/20/makam-02/mukaddime/c054..c068}
+  - {id: m-belkis, ust: p4, tur: hakikat, ayet: "Neml 40", etiket: "Hz. Süleyman: Belkıs'ın tahtının göz açıp kapayıncaya kadar getirilmesi (Neml 40)", metin_id: sozler/20/makam-02/mukaddime/c069}
+  - {id: m-belkis-i, ust: m-belkis, tur: hakikat, ayet: "Mülk 15", olgu: uzaktan-haberlesme, ozellik: "uzak mesafeden suret ve ses getirmek",
+     etiket: "Uzak mesafeden eşyayı aynen ya da suretiyle hazır etmek mümkündür: Yemen'deki taht Şam'da suretiyle, etrafındakilerin sesleriyle görülmüştür; Süleyman'a adaleti için ülkesinin her yerini görmek verilmişti. Ey saltanat ehli, tam adalet istiyorsanız yeryüzünü görüp anlamaya çalışın; her insana yeryüzüne halife olma kabiliyeti verilmiş: kulluk vazifesini unutmadan yeryüzünü her tarafı görülen, her köşesinin sesi işitilen bir bahçeye çevirin. Suret ve sesin uzaktan getirilmesinin çok ileri hududu", metin_id: sozler/20/makam-02/mukaddime/c070..c087}
+  - {id: m-cin, ust: p4, tur: hakikat, ayet: "Sâd 38", etiket: "Hz. Süleyman: cin ve şeytanların teshiri (Sâd 38)", metin_id: sozler/20/makam-02/mukaddime/c088}
+  - {id: m-cin-i, ust: m-cin, tur: hakikat, ayet: "Enbiyâ 82, Meryem 17",
+     etiket: "Yerin insandan sonra en mühim şuurlu sakini cin insana hizmetkâr olabilir, şeytanlar düşmanlığı bırakmaya mecbur olur: Allah'ın emrine musahhar olana onlar da musahhar olur. Ruhlarla ve cinlerle muhaberenin en ileri hududunu çizer: onlara maskara olmak değil, Kur'anî tılsımlarla teshir etmek. Temessül âyetleri, ehl-i velayet gibi ciddi bir maksat için ruhlarla görüşmeye işaret eder", metin_id: sozler/20/makam-02/mukaddime/c089..c098}
+  - {id: m-dag, ust: p4, tur: hakikat, ayet: "Sâd 18, Sebe 10, Neml 16", etiket: "Hz. Dâvud: dağların onunla tesbihi (Sâd 18, Sebe 10)", metin_id: sozler/20/makam-02/mukaddime/c099}
+  - {id: m-dag-i, ust: m-dag, tur: hakikat, olgu: yanki, ozellik: "mağaralı dağ aks-i sadâ ile sözü aynen tekrarlar", esma: [Hâlık, Celîl],
+     etiket: "Mağaralı her dağ aks-i sadâ ile insanın sözünü papağan gibi tekrar eder; dağlara verilen bu kabiliyet inkişaf ettirilebilir: Dâvud (as)'ın mucizesinde büyük dağlar birer nefer, birer mürit gibi O'na uyup Hâlık-ı Zülcelâl'i tesbih ederdi. Bir kumandan haberleşme vasıtalarıyla dağlara dağılmış ordusuna bir anda tekbir aldırır; her dağın kendi diliyle de tesbihi vardır", metin_id: sozler/20/makam-02/mukaddime/c100..c111}
+  - {id: m-kus, ust: p4, tur: hakikat, ayet: "Sâd 19, Neml 16", etiket: "Hz. Dâvud ve Süleyman: kuşların toplanması, kuş dili (Sâd 19, Neml 16)", metin_id: sozler/20/makam-02/mukaddime/c112}
+  - {id: m-kus-i, ust: m-kus, tur: hakikat, olgu: [hayvan-davranisi, bal-arisi, cekirge-surusu], ozellik: "kuşların ve hayvanların istidat dili bilinip hizmette kullanılabilir",
+     esma: [Rahmân],
+     etiket: "Yeryüzü insanın şerefine kurulmuş bir Rahmân sofrasıdır; ondan istifade eden hayvan ve kuşların çoğu insana hizmetkâr olabilir: bal arısı, ipek böceği, güvercin, papağan gibi; çekirgeyi mahveden sığırcıkların dili bilinse ücretsiz hizmette kullanılabilir. Mülkündeki mahlukatın dizgini kimin elindeyse O'na râm olun ki onlar da size râm olsun: dağlar size Dâvudvari fonoğraf olsun, ağaçlardan zikir nağmeleri gelsin, kuşlar Hüdhüd gibi arkadaş olsun", metin_id: sozler/20/makam-02/mukaddime/c113..c125}
+  - {id: m-ibrahim, ust: p4, tur: hakikat, ayet: "Enbiyâ 69", etiket: "Hz. İbrahim: 'Ey ateş, serin ve selamet ol' (Enbiyâ 69)", metin_id: sozler/20/makam-02/mukaddime/c126}
+  - {id: m-ibrahim-i, ust: m-ibrahim, tur: hakikat, olgu: yanma, ozellik: "ateş emirle yakar; soğukluğuyla yakan bir derecesi ve tesirini men eden bir madde var",
+     esma: [Hakîm],
+     etiket: "Üç işaret: ateş körü körüne değil emir altında iş görür; ateşin soğukluğuyla yakan bir derecesi var (beyaz ateş çevresinin ısısını kendine çekip sıvıları dondurur; zemherir; hâşiye: 'selâmen' denmeseydi soğukluğuyla yakacaktı); Hakîm ismiyle esbap perdesi altında iş görüldüğünden ateşin tesirini men eden maddi bir madde vardır: İbrahim'in gömleğini de yakmadı. Ey Millet-i İbrahim, ruhunuza imanı giydirin ki Cehennem ateşine zırh olsun; yerdeki o maddeleri arayın, giyin: ateşe dayanan gömlek bulunmuştur",
+     metin_id: [sozler/20/makam-02/mukaddime/c127..c147, sozler/20/makam-02/mukaddime/c131/h1/c001]}
+
+  # Ta'lim-i esmâ
+  - {id: p5, ust: kok, tur: hakikat, kisa: "Ta'lim-i esmâ", etiket: "Âdem (as)'ın mucizesi ve Kur'an: bütün ilim ve fenlerin İlâhî isimlere dayanışı",
+     metin_id: [sozler/20/makam-02/mukaddime/c148..c157, sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c001..c034, sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c031/h1/c001]}
+  - {id: p5-adem, ust: p5, tur: hakikat, ayet: "Bakara 31",
+     etiket: "Âdem (as)'ın hilafet davasındaki büyük mucizesi isimlerin öğretilmesidir: öteki peygamberlerin mucizeleri birer hususî beşerî hârikaya remzeder; bütün peygamberlerin babası ve nübüvvet divanının başı Âdem'in mucizesi umum kemalât ve terakkiyatın nihayetine sarahate yakın işaret eder. Ey Âdemoğulları, babanıza bütün isimleri öğrettim; siz de vârisleri olarak bütün isimleri öğrenip emanet-i kübra mertebesinde bütün mahlukata karşı liyakatinizi gösterin: yol açık, birer ismime yapışıp çıkın",
+     metin_id: sozler/20/makam-02/mukaddime/c148..c154}
+  - {id: p5-sakin, ust: p5, tur: vazife, esma: [Rab],
+     etiket: "Babanız bir kere şeytana aldanıp Cennet'ten geçici olarak yeryüzüne düştü; siz de terakkilerinizde şeytana uyup hikmet göklerinden tabiat dalaletine düşmeyin: fenlerinizi ve terakkilerinizi, onların menbaı olan Rabbânî isimlere çıkmak için merdiven yapın, o isimlerin dürbünüyle kalbinizle Rabbinize bakın",
+     metin_id: sozler/20/makam-02/mukaddime/c155..c157}
+  - {id: p5-nukte, ust: p5, tur: hakikat, duzen: sutunlar,
+     etiket: "Bir nükte-i mühimme: bütün ilmî kemalât ve fenler 'isimlerin öğretilmesi' unvanıyla anlatılır, çünkü her kemalin, ilmin ve fennin yüksek bir hakikati var ve o hakikat bir İlâhî isme dayanır; o isme dayanmakla fen kemalini bulur, hakikat olur, yoksa yarım yamalak eksik bir gölgedir. Üç misal; ötekiler bunlara kıyas edilir",
+     metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c001..c012}
+  - {id: fen-hendese, ust: p5-nukte, tur: hakikat, etiket: "Hendese", esma: [Adl, Mukaddir],
+     alt: "Hakikati ve son noktası Adl ve Mukaddir isimlerine yetişip hendese aynasında o ismin hakimane cilvelerini haşmetiyle görmektir", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c005..c006}
+  - {id: fen-tib, ust: p5-nukte, tur: hakikat, etiket: "Tıb", esma: [Hakîm, Şâfî],
+     alt: "Hakîm-i Mutlak'ın Şâfî ismine dayanıp büyük eczanesi olan yeryüzünde rahimane cilvelerini ilaçlarda görmekle kemalini bulur, hakikat olur", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c007..c008}
+  - {id: fen-hikmet, ust: p5-nukte, tur: hakikat, etiket: "Hikmetü'l-eşya", esma: [Hakîm],
+     alt: "Hakîm isminin büyük tecellilerini eşyada, menfaat ve maslahatlarında görmekle ve o isme dayanmakla hikmet olur; yoksa hurafeye döner ya da tabiat felsefesi gibi dalalete yol açar", metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c009..c010}
+  - {id: p5-ileri, ust: p5, tur: hakikat,
+     etiket: "Kur'an bu âyetle beşeri şimdiki terakkisinde çok geri kaldığı en yüksek noktalara teşvik eli vurup parmağıyla göstererek 'Haydi ileri' diyor",
+     metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c013..c014}
+  - {id: p5-kuran, ust: p5, tur: hakikat, ayet: "İsrâ 88",
+     etiket: "Nübüvvet divanının hâtemi, Âdem'e icmalen öğretilen bütün isimlerin tafsilen mazharı, parmağıyla Ay'ı yaran ve on parmağından su akıtan Muhammed (asm)'ın büyük mucizesi Kur'an: 'insanlar ve cinler toplansa benzerini getiremez' gibi âyetlerle insan ve cinnin nazarını i'cazın en parlak vechine (cezalet, belagat, câmiiyet, ulviyet) çevirir, dostu ve düşmanı onu taklide sevk eder; güya insanın dünyaya gelişinin gayesi o mucizeyi hedef edinip ona bakarak yürümektir",
+     metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c015..c018}
+  - {id: p5-elhasil, ust: p5, tur: hakikat, esma: [Rab],
+     etiket: "Elhasıl: öteki peygamberlerin mucizeleri birer san'at hârikasına, Âdem'in mucizesi san'at esaslarıyla ilim ve fenlerin fihristesine icmalen işaret eder; Kur'an ise isimlerin öğretilmesinin hakikatine tafsilen mazhariyeti, hak ilim ve fenlerin doğru hedeflerini, dünyevi ve uhrevi kemalât ve saadetleri açıkça gösterir: kâinattan en yüksek maksat Rubûbiyetin tezahürüne karşı insanın küllî ubudiyetidir, insanın en son gayesi o ubudiyete ilim ve kemalât ile yetişmektir",
+     metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c019..c024}
+  - {id: p5-ahir, ust: p5, tur: hakikat,
+     etiket: "Âhir zamanda beşer ilim ve fenne dökülecek, bütün kuvvetini ilimden alacak, hüküm ve kuvvet ilmin eline geçecek; Kur'an belagati tekrar tekrar ileri sürdüğünden, ilimlerin en parlağı olan belagat ve cezalet de en rağbet edilen suret olacak, insanlar fikirlerini kabul ettirmek için en keskin silahı beyandan alacak",
+     metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c025..c029}
+  - {id: p5-merdiven, ust: p5, tur: hakikat,
+     etiket: "Kur'an'ın âyetlerinin çoğu birer kemalât hazinesinin, birer ilim definesinin anahtarıdır; Kur'an'ın göklerine çıkmak istersen geçmiş yirmi Söz'ü yirmi basamaklı merdiven yap (hâşiye: belki bütün Sözler, Mektuplar, Lem'alar ve Şuâlar yüz yirmi basamak): Kur'an İlâhî hakikatlere ve mümkinatın hakikatlerine saf bir nur serpen parlak bir güneştir",
+     metin_id: [sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c030..c033, sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c031/h1/c001]}
+  - {id: p5-netice, ust: p5, tur: netice,
+     etiket: "Peygamberlere dair âyetler beşerin şimdiki terakkilerinin hârikalarına işaretle beraber daha ileri hududu çizer; her âyetin birçok manaya delaleti muhakkak, peygamberlere ittiba mutlak emredilmiş: öyleyse bu âyetler sarih manalarıyla beraber san'at ve fenlerin mühimlerine işaretle delalet ve teşvik eder denebilir",
+     metin_id: sozler/20/makam-02/bir-nukte-i-muhimme-ve-bir/c034}
+
+  # İki suâl
+  - {id: p6, ust: kok, tur: hakikat, kisa: "İki suâl", etiket: "İki mühim suâle karşı iki mühim cevap",
+     metin_id: [sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c001..c021, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c007/h1/c001..c003, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c001..c021, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c012/h1/c001..c002]}
+  - {id: s1-soru, ust: p6, tur: soru,
+     etiket: "Kur'an beşer için indiyse neden beşerin nazarında en mühim olan medeniyet hârikalarını açıkça anmıyor da gizli bir remiz, hafif bir işaretle yetiniyor?",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c001..c002}
+  - {id: s1-cevap, ust: p6, tur: hakikat,
+     etiket: "Çünkü onların Kur'an'daki hakkı bu kadardır: Kur'an'ın asıl vazifesi Rubûbiyet dairesinin kemalât ve şuunatını ve ubudiyet dairesinin vazife ve hâllerini öğretmektir; bu hârikalara iki dairede yalnız zayıf bir remiz düşer, Rubûbiyet dairesinden hak isteseler pek az alırlar",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c003..c006}
+  - {id: s1-tablo, ust: p6, tur: hakikat, duzen: karsilastirma, kisa: "Hârika", etiket: "Rubûbiyet dairesinden hak isteselerdi",
+     metin_id: [sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c007..c014, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c007/h1/c001..c003]}
+  - {id: h-tayyare, ust: s1-tablo, tur: hakikat, etiket: "Tayyare", olgu: [gezegenler, yerkurenin-hareketi, ay], ozellik: "gezegenler, yerküre ve Ay Rubûbiyet dairesinin tayyareleri",
+     metin_id: [sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c007..c008, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c007/h1/c001..c003],
+     okunuslar: [{nazar: beser, etiket: "Kur'an'dan bir söz hakkı, âyetlerinde bir yer ister (hâşiye: ciddi meseleyi yazarken kalem üslubu kendiliğinden bu latifeye çevirdi)", metin_id: [sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c007, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c007/h1/c001..c003]},
+                 {nazar: rububiyet, etiket: "O dairenin tayyareleri olan gezegenler, yerküre ve Ay: cirmin kadar yer alabilirsin", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c008}]}
+  - {id: h-denizalti, ust: s1-tablo, tur: hakikat, etiket: "Denizaltı", olgu: [yerkurenin-hareketi, yildizlar], ozellik: "hava ve esir denizinde yüzen yerküre ve yıldızlar",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c009,
+     okunuslar: [{nazar: beser, etiket: "Beşerin denizaltıları âyetlerden yer ister", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c009},
+                 {nazar: rububiyet, etiket: "Hava ve esir denizinde yüzen yerküre ve yıldızlar: yanımızda yerin görünmeyecek kadar azdır", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c009}]}
+  - {id: h-lamba, ust: s1-tablo, tur: hakikat, etiket: "Elektrik lambası", olgu: [elektrik-lambalari, yildizlar], ozellik: "Rubûbiyet dairesinin lambaları şimşekler, şahaplar ve yıldızlar",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c010,
+     okunuslar: [{nazar: beser, etiket: "Yıldız gibi parlak elektrik lambaları söz hakkı isteyip âyetlere girmek ister", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c010},
+                 {nazar: rububiyet, etiket: "O dairenin elektrik lambaları şimşekler, şahaplar ve göğü süsleyen yıldızlar: ışığın nisbetinde girebilirsin", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c010}]}
+  - {id: h-sinek, ust: s1-tablo, tur: hakikat, etiket: "İnce san'atlar", ayet: "Hac 73", olgu: sinekler, ozellik: "küçücük vücudundaki ince san'at ve cihazlar",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c011..c014,
+     okunuslar: [{nazar: beser, etiket: "Medeniyet hârikaları san'at inceliği cihetinden hak ve makam ister", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c011},
+                 {nazar: rububiyet, etiket: "Tek bir sinek: susun, kanadım kadar hakkınız yok; bütün ince san'atlarınız ve nazik cihazlarınız toplansa küçücük vücudumdakiler kadar acip olamaz; Allah'tan başka yalvardıklarınız toplansa bir sinek yaratamaz (Hac 73)", metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c012..c014}]}
+  - {id: s1-ubudiyet, ust: p6, tur: hakikat,
+     etiket: "Ubudiyet dairesine gitseler: münasebetiniz pek az; programımız şu: dünya bir misafirhane, insan orada az duracak, vazifesi çok bir misafir, kısa ömürde ebedî hayatın levazımatını tedarikle mükellef, en mühim işler öne alınır. Sizde ise çoğunlukla fani dünyayı ebedî karargâh sayan, gaflet perdesi altında dünyaperestlikle işlenmiş bir suret görülüyor; hakperestlik ve âhireti düşünme üzerine kurulu ubudiyetten hisseniz azdır. Ama sırf Allah'ın kullarının menfaati, umumun rahatı ve içtimai hayatın kemali için çalışan muhterem san'atkârlar ve ilham almış kâşifler varsa, onlara teşvik ve takdir için Kur'an'ın remiz ve işaretleri yeter",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-01/c015..c021}
+  - {id: s2-soru, ust: p6, tur: soru,
+     etiket: "Kur'an'da medeniyet hârikalarına, belki daha ilerisine işaret ve remiz var; dünyevi ve uhrevi saadete lazım olan her şey değeri nisbetinde içinde. Fakat neden açıkça anmıyor ki inatçı kâfirler de tasdike mecbur olsun, kalbimiz de rahat etsin?",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c001..c003}
+  - {id: s2-cevap, ust: p6, tur: hakikat,
+     etiket: "Din bir imtihandır, İlâhî teklif bir tecrübedir: yüksek ruhlarla aşağı ruhlar yarış meydanında birbirinden ayrılsın",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c004}
+  - {id: s2-maden, ust: p6, tur: temsil, olgu: madenlerin-erimesi, ozellik: "ateşte cevher topraktan ayrılır",
+     etiket: "Bir madene ateş verilir ki elmasla kömür, altınla toprak birbirinden ayrılsın",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c005}
+  - {id: s2-cozum, ust: s2-maden, tur: cozum,
+     etiket: "Öyle de bu imtihan yurdundaki İlâhî teklifler bir imtihan ve yarıştır ki beşer istidadı madenindeki yüksek cevherler aşağı maddelerden ayrılsın. Kur'an gelecekteki bu dünyevi gaybî işlere yalnız işaret eder, akla kapı açacak kadar hüccetini isbat eder; açıkça zikretse teklifin sırrı bozulur, göğe yıldızlarla 'Lâ ilâhe illallah' yazmak gibi bedihî olur, herkes ister istemez tasdik eder, yarış ve imtihan kalmaz: kömür gibi bir ruhla elmas gibi bir ruh beraber kalır (hâşiye: Ebû Cehil ile Ebû Bekir eşit görünür)",
+     metin_id: [sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c006..c012, sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c012/h1/c001..c002]}
+  - {id: s2-netice, ust: p6, tur: netice,
+     etiket: "Kur'an hakîmdir, her şeye kıymeti nisbetinde yer verir: bin üç yüz sene önce geleceğin karanlığındaki insanlık meyvelerini ve terakkileri görüp bizim gördüğümüzden ve göreceğimizden güzel gösterir; demek bütün zamanları ve içindeki her şeyi bir anda gören bir Zât'ın kelamıdır. İşte peygamber mucizelerinin yüzünde parlayan bir i'caz parıltısı",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c013..c017}
+  - {id: s2-dua, ust: p6, tur: not, ayet: "Bakara 32, 286", etiket: "Arapça dua ve salavatla biter",
+     metin_id: sozler/20/makam-02/iki-muhim-suale-karsi-iki/sual-02/c018..c021}

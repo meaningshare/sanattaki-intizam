@@ -1,0 +1,53 @@
+# Maksad sözlüğü (K-067): manevi çekirdekler
+#
+# Kur'an'ın takip ettiği asıl maksatlar, Risale'nin kendi sayışıyla: "Kur'ân’daki anâsır‑ı esâsiye ve Kur'ânın
+# takib ettiği maksadlar; Tevhid, Nübüvvet, Haşir, Adâlet ile İbâdet olmak üzere dörttür." (İşârâtü'l-İ'câz,
+# Sûre-i Fâtiha; eser Arapça yazılmıştır, Türkçesi tercümedir; e-Risale). Sözler aynı yapıyı Kur'an'ın üslûbu
+# olarak anlatır: Kur'an eserleri ve fiilleri gösterir, sonra onlardan Esmâ'yı çıkarır ya da haşir ve tevhid gibi
+# bir maksad-ı asliyeyi ispat eder (Yirmibeşinci Söz, İkinci Şu'le, İkinci Nur, c015–c016). Projede bu iki
+# çıkış Esmâ katmanı (K-053) ve bu sözlüktür.
+#
+# Çizge 'maksad' alanıyla buraya atıf yapar: metnin o bağlamda (cümle → paragraf → bölüm) andığı maksat,
+# birebir ifade ve cümle kimliğiyle; metin bir maksat anmıyorsa 'maksad_notu: maksat bağlamda anılmıyor'.
+# İfade, maksadın 'anis' sözlerinden biriyle başlayan bir kelime içermeli
+# (doğrulayıcı denetler; liste ekip okumasıdır).
+#
+# Sözlük kapalıdır ve iki kattan fazla olmaz. İkinci kat ('ust' alanıyla, ör. namaz → adalet-ibadet) yalnız
+# birkaç bölüm aynı kavrama ihtiyaç duyduğunda ve danışman kararıyla açılır. Bölümün kendi kavramları ("îmânın
+# saâdeti" gibi) maksat olmaz, çizgenin düğümünde kalır.
+
+maksadlar:
+  - id: tevhid
+    ad: {tr: "Tevhid", en: "Divine unity"}
+    kaynak: {ifade: "Tevhid", metin_id: isaratul-icaz/sure-i-fatiha/c006}
+    anis: [tevhid, vahd, vâhid, ehadiyet, ehad-i, ehad]
+    not: "Vâhid ve Ehad isimleri tevhidin iki yüzünü (vâhidiyet, ehadiyet) adlandırır; metin bu isimlerle andığında maksat tevhid okunur. 'ehad' Ehad ismini tek başına yakalar (Birinci Söz, 'Ehad, Samed’in', K-072); 'ehâdîs' (hadisler) de bu harflerle başlar, ifadeyi okuyarak denetle."
+    durum: taslak
+
+  - id: nubuvvet
+    ad: {tr: "Nübüvvet", en: "Prophethood"}
+    kaynak: {ifade: "Nübüvvet", metin_id: isaratul-icaz/sure-i-fatiha/c006}
+    anis: [nübüvvet, risalet, peygamber, resûl]
+    durum: taslak
+
+  - id: hasir
+    ad: {tr: "Haşir", en: "Resurrection and the Hereafter"}
+    kaynak: {ifade: "Haşir", metin_id: isaratul-icaz/sure-i-fatiha/c006}
+    anis: [haşir, haşr, âhiret, kıyamet]
+    durum: taslak
+
+  - id: adalet-ibadet
+    ad: {tr: "Adâlet ile İbâdet", en: "Justice and worship"}
+    kaynak: {ifade: "Adâlet ile İbâdet", metin_id: isaratul-icaz/sure-i-fatiha/c006}
+    anis: [adâlet, ibâdet, ubûdiyet, namaz, kulluk]
+    not: "Mesnevî-i Nûriye'de (Onuncu Risale) sayış 'ubûdiyet ile tevhid, risalet, haşir, adâlet' biçimindedir; projede İşârâtü'l-İ'câz'ın sayışı esas alındı."
+    durum: taslak
+
+  # --- İkinci kat (danışman kararı, 2026-12-10, K-068) ---
+
+  - id: namaz
+    ad: {tr: "Namaz", en: "The prescribed prayer"}
+    ust: adalet-ibadet
+    kaynak: {ifade: "Namaz dahi bütün ibâdâtın envâ'ını şâmil bir fihriste-i nurâniyedir.", metin_id: sozler/9/nukte-03/c003}
+    anis: [namaz]
+    durum: taslak

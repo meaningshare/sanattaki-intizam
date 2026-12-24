@@ -1,0 +1,22 @@
+# Üretilen çıktılar
+ciktilar/*
+!ciktilar/.gitkeep
+*_files/
+.quarto/
+
+# Ham veri depo dışında durur (D:\nizam\veri)
+veri/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Manim
+media/
+
+# İşletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store

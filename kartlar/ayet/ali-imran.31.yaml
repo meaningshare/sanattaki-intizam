@@ -1,0 +1,60 @@
+id: ayet.ali-imran.31
+tur: ayet
+
+ad:
+  tr: "Allah'ı seviyorsanız bana uyun"
+  en: "If you love God, follow me"
+
+oz:
+  tr: >-
+    Allah'ı sevenlerin Peygamber'e uymaları, Allah'ın da onları seveceği ve günahlarını bağışlayacağı bildirilir.
+  en: >-
+    It is declared that those who love God should follow the Prophet, and that God will love them and forgive their sins.
+
+sure:
+  numara: 3
+  ad: Âl-i İmrân
+
+ayetler:
+  baslangic: 31
+  bitis: 31
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Onsekizinci Söz'ün Üçüncü Noktası'nın muhabbet ve risaletle açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Allah'ı seviyorsanız bana uyun. Allah da sizi sevsin"
+    arapca: ['3:31:2-8']
+
+konu: [peygamberler]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onsekizinci Söz'ün Üçüncü Noktası bu ayetle açılır: kâinatta hüsn-ü san'at müşahedeyle kat'î olduğundan Risalet-i Ahmediye de o kat'iyyetle sabittir; güzel masnûattaki tezyin, san'atkârında san'atına karşı kudsî bir muhabbet bulunduğunu gösterir ve bu muhabbet hilkat ağacının şuurlu meyvesi olan insana en ziyâde yönelir.
+    metin_id: sozler/18/makam-01/nokta-03/c002..c007
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Biri rubûbiyet dâiresi ve san'at levhası, öteki ubûdiyet dâiresi ve tefekkür, istihsan, teşekkür ve îmân levhası olan iki dâireden ikincisinin reisi Sâni'in nazarında en mahbub ve makbuldür; Sâni'in onunla konuşmaması ve onu resul yapmaması mümkün değildir.
+    metin_id: sozler/18/makam-01/nokta-03/c008..c014
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Üçüncü Nokta bu ayetle açılır).

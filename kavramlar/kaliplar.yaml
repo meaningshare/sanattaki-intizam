@@ -1,0 +1,88 @@
+# Kavram sözlüğü: bilimsel yasaların matematiksel kalıpları (K-023)
+#
+# Kavramlar bilgi çizgesinin ortak düğümleridir. Yasa kartının 'etiketler.kalip' değeri, aşağıdaki
+# 'eslesme' satırıyla kendiliğinden bu kavrama bağlanır; kartın 'kavramlar' alanıyla da bağ kurulur.
+# Aynı kalıbı paylaşan iki yasa, keşif katmanında 'ayni_kalip' adayı olarak önerilir.
+# Bir kartın birden çok alandan aynı kavrama bağlanması, alanlar arası ilişki adaylarını doğurur.
+#
+# Kimlik: küçük harf, rakam ve '-'. Tanım tek cümle. Durum akışı kartlardaki gibidir.
+
+kavramlar:
+
+  - id: aki-gradyan
+    ad: {tr: "Akı = −k·gradyan", en: Flux–gradient law}
+    tanim: Bir akının, onu süren büyüklüğün uzaysal değişimiyle (gradyanıyla) orantılı ve ters yönlü olması (ör. Ohm, Fick, Fourier ısı iletimi).
+    eslesme: {yasa.kalip: [aki_gradyan]}
+    durum: taslak
+
+  - id: ters-kare
+    ad: {tr: Ters kare, en: Inverse square}
+    tanim: Bir etkinin kaynaktan uzaklığın karesiyle ters orantılı olarak azalması (ör. kütleçekimi, Coulomb).
+    eslesme: {yasa.kalip: [ters_kare]}
+    durum: taslak
+
+  - id: degisime-direnc
+    ad: {tr: Değişime direnç, en: Opposition to change}
+    tanim: Bir sistemin kendisine dayatılan değişikliğe karşı koyan bir tepki üretmesi (ör. Lenz kuralı, eylemsizlik, Le Chatelier).
+    eslesme: {yasa.kalip: [degisime_direnc]}
+    durum: taslak
+
+  - id: ustel-bozunma
+    ad: {tr: Üstel bozunma, en: Exponential decay}
+    tanim: Bir büyüklüğün değişim hızının kendi değeriyle orantılı olması ve zamanla üstel olarak azalması (ör. radyoaktif bozunma, relaksasyon).
+    eslesme: {yasa.kalip: [ustel_bozunma]}
+    durum: taslak
+
+  - id: rezonans
+    ad: {tr: Rezonans, en: Resonance}
+    tanim: Bir sistemin kendi doğal frekansında sürüldüğünde enerjiyi en verimli biçimde alması.
+    eslesme: {yasa.kalip: [rezonans]}
+    durum: taslak
+
+  - id: simetri-korunum
+    ad: {tr: Simetri → korunum, en: Symmetry → conservation}
+    tanim: Bir sürekli simetriye bir korunum yasasının karşılık gelmesi (Noether teoremi).
+    eslesme: {yasa.kalip: [simetri_korunum]}
+    durum: taslak
+
+  - id: ekstremum
+    ad: {tr: Ekstremum ilkesi, en: Extremum principle}
+    tanim: Doğada gerçekleşen yolun bir büyüklüğü en küçük ya da durağan kılması (ör. Fermat ilkesi, en küçük etki).
+    eslesme: {yasa.kalip: [ekstremum]}
+    durum: taslak
+
+  - id: dalga
+    ad: {tr: Dalga, en: Wave}
+    tanim: Bir bozulmanın ortamda biçimini koruyarak sonlu hızla yayılması.
+    eslesme: {yasa.kalip: [dalga]}
+    durum: taslak
+
+  - id: difuzyon
+    ad: {tr: Difüzyon, en: Diffusion}
+    tanim: Yoğunluk farkının parçacıkların rastgele hareketiyle zamanla dengelenmesi.
+    eslesme: {yasa.kalip: [difuzyon]}
+    durum: taslak
+
+  - id: guc-yasasi
+    ad: {tr: Güç yasası, en: Power law}
+    tanim: Bir büyüklüğün ötekinin sabit bir üssüyle orantılı olması; ölçek değişince biçimin korunması.
+    eslesme: {yasa.kalip: [guc_yasasi]}
+    durum: taslak
+
+  - id: denge-geri-besleme
+    ad: {tr: Denge / geri besleme, en: Equilibrium / feedback}
+    tanim: Dengeden sapmanın, sapmayı gideren bir tepki doğurması.
+    eslesme: {yasa.kalip: [denge_geri_besleme]}
+    durum: taslak
+
+  - id: kuantumlanma
+    ad: {tr: Kuantumlanma, en: Quantization}
+    tanim: Bir büyüklüğün sürekli değil, yalnız kesikli değerler alabilmesi.
+    eslesme: {yasa.kalip: [kuantumlanma]}
+    durum: taslak
+
+  - id: istatistiksel
+    ad: {tr: İstatistiksel düzen, en: Statistical order}
+    tanim: Tek tek rastgele davranışlardan, çok sayıda parçacıkta kesin bir düzenin doğması.
+    eslesme: {yasa.kalip: [istatistiksel]}
+    durum: taslak

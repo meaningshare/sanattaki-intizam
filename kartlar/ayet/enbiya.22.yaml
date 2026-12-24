@@ -1,0 +1,67 @@
+id: ayet.enbiya.22
+tur: ayet
+
+ad:
+  tr: "Başka ilâhlar olsaydı yer ve gök bozulurdu"
+  en: "Were there other gods, heaven and earth would be ruined"
+
+oz:
+  tr: >-
+    Âyet, yerde ve gökte Allah'tan başka ilâhlar olsaydı ikisinin de bozulacağını ve Arş'ın Rabbi Allah'ın onların vasıflarından münezzeh olduğunu bildirir.
+  en: >-
+    The verse declares that were there gods other than God in the heavens and the earth, both would be ruined, and that God, Lord of the Throne, is far above what they ascribe.
+
+sure:
+  numara: 21
+  ad: Enbiyâ
+
+ayetler:
+  baslangic: 22
+  bitis: 22
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin zerreden yıldızlara her mevcudun ortağı reddetmesiyle açıkladığı tevhid delili (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Eğer yerle gökte Allah'tan başka tanrılar olsaydı, ikisi de bozulurdu"
+    arapca: ['21:22:1-7']
+
+konu: [tevhid, intizam]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz bu âyetle açılır ve âyetin hakikatlerinden birine temsil libası giydirir: 'lâ şerîke leh' mânâsı, tabiat-perest, esbâb-perest ve müşriklerin vehmettiği ortaklar namına bir şahsın mevcudattan bir şeye Rab ve hakiki mâlik olmak istemesi farz edilerek bir muhavere ile anlatılır.
+    metin_id: sozler/32/mevkif-01/c004..c007
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Zerre, kırmızı yuvar, hücre, beden, insan nev'i, yeryüzünün canlı örtüsü, yer küresi ve Güneş'ten reddedilen müddeiyi sonunda yıldızlar kovar; bütün yıldızlar bu âyeti okuyup sinek kanadından semâvât kandillerine kadar bir sinek kanadı kadar ortağa yer olmadığını ilan eder.
+    metin_id: sozler/32/mevkif-01/c112..c115
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Otuzuncu Pencere bu âyetle açılır ve onu şöyle açıklar: Ulûhiyet ve Rubûbiyetin en kat'î
+      lâzımı vahdettir ve kâinattaki mükemmel intizam buna şahittir; zerre kadar şerik olsaydı bu âyetin delâletiyle
+      nizam bozulur, fesat eseri görünürdü; göz hiçbir yerde kusur bulamadığına göre intizam mükemmeldir ve
+      Vahdâniyetin kat'î şahididir.
+    metin_id: sozler/33/pencere-30/c012..c017
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir Söz'ünü onunla açtığı ayet için açıldı (K-069, K-070: Otuzikinci Söz).

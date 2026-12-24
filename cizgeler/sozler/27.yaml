@@ -1,0 +1,350 @@
+# Çizge (K-072): Yirmiyedinci Söz (İctihâd Risalesi) ve Zeyli (Sahâbeler Hakkında)
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-24). Etiketler ekip sözüdür, alıntı değildir; Arapça âyet, hadis,
+# dua ve salavat ile Fârisî mısra ve söz tercüme edilmedi.
+# Kolları metin kendisi ilan eder: "Altı Mâni", Hâtime, sahâbeler hakkındaki Zeyl'in üç sebebi ve dört suâli. İlk dört
+# mâni bir kapıda, Beşinci ve Altıncı ayrı kapılarda (gruplama ekibin). Metnin baştan sona kurduğu karşılaştırma
+# (sahâbe ve selef asrı ya da şeriatın nazarı ile şu zaman) iki sütunda; Şâfiî ile Hanefî de yan yana.
+id: cizge.sozler.27
+bolum: sozler/27
+ad: {tr: "Yirmiyedinci Söz", en: "The Twenty-Seventh Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: nubuvvet, ifade: "nübüvvetin velâyete nisbeti", metin_id: sozler/27/zeyl/sebeb-03/c001, dugum: z3}
+  - {maksad: hasir, ifade: "âhirete vesile olmak dolayısıyla", metin_id: sozler/27/besincisi/c015, dugum: b-tablo}
+  - {maksad: adalet-ibadet, ifade: "ubûdiyetin envâ'ına", metin_id: sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c014, dugum: v2-nefis}
+nazarlar:
+  - {id: selef, ad: "Şeriat, sahâbe ve selef", metin_id: [sozler/27/ucuncusu/c005, sozler/27/besincisi/c014]}
+  - {id: zaman, ad: "Şu zaman", metin_id: [sozler/27/ucuncusu/c012, sozler/27/besincisi/c013]}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Nisâ 83",
+     etiket: "İctihad kapısı açık; ama şu zamanda oraya girmeye altı mâni var. Hâtime mezheplerin niçin çok ve hak olduğunu, Zeyl sahâbelere niçin yetişilemediğini anlatır",
+     metin_id: [sozler/27/c001, sozler/27/c003..c005, sozler/27/birincisi/c001..c003, sozler/27/ikincisi/c001..c004, sozler/27/ucuncusu/c001..c020, sozler/27/dorduncusu/c001..c005, sozler/27/besincisi/c001..c033, sozler/27/besincisi/sebeb-02/c001..c002, sozler/27/besincisi/sebeb-02/c002/h1/c001, sozler/27/besincisi/sebeb-02/c003..c007, sozler/27/altincisi/c001..c013, sozler/27/hatime/c001..c045, sozler/27/zeyl/c001..c007, sozler/27/zeyl/c009..c016, sozler/27/zeyl/hikmet-01/c001..c013, sozler/27/zeyl/sebeb-02/c001..c026, sozler/27/zeyl/sebeb-03/c001..c004, sozler/27/zeyl/sebeb-03/vecih-01/c001..c011, sozler/27/zeyl/sebeb-03/vecih-02/c001..c005, sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c001..c015, sozler/27/zeyl/sebeb-03/vecih-03/c001..c014, sozler/27/zeyl/sualler/sual-01/c001..c015, sozler/27/zeyl/sualler/sual-02/c001..c010, sozler/27/zeyl/sualler/sual-03/c001..c009, sozler/27/zeyl/sualler/sual-04/c001..c027]}
+
+  # Birinci–Dördüncü Mâni
+  - {id: a, ust: kok, tur: hakikat, kisa: "İlk dört mâni", etiket: "Birinci–Dördüncü Mâni: tahrip zamanı, terk edilen zaruriyat, dağılan zihinler, dışarıdan genişletme",
+     metin_id: [sozler/27/birincisi/c001..c003, sozler/27/ikincisi/c001..c004, sozler/27/ucuncusu/c001..c020, sozler/27/dorduncusu/c001..c005]}
+  - {id: m1-temsil, ust: a, tur: temsil,
+     etiket: "Birincisi: kışta, fırtınanın şiddetli olduğu vakitte dar delikler bile kapatılır, yeni kapı açmak akıl kârı değil; büyük bir selin hücumunda tamir için duvarda delik açmak boğulmaya vesile",
+     metin_id: sozler/27/birincisi/c001..c002}
+  - {id: m1-cozum, ust: m1-temsil, tur: cozum,
+     etiket: "Münkerat zamanında, ecnebi âdetlerinin istilası, bid'aların çokluğu ve dalaletin tahribatı içinde ictihad namıyla İslâmiyet kasrından yeni kapılar, tahripçilerin girmesine vesile delikler açmak İslâmiyet'e cinayettir",
+     metin_id: sozler/27/birincisi/c003}
+  - {id: m2, ust: a, tur: hakikat,
+     etiket: "İkincisi: dinin zaruriyatına ictihad giremez; kat'î ve belirlidirler, azık ve gıda gibidirler. Şimdi terk ediliyor, sarsılıyorlar: bütün gayret onları ayağa kaldırmaya, canlandırmaya harcanmalı. Bunu bırakıp selefin saf ve halis ictihadlarıyla her zamanın ihtiyacına yeten nazarî kısımda hevesle yeni ictihadlar yapmak bid'akârâne bir hıyanet",
+     metin_id: sozler/27/ikincisi/c001..c004}
+  - {id: m3-temsil, ust: a, tur: temsil,
+     etiket: "Üçüncüsü: çarşıda mevsimine göre bir meta rağbet görür, vakit vakit bir mal revaç bulur",
+     metin_id: sozler/27/ucuncusu/c001}
+  - {id: m3-tablo, ust: m3-temsil, tur: cozum, duzen: karsilastirma, kisa: "Çarşı",
+     etiket: "Âlem sergisinde, insan toplumunun ve medeniyetin çarşısında da her asırda bir meta revaç bulur; rağbetler, nazarlar ve fikirler ona çekilir",
+     metin_id: sozler/27/ucuncusu/c002..c020}
+  - {id: m3-meta, ust: m3-tablo, tur: hakikat, etiket: "En rağbetli meta",
+     metin_id: sozler/27/ucuncusu/c004..c005,
+     okunuslar: [{nazar: selef, metin_id: sozler/27/ucuncusu/c005, esma: [Hàlık-ı Semâvât ve Arz],
+                  etiket: "Göklerin ve yerin Hàlık'ının razı olduğu şeyleri, bizden istediklerini kelâmından çıkarmak; nübüvvet ve Kur'an nuruyla açılan âhiretteki ebedî saadeti kazandıracak vesileleri elde etmek"},
+                 {nazar: zaman, metin_id: sozler/27/ucuncusu/c004,
+                  etiket: "Siyaset, dünya hayatını temin etmek ve felsefe"}]}
+  - {id: m3-ders, ust: m3-tablo, tur: hakikat, olgu: yanma, ozellik: "hazır olan kibritin küçük bir temasla çabuk tutuşması",
+     etiket: "Zihinlerin ve kalplerin aldığı ders",
+     metin_id: sozler/27/ucuncusu/c006..c013,
+     okunuslar: [{nazar: selef, metin_id: sozler/27/ucuncusu/c006..c011,
+                  etiket: "Zihinler, kalpler ve ruhlar bütün kuvvetleriyle Rabbin rızasını anlamaya yönelmişti; sohbetler, olaylar, hâller ona bakardı. İstidadı olanın kalbi ve fıtratı farkında olmadan her şeyden marifet dersi alır, her şey ona muallim olurdu; kibrit gibi hazır istidadı çalışmaya başlayınca 'nur üstüne nur' sırrıyla çabuk nurlanır, az zamanda müctehid olurdu"},
+                 {nazar: zaman, metin_id: sozler/27/ucuncusu/c012..c013,
+                  etiket: "Avrupa medeniyetinin tahakkümü, tabiat felsefesinin tasallutu ve dünya hayatı şartlarının ağırlaşmasıyla fikirler ve kalpler dağılmış, gayret bölünmüş, zihinler maneviyata yabancılaşmış"}]}
+  - {id: m3-sufyan, ust: m3-tablo, tur: hakikat,
+     etiket: "Süfyân İbn-i Uyeyne ile onun zekâsında biri",
+     metin_id: sozler/27/ucuncusu/c014..c020,
+     okunuslar: [{nazar: selef, metin_id: sozler/27/ucuncusu/c016..c017,
+                  etiket: "Süfyân'ın fıtrî tahsili temyiz yaşından başlar; istidadı yavaş yavaş hazırlanır, nurlanır, her şeyden ders alır, kibrit gibi olur"},
+                 {nazar: zaman, metin_id: [sozler/27/ucuncusu/c014..c015, sozler/27/ucuncusu/c018..c020],
+                  etiket: "Dört yaşında Kur'an'ı hıfzedip âlimlerle konuşan Süfyân'ın dengi şimdi on kat fazla zamana muhtaç: on senelik ictihad tahsiline yüz sene. Zihni felsefede boğulmuş, aklı siyasete dalmış, kalbi dünya hayatında sersemlemiş; fenlere daldığı ölçüde istidadı şer'î ictihaddan uzaklaşmış. 'Ben de onun gibi zekiyim, niçin yetişemiyorum' diyemez"}]}
+  - {id: m4-temsil, ust: a, tur: temsil, duzen: sutunlar, olgu: buyumede-bicimlenme, ozellik: "canlı cismin içeriden genişleyerek büyümesi; dışarıdan genişletmenin deriyi yırtması",
+     etiket: "Dördüncüsü: bir cisimde büyümek için genişleme meyli bulunur; içeriden olduğu için bir tekemmüldür. Dışarıdan genişletme meyli ise vücudun derisini yırtmak, tahrip etmektir",
+     metin_id: sozler/27/dorduncusu/c001..c003}
+  - {id: m4-ic, ust: m4-temsil, tur: cozum, baslik: "İçeriden",
+     etiket: "İslâmiyet dairesine selef-i sâlihîn gibi kâmil takva kapısından, zaruriyata uyarak girenlerde genişleme meyli ve ictihad iradesi kemal ve tekemmüldür",
+     metin_id: sozler/27/dorduncusu/c004}
+  - {id: m4-dis, ust: m4-temsil, tur: cozum, baslik: "Dışarıdan",
+     etiket: "Zaruriyatı terk eden, dünya hayatını âhirete tercih eden, maddeci felsefeye bulaşanlarda aynı meyil İslâmiyet vücudunu tahribe ve boynundaki şer'î zinciri çıkarmaya vesile",
+     metin_id: sozler/27/dorduncusu/c005}
+
+  # Beşinci Mâni
+  - {id: b, ust: kok, tur: hakikat, kisa: "Arzî ictihad", etiket: "Beşinci Mâni: üç bakış şu zamanın ictihadlarını semavîlikten çıkarıp arzî yapıyor",
+     metin_id: [sozler/27/besincisi/c001..c033, sozler/27/besincisi/sebeb-02/c001..c002, sozler/27/besincisi/sebeb-02/c002/h1/c001, sozler/27/besincisi/sebeb-02/c003..c007]}
+  - {id: b-tablo, ust: b, tur: hakikat, duzen: karsilastirma, kisa: "Nokta-i nazar",
+     etiket: "Şeriat semavîdir; şer'î ictihadlar da onun örtülü hükümlerini gösterdikleri için semavîdir",
+     metin_id: sozler/27/besincisi/c001..c028}
+  - {id: b-illet, ust: b-tablo, tur: hakikat,
+     etiket: "1. Bir hükmün hikmeti ayrı, illeti ayrı",
+     metin_id: sozler/27/besincisi/c003..c012,
+     okunuslar: [{nazar: selef, metin_id: sozler/27/besincisi/c004..c010,
+                  etiket: "Hikmet ve maslahat tercihe sebep, illet hükmün varlığına medar. Seferde namaz kısaltılır; illeti sefer, hikmeti meşakkat. Sefer varsa meşakkat hiç olmasa da kısaltılır, sefer yoksa yüz meşakkat olsa da kısaltılmaz"},
+                 {nazar: zaman, metin_id: sozler/27/besincisi/c011..c012,
+                  etiket: "Maslahat ve hikmeti illetin yerine koyup ona göre hükmediyor; böyle ictihad arzîdir, semavî değil"}]}
+  - {id: b-saadet, ust: b-tablo, tur: hakikat,
+     etiket: "2. Önce ve bizzat hangi saadete bakılır?",
+     metin_id: sozler/27/besincisi/c013..c017,
+     okunuslar: [{nazar: selef, metin_id: sozler/27/besincisi/c014..c015,
+                  etiket: "Âhiret saadetine; dünyanın saadetine ikinci derecede, âhirete vesile olduğu için"},
+                 {nazar: zaman, metin_id: [sozler/27/besincisi/c013, sozler/27/besincisi/c016..c017],
+                  etiket: "Dünya saadetine; hükümleri de ona çeviriyor. Şeriatın ruhuna yabancı olduğundan onun namına ictihad edemez"}]}
+  - {id: b-zaruret, ust: b-tablo, tur: hakikat,
+     etiket: "3. 'Zaruret haramı helal eder' kaidesi küllî değil",
+     metin_id: sozler/27/besincisi/c018..c028,
+     okunuslar: [{nazar: selef, metin_id: sozler/27/besincisi/c020..c026,
+                  etiket: "Zaruret haram yoluyla olmamışsa haramı helal eder; kötü tercihle, gayrimeşru sebeple olmuşsa etmez, özür olmaz. Kendi isteğiyle haram yolla sarhoş olanın boşaması vâki, cinayeti cezalı; isteğiyle değilse değil. İçki müptelası 'zarurettir, bana helal' diyemez"},
+                 {nazar: zaman, metin_id: sozler/27/besincisi/c027..c028,
+                  etiket: "Kötü tercihten, gayrimeşru meyillerden, haram muamelelerden doğup zaruret derecesine geçen umumi belaları şer'î hükümlere medar yapıyor; ictihadları arzî, hevesî, felsefî"}]}
+  - {id: b-netice, ust: b, tur: netice, esma: [Hàlık],
+     etiket: "Göklerin ve yerin Hàlık'ının hükümlerinde tasarruf ve kullarının ibadetine müdahale, O'nun manevi izni olmazsa merduttur",
+     metin_id: sozler/27/besincisi/c029}
+  - {id: b-hutbe, ust: b, tur: soru, baslik: "Misali", duzen: sutunlar,
+     etiket: "Bazı gafiller hutbe gibi bazı İslâm şeâirini Arapçadan çıkarıp her milletin diliyle söylemeyi iki sebeple güzel görüyor",
+     metin_id: sozler/27/besincisi/c030}
+  - {id: b-siyaset, ust: b-hutbe, tur: hakikat, etiket: "'Günün siyaseti Müslüman halka da anlatılsın'",
+     alt: "O siyasete o kadar yalan, hile ve şeytanlık girmiş ki şeytanların vesvesesi hükmüne geçmiş; minber ise İlâhî vahyin tebliğ makamı: o vesvesenin o yüce makama çıkmaya hakkı yok",
+     metin_id: sozler/27/besincisi/c031..c033}
+  - {id: b-nasihat, ust: b-hutbe, tur: hakikat, etiket: "'Bazı sûrelerin nasihatleri anlaşılsın'",
+     alt: "Müslümanların çoğu bilinen hükümleri yerine getirseydi, ince meseleler için bildiği dille hutbe ve mümkün olsa tercüme belki güzel olurdu (hâşiye: Kur'an'ın hakiki tercümesi mümkün değil, Yirmibeşinci Söz). Oysa namaz, zekât, oruç ve haramlar gibi kat'î hükümler ihmal ediliyor; halk onları öğrenmeye değil, teşvike ve hatırlatılmaya muhtaç. En cahil bir âmî bile Kur'an'dan ve Arapça hutbeden, bildiği îmân ve İslâm esaslarının hatırlatıldığını anlar, kalbinde bir iştiyak uyanır; hangi söz Arş-ı A'zam'dan gelen Kur'an'ın ihtarlarına denk olabilir?",
+     metin_id: [sozler/27/besincisi/sebeb-02/c001..c002, sozler/27/besincisi/sebeb-02/c002/h1/c001, sozler/27/besincisi/sebeb-02/c003..c007]}
+
+  # Altıncı Mâni
+  - {id: c, ust: kok, tur: hakikat, kisa: "Sıdk ve uzaklık", etiket: "Altıncı Mâni: nur ve hakikat asrına uzaklık",
+     metin_id: sozler/27/altincisi/c001..c013}
+  - {id: c-uzak, ust: c, tur: hakikat, duzen: sutunlar, etiket: "Hakikat kitabına nereden bakılıyor?",
+     metin_id: sozler/27/altincisi/c001..c002}
+  - {id: c-selef, ust: c-uzak, tur: hakikat, etiket: "Selefin büyük müctehidleri",
+     alt: "Nur ve hakikat asrı olan sahâbe asrına yakın olduklarından saf bir nur alıp halis ictihad edebilirler",
+     metin_id: sozler/27/altincisi/c001}
+  - {id: c-simdi, ust: c-uzak, tur: hakikat, etiket: "Şu zamanın ictihad ehli",
+     alt: "O kadar perdeler arkasından, o kadar uzaktan bakıyor ki en açık harfini de zorla görebilir",
+     metin_id: sozler/27/altincisi/c002}
+  - {id: c-soru, ust: c, tur: soru,
+     etiket: "Sahâbeler de insandır, hatadan uzak olmazlar; oysa ictihadların ve şeriat hükümlerinin dayanağı onların adaleti ve sıdkı, ümmet de hepsinin âdil olduğunda ittifak etmiş?",
+     metin_id: sozler/27/altincisi/c003..c004}
+  - {id: c-cevap, ust: c-soru, tur: hakikat, baslik: "Cevap", duzen: sutunlar,
+     etiket: "Sahâbeler mutlak çoğunlukla hakka âşık, sıdka müştak, adalete heveslidir; çünkü yalan ile doğrunun arası o asırda bugünkü gibi değildi",
+     metin_id: sozler/27/altincisi/c005}
+  - {id: c-acik, ust: c-cevap, tur: hakikat, etiket: "O asırda: Arş'tan yere kadar açık",
+     alt: "Yalanın bütün çirkinliği, doğruluğun bütün güzelliği görünmüştü: Müseylime'yi esfel-i sâfilîne düşüren yalan, Muhammedü'l-Emîn'i (asm) a'lâ-yı illiyîne çıkaran sıdktır. Yüksek hisler taşıyan, güzel ahlaka meftun, Nübüvvet Güneşi'nin sohbetiyle nurlanan sahâbelerin küfürden çekindikleri gibi yalandan çekinmesi, bilhassa şer'î hükümlerin rivayetinde ve tebliğinde sıdka âşık olması kat'îdir",
+     metin_id: sozler/27/altincisi/c006..c009}
+  - {id: c-omuz, ust: c-cevap, tur: hakikat, etiket: "Şu zamanda: omuz omuza",
+     alt: "Sıdktan yalana pek kolay geçiliyor; siyaset propagandasıyla yalancılık doğruluğa tercih ediliyor",
+     metin_id: sozler/27/altincisi/c010..c012}
+  - {id: c-dukkan, ust: c-omuz, tur: temsil,
+     etiket: "En çirkin şey en güzel şeylerle bir dükkânda, bir fiyata satılırsa, hakikat cevherine giden sıdk ve hak pırlantası o dükkâncının sözüne güvenilip körü körüne alınmaz",
+     metin_id: sozler/27/altincisi/c013}
+
+  # Hâtime
+  - {id: d, ust: kok, tur: hakikat, kisa: "Mezhepler", etiket: "Hâtime: tek şeriat, birden çok hak mezhep",
+     metin_id: sozler/27/hatime/c001..c045}
+  - {id: d-seriat, ust: d, tur: hakikat,
+     etiket: "Asırlara göre şeriatlar değişir; bir asırda bile kavimlere göre ayrı şeriatlar ve peygamberler gelmiş. Hâtemü'l-Enbiyâ'dan sonra büyük şeriatı her asırda her kavme yettiğinden başka şeriata ihtiyaç kalmamış; yalnız teferruatta bir derece ayrı mezheplere ihtiyaç kalmış",
+     metin_id: sozler/27/hatime/c001..c004}
+  - {id: d-elbise, ust: d-seriat, tur: temsil, olgu: mevsimler, ozellik: "mevsimler değişince elbisenin değişmesi",
+     etiket: "Mevsimlerle elbise, mizaçlara göre ilaç değişir; asırlara göre şeriatlar, milletlerin istidadına göre hükümler de öyle: şer'î hükümlerin teferruatı insanların hâllerine bakar, ona göre gelir, ilaç olur",
+     metin_id: sozler/27/hatime/c005..c006}
+  - {id: d-devir, ust: d, tur: hakikat, duzen: akis, etiket: "Çok şeriattan tek şeriata, tek şeriatta çok mezhebe",
+     metin_id: sozler/27/hatime/c007..c012}
+  - {id: d-once, ust: d-devir, tur: hakikat, etiket: "Önceki peygamberler",
+     alt: "İnsan tabakaları birbirinden çok uzak, seciyeleri kaba ve şiddetli, fikirleri iptidai ve bedevîliğe yakın; şeriatlar hâllerine uygun, ayrı ayrı geldi, hatta bir kıtada bir asırda",
+     metin_id: sozler/27/hatime/c007..c008}
+  - {id: d-ahir, ust: d-devir, tur: hakikat, etiket: "Âhirzaman Peygamberi (asm)",
+     alt: "İnsanlar sanki iptidai mektebinden idadiye yükseldi; kavimler tek ders alacak, tek muallimi dinleyecek, tek şeriatla amel edecek hâle geldi",
+     metin_id: sozler/27/hatime/c009}
+  - {id: d-mezhep, ust: d-devir, tur: hakikat, etiket: "Mezhepler",
+     alt: "Tamamen bir seviyeye ve bir hayat tarzına gelinmediğinden mezhepler çoğaldı. İnsanlığın mutlak çoğunluğu bir yüksek mektebin talebesi gibi bir seviyeye girse birleştirilebilir; âlemin hâli buna müsaade etmiyor",
+     metin_id: sozler/27/hatime/c010..c012}
+  - {id: d-soru, ust: d, tur: soru,
+     etiket: "Hak bir olur; dört, on iki mezhebin birbirinden farklı hükümleri nasıl hak olabilir?",
+     metin_id: sozler/27/hatime/c013}
+  - {id: d-su, ust: d-soru, tur: temsil,
+     etiket: "Aynı su mizaçları farklı beş hastaya göre beş hüküm alır: birine ilaç, tıbben vâcip; birine zehir gibi, haram; birine az zararlı, mekruh; birine zararsız ve faydalı, sünnet; birine ne zarar ne fayda, mübah. Hak burada çoğaldı, beşi de hak: 'su yalnız ilaçtır, yalnız vâciptir' diyebilir misin?",
+     metin_id: sozler/27/hatime/c014..c021}
+  - {id: d-su-cozum, ust: d-su, tur: cozum,
+     etiket: "İlâhî hükümler de mezheplere, İlâhî hikmetin sevkiyle onlara uyanlara göre değişir; hak olarak değişir, her biri hak ve maslahat olur",
+     metin_id: sozler/27/hatime/c022}
+  - {id: d-fatiha, ust: d, tur: hakikat, baslik: "Misal", duzen: sutunlar, etiket: "İmam arkasında Fâtiha: ikisi de ayn-ı hak ve mahz-ı hikmet",
+     metin_id: sozler/27/hatime/c023..c027}
+  - {id: d-f-safii, ust: d-fatiha, tur: hakikat, etiket: "Şâfiî: okunur", esma: [Kàdiü'l-Hâcât],
+     alt: "Uyanların çoğu köylülüğe ve bedevîliğe daha yakın, cemaati tek vücut yapan toplum hayatı eksik; her biri Kàdiü'l-Hâcât'ın dergâhında kendi derdini söyler, kendi isteğini ister",
+     metin_id: sozler/27/hatime/c023..c024}
+  - {id: d-f-hanefi, ust: d-fatiha, tur: hakikat, etiket: "Hanefî: okunmaz",
+     alt: "Uyanların çoğu medeniyete, şehirliliğe ve toplum hayatına yakın; cemaat bir şahıs hükmüne girer, bir adam hepsi namına söyler, hepsi kalben tasdik edip bağlanır",
+     metin_id: sozler/27/hatime/c025..c027}
+  - {id: d-abdest, ust: d, tur: hakikat, baslik: "Misal", duzen: sutunlar,
+     etiket: "Şeriat tabiatın tecavüzlerine set çekip nefs-i emmâreyi terbiye eder: bir amele ile bir efendiyi düşün",
+     metin_id: [sozler/27/hatime/c028, sozler/27/hatime/c031]}
+  - {id: d-a-safii, ust: d-abdest, tur: hakikat, etiket: "Şâfiî: kadına temasla abdest bozulur, az necaset zarar verir",
+     alt: "Uyanların çoğu köylü, yarı bedevî, amele: geçim tarzı gereği yabancı kadınlarla temasa ve kirli şeylere karışmaya maruz; nefs-i emmâre meydanı boş bulup tecavüz edebilir. Şeriat ona set çeker",
+     metin_id: [sozler/27/hatime/c029, sozler/27/hatime/c032..c034]}
+  - {id: d-a-hanefi, ust: d-abdest, tur: hakikat, etiket: "Hanefî: temas abdesti bozmaz, bir dirhem kadar necasete fetva var",
+     alt: "Uyanların çoğu toplum hayatına girmiş, yarı medenî: âdetleri ve temizlik anlayışı gereği temasa ve kirli şeylere o kadar maruz değil. Şeriat ona azimeti değil ruhsatı gösterir, vesveseden kurtarır",
+     metin_id: [sozler/27/hatime/c030, sozler/27/hatime/c035..c039]}
+  - {id: d-son, ust: d, tur: not, ayet: "Bakara 32",
+     etiket: "Denizden iki katre; ötekilerini bunlara kıyas et, Mîzan-ı Şa'rânî ölçüsüyle tartabilirsen tart. Hâtime Arapça âyet ve salavatla biter",
+     metin_id: sozler/27/hatime/c040..c045}
+
+  # Zeyl: üç sebep
+  - {id: z, ust: kok, tur: hakikat, kisa: "Sahâbeler", etiket: "Zeyl: sahâbelere niçin yetişilemez?",
+     metin_id: [sozler/27/zeyl/c001..c007, sozler/27/zeyl/c009..c016, sozler/27/zeyl/hikmet-01/c001..c013, sozler/27/zeyl/sebeb-02/c001..c026, sozler/27/zeyl/sebeb-03/c001..c004, sozler/27/zeyl/sebeb-03/vecih-01/c001..c011, sozler/27/zeyl/sebeb-03/vecih-02/c001..c005, sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c001..c015, sozler/27/zeyl/sebeb-03/vecih-03/c001..c014]}
+  - {id: z-acilis, ust: z, tur: not, ayet: "İsrâ 44, Fetih 29",
+     etiket: "Zeyl, Mevlâna Câmî'nin sahâbelere dair Fârisî mısralarıyla ve âyetlerle açılır",
+     metin_id: [sozler/27/zeyl/c001..c007, sozler/27/zeyl/c009]}
+  - {id: z-soru, ust: z, tur: soru,
+     etiket: "Bid'aların revaç bulduğu zamanda bir kısım salih mü'minlerin sahâbe derecesinde, hatta daha faziletli olabileceğine dair rivayetler sahih mi, hakikatleri nedir?",
+     metin_id: sozler/27/zeyl/c010..c012}
+  - {id: z-cevap, ust: z-soru, tur: hakikat, baslik: "Cevap", ayet: "Fetih 29",
+     etiket: "Peygamberlerden sonra insanların en faziletlisi sahâbedir: Ehl-i Sünnet ve Cemaat'in icmâı kat'î bir hüccet. O rivayetlerin sahih kısmı cüz'î fazilet hakkında: hususi bir kemalde geride olan öne geçebilir. Ama Fetih sûresinin sonunda, Tevrat, İncil ve Kur'an'da övülen sahâbelere küllî fazilette yetişilemez; pek çok sebebinden üçü:",
+     metin_id: sozler/27/zeyl/c013..c016}
+  - {id: z1, ust: z, tur: hakikat,
+     etiket: "Birinci Hikmet: Sohbet-i Nebeviye öyle bir iksir ki bir dakikası senelerce seyr ü sülûke bedel hakikat nurlarına erdirir. Sohbette boyanma ve yansıma var; insan tâbi olmakla ve yansımayla o büyük nübüvvet nuruyla beraber en yüksek mertebeye çıkabilir",
+     metin_id: sozler/27/zeyl/hikmet-01/c001..c003}
+  - {id: z1-temsil, ust: z1, tur: temsil,
+     etiket: "Bir sultanın hizmetkârı ona tâbi olmakla bir şahın çıkamayacağı mevkiye çıkar",
+     metin_id: sozler/27/zeyl/hikmet-01/c004}
+  - {id: z1-cozum, ust: z1-temsil, tur: cozum,
+     etiket: "Bu sırla en büyük velîler sahâbe derecesine çıkamıyor; Celâleddin-i Süyûtî gibi uyanıkken çok defa sohbetine erenler bile. Sahâbeler O'nunla Nebî olarak, nübüvvet nuruyla sohbet ederdi; velîlere vefatından sonra velayeti cihetiyle görünür. İki sohbetin farkı nübüvvet ile velayetin farkı kadar",
+     metin_id: sozler/27/zeyl/hikmet-01/c005..c010}
+  - {id: z1-sahit, ust: z1, tur: sahit,
+     etiket: "Kızını diri gömecek kadar katı bir bedevî bir saat sohbetiyle karıncaya basamayacak bir şefkat kazanırdı; cahil, vahşi bir adam bir gün sohbetiyle Çin'e, Hind'e gidip medenî kavimlere hakikat muallimi, kemalat rehberi olurdu",
+     metin_id: sozler/27/zeyl/hikmet-01/c011..c013}
+  - {id: z2, ust: z, tur: hakikat,
+     etiket: "İkinci Sebep: o büyük İslâm inkılabında hayır ve hak bütün güzelliğiyle, şer ve bâtıl bütün çirkinliğiyle görülmüş, maddeten hissedilmişti; araları îmân ile küfür, Cennet ile Cehennem kadar açılmıştı. Yüksek hisli, güzel ahlaka meftun sahâbeler yalanın dellalı Müseylime'nin derekesine kendi istekleriyle düşmez, sıdkın numunesi Habîbullâh'ın (asm) makamına bütün kuvvetleriyle koşardı",
+     metin_id: sozler/27/zeyl/sebeb-02/c001..c005}
+  - {id: z2-temsil, ust: z2, tur: temsil,
+     etiket: "Medeniyet çarşısında bazı şeylerin dehşetli neticeleri öldürücü zehir gibi görünür, herkes nefret edip kaçar; bazılarının güzel neticeleri faydalı bir tiryak, bir pırlanta gibi rağbet çeker, herkes almaya çalışır",
+     metin_id: sozler/27/zeyl/sebeb-02/c006..c008}
+  - {id: z2-tablo, ust: z2-temsil, tur: cozum, duzen: karsilastirma, kisa: "Çarşıda", etiket: "Öyle de Asr-ı Saadet'in çarşısı ile sonrası",
+     metin_id: [sozler/27/zeyl/sebeb-02/c009..c014, sozler/27/zeyl/sebeb-02/c022..c026]}
+  - {id: z2-sidk, ust: z2-tablo, tur: hakikat, etiket: "Doğru ile yalan",
+     metin_id: sozler/27/zeyl/sebeb-02/c009..c014,
+     okunuslar: [{nazar: selef, metin_id: sozler/27/zeyl/sebeb-02/c009..c010,
+                  etiket: "Yalan, şer ve küfür ebedî şekavet ve Müseylime gibi maskaralar verdiğinden sahâbeler onlardan zehirden kaçar gibi kaçar; sıdk, hak ve îmân ebedî saadet ve Resûl-i Ekrem (asm) gibi nurani meyveler gösterdiğinden, bütün hisleri ve latifeleriyle bir tiryaka, bir elmasa gibi müşteri olurlardı"},
+                 {nazar: zaman, metin_id: sozler/27/zeyl/sebeb-02/c011..c014,
+                  etiket: "Mesafe azala azala omuz omuza geldi, ikisi bir dükkânda satılmaya başladı; ahlak bozuldu, siyaset propagandası yalana revaç verdi. Yalanın çirkinliği gizlenip doğruluğun güzelliği görünmez olunca sahâbenin adalet, sıdk ve takvasına kim yetişebilir?"}]}
+  - {id: z2-zikir, ust: z2-tablo, tur: hakikat, olgu: meyvenin-kurumasi, ozellik: "meyvenin zamanla tazeliğini kaybedip az bir yaşlık kalacak kadar kuruması",
+     etiket: "Zikir ve tesbih kelimeleri",
+     metin_id: sozler/27/zeyl/sebeb-02/c022..c026,
+     okunuslar: [{nazar: selef, metin_id: sozler/27/zeyl/sebeb-02/c022..c023,
+                  etiket: "Zıtlar birbirinden ayrılırken o büyük inkılabın sarsıntısı bütün hisleri ve latifeleri uyandırmıştı; her zikir bütün manasını turfanda, taze ve genç ifade ederdi. Sahâbeler o mübarek kelimeleri bütün manasıyla söyler, bütün latifeleriyle hisse alırdı"},
+                 {nazar: zaman, metin_id: sozler/27/zeyl/sebeb-02/c024..c026,
+                  etiket: "Latifeler gitgide uykuya dalar; o kelimeler ülfet perdesiyle, sathîlik havasında kuruyan meyve gibi tazeliğini kaybeder, ancak kuvvetli bir tefekkürle eski hâline döner. Bir sahâbenin kırk dakikada kazandığı fazilete başkası kırk günde, hatta kırk senede ancak yetişir"}]}
+  - {id: z2-hal, ust: z2, tur: sahit,
+     etiket: "Müellifin bir hâli: Muhyiddin-i Arabî gibi harika zâtlar sahâbelere niçin yetişemiyor, diye düşünürken namazda secde tesbihinin manası bir parça açıldı. 'Keşke bir tek namaza bu kelime gibi muvaffak olsaydım, bir sene ibadetten iyiydi' dedi; sonra bunun, sahâbelerin ibadetteki derecelerine yetişilemediğini gösteren bir irşad olduğunu anladı",
+     metin_id: sozler/27/zeyl/sebeb-02/c015..c021}
+  - {id: z3, ust: z, tur: temsil, olgu: gunesin-aksi, ozellik: "Güneş'in kendisi ile aynalarda görünen misali arasındaki fark",
+     etiket: "Üçüncü Sebep: nübüvvetin velayete nispeti Güneş'in kendisiyle aynalardaki misali gibi (Onikinci, Yirmidördüncü, Yirmibeşinci Söz). O Güneş'in yıldızları, nübüvvet dairesinin hizmetkârları olan sahâbeler velayet dairesindeki salihlerden o derece üstün; bir velî, sahâbenin velayeti olan nübüvvet verasetini ve sıddıkiyeti kazansa da ilk saftaki sahâbelere yetişmez. Üç vechi:",
+     metin_id: sozler/27/zeyl/sebeb-03/c001..c004}
+  - {id: v1, ust: z, tur: hakikat, duzen: sutunlar,
+     etiket: "Birinci Vecih: ictihadda, yani Cenâb-ı Hakk'ın razı olduğu şeyleri kelâmından anlamakta yetişilmez",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-01/c001}
+  - {id: v1-selef, ust: v1, tur: hakikat, olgu: yanma, ozellik: "kibritin tutuşmaya hazır olması", etiket: "O zaman",
+     alt: "O büyük İlâhî inkılap Rabbin rızasını ve hükümlerini anlamak üzere dönerdi: bütün kalpler 'Rabbimizin bizden istediği nedir' diye merak eder, her hâl, sohbet ve hikâye bir ders verirdi. Kibrit gibi nurlanmaya hazır istidatla bir günde, bir ayda kazanılan mertebeyi aynı zekâda biri şimdi on, belki yüz senede kazanamaz",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-01/c002..c007}
+  - {id: v1-simdi, ust: v1, tur: hakikat, etiket: "Şimdi",
+     alt: "Ebedî saadet yerine dünya saadetine bakılıyor; tevekkülsüzlük içinde geçim derdi ruha sersemlik, tabiat ve madde felsefesi akla körlük veriyor; toplum çevresi istidada kuvvet değil dağınıklık veriyor (Süfyân İbn-i Uyeyne muvazenesi)",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-01/c008..c011}
+  - {id: v2, ust: z, tur: hakikat, esma: [Hak],
+     etiket: "İkinci Vecih: İlâhî yakınlıktaki makamlarına velayet ayağıyla yetişilmez. Cenâb-ı Hak bize her şeyden yakın, biz O'ndan nihayetsiz uzağız",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-02/c001..c003}
+  - {id: v2-iki, ust: v2, tur: hakikat, duzen: sutunlar, etiket: "O'nun yakınlığını kazanmak iki suretle olur",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-02/c004}
+  - {id: v2-akreb, ust: v2-iki, tur: hakikat, etiket: "O'nun yakınlığının açılması", esma: [Rahmân],
+     alt: "Nübüvvetteki yakınlık buna bakar; sahâbeler nübüvvet veraseti ve sohbetiyle bu sırra mazhar. Sırf vehbî: incizap, Rahmânî bir cezbe, mahbubiyet. Yol kısa, ama çok sağlam, çok yüksek, çok halis, gölgesiz",
+     metin_id: [sozler/27/zeyl/sebeb-03/vecih-02/c005, sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c002..c004]}
+  - {id: v2-bud, ust: v2-iki, tur: hakikat, etiket: "Uzaklığımızdan mertebeler katetmek",
+     alt: "Velayetteki seyr ü sülûkun çoğu, enfüsî ve âfâkî seyir böyle. Kisbî, uzun, gölgeli; hârikaları çok olsa da kıymette ve yakınlıkta birincisine yetişemez",
+     metin_id: [sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c001, sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c005..c006]}
+  - {id: v2-dun, ust: v2, tur: temsil,
+     etiket: "Dünkü güne bugün yetişmenin iki yolu: kudsî bir kuvvetle zamanın üstüne çıkıp dünü bugün gibi hazır görmek; ya da bir sene yol alıp dönüp dolaşıp düne gelmek, onu yine elde tutamayıp bırakıp gitmek",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c007..c009}
+  - {id: v2-cozum, ust: v2-dun, tur: cozum,
+     etiket: "Zahirden hakikate geçmek de iki suretle: tarikat berzahına girmeden, hakikatin çekimine kapılıp onu zahirin içinde bulmak; ya da seyr ü sülûkla çok mertebelerden geçmek",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c010..c012}
+  - {id: v2-nefis, ust: v2, tur: hakikat,
+     etiket: "Velîler nefs-i emmâreyi öldürseler de yetişemez: sahâbelerin nefisleri tezkiye edildiğinden, nefsin pek çok cihazıyla ubudiyetin, şükür ve hamdin çeşitlerine daha çok mazhardırlar; nefsin fenasından sonra velînin ubudiyeti basitleşir",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c013..c015}
+  - {id: v3, ust: z, tur: hakikat,
+     etiket: "Üçüncü Vecih: amellerin faziletinde, sevapta ve âhiret faziletinde yetişilmez",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c001}
+  - {id: v3-asker, ust: v3, tur: temsil,
+     etiket: "Bir asker mühim ve korkulu bir mevkide bir saat nöbetle bir sene ibadet kadar fazilet kazanabilir; bir kurşunla bir dakikada, en az kırk günde kazanılacak bir velayet derecesine çıkar",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c002}
+  - {id: v3-cozum, ust: v3-asker, tur: cozum,
+     etiket: "Sahâbelerin İslâmiyet'i kurmakta, Kur'an'ın hükümlerini yaymakta hizmetleri ve İslâmiyet için bütün dünyaya ilan-ı harb etmeleri o kadar yüksek ki bir dakikasına başkaları bir senede yetişemez: her dakikaları o şehit neferin dakikası, her saatleri o fedakâr nöbetçinin nöbeti gibi; amel az, ücret çok",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c003..c005}
+  - {id: v3-hisse, ust: v3, tur: hakikat,
+     etiket: "İslâmiyet'in kuruluşunda ve Kur'an nurlarının neşrinde ilk saf olduklarından, sebep olan yapan gibidir sırrınca bütün ümmetin hasenatından hisse alırlar; ümmetin âl ve ashaba salavatı bunu gösterir",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c006..c007}
+  - {id: v3-kok, ust: v3, tur: temsil, olgu: agacin-dallanmasi, ozellik: "kökteki küçük bir farkın dallarda büyük görünmesi; merkeze yakın küçük bir farkın çevrede büyümesi",
+     etiket: "Ağacın kökündeki küçük bir meziyet dallarda büyük bir suret alır; başlangıçtaki küçük bir yükseklik gittikçe bir yekûn olur; merkeze yakın iğne ucu kadar bir fazlalık çevrede bazen bir metreye denk gelir",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c008..c010}
+  - {id: v3-kok-cozum, ust: v3-kok, tur: cozum,
+     etiket: "Aynen öyle: sahâbeler İslâmiyet'in nurani ağacının köklerinden, binasının nurani çizgilerinin başlangıcında, cemaatinin imamlarından ve ilk sayılarından, Nübüvvet Güneşi'nin merkezine yakın; az amelleri çok, küçük hizmetleri büyük. Yetişmek için hakiki sahâbe olmak lazım",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c011..c012}
+  - {id: z-son, ust: z, tur: not, ayet: "Bakara 32",
+     etiket: "Bu kısım, sahâbeler hakkındaki hadisleri anan Arapça bir salavat ve âyetle biter",
+     metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c013..c014}
+
+  # Zeyl: dört suâl
+  - {id: q, ust: kok, tur: hakikat, kisa: "Dört suâl", etiket: "Zeyl'in suâlleri: sahâbelere üstünlük iddiasına cevap",
+     metin_id: [sozler/27/zeyl/sualler/sual-01/c001..c015, sozler/27/zeyl/sualler/sual-02/c001..c010, sozler/27/zeyl/sualler/sual-03/c001..c009, sozler/27/zeyl/sualler/sual-04/c001..c027]}
+  - {id: q1, ust: q, tur: soru, baslik: "Birinci Suâl",
+     etiket: "Sahâbeler Resûl-i Ekrem'i (asm) görüp îmân etti, biz görmeden ettik; îmânımız daha kuvvetli değil mi? Buna delalet eden rivayet de var",
+     metin_id: sozler/27/zeyl/sualler/sual-01/c001..c004}
+  - {id: q1-cevap, ust: q1, tur: hakikat, baslik: "Cevap", duzen: sutunlar,
+     etiket: "Kendi îmânınızı sahâbelerin îmânıyla tartıyorsunuz",
+     metin_id: sozler/27/zeyl/sualler/sual-01/c007}
+  - {id: q1-sahabe, ust: q1-cevap, tur: hakikat, etiket: "Sahâbelerin îmânı",
+     alt: "Bütün âlemin umumi fikri İslâm hakikatlerine karşıyken O'nu yalnız insan suretinde görüp, bazen mucizesiz, öyle îmân ettiler ki hiçbir şey sarsmadı; şüphe değil, bazısına vesvese bile gelmedi. Küfür âleminin, Hristiyanların, Yahudilerin ve feylesofların hücumlarına dayandı; sızıntıları şiddetli takvaları ve kâmil salahatleri",
+     metin_id: [sozler/27/zeyl/sualler/sual-01/c005..c006, sozler/27/zeyl/sualler/sual-01/c009..c010]}
+  - {id: q1-siz, ust: q1-cevap, tur: hakikat, etiket: "Sizin îmânınız",
+     alt: "Bütün İslâm âleminin fikri dayanağınız; O'nu, nübüvvet ağacının çekirdeği olan beşeriyetiyle değil, İslâm nurları ve Kur'an hakikatleriyle muhteşem manevi şahsiyetiyle, bin mucizeyle kuşatılmış olarak akıl gözüyle görüyorsunuz. Yine de bir Avrupa feylesofunun sözüyle şüpheye düşen, farzları tamamıyla göstermeyen sönük bir îmân",
+     metin_id: [sozler/27/zeyl/sualler/sual-01/c008, sozler/27/zeyl/sualler/sual-01/c011..c012]}
+  - {id: q1-rivayet, ust: q1, tur: netice,
+     etiket: "Âhirzamanda görmeden îmân edenin daha makbul olduğu manasındaki rivayet hususi fazilete, has bazı şahıslara dair; bahis ise küllî fazilet ve çoğunluk itibariyle",
+     metin_id: sozler/27/zeyl/sualler/sual-01/c013..c015}
+  - {id: q2, ust: q, tur: soru, baslik: "İkinci Suâl",
+     etiket: "Velîler ve kemalat ehli dünyayı terk etmiş, hadiste dünya muhabbeti bütün hataların başı sayılmış; sahâbeler ise dünyaya pek çok girmiş, bir kısmı o zamanın medeniyet ehlini geçmiş. En küçüğüne nasıl en büyük velî kadar kıymet veriyorsunuz?",
+     metin_id: sozler/27/zeyl/sualler/sual-02/c001..c005}
+  - {id: q2-cevap, ust: q2, tur: hakikat, baslik: "Cevap",
+     etiket: "Dünyanın âhirete ve İlâhî isimlere bakan iki yüzünü sevmek noksanlık değil kemaldir; insan onlarda ne kadar ileri giderse ibadette ve marifetullahta o kadar ilerler (Otuzikinci Söz). Sahâbelerin dünyası o iki yüzdedir: dünyayı âhiret tarlası görüp ekip biçtiler, mevcudatı isimlerin aynası görüp iştiyakla seyrettiler. Terk edilecek olan, insanın heveslerine bakan fâni yüzüdür",
+     metin_id: sozler/27/zeyl/sualler/sual-02/c006..c010}
+  - {id: q3, ust: q, tur: soru, baslik: "Üçüncü Suâl",
+     etiket: "Tarikatlar hakikatlerin yolları; en meşhuru, en yükseği sayılan Nakşibendî yolunda dört terk lazım: dünya, nefis hesabına âhireti hakiki maksat yapmak, kendi varlığı ve bu terkleri düşünmek. Demek hakiki marifetullah ve kemalat Allah'tan başka her şeyi terkle mi olur?",
+     metin_id: sozler/27/zeyl/sualler/sual-03/c001..c005}
+  - {id: q3-cevap, ust: q3, tur: hakikat, baslik: "Cevap",
+     etiket: "İnsan yalnız kalpten ibaret olsaydı isimleri ve sıfatları bile bırakıp yalnız Cenâb-ı Hakk'ın zatına bağlanmak gerekirdi; ama akıl, ruh, sır, nefis gibi pek çok vazifeli latifesi ve duygusu var",
+     metin_id: sozler/27/zeyl/sualler/sual-03/c006..c007}
+  - {id: q3-temsil, ust: q3-cevap, tur: temsil,
+     etiket: "İnsan-ı kâmil bütün latifelerini kendilerine mahsus ubudiyet yolunda hakikate sevk eder: kalp bir kumandan gibi latife askerleriyle, sahâbe gibi geniş bir dairede, zengin bir surette maksada yürür. Kalbin askerini bırakıp yalnız kendini kurtarması iftihar değil, ıztırar neticesi",
+     metin_id: sozler/27/zeyl/sualler/sual-03/c008..c009}
+  - {id: q4, ust: q, tur: soru, baslik: "Dördüncü Suâl",
+     etiket: "Sahâbelere üstünlük iddiası nereden, kimden çıkıyor? Büyük müctehidlere eşitlik davası neden ileri geliyor?",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c001..c004}
+  - {id: q4-cevap, ust: q4, tur: hakikat, baslik: "Cevap", duzen: sutunlar, etiket: "Söyleyenler iki kısım",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c005}
+  - {id: q4-safi, ust: q4-cevap, tur: hakikat, etiket: "Safi diyanet ve ilim ehli",
+     alt: "Bazı hadisleri görmüş, takva ve salahat ehlini teşvik için böyle bahisler açıyorlar; onlara sözümüz yok, azdırlar, çabuk uyanırlar",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c006..c008}
+  - {id: q4-magrur, ust: q4-cevap, tur: hakikat, etiket: "Dehşetli mağrur olanlar",
+     alt: "Mezhepsizliklerini büyük müctehidlere, dinsizliklerini sahâbelere eşitlik davası altında yürütmek istiyorlar",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c009}
+  - {id: q4-neden, ust: q4, tur: hakikat, duzen: sutunlar, etiket: "İkinci kısmın iki davası",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c010..c023}
+  - {id: q4-muctehid, ust: q4-neden, tur: hakikat, etiket: "Evvelen: müctehidlere eşitlik",
+     alt: "Sefahete dalmış, ona mâni olan şer'î teklifleri yapamıyor, bahane arıyor: 'Bunlar ictihadî meseleler, mezhepler birbirine muhalif, onlar da insan; biz de ictihad ederiz, niye uyalım?' Bu şeytanî desiseyle başını mezheplerin zincirinden çıkarıyor; davasının çürüklüğü bu Söz'de gösterildi",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c010..c017}
+  - {id: q4-zaruri, ust: q4-neden, tur: hakikat, etiket: "Sâniyen: sahâbelere eşitlik",
+     alt: "Müctehidler yalnız nazarî, kat'î olmayan teferruata karışabilir; iş onlarda bitmiyor. Bunlar dinin zaruriyatını terk ve tağyir etmek, değişmez meseleleri değiştirmek, İslâm'ın kat'î rükünlerine karşı gelmek istediklerinden, zaruriyatın hamilleri ve direkleri olan sahâbelere ilişiyorlar",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c018..c023}
+  - {id: q4-netice, ust: q4, tur: netice,
+     etiket: "Değil böyleleri, hakiki insanların en kâmilleri olan büyük velîler bile sahâbenin küçüklerine eşitlik davasını kazanamaz",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c024..c025}
+  - {id: q-son, ust: q, tur: not, ayet: "Bakara 32",
+     etiket: "Söz, ashab hakkındaki hadisi anan Arapça bir salavat ve âyetle biter",
+     metin_id: sozler/27/zeyl/sualler/sual-04/c026..c027}
+dogrulama_notlari: []

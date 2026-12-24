@@ -1,0 +1,70 @@
+id: ayet.necm.5-18
+tur: ayet
+
+ad:
+  tr: "Kâb-ı Kavseyn ve Sidretü'l-Müntehâ"
+  en: "Two bow-lengths and the Lote Tree of the Boundary"
+
+oz:
+  tr: >-
+    Âyetler, vahyin öğretilişini, iki yay aralığı kadar ya da daha yakın oluşu, Sidretü'l-Müntehâ'yı ve yanındaki Me'vâ cennetini ve Peygamber'in Rabbinin en büyük âyetlerinden bir kısmını gördüğünü anlatır.
+  en: >-
+    The verses describe the teaching of revelation, the nearness of two bow-lengths or closer, the Lote Tree of the Boundary with the Garden of Refuge beside it, and the Prophet's seeing some of the greatest signs of his Lord.
+
+sure:
+  numara: 53
+  ad: Necm
+
+ayetler:
+  baslangic: 5
+  bitis: 18
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin Mi'râc'ın müntehâsı diye açıkladığı makamlar (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Araları iki yay aralığı kadar veya daha da yakın oldu"
+    arapca: ['53:9:1-5']
+  - meal: "sınırın sonunda"
+    arapca: ['53:14:1-3']
+  - meal: "Orada Me'va cenneti vardır"
+    arapca: ['53:15:1-3']
+  - meal: "Rabbinin varlığının büyük delillerini gördü"
+    arapca: ['53:18:2-6']
+
+konu: [mirac, nübüvvet]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzbirinci Söz İsrâ 1 ve Necm 4-18 ile açılır: İsrâ'daki 'innehû' zamiri Necm Sûresi'nde işaret olunan Mi'râc'ın müntehâsına remzeder; o cüz'î seyahatte Sidretü'l-Müntehâ'ya, Kâb-ı Kavseyn'e kadar esmâ mertebelerinde küllî bir urûc vardır.
+    metin_id: sozler/31/c013..c016
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Kâb-ı Kavseyn, imkân ile vücûb ortasında işaret olunan makamdır; Mi'râc'ın hakikati bütün tabakaları ve daireleri seyredip Arş-ı A'zam'a ve Kâb-ı Kavseyn'e girmek ve Zât-ı Celîl-i Zülcemâl ile görüşmektir.
+    metin_id: sozler/31/esas-02/temsil-02/c015..c016
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Sidretü'l-Müntehâ Cennetü'l-Me'vâ'nın gövdesidir; Cennet'e cisim ruhla beraber gittiği gibi, oraya urûc eden Zât-ı Ahmediye'ye mübarek cesedinin refakat etmesi hikmetin aynıdır.
+    metin_id: sozler/31/esas-02/temsil-02/c103..c104
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir Söz'ünü onlarla açtığı ayetler için açıldı (K-069, K-070: Otuzbirinci Söz). Söz Necm 4-18'i anar; 4. ayet `ayet.necm.1-4` kartındadır.

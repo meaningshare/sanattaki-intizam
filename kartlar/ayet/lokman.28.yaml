@@ -1,0 +1,64 @@
+id: ayet.lokman.28
+tur: ayet
+
+ad:
+  tr: "Bütün insanların diriltilmesi bir nefis gibidir"
+  en: "Raising all mankind is as raising one soul"
+
+oz:
+  tr: >-
+    Âyet, bütün insanların yaratılması ve diriltilmesinin tek bir nefsin yaratılıp diriltilmesi gibi olduğunu bildirir.
+  en: >-
+    The verse declares that the creation and resurrection of all mankind is like the creation and resurrection of a single soul.
+
+sure:
+  numara: 31
+  ad: Lokmân
+
+ayetler:
+  baslangic: 28
+  bitis: 28
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin kudrete nisbeten her şeyin müsâvî oluşu diye açıkladığı kolaylık (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Sizin yaratılmanız ve tekrar dirilmeniz tek bir nefsin yaratılması ve tekrar diriltilmesi gibidir"
+    arapca: ['31:28:1-7']
+
+konu: [haşir, kudret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Söz, Hâtime: âyet, bütün insanların yaratılması ve haşredilmesinin İlâhî kudrete nisbeten bir tek insanın yaratılması ve haşri gibi kolay olduğunu ifade eder; hakikati Nokta risalesinde tafsilen yazılmış, burada bir kısım temsillerle hülâsasına işaret edilir.
+    metin_id: sozler/10/hatime/c005..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidokuzuncu Söz, İkinci Maksad, Üçüncü Esâs: âyet, Kadîr'in kudretinin kemâlini, hiçbir şeyin O'na ağır gelmediğini, en büyüğün en küçük gibi, hadsiz fertlerin bir tek fert gibi kolay geldiğini ilân eder. Risale bunu üç mes'ele ile açar: kudret zâtîdir, acz giremez; eşyanın melekûtiyet cihetine taalluk eder, mâniler giremez; nisbeti kanunîdir, cüz külle müsâvî olur.
+    metin_id: sozler/29/maksad-02/esas-03/c009..c014
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Üçüncü Esâs'ın neticesi: en büyük şey en küçük şey gibi kudrete karşı nazlanmadığı için haşirde bütün ruh sahiplerinin diriltilmesi bir sineğin baharda diriltilmesinden daha ağır olmaz; öyle ise âyetin fermanı mübalağasız ve haktır.
+    metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c007..c009
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkça açıkladığı ayet için açıldı (K-069, K-070: Onuncu Söz Hâtime; Yirmidokuzuncu Söz, Üçüncü Esâs). Eski Lokmân 28 kartı olgu atfı olmadığı için K-048/K-050 döneminde silinmişti; K-067 ve K-069 ile olgu kartın şartı olmaktan çıktığı için Risale'nin açıkladığı ayet olarak yeniden açıldı (danışman onayı bekliyor).

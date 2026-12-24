@@ -1,0 +1,86 @@
+id: ayet.rum.22
+tur: ayet
+
+ad:
+  tr: Göklerin ve yerin yaratılışı, dillerin ve renklerin farklılığı
+  en: The creation of the heavens and the earth, the diversity of tongues and colours
+
+oz:
+  tr: >-
+    Göklerin ve yerin yaratılması ile dillerin ve renklerin farklılığı Allah'ın ayetlerindendir.
+  en: >-
+    The creation of the heavens and the earth and the diversity of tongues and colours are among God's signs.
+
+sure:
+  numara: 30
+  ad: Rûm
+
+ayetler:
+  baslangic: 22
+  bitis: 22
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin üzerinde durduğu ifadeler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Gökleri ve yeri yaratması"
+    arapca: ['30:22:3-5']
+  - meal: "dillerinizin ve renklerinizin değişik olması"
+    arapca: ['30:22:6-8']
+
+konu: [kâinatın yapısı, insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Dördüncü Sır: Kur'an göklerin ve yerin yaratılışından söz ederken birden insanın sesine ve yüzüne iner; böylece en büyük dairede ve en küçük cüzde Ehadiyet mührünü gösterir, fikir dağılmaz.
+    metin_id: sozler/1/makam-02/sir-04/c005..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, ayetin Vahdâniyet delilleri silsilesinin başını (göklerin ve yerin yaratılışı) ve sonunu (dillerin
+      ve renklerin farklılığı) anarak aradaki silsileyi okuttuğunu söyler; tesadüfe en açık görünen sîmâlardaki
+      intizam gösterilince öteki sahifeler kendiliğinden anlaşılır.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-03/c004..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, İkinci Mevkıf, Birinci Maksad: Kur'an bu nevi ayetlerle yıldızlardan ve semâvâttan zerrelere
+      kadar şirki tard eder; semâvât ve arzı yaratan Kadîr-i Mutlak'ın kabzasında güneş manzumesi, yer küresi,
+      yeryüzünün masnûâtı, canlılar, hücreler ve zerreler vardır ve sîmâlardaki, seslerdeki, dillerdeki farklar
+      O'nun ilim ve hikmetiyledir. Âyet bu silsilenin başını ve sonunu anarak işaret eder.
+    metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c013..c020
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmisekizinci Pencere bu âyetle açılır: beden hücrelerinden bütün âleme kadar bir hikmet ve
+      tanzim vardır; hücrelerde midedeki gibi rızık biriktirme ve tasarruf, bitkilerde hakimane terbiye, hayvanlarda
+      cömert iaşe, kâinatın büyük unsurlarında haşmetli döndürme ve aydınlatma, âlemin bütününde saray gibi bir
+      tanzim görülür.
+    metin_id: sozler/33/pencere-28/c001..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Aynı pencerede: göklerin yaratılışına ve düzenlenmesine gücü yetmeyen, bir tek insanın simasındaki ayırt edici
+      nakşı yapamaz.
+    metin_id: sozler/33/pencere-28/c013..c014
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gok, arapca: ['30:22:4'], ozellik: "Göklerin yaratılması; Risale burada en büyük daireden en küçük cüze inerek Ehadiyet mührünü gösterir.", rol: dayanak, esma: [{isimler: [ehad], ifade: "Hâtem-i Ehadiyet’i", metin_id: sozler/1/makam-02/sir-04/c005}]}
+  - {olgu: yer, arapca: ['30:22:5'], ozellik: "Yerin yaratılması; en büyük dairede Ehadiyet mührü.", rol: dayanak, esma: [{isimler: [ehad], ifade: "Hâtem-i Ehadiyet’i", metin_id: sozler/1/makam-02/sir-04/c005}]}
+  - {olgu: dil-ve-renk, arapca: ['30:22:6-8'], ozellik: "Dillerin ve renklerin değişik olması; en küçük cüzde, insanın sesinde ve yüzünde Ehadiyet mührü.", rol: dayanak, esma: [{isimler: [ehad], ifade: "Hâtem-i Ehadiyet’i", metin_id: sozler/1/makam-02/sir-04/c005}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Risale'nin bu ayeti öteki yerlerdeki açıklamaları taramada eklenecek.

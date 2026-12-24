@@ -1,0 +1,48 @@
+# Çizge (K-072): Dördüncü Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+# Çözümdeki "Vasıtalar" satırı, istasyondaki araçları metnin amele göre yol alışına bağlar (ekip eşleştirmesi).
+id: cizge.sozler.04
+bolum: sozler/4
+ad: {tr: "Dördüncü Söz", en: "The Fourth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: namaz, ifade: "Namaz, ne kadar kıymetdâr ve mühim", metin_id: sozler/4/c003, dugum: kok}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Namaz çok kıymetli ve az bir masrafla kazanılır; namazsız adam dîvâne ve zararlıdır",
+     alt: "Açılış hadisi: Namaz dinin direğidir", metin_id: sozler/4/c002..c003}
+
+  # Temsil
+  - {id: t, ust: kok, tur: temsil, etiket: "Büyük hâkim iki hizmetkârını yirmi dörder altınla iki ay uzaklıktaki çiftliğine gönderir", duzen: sutunlar,
+     alt: "Para yol, bilet ve mesken masrafı için; bir günlük mesafede istasyon var: araba, gemi, tren, uçak; sermayeye göre binilir",
+     metin_id: sozler/4/c004..c010}
+  - {id: t-bahtiyar, ust: t, tur: temsil, etiket: "Bahtiyar hizmetkâr istasyona kadar az harcar",
+     alt: "Efendisinin hoşuna gidecek bir ticaretle sermayesi birden bine çıkar", metin_id: sozler/4/c011..c012}
+  - {id: t-bedbaht, ust: t, tur: temsil, etiket: "Bedbaht hizmetkâr yirmi üç altını kumarda kaybeder, bir altını kalır",
+     alt: "Arkadaşı: onu bilete ver; efendimiz kerîmdir, belki affeder, uçağa bindirirler, bir günde varırız; yoksa iki aylık çölde aç, yayan, yalnız gidersin",
+     metin_id: sozler/4/c013..c021}
+  - {id: t-soru, ust: t-bedbaht, tur: soru, etiket: "Hazine anahtarı olan bilete son altınını vermeyip geçici bir lezzete harcayan akılsız ve bedbaht değil mi?",
+     metin_id: sozler/4/c022}
+  - {id: cozum, ust: kok, tur: cozum, etiket: "Ey namazsız adam, ey namazdan hoşlanmayan nefsim", duzen: ic, metin_id: sozler/4/c023..c024}
+  - {id: cozum-hakim, ust: cozum, tur: cozum, etiket: "Hâkim: Rabbimiz, Hâlık'ımız", esma: [Rab, Hâlık], metin_id: sozler/4/c025}
+  - {id: cozum-hizmetkar, ust: cozum, tur: cozum, etiket: "İki hizmetkâr: namazını şevkle kılan mütedeyyin ile gâfil, namazsız insan", metin_id: sozler/4/c026..c027}
+  - {id: cozum-altin, ust: cozum, tur: cozum, etiket: "Yirmi dört altın: her günün yirmi dört saatlik ömrü", olgu: gece-gunduz,
+     ozellik: "her gün yeniden verilen ömür sermayesi", metin_id: sozler/4/c028}
+  - {id: cozum-ciftlik, ust: cozum, tur: cozum, etiket: "Hâs çiftlik: Cennet", metin_id: sozler/4/c029}
+  - {id: cozum-istasyon, ust: cozum, tur: cozum, etiket: "İstasyon: kabir", metin_id: sozler/4/c030}
+  - {id: cozum-seyahat, ust: cozum, tur: cozum, etiket: "Seyahat: kabre, haşre, ebede giden beşer yolculuğu", metin_id: sozler/4/c031}
+  - {id: cozum-vasita, ust: cozum, tur: cozum,
+     etiket: "Vasıtalar: yol amele ve takvâya göre kat edilir; kimi şimşek gibi bin senelik, kimi hayal gibi elli bin senelik yolu bir günde alır; Kur'an iki âyetle işaret eder",
+     metin_id: sozler/4/c032..c035}
+  - {id: cozum-bilet, ust: cozum, tur: cozum, etiket: "Bilet: namaz; bir tek saat beş vakte abdestiyle yeter", metin_id: sozler/4/c036..c037}
+
+  - {id: hesap, ust: kok, tur: hakikat, etiket: "Yirmi üç saati kısa dünya hayatına verip uzun ebedî hayata bir saat vermemek zarar, nefse zulüm ve akla aykırıdır",
+     metin_id: sozler/4/c038}
+  - {id: piyango, ust: hesap, tur: temsil, etiket: "Piyango",
+     alt: "Binde bir kazanç ihtimaliyle piyangoya malının yarısını vermeyi akıl kabul ederse, yüzde doksan dokuz ihtimalle kazancı tasdikli ebedî hazineye yirmi dörtte birini vermemek ne kadar akıldan uzak",
+     metin_id: sozler/4/c039..c040}
+  - {id: netice, ust: kok, tur: netice, etiket: "Namazda rûhun, kalbin ve aklın büyük rahatı var; cisme de ağır değil", metin_id: sozler/4/c041}
+  - {id: netice-omur, ust: netice, tur: netice,
+     etiket: "Namaz kılanın mübah dünya işleri de güzel niyetle ibâdet olur; bütün ömür sermayesi âhirete mal olur, fânî ömür bir cihette bâkî kalır",
+     metin_id: sozler/4/c042..c044}

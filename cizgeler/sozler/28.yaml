@@ -1,0 +1,186 @@
+# Çizge (K-072): Yirmisekizinci Söz (Cennet'e dair) ve küçük Zeyli (Cehennem'e dair)
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-24). Etiketler ekip sözüdür, alıntı değildir; Arapça âyet, hadis,
+# dua ve salavat tercüme edilmedi.
+# Kolları metin kendisi ilan eder: "Beş rumûzlu suâl ve cevab" ve Zeyl. Cevapların ortak delili dünyadan Cennet'e
+# geçiştir ("Mâdem bu dâr-ı elemde ... elbette Cennet'te"); İkinci ve Dördüncü Suâl'de iki sütunda.
+id: cizge.sozler.28
+bolum: sozler/28
+ad: {tr: "Yirmisekizinci Söz", en: "The Twenty-Eighth Word"}
+kapsam: "Birinci Makam ve Zeyl; Arabî İkinci Makam ayrı bir risale: Mesnevî-i Nuriye'deki Lâsiyyemâlar (Mesnevî'nin Fihristi'ne göre)"
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: hasir, ifade: "bir haşr-i cismânî neden icâb ediyor", metin_id: sozler/28/1/c003, dugum: a-soru}
+  - {maksad: adalet-ibadet, ifade: "hikmet ve adâlet ve rahmetine", metin_id: sozler/28/1/c013, dugum: a-ucret}
+nazarlar:
+  - {id: dunya, ad: "Şu dünyada", metin_id: [sozler/28/2/c005, sozler/28/4/c004]}
+  - {id: cennet, ad: "Cennet'te", metin_id: [sozler/28/2/c007, sozler/28/4/c005]}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Bakara 25",
+     etiket: "Cennet bütün manevi lezzetlere medar olduğu gibi bütün cismanî lezzetlere de medardır. Kur'an'ın beyanları kimseye söz bırakmamış; o yüksek âyetleri anlayışa yaklaştırmak için beş suâl ve cevapla birkaç nükte (varlığının ispatı Onuncu Söz'de)",
+     metin_id: [sozler/28/c001..c004, sozler/28/c006..c011, sozler/28/1/c001..c013, sozler/28/2/c001..c008, sozler/28/2/c008/h1/c001..c004, sozler/28/2/c009..c017, sozler/28/3/c001..c020, sozler/28/4/c001..c010, sozler/28/5/c001..c008, sozler/28/5/c008/h1/c001, sozler/28/5/c009..c020, sozler/28/zeyl/c001..c009]}
+
+  # Birinci Suâl
+  - {id: a, ust: kok, tur: hakikat, kisa: "Cismaniyet", etiket: "Birinci Suâl: Cennet'te cismaniyet niçin var?",
+     metin_id: sozler/28/1/c001..c013}
+  - {id: a-soru, ust: a, tur: soru,
+     etiket: "Kusurlu, noksan, değişken, kararsız, elemli cismaniyetin ebediyetle ve Cennet'le ne alâkası var? Ruhun yüce lezzetleri ona yeter; cismanî lezzetler için neden cismanî bir haşir gereksin?",
+     metin_id: sozler/28/1/c001..c003}
+  - {id: a-toprak, ust: a, tur: temsil, olgu: topraktan-bitkiler, ozellik: "suya, havaya ve ışığa göre kesif ve karanlık toprağın bütün masnuat çeşitlerine menşe olması",
+     etiket: "Toprak suya, havaya ve ışığa göre kesif ve karanlık; ama İlâhî masnuatın bütün çeşitlerine menşe olduğundan manen öteki unsurların üstüne çıkar. Kesif nefis de câmiiyetiyle, temizlenmek şartıyla bütün latifelerin üstüne çıkar. Cismaniyet de öyle: İlâhî isimlerin tecellilerine en câmi', en kuşatıcı, en zengin ayna",
+     metin_id: sozler/28/1/c004}
+  - {id: a-alet, ust: a, tur: hakikat,
+     etiket: "Rahmet hazinelerinde biriktirilenleri tartacak aletler, isimlerin çoğunun tecellisini hissedip tanıyacak cihazlar, birbirinden ayrı sayısız lezzeti duyacak istidatlar cismaniyettedir",
+     metin_id: [sozler/28/1/c005, sozler/28/1/c007..c008]}
+  - {id: a-dil, ust: a-alet, tur: olgu, olgu: tat-alma, ozellik: "dilin yiyeceklerin çeşitleri sayısınca ayrı ölçüler taşıması",
+     etiket: "Dildeki tat alma duyusu yiyeceklerin çeşitleri sayısınca mîzana menşe olmasaydı her birini ayrı ayrı hissedip tanıyamaz, tadıp tartamazdı",
+     metin_id: sozler/28/1/c006}
+  - {id: a-sani, ust: a, tur: hakikat, esma: [Sâni'],
+     etiket: "Kâinatın Sâni'i kâinatla bütün rahmet hazinelerini tanıttırmak, isimlerinin bütün tecellilerini bildirmek, ihsanının bütün çeşitlerini tattırmak istiyor; bu, kâinatın gidişinden ve insanın câmiiyetinden kat'î anlaşılır (Onbirinci Söz)",
+     metin_id: sozler/28/1/c009}
+  - {id: a-benzer, ust: a-sani, tur: netice,
+     etiket: "Kâinat selinin büyük havuzu, tezgâhının mahsullerinin büyük sergisi, dünya tarlasının ebedî mahzeni olan saadet yurdu elbette kâinata bir derece benzeyecek; cismanî ve ruhanî bütün esaslarını koruyacak",
+     metin_id: sozler/28/1/c010..c011}
+  - {id: a-ucret, ust: a, tur: netice, esma: [Sâni'-i Hakîm, Âdil-i Rahîm],
+     etiket: "Sâni'-i Hakîm ve Âdil-i Rahîm cismanî aletlerin vazifelerine ücret, hizmetlerine mükâfat, kendilerine mahsus ibadetlerine sevap olarak lâyık lezzetleri verecek; aksi hâl hikmetine, adaletine ve rahmetine zıt olur",
+     metin_id: sozler/28/1/c012..c013}
+
+  # İkinci Suâl
+  - {id: b, ust: kok, tur: hakikat, kisa: "Beden ve lezzet", etiket: "İkinci Suâl: ebedî âlemde yemek, içmek ve nikâh niçin var?",
+     metin_id: [sozler/28/2/c001..c008, sozler/28/2/c008/h1/c001..c004, sozler/28/2/c009..c017]}
+  - {id: b-soru, ust: b, tur: soru,
+     etiket: "Canlı cismin parçaları daima terkip ve tahlilde, dağılmaya mahkûm; ebedî olamaz. Yemek ve içmek şahsın, nikâh türün bekası için; ebedî âlemde ihtiyaç yokken neden Cennet'in en büyük lezzetleri arasına geçmişler?",
+     metin_id: sozler/28/2/c001..c004}
+  - {id: b-tablo, ust: b, tur: hakikat, baslik: "Cevap", duzen: karsilastirma, kisa: "Konu",
+     etiket: "Dünyada ölüme giden beden ve ihtiyaçtan doğan lezzet Cennet'te başka bir suret alır",
+     metin_id: [sozler/28/2/c005..c008, sozler/28/2/c008/h1/c001..c004, sozler/28/2/c009..c011]}
+  - {id: b-beden, ust: b-tablo, tur: hakikat, olgu: [yaslanma, olum, bedenin-yenilenmesi, besinin-bedene-donusmesi], ozellik: "canlı cismin gelir ve giderinin (vâridat ve masârif) dengesi bozulunca ölmesi; zerrelerin bedene girip çıkması",
+     etiket: "Bedenin zerreleri",
+     metin_id: [sozler/28/2/c005..c008, sozler/28/2/c008/h1/c001..c004, sozler/28/2/c009],
+     okunuslar: [{nazar: dunya, metin_id: [sozler/28/2/c005..c006, sozler/28/2/c008/h1/c001],
+                  etiket: "Canlı cisim gelir ile gider dengesiz olduğundan ölür: çocukluktan olgunluğa kadar gelir çok, sonra gider artar, denge kaybolur. Hâşiye: beden zerreler için bir misafirhane, bir kışla, bir mektep; cansız zerreler girer, hayatlı beka âlemine zerre olmaya liyakat kazanıp çıkar"},
+                 {nazar: cennet, metin_id: [sozler/28/2/c007..c008, sozler/28/2/c008/h1/c002..c004, sozler/28/2/c009],
+                  etiket: "Zerreler sabit kalır, terkip ve tahlile uğramaz; ya da gelir ile gider dengede kalır: hayat tezgâhı lezzet için devr-i daimî gibi işler, cisim ebedîleşir. Hâşiye: hayat nuru orada umumi (Ankebût 64); o sefere ve talime lüzum yok, zerreler demirbaş kalabilir"}]}
+  - {id: b-lezzet, ust: b-tablo, tur: hakikat, olgu: [gunluk-ihtiyaclar, istah], ozellik: "yemenin ihtiyaçtan doğup vazifeye peşin ücret olarak lezzet taşıması",
+     etiket: "Yemek, içmek, nikâh",
+     metin_id: sozler/28/2/c010..c011,
+     okunuslar: [{nazar: dunya, metin_id: sozler/28/2/c010,
+                  etiket: "İhtiyaçtan gelir, bir vazifeye gider; ama o vazifeye peşin ücret olarak içlerine öteki lezzetlere üstün gelen, çeşit çeşit lezzetler bırakılmış"},
+                 {nazar: cennet, metin_id: sozler/28/2/c011,
+                  etiket: "Elem yurdunda bu kadar lezzete medar iseler, lezzet yurdunda o lezzetler ulvî bir suret alır; dünyadaki vazifenin uhrevî ücreti ve ihtiyacın yerine hoş bir iştiha da katılır, ebediyete münasip en câmi' lezzet madeni olurlar"}]}
+  - {id: b-tas, ust: b, tur: hakikat, ayet: "Ankebût 64",
+     etiket: "Burada cansız, şuursuz maddeler orada şuurlu ve hayatlı: ağaçlar buradaki insanlar, taşlar buradaki hayvanlar gibi emri anlar ve yapar. Ağaca 'filan meyveyi getir' desen getirir, taşa 'gel' desen gelir",
+     metin_id: sozler/28/2/c012..c015}
+  - {id: b-netice, ust: b-tas, tur: netice,
+     etiket: "Taş ve ağaç bu derece ulvî bir suret alırsa, yemek, içmek ve nikâh da cismanî hakikatlerini koruyarak, Cennet'in dünyanın üstündeki derecesi nispetinde yüksek bir suret alır",
+     metin_id: sozler/28/2/c016..c017}
+
+  # Üçüncü Suâl
+  - {id: c, ust: kok, tur: hakikat, kisa: "Dost dostuyla", etiket: "Üçüncü Suâl: feyizleri bu kadar farklı dostlar Cennet'te nasıl beraber olur?",
+     metin_id: sozler/28/3/c001..c020}
+  - {id: c-soru, ust: c, tur: soru,
+     etiket: "Kişi sevdiğiyle beraberdir hadisinin sırrınca dost dostuyla Cennet'tedir. Basit bir bedevî, sohbetinde bir dakikada Lillâh için kazandığı muhabbetle Peygamber'in yanında olmalı; nihayetsiz feyze mazhar Resûl-i Ekrem'in (asm) feyzi onun feyziyle nasıl birleşir?",
+     metin_id: sozler/28/3/c001..c003}
+  - {id: c-temsil, ust: c, tur: temsil, duzen: sutunlar,
+     etiket: "Muhteşem bir zat çok güzel bir bağda büyük bir ziyafet, süslü bir seyrangâh hazırlamış; tat almanın, gözün, hayalin, bütün iç ve dış duyguların hoşuna gidecek her şeyi içine koymuş. İki dost beraber gider, bir locada, bir sofrada oturur:",
+     metin_id: sozler/28/3/c004..c006}
+  - {id: c-biri, ust: c-temsil, tur: temsil, baslik: "Biri", olgu: [tat-alma, gorme], ozellik: "aynı sofradan duyuların kabiliyeti kadar pay alınması",
+     etiket: "Az tat alıyor, az görüyor, koku almıyor, garip sanatlardan ve harika şeylerden anlamıyor; o gezinti yerinin binde, belki milyonda birinden kabiliyeti kadar zevk alır",
+     metin_id: sozler/28/3/c007..c012}
+  - {id: c-oteki, ust: c-temsil, tur: temsil, baslik: "Öteki",
+     etiket: "İç ve dış duyguları, aklı, kalbi, hisleri ve latifeleri o kadar açılmış ki bütün incelikleri, güzellikleri ve garipleri ayrı ayrı hissedip ayrı ayrı lezzet alır; yine de o dostla omuz omuza",
+     metin_id: sozler/28/3/c013}
+  - {id: c-cozum, ust: c, tur: cozum, esma: [Rahmânürrahîm],
+     etiket: "Bu karmakarışık, elemli, daracık dünyada en küçük ile en büyük beraberken aralarında yerden Süreyyâ'ya kadar fark olabiliyor; saadet ve ebediyet yurdu Cennet'te evleviyetle: dost dostuyla beraberken her biri Rahmânürrahîm'in sofrasından istidadı kadar hisse alır. Cennetleri ayrı da olsa beraberliklerine mâni olmaz",
+     metin_id: sozler/28/3/c014..c017}
+  - {id: c-tabaka, ust: c-cozum, tur: hakikat,
+     etiket: "Cennet'in sekiz tabakası birbirinden yüksek, ama hepsinin damı Arş-ı A'zam",
+     metin_id: sozler/28/3/c018}
+  - {id: c-dag, ust: c-tabaka, tur: temsil, olgu: daglar, ozellik: "koni biçimli bir dağda iç içe yükselen dairelerin birbirinin güneş görmesine mâni olmaması",
+     etiket: "Koni biçimli bir dağın etrafında, eteğinden zirvesine iç içe, birbirinden yüksek surlu daireler bulunsa, birbirinin üstünde oldukları hâlde güneş görmelerine mâni olmaz, birbirinden geçilir, birbirine bakarlar",
+     metin_id: sozler/28/3/c019}
+  - {id: c-dag-cozum, ust: c-dag, tur: cozum,
+     etiket: "Cennetlerin de buna yakın bir tarzda olduğuna hadislerin çeşitli rivayetleri işaret eder",
+     metin_id: sozler/28/3/c020}
+
+  # Dördüncü Suâl
+  - {id: d, ust: kok, tur: hakikat, kisa: "Yetmiş hulle", etiket: "Dördüncü Suâl: hûrilerin yetmiş hullesi ne demek?",
+     metin_id: sozler/28/4/c001..c010}
+  - {id: d-soru, ust: d, tur: soru,
+     etiket: "Hadislerde hûrilerin yetmiş hulle giydikleri hâlde bacak kemiklerindeki iliklerin göründüğü söyleniyor: ne demektir, nasıl bir güzelliktir?",
+     metin_id: sozler/28/4/c001..c002}
+  - {id: d-tablo, ust: d, tur: hakikat, baslik: "Cevap", duzen: karsilastirma, kisa: "Konu",
+     etiket: "Manası pek güzel, güzelliği pek şirin",
+     metin_id: [sozler/28/4/c003..c006, sozler/28/4/c009..c010]}
+  - {id: d-guzel, ust: d-tablo, tur: hakikat, etiket: "Güzellik",
+     metin_id: sozler/28/4/c004..c006,
+     okunuslar: [{nazar: dunya, metin_id: sozler/28/4/c004,
+                  etiket: "Çirkin, ölü, cansız ve çoğu kabuk olan dünyada güzellik yalnız göze güzel görünür, ülfete mâni olmazsa yeter"},
+                 {nazar: cennet, metin_id: sozler/28/4/c005..c006,
+                  etiket: "Güzel, hayatlı, bütünüyle kabuksuz bir iç olan Cennet'te göz gibi bütün duygular ve latifeler, hûrilerden ve onlardan da güzel olan, dünyadan gelme Cennet kadınlarından ayrı ayrı zevk hissesi ister. En üstteki hulleden kemiğin içindeki iliğe kadar her biri bir hissin, bir latifenin zevkine medardır"}]}
+  - {id: d-atik, ust: d-tablo, tur: hakikat, olgu: agaclarin-atiksiz-beslenmesi, ozellik: "ağaçların bol beslendikleri hâlde atık çıkarmaması", etiket: "Atıksız beslenme",
+     metin_id: sozler/28/4/c009..c010,
+     okunuslar: [{nazar: dunya, metin_id: sozler/28/4/c010,
+                  etiket: "En basit canlı olan ağaçlar bile çok beslendikleri hâlde atıksız; en yüksek hayat tabakası olan Cennet ehli neden atıksız olmasın?"},
+                 {nazar: cennet, metin_id: sozler/28/4/c009,
+                  etiket: "Lüzumsuz, kabuklu, fazla maddeler olmadığından Cennet ehlinin yeme ve içmeden sonra atığı olmadığını hadis bildirir"}]}
+  - {id: d-isaret, ust: d, tur: hakikat, ayet: "Zuhruf 71",
+     etiket: "Hadisin işareti: hûriler, insanın güzelliğe ve süse düşkün ne kadar duygusu, kuvvesi ve latifesi varsa hepsini ayrı ayrı memnun edecek maddi ve manevi her çeşit süsü ve güzelliği toplar. Cennet süslerinin yetmiş tarzını birbirini örtmeyecek surette giyer, kendi vücutlarında da yetmişten fazla güzellik mertebesi gösterirler",
+     metin_id: sozler/28/4/c007..c008}
+
+  # Beşinci Suâl
+  - {id: e, ust: kok, tur: hakikat, kisa: "Dünya kadar yer", etiket: "Beşinci Suâl: bir tek adama dünya kadar yer niçin?",
+     metin_id: [sozler/28/5/c001..c008, sozler/28/5/c008/h1/c001, sozler/28/5/c009..c020]}
+  - {id: e-soru, ust: e, tur: soru,
+     etiket: "Hadislerde bazı Cennet ehline dünya kadar bir yer, yüz binler kasır, yüz binler hûri verildiği söyleniyor; bir tek adama bu kadar şey niçin lazım, nasıl olabilir?",
+     metin_id: sozler/28/5/c001..c002}
+  - {id: e-cevap, ust: e, tur: hakikat, baslik: "Cevap",
+     etiket: "İnsan yalnız cansız bir vücut, yalnız mideden ibaret bir bitki ya da kayıtlı, ağır, geçici, basit bir hayvan cismi olsaydı bunlara lâyık olmazdı. Ama öyle câmi' bir kudret mucizesi ki şu fâni dünyada, kısa ömürde bile, açılmamış bazı latifeleri için bütün dünyanın saltanatı, serveti ve lezzetleri verilse hırsı belki doymaz",
+     metin_id: sozler/28/5/c003..c004}
+  - {id: e-rahmet, ust: e-cevap, tur: netice,
+     etiket: "Ebedî saadet yurdunda nihayetsiz istidadı, nihayetsiz ihtiyaçları ve arzularıyla nihayetsiz bir rahmetin kapısını çalan insanın hadislerde bildirilen ihsanlara mazhar olması makul, hak ve hakikattir; bir temsil dürbünüyle bak:",
+     metin_id: sozler/28/5/c005..c007}
+  - {id: e-kus, ust: e, tur: temsil, olgu: [bal-arisi, hayvan-davranisi], ozellik: "az bir yeme sahip kuşun ve arının bütün bağları serbestçe dolaşması",
+     etiket: "Barla'nın her bağının, her bahçesinin ayrı sahibi varken, gıdaca bir avuç yeme sahip her kuş, her serçe, her arı 'bütün Barla'nın bağ ve bostanları benim seyrangâhım' diyebilir; başkalarının ortaklığı bu hükmü bozmaz (hâşiye: bu Söz, sekiz sene sadakatle hizmet eden Süleyman'ın bahçesinde bir iki saatte yazıldı)",
+     metin_id: [sozler/28/5/c008, sozler/28/5/c008/h1/c001, sozler/28/5/c009..c010]}
+  - {id: e-insan, ust: e-kus, tur: cozum, esma: [Hàlık], olgu: [gunes, yildizlar, yer], ozellik: "Güneş'in lamba, yıldızların elektrik, yeryüzünün çiçekli bir beşik gibi insanın hizmetinde olması",
+     etiket: "İnsan da 'Hàlık'ım dünyayı bana hane, Güneş'i lamba, yıldızları elektrik, yeryüzünü çiçekli halılarla serilmiş beşik yapmış' deyip şükreder; öteki mahlukatın ortaklığı bunu bozmaz, aksine hanesini süslerler",
+     metin_id: sozler/28/5/c011..c013}
+  - {id: e-mulk, ust: e-insan, tur: netice,
+     etiket: "Bu daracık dünyada insan, hatta bir kuş böyle büyük bir dairede bir nevi tasarruf dava ediyorsa, geniş ve ebedî saadet yurdunda insana beş yüz senelik mesafede bir mülk ihsan edilmesi nasıl uzak görülür?",
+     metin_id: sozler/28/5/c014}
+  - {id: e-nurani, ust: e, tur: olgu, olgu: [gunesin-aksi, ruya], ozellik: "Güneş'in bir anda pek çok aynada bulunması; rüyada bir dakikada bir senelik iş görülmesi",
+     etiket: "Şu kesif, karanlık, dar dünyada Güneş bir anda pek çok aynada bulunur; nurani bir zat da öyle (Onaltıncı Söz): Hz. Cebrâil bir anda Arş'ta, huzur-u Nebevî'de ve huzur-u İlâhî'de; Hz. Peygamber (asm) haşirde bir anda ümmetinin müttakilerinin çoğuyla, dünyada hadsiz makamda; ebdâller bir vakitte çok yerde. Halk da rüyada bazen bir dakikada bir senelik iş görür, herkes kalbi, ruhu ve hayaliyle bir anda pek çok yerle temas eder",
+     metin_id: sozler/28/5/c015}
+  - {id: e-nurani-netice, ust: e-nurani, tur: netice,
+     etiket: "Nurani, kayıtsız, geniş ve ebedî Cennet'te, cisimleri ruh kuvvetinde ve hafifliğinde, hayal süratinde olan ehlinin bir vakitte yüz bin yerde bulunup yüz bin tarzda zevk alması o nihayetsiz rahmete lâyıktır; Muhbir-i Sâdık'ın (asm) haber verdiği gibi hak ve hakikattir",
+     metin_id: sozler/28/5/c016}
+  - {id: e-terazi, ust: e, tur: hakikat, olgu: terazi-ve-denge, ozellik: "küçük terazinin büyük ağırlığı çekememesi",
+     etiket: "Bununla beraber bu küçücük aklın terazisi o muazzam hakikatleri tartamaz; o kadar ağırlığı çekmez",
+     metin_id: sozler/28/5/c017}
+  - {id: e-son, ust: e, tur: not, ayet: "Bakara 32, Bakara 286",
+     etiket: "Söz, Arapça âyetler, salavat ve Cennet duasıyla biter",
+     metin_id: sozler/28/5/c018..c020}
+
+  # Zeyl
+  - {id: z, ust: kok, tur: hakikat, kisa: "Zeyl: Cehennem", etiket: "Küçük bir Zeyl: küfür Cehennem'in çekirdeği",
+     metin_id: sozler/28/zeyl/c001..c009}
+  - {id: z-iki, ust: z, tur: hakikat, duzen: sutunlar, etiket: "İki çekirdek", olgu: tohumun-agaci-tasimasi, ozellik: "çekirdeğin meyvesini içinde taşıması",
+     metin_id: sozler/28/zeyl/c001..c004}
+  - {id: z-iman, ust: z-iki, tur: hakikat, etiket: "Îmân",
+     alt: "Manevi bir Cennet'in çekirdeğini taşır (İkinci ve Sekizinci Söz)",
+     metin_id: sozler/28/zeyl/c001}
+  - {id: z-kufur, ust: z-iki, tur: hakikat, etiket: "Küfür",
+     alt: "Manevi bir Cehennem'in tohumunu saklar; Cehennem onun meyvesidir. Cehennem'e girmeye sebep olduğu gibi Cehennem'in varlığına ve yaratılmasına da sebep",
+     metin_id: sozler/28/zeyl/c002..c004}
+  - {id: z-hakim, ust: z, tur: temsil,
+     etiket: "Küçük bir hâkimin küçük bir izzeti, gayreti ve celali olsa, bir edepsiz ona 'beni te'dib etmezsin, edemezsin' dese, orada hapishane yoksa da tek o edepsiz için bir hapishane yapıp onu içine atar",
+     metin_id: sozler/28/zeyl/c005..c006}
+  - {id: z-cozum, ust: z-hakim, tur: cozum, esma: [Kadîr],
+     etiket: "Kâfir Cehennem'i inkârla nihayetsiz izzet, gayret ve celal sahibi, nihayetsiz Kadîr bir Zât'ı yalancılıkla ve aczle itham eder; izzetine, gayretine ve celaline ilişir. Farz-ı muhal Cehennem'in başka hiçbir sebebi bulunmasa bile bu derece tekzip için bir Cehennem yaratılır, o kâfir içine atılır",
+     metin_id: sozler/28/zeyl/c007..c008}
+  - {id: z-son, ust: z, tur: not, ayet: "Âl-i İmrân 191",
+     etiket: "Zeyl, ateş azabından korunma duası olan âyetle biter",
+     metin_id: sozler/28/zeyl/c009}
+dogrulama_notlari: []

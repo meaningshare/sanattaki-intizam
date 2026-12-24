@@ -1,0 +1,65 @@
+id: yasa.newton-birinci-yasasi
+tur: yasa
+
+ad:
+  tr: "Newton'un birinci yasası (eylemsizlik)"
+  en: "Newton's first law (inertia)"
+
+denklem:
+  latex: '\sum \vec F = 0 \;\Rightarrow\; \vec v = \text{sabit}'
+  aciklama: >-
+    ΣF: cisme etki eden net kuvvet; v: hız. Net kuvvet sıfırsa duran cisim durmaya, hareket eden
+    cisim aynı hız ve doğrultuda hareketini sürdürmeye devam eder.
+
+oz:
+  tr: >-
+    Üzerine net kuvvet etki etmeyen bir cisim, durgunsa durgun kalır, hareketliyse doğrusal ve
+    sabit hızla hareketini sürdürür.
+  en: >-
+    A body on which no net force acts stays at rest if at rest, or keeps moving in a straight line
+    at constant speed.
+
+etiketler:
+  alan: [mekanik]
+  statu: temel_ilke
+  olcek: [organizma, gezegen]
+  kalip: [degisime_direnc]
+
+calisma_prensibi: >-
+  Hareketi değiştirmek için kuvvet gerekir; hareketi sürdürmek için gerekmez. Günlük hayatta
+  kayan bir cismin durması kuvvetsizlikten değil, sürtünme ve hava direnci gibi kuvvetlerdendir:
+  buz üstündeki bir disk, sürtünme azaldıkça daha uzağa gider. Kütle, cismin hız değişimine
+  gösterdiği direncin (eylemsizliğin) ölçüsüdür. Yasa, aynı zamanda kendisinin geçerli olduğu
+  ivmesiz gözlemci çerçevelerini, yani eylemsiz referans çerçevelerini tanımlar.
+
+gecerlilik: >-
+  Yalnız eylemsiz (ivmesiz) referans çerçevelerinde geçerlidir; dönen ya da ivmelenen bir araçtan
+  bakıldığında cisimler kuvvet yokken de sapıyor görünür (merkezkaç ve Coriolis gibi sanal
+  kuvvetler). Işık hızına yakın hızlarda özel görelilik, atom ölçeğinde kuantum mekaniği gerekir.
+
+kesif:
+  kim: ["Galileo Galilei", "René Descartes", "Isaac Newton"]
+  yil: 1687
+  nasil: >-
+    Galileo eğik düzlem deneylerinden, sürtünme olmasa yatay hareketin süreceği sonucuna vardı;
+    Descartes doğrusal hareketin sürmesini bir doğa kanunu olarak yazdı. Newton bunu 1687'de
+    Principia'da hareketin birinci kanunu olarak koydu.
+
+kullanim:
+  - "Emniyet kemeri ve hava yastığı (ani duruşta yolcunun hareketini sürdürmesi)"
+  - "Uzay araçlarının motor kapalıyken yol alması"
+  - "Eylemsiz seyir sistemleri (ivmeölçer ve jiroskop)"
+
+kavramlar: []
+
+kaynaklar: [newton1687, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

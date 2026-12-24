@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Çizge",
+  "description": "cizgeler/<eser>/<no>.yaml (K-072): bir Risale bölümünün çizgesi; sitede Manevi'nin Risale-i Nur bölümünde listelenir (K-073). Bölümün aktarmak istediği öz mana, öz temsil ve öz olgular, metnin kendi iskeletiyle düğüm ağacı olarak tutulur. İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır; etiketler ekip sözüdür, alıntı değildir. Sıralama, gruplama, eşleştirme ve tertip ekibindir. Kalıp hazır konmaz; 'duzen' yalnız gösterimi seçer.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^cizge\\.[a-z0-9-]+\\.[a-z0-9-]+$",
+      "description": "cizge.<eser>.<no>; dosya cizgeler/<eser>/<no>.yaml."
+    },
+    "bolum": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+(/[a-z0-9-]+)*$",
+      "description": "Risale-i Nur eklentisindeki bölüm yolu (ör. sozler/10); bütün cümle kimlikleri bu yolla başlar."
+    },
+    "ad": {"$ref": "ortak.schema.json#/$defs/iki_dil"},
+    "kapsam": {"type": "string", "description": "Bölümün hangi kısmının çizgede olduğu (ör. ayrı çizgeye kalan zeyl)."},
+    "durum": {"$ref": "ortak.schema.json#/$defs/durum"},
+    "sorumlu": {"type": "string", "enum": ["doktora-ogrencisi", "danisman"]},
+    "maksad": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Metnin bağlamda andığı maksatlar (K-067): birebir ifade, cümle kimliği; 'dugum' maksadın gösterileceği düğüm.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "maksad": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+          "ifade": {"type": "string", "minLength": 1},
+          "metin_id": {"$ref": "ortak.schema.json#/$defs/metin_id"},
+          "dugum": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+        },
+        "required": ["maksad", "ifade", "metin_id"],
+        "additionalProperties": false
+      }
+    },
+    "maksad_notu": {"$ref": "ortak.schema.json#/$defs/maksad_notu"},
+    "gruplar": {
+      "type": "object",
+      "description": "Olgu grupları: kimlik → başlık. Gruplama ekibindir.",
+      "propertyNames": {"pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+      "additionalProperties": {"type": "string", "minLength": 1}
+    },
+    "nazarlar": {
+      "type": "array",
+      "description": "Karşılaştırma düzeninde aynı olguların okunduğu nazarlar (ör. küfür ve îmân nazarı).",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+          "ad": {"type": "string", "minLength": 1},
+          "esma": {"$ref": "#/$defs/esma"},
+          "metin_id": {"$ref": "#/$defs/metin_idleri"}
+        },
+        "required": ["id", "ad", "metin_id"],
+        "additionalProperties": false
+      }
+    },
+    "dugumler": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/dugum"}
+    },
+    "dogrulama_notlari": {"$ref": "ortak.schema.json#/$defs/dogrulama_notlari"}
+  },
+  "required": ["id", "bolum", "ad", "durum", "sorumlu", "dugumler"],
+  "oneOf": [
+    {"required": ["maksad"], "not": {"required": ["maksad_notu"]}},
+    {"required": ["maksad_notu"], "not": {"required": ["maksad"]}}
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "metin_idleri": {
+      "description": "Bir cümle kimliği ya da aralığı, ya da bunların listesi.",
+      "oneOf": [
+        {"$ref": "ortak.schema.json#/$defs/metin_id"},
+        {"type": "array", "minItems": 1, "items": {"$ref": "ortak.schema.json#/$defs/metin_id"}}
+      ]
+    },
+    "esma": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Metnin o bağlamda andığı isimler, metindeki adıyla (ör. Kadîr, Mâlik-i Ebedî).",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "kimlik": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "dugum": {
+      "type": "object",
+      "properties": {
+        "id": {"$ref": "#/$defs/kimlik"},
+        "ust": {"$ref": "#/$defs/kimlik"},
+        "tur": {
+          "type": "string",
+          "enum": ["hakikat", "temsil", "cozum", "olgu", "ister", "eksik", "netice", "sahit", "vazife", "soru", "not"],
+          "description": "hakikat: anlatılan mana · temsil: hakikati akla yaklaştıran · cozum: metnin temsili uyguladığı yer · olgu: maddi olgu · ister: sıfatın gerektirdiği · eksik: dünyada tamamlanmayış · netice: metnin çıkardığı hüküm · sahit: şahit ve dayanak · vazife: bize düşen · soru: suâl · not: metnin yöntem ya da atıf notu."
+        },
+        "etiket": {"type": "string", "minLength": 1, "description": "Ekip sözüyle kısa öz; alıntı değil."},
+        "alt": {"type": "string", "minLength": 1},
+        "baslik": {"type": "string", "minLength": 1, "description": "Türün varsayılan küçük başlığı yerine (ör. Görünen, Dayanak, Yoksa)."},
+        "kisa": {"type": "string", "minLength": 1, "description": "Seçmeli düzende düğmenin adı."},
+        "duzen": {
+          "type": "string",
+          "enum": ["sutunlar", "secmeli", "akis", "karsilastirma", "ic"],
+          "description": "Çocukların gösterimi: sutunlar (yan yana kollar), secmeli (düğmeyle açılan kapılar), akis (yatay akış; konum: alt olanlar altta), karsilastirma (nazarlara göre satırlar), ic (kutunun içinde satırlar). Yazılmazsa alt alta."
+        },
+        "konum": {"type": "string", "enum": ["alt"]},
+        "grup": {"$ref": "#/$defs/kimlik"},
+        "nazar": {"$ref": "#/$defs/kimlik"},
+        "okunuslar": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "nazar": {"$ref": "#/$defs/kimlik"},
+              "etiket": {"type": "string", "minLength": 1},
+              "esma": {"$ref": "#/$defs/esma"},
+              "metin_id": {"$ref": "#/$defs/metin_idleri"}
+            },
+            "required": ["nazar", "etiket", "metin_id"],
+            "additionalProperties": false
+          }
+        },
+        "esma": {"$ref": "#/$defs/esma"},
+        "ozellik": {"type": "string", "minLength": 1, "description": "Metnin olguda vurguladığı özellik (K-051); Faz 2'de yasaya bağı bu taşır."},
+        "olgu": {
+          "description": "Olgu sözlüğündeki kimlik ya da kimlikler (K-049).",
+          "oneOf": [
+            {"$ref": "#/$defs/kimlik"},
+            {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/kimlik"}}
+          ]
+        },
+        "ayet": {"type": "string", "minLength": 1, "description": "Metnin bu düğümde andığı ayet, okunur adıyla."},
+        "karsilik": {
+          "type": "object",
+          "description": "Düğümün metnin başka bir kısmındaki karşılığı (ör. kapının Sûret'i) ve eşlemeyi kimin kurduğu.",
+          "properties": {
+            "ad": {"type": "string", "minLength": 1},
+            "kaynak": {"type": "string", "minLength": 1, "description": "metin, hasiye, ekip ya da bunların karışımı."}
+          },
+          "required": ["ad", "kaynak"],
+          "additionalProperties": false
+        },
+        "girdi": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/kimlik"}, "description": "Ağaç dışındaki bağ: bu düğüme varan düğümler."},
+        "metin_id": {"$ref": "#/$defs/metin_idleri"}
+      },
+      "required": ["id", "tur", "etiket", "metin_id"],
+      "additionalProperties": false
+    }
+  }
+}

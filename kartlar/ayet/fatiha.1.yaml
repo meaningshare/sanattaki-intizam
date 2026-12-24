@@ -1,0 +1,62 @@
+id: ayet.fatiha.1
+tur: ayet
+
+ad:
+  tr: Besmele
+  en: The Basmala
+
+oz:
+  tr: >-
+    Kur'an, Rahmân ve Rahîm olan Allah'ın adıyla başlar.
+  en: >-
+    The Qur'an opens in the name of God, the Most Gracious, the Most Merciful.
+
+sure:
+  numara: 1
+  ad: Fâtiha
+
+ayetler:
+  baslangic: 1
+  bitis: 1
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin üzerinde durduğu ifadeler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Allah'ın adıyla"
+    arapca: ['1:1:1-2']
+  - meal: "Rahman"
+    arapca: ['1:1:3']
+  - meal: "Rahim"
+    arapca: ['1:1:4']
+
+konu: [tevhid, rahmet]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Söz: Besmele'nin mânâsı her şeyin Allah nâmına hareket etmesidir; insan da Allah nâmına alıp verir ve nimetin bedelini zikir, şükür ve fikirle öder.
+    metin_id: sozler/1/c060..c071
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Makam (Birinci Sır): Besmele'nin üç kelimesi kâinattaki Ulûhiyet, yeryüzündeki Rahmâniyet ve insandaki Rahîmiyet sikkelerine bakar; Besmele ferşi arşa bağlayan nurlu bir hattır.
+    metin_id: sozler/1/makam-02/sir-01/c001..c009
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: tohumun-agaci-tasimasi, metin_id: sozler/1/c049, ozellik: "Zerre gibi tohum ve çekirdekler koca ağaçları taşır; her şey Hakk'ın nâmına hareket eder.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hakk’ın nâmına", metin_id: sozler/1/c049}]}
+  - {olgu: koklerin-tasi-delmesi, metin_id: sozler/1/c054..c056, ozellik: "İpek gibi yumuşak kökler sert taşı deler; Allah ve Rahmân nâmına her şey ona musahhar olur.", rol: dayanak, esma: [{isimler: [allah, rahman], ifade: "Allah nâmına, Rahmân nâmına", metin_id: sozler/1/c055}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: onayli   # danışman (hakem: ilahiyat, Risale) inceledi ve onayladı, 2026-12-08
+sorumlu: danisman
+son_guncelleme: '2026-12-10'

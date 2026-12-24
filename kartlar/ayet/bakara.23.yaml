@@ -1,0 +1,64 @@
+id: ayet.bakara.23
+tur: ayet
+
+ad:
+  tr: "Onun benzeri bir sure getirin"
+  en: "Produce a sura like it"
+
+oz:
+  tr: >-
+    Kur'an'dan şüphe edenler, güvendiklerini de yardıma çağırarak onun benzeri bir sure getirmeye davet edilir.
+  en: >-
+    Those who doubt the Qur'an are challenged to produce a sura like it, calling on their helpers.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 23
+  bitis: 23
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Birinci Şuâ'ın açıkladığı meydan okuma (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "onun benzeri bir sure meydana getirin"
+    arapca: ['2:23:9-12']
+
+konu: [kitap ve yazı]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Birinci Sûret: belâgatin en revaçlı olduğu bir anda nazil olan Kur'an, Arap beliğlerini bu fermanla en kısa bir sûresine mukabeleye davet etti; iman etmezlerse Cehennem'e gireceklerini söyleyip gururlarını kırdı.
+    metin_id: sozler/25/sule-01/sua-01/suret-01/c011..c018
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Beşinci Nokta, Birinci Misâl: ayet ilzam makamının misalidir; şüphe edenlere ümmî birinden, olmazsa en meşhur bir edipten, olmazsa bütün beliğlerin ve ilâhlarının yardımıyla, olmazsa yalnız nazmının belâgatına nazire olarak bir eser getirmelerini söyler.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-01/c005..c012
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Bunu da yapamayanlara bir tek, sonra kısa bir sûresine nazire getirmelerini söyler; dünyevî ve uhrevî her şeyleri buna bağlı iken sekiz mertebe aczlerini anladıklarından Kur'an'ın da sekiz defa mucize olduğunu bilmeleri gerekir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-01/c017..c024
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

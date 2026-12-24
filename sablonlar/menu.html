@@ -1,0 +1,117 @@
+<!-- Sanattaki İntizam: slayt menüsünün davranışı.
+     slayt_uret.py bu dosyayı ciktilar/ altına kopyalar; Quarto 'include-after-body' ile sayfaya ekler.
+     - ☰ düğmesi menüyü açar ve kapatır. Menü 'sticky' olduğu için slayt seçince kapanmaz
+       (Esc ve m tuşları da açıp kapatır).
+     - Başlık slaytı ile 'menu-disi' sınıflı slaytlar menüde gösterilmez (slaytın kendisi sunumda kalır).
+     - Bölümler (Kur'an, Hadisler, Risonur, Bilim) başlarındaki + / − ile açılıp kapanır. Açılışta
+       yalnız gösterilen slaytın bölümü açıktır; başka bir bölüme geçilince o bölüm kendiliğinden açılır.
+     - Menü açılıp kapandıkça slayt yeniden boyutlandırılır (bkz. stil.css).
+     - Sayfa açılınca menü açık gelir. Adreste belirli bir slayt yoksa (yalın açılış) ilk bölümün
+       (Kur'an) boş slaytına gidilir; adres bir slaytı gösteriyorsa (ör. F5) o slaytta kalınır. -->
+<script>
+(function () {
+  function menudenGizlenecekMi(slayt) {
+    return slayt && (slayt.id === "title-slide" || slayt.classList.contains("menu-disi"));
+  }
+
+  function yalinAcilisMi() {
+    var h = window.location.hash;
+    return !h || h === "#" || h === "#/" || h === "#/title-slide";
+  }
+
+  function ilkBolumeGit() {
+    var ilk = document.querySelector(".reveal .slides section.level1");
+    if (ilk && yalinAcilisMi()) {
+      var konum = Reveal.getIndices(ilk);
+      Reveal.slide(konum.h, konum.v);
+    }
+  }
+
+  function kur(menu) {
+    var dugme = document.querySelector(".reveal .slide-menu-button");
+    if (dugme) {
+      dugme.onclick = function (olay) {
+        olay.preventDefault();
+        menu.toggle(olay);
+      };
+    }
+
+    // Bölümler: her 1. düzey slayt (# başlık) kendinden sonraki kart slaytlarını toplar.
+    var bolumler = [], bolumu = {}, bolum = null;
+    document.querySelectorAll(".slide-menu-items li[data-slide-h]").forEach(function (li) {
+      var h = parseInt(li.getAttribute("data-slide-h"), 10);
+      var v = parseInt(li.getAttribute("data-slide-v") || "0", 10);
+      var slayt = Reveal.getSlide(h, v);
+      if (menudenGizlenecekMi(slayt)) {
+        li.classList.add("menu-disi");
+        return;
+      }
+      if (slayt && slayt.classList.contains("level1")) {
+        bolum = { li: li, cocuklar: [] };
+        bolumler.push(bolum);
+      } else if (bolum) {
+        bolum.cocuklar.push(li);
+      }
+      if (bolum) bolumu[h] = bolum;
+    });
+
+    function bolumuAc(b, acik) {
+      b.acik = acik;
+      b.dugme.textContent = acik ? "−" : "+";
+      b.dugme.title = acik ? "Bölümü kapat" : "Bölümü aç";
+      b.cocuklar.forEach(function (li) { li.classList.toggle("menu-kapali", !acik); });
+    }
+
+    bolumler.forEach(function (b) {
+      b.dugme = document.createElement("span");
+      b.dugme.className = "menu-ac-kapa";
+      if (!b.cocuklar.length) {
+        b.dugme.classList.add("bos");  // hizayı korur, tıklanmaz
+      } else {
+        b.dugme.setAttribute("role", "button");
+        b.dugme.addEventListener("click", function (olay) {
+          olay.stopPropagation();  // bölüm slaytına gitmesin, yalnız açıp kapasın
+          bolumuAc(b, !b.acik);
+        });
+      }
+      b.li.classList.add("menu-bolum");
+      b.li.insertBefore(b.dugme, b.li.firstChild);
+      if (b.cocuklar.length) bolumuAc(b, false);
+    });
+
+    // Gösterilen slaytın bölümünü aç ve menüde görünür yap.
+    function gecerliBolumuAc() {
+      var b = bolumu[Reveal.getIndices().h];
+      if (b && b.cocuklar.length && !b.acik) bolumuAc(b, true);
+      var etkin = document.querySelector(".slide-menu-items li.active");
+      if (etkin && etkin.offsetParent) etkin.scrollIntoView({ block: "nearest", inline: "nearest" });
+    }
+    Reveal.on("slidechanged", function () { setTimeout(gecerliBolumuAc, 0); });
+
+    // Menü hangi yolla açılıp kapanırsa kapansın (düğme, Esc, m) slaytı yeni genişliğe uydur.
+    new MutationObserver(function () {
+      Reveal.layout();
+      setTimeout(function () { Reveal.layout(); }, 350);
+    }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+
+    // Açılış: menü açık, ortada ilk bölümün boş slaytı (menü, etkin slaytı vurgulamak için en son açılır).
+    ilkBolumeGit();
+    gecerliBolumuAc();
+    if (!menu.isOpen()) {
+      menu.openMenu();
+    }
+  }
+
+  // Menü eklentisi kendini eşzamansız kurar; hazır olana kadar kısa aralıklarla bekle.
+  var deneme = 0;
+  var zamanlayici = setInterval(function () {
+    var menu = window.Reveal && Reveal.getPlugin && Reveal.getPlugin("menu");
+    if (menu && menu.isMenuInitialised && menu.isMenuInitialised()) {
+      clearInterval(zamanlayici);
+      kur(menu);
+    } else if (++deneme > 100) {
+      clearInterval(zamanlayici);
+    }
+  }, 100);
+})();
+</script>

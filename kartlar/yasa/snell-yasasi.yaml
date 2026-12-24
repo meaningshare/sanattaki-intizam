@@ -1,0 +1,73 @@
+id: yasa.snell-yasasi
+tur: yasa
+
+ad:
+  tr: "Snell (kırılma) yasası"
+  en: "Snell's law of refraction"
+
+denklem:
+  latex: 'n_1 \sin\theta_1 = n_2 \sin\theta_2'
+  aciklama: >-
+    n₁, n₂: iki ortamın kırılma indisleri (n = c/v: ışığın boşluktaki hızının ortamdaki hızına
+    oranı); θ₁, θ₂: gelen ve kırılan ışının yüzey normaliyle yaptığı açılar.
+
+oz:
+  tr: >-
+    Işık bir ortamdan diğerine geçerken iki ortamdaki hızlarının oranına göre doğrultusunu
+    değiştirir; yavaş ortama girerken normale yaklaşır.
+  en: >-
+    When light passes from one medium into another it changes direction according to the ratio of
+    its speeds in the two media; entering a slower medium it bends toward the normal.
+
+etiketler:
+  alan: [optik_dalgalar]
+  statu: turetilmis_yasa
+  olcek: [organizma]
+  kalip: [ekstremum, dalga]
+
+calisma_prensibi: >-
+  Işık suda havadakinden yavaş gider. Yüzeye eğik gelen bir dalga cephesinin suya önce giren
+  kenarı yavaşlar, öteki kenarı hâlâ hızlı ilerler; cephe döner ve ışık normale doğru kırılır
+  (kumdan çamura eğik giren bir arabanın dönmesi gibi). Fermat'ın en kısa zaman ilkesi de aynı
+  sonucu verir: ışık iki nokta arasında en kısa sürede gidilen yolu izler. Yavaş ortamdan hızlı
+  ortama çıkarken belli bir açıdan sonra ışık dışarı çıkamaz ve tamamen geri yansır (tam iç
+  yansıma).
+
+gecerlilik: >-
+  Saydam ve yönden bağımsız (izotrop) ortamlar arasındaki düzgün yüzeylerde geçerlidir. Çift
+  kırıcı kristallerde (kalsit) iki ayrı kırılma doğrultusu oluşur; kırılma indisi dalga boyuna
+  bağlı olduğundan beyaz ışık renklerine ayrılır (dispersiyon, gökkuşağı). Dalga boyu ölçeğindeki
+  yapılarda kırınım etkileri öne çıkar.
+
+kesif:
+  kim: ["İbn Sehl", "Willebrord Snellius", "René Descartes"]
+  yil: 1621
+  nasil: >-
+    İbn Sehl 984 civarında yakıcı aynalar ve mercekler üzerine yazdığı eserde kırılma için bu
+    bağıntıya eşdeğer geometrik bir kural kullandı. Snellius 1621'de yasayı buldu ama yayımlamadı;
+    Descartes 1637'de La Dioptrique'te sinüsler biçiminde yayımladı. Fermat yasayı en kısa zaman
+    ilkesinden türetti.
+
+kullanim:
+  - "Gözlük, mercek, kamera ve mikroskop tasarımı"
+  - "Fiber optik kablolar (tam iç yansıma)"
+  - "Gökkuşağı ve serapların açıklanması"
+
+kavramlar: []
+
+kaynaklar: [descartes1637, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Görseldeki n₂ = 1,33 suyun görünür ışıktaki yaklaşık kırılma indisi olarak kullanıldı; kaynağı
+    eklenecek.
+  - >-
+    İbn Sehl'in eseri için kaynakçaya girdi eklenecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

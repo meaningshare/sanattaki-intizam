@@ -1,0 +1,60 @@
+id: ayet.ibrahim.25
+tur: ayet
+
+ad:
+  tr: "Allah insanlara misaller verir"
+  en: "God sets forth parables for people"
+
+oz:
+  tr: >-
+    Rabbinin izniyle her zaman meyve veren hoş ağaç misali anılır; Allah insanlar ibret alsın diye onlara misaller verir.
+  en: >-
+    The parable of the good tree that yields its fruit at all times by its Lord's leave is mentioned; God sets forth parables for people so that they may reflect.
+
+sure:
+  numara: 14
+  ad: İbrâhîm
+
+ayetler:
+  baslangic: 25
+  bitis: 25
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Yirmiikinci Söz'ün Birinci Makamı'nın açıldığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "İnsanlar ibret alsın diye Allah onlara misal gösteriyor"
+    arapca: ['14:25:7-12']
+
+konu: [tevhid, akıl]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmiikinci Söz'ün Birinci Makamı bu ayetle ve Haşr 21 ile açılır; tevhid hakikati bir hikâye-i temsîliyeyle anlatılır: bir havuzda yıkanıp kendinden geçen iki adam, gözlerini bir cihetten memleket, bir cihetten şehir, bir cihetten saray gibi muntazam, acîb bir âlemde açar.
+    metin_id: sozler/22/makam-01/c002..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Hikâyenin sonu: tevhidin hakikat-i uzmâsına ve 'Âmentü Billâh' îmânına işaret eden hikâye-i temsîliye tamam olur; hikâyedeki on iki bürhâna karşılık İkinci Makam'da on iki lem'a gösterilir.
+    metin_id: sozler/22/makam-01/burhan-12/c018..c019
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Birinci Makam bu ayetle açılır).

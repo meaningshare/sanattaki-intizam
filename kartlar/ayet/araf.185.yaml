@@ -1,0 +1,71 @@
+id: ayet.araf.185
+tur: ayet
+
+ad:
+  tr: Göklerin ve yerin melekûtuna bakmazlar mı?
+  en: Do they not look into the dominion of the heavens and the earth?
+
+oz:
+  tr: >-
+    Göklerin ve yerin melekûtuna, yaratılan her şeye ve yaklaşmış olabilecek ecellerine bakmaya
+    davet edilirler.
+  en: >-
+    They are invited to look into the inner dominion of the heavens and the earth, into all that
+    God has created, and at their own possibly approaching end.
+
+sure:
+  numara: 7
+  ad: A'râf
+
+ayetler:
+  baslangic: 185
+  bitis: 185
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [efela_daveti]
+
+vurgu:
+  - meal: 'Göklerin ve yerin hükümranlığını'
+    arapca: ['7:185:4-6']
+  - meal: 'Allah''ın yarattığı her şeyi'
+    arapca: ['7:185:7-11']
+  - meal: 'ecellerinin yaklaşmış olması ihtimalini'
+    arapca: ['7:185:12-18']
+
+anahtar_kelimeler:
+  - kelime: melekût
+    anlam: mülkün iç yüzü, hükümranlık
+  - kelime: ecel
+    anlam: belirlenmiş son
+
+konu: [nazar, kâinat, melekût]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz'ün Onsekizinci Penceresi bu ayetle açılır: yeryüzünü ve kâinatı dolduran yenilenen eserler mükemmel fiilleri, fiiller isimleri, isimler sıfatları, sıfatlar şuûnatı, şuûnat bir Zât'ı gösterir; bütün masnûat bir Sâni'-i Zülcelâl'in vücûduna şahit, ehadiyetine işarettir.
+    metin_id: sozler/33/pencere-18/c009..c016
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz: Kur'an bu ve benzeri ayetlerle dünyaya şeffafiyet verir, bulanıklığını giderir.
+    metin_id: sozler/25/sule-03/ziya-02/c030
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Yapı 'e-ve-lem / e-fe-lem' (hiç ... mediler mi) sorusudur; 'efelâ' davetleri ailesi altında
+    toplandı (bkz. notlar/ayet-derlemesi.md).

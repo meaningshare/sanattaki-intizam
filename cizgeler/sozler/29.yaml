@@ -1,0 +1,597 @@
+# Çizge (K-072): Yirmidokuzuncu Söz (melekler, ruhun bekası, kıyamet ve âhiret hayatı)
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-24). Etiketler ekip sözüdür, alıntı değildir; Arapça âyet, dua ve
+# salavat tercüme edilmedi, yalnız ne olduğu söylendi.
+# Kolları metin kendisi ilan eder: bir mukaddime ve iki maksad; Birinci Maksad'ın dört esâsı, İkinci Maksad'ın temsilî
+# mukaddimesi ve dört esâsı. İkinci ile Üçüncü Esâs bir kapıda; Onuncu Medâr (Kur'an'ın iki kıyası) ve Dördüncü Esâs'ın
+# ikişer mes'elesi ayrı kapılarda (gruplama ekibin). Sekiz medârın ortak akışı üç sütunda: görünen, ebedî saadet
+# olmazsa, demek.
+id: cizge.sozler.29
+bolum: sozler/29
+ad: {tr: "Yirmidokuzuncu Söz", en: "The Twenty-Ninth Word"}
+kapsam: "Birinci Makam; İkinci Makam ayrı bir risale: Yirmidokuzuncu Lem'a-i Arabiye (Emirdağ Lâhikası'na göre)"
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "tecellî-i Vahdet’tir", metin_id: sozler/29/maksad-01/esas-01/c017, dugum: b-ziya-c}
+  - {maksad: nubuvvet, ifade: "risalet güneşi olan Zât-ı Ahmediye’nin", metin_id: sozler/29/maksad-01/esas-03/c017, dugum: c-nebi}
+  - {maksad: hasir, ifade: "şu haşir ve saâdet noktasında", metin_id: sozler/29/maksad-02/esas-02/medar-09/c003, dugum: g-nebi}
+  - {maksad: adalet-ibadet, ifade: "Adâlet ve Hikmet", metin_id: sozler/29/maksad-02/esas-02/medar-10/c034, dugum: h-mahkeme}
+nazarlar:
+  - {id: gorunen, ad: "Görünen", metin_id: sozler/29/maksad-02/esas-02/medar-01/c001}
+  - {id: yoksa, ad: "Ebedî saadet olmazsa", metin_id: sozler/29/maksad-02/esas-02/medar-01/c004}
+  - {id: demek, ad: "Demek", metin_id: sozler/29/maksad-02/esas-02/medar-01/c007}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Kadr 4, İsrâ 85",
+     etiket: "Melekler ve ruhanîler insanlar ve hayvanlar kadar kat'î vardır; ruh bâkîdir; dünya ölecek ve âhiret olarak dirilecek. Bir mukaddime ve iki maksad: ilk dört kapı melekler, ötekiler ruhun bekası ve kıyamet",
+     metin_id: [sozler/29/c001, sozler/29/c003..c004, sozler/29/mukaddime/c001..c023, sozler/29/maksad-01/esas-01/c001..c095, sozler/29/maksad-01/esas-02/c001..c006, sozler/29/maksad-01/esas-02/c006/h1/c001..c002, sozler/29/maksad-01/esas-02/c007..c030, sozler/29/maksad-01/esas-03/c001..c018, sozler/29/maksad-01/esas-04/c001..c048, sozler/29/maksad-02/mukaddime/c001..c019, sozler/29/maksad-02/esas-01/c001..c007, sozler/29/maksad-02/esas-01/mukaddime/c001..c013, sozler/29/maksad-02/esas-01/menba-01/c001..c011, sozler/29/maksad-02/esas-01/menba-02/c001..c018, sozler/29/maksad-02/esas-01/menba-03/c001..c008, sozler/29/maksad-02/esas-01/menba-04/c001..c012, sozler/29/maksad-02/esas-02/c001..c011, sozler/29/maksad-02/esas-02/medar-01/c001..c008, sozler/29/maksad-02/esas-02/medar-02/c001..c004, sozler/29/maksad-02/esas-02/medar-03/c001..c008, sozler/29/maksad-02/esas-02/medar-04/c001..c015, sozler/29/maksad-02/esas-02/medar-05/c001..c003, sozler/29/maksad-02/esas-02/medar-06/c001..c011, sozler/29/maksad-02/esas-02/medar-07/c001..c004, sozler/29/maksad-02/esas-02/medar-08/c001..c007, sozler/29/maksad-02/esas-02/medar-09/c001..c005, sozler/29/maksad-02/esas-02/medar-10/c001..c047, sozler/29/maksad-02/esas-03/c001..c015, sozler/29/maksad-02/esas-03/mesele-01/c001..c018, sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c001..c024, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/c001..c004, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c001..c004, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-05/c001..c006, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c001..c018, sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c001..c011, sozler/29/maksad-02/esas-04/c001..c006, sozler/29/maksad-02/esas-04/mesele-01/c001..c030, sozler/29/maksad-02/esas-04/mesele-02/c001..c008, sozler/29/maksad-02/esas-04/mesele-03/c001..c040, sozler/29/maksad-02/esas-04/mesele-04/c001..c019]}
+
+  # Mukaddime
+  - {id: a, ust: kok, tur: hakikat, kisa: "Sakinsiz gök olmaz", etiket: "Mukaddime: hakikat de hikmet de göklerin sakinleri olmasını ister",
+     metin_id: sozler/29/mukaddime/c001..c023}
+  - {id: a-ister, ust: a, tur: ister, baslik: "Hakikat ister",
+     etiket: "Yer gibi göklerin de sakinleri olsun, şuurlu olsunlar ve göklere uygun olsunlar (Onbeşinci Söz, Birinci Basamak). Şeriatın dilinde bu çok çeşitli sakinlerin adı melekler ve ruhanîlerdir; varlıkları insan ve hayvanlarınki kadar kat'î denilebilir",
+     metin_id: sozler/29/mukaddime/c001..c004}
+  - {id: a-yer, ust: a, tur: hakikat, olgu: canli-turleri, ozellik: "göğe göre küçücük yerin canlılarla doldurulması, boşaltılıp yenileriyle şenlendirilmesi",
+     etiket: "Göğe göre küçük ve değersiz olan yer şuurlu mahlûklarla dolduruluyor, ara sıra boşaltılıp yenileriyle şenlendiriliyor; süslü saraylar gibi burçlu gökler de elbette hayatlı ve şuurlu varlıklarla dolu",
+     metin_id: sozler/29/mukaddime/c005}
+  - {id: a-seyirci, ust: a, tur: hakikat,
+     etiket: "Onlar da insanlar ve cinler gibi âlem sarayının seyircileri, kâinat kitabının mütalaacıları, Rubûbiyet saltanatının dellâlları; küllî ibadetleriyle kâinatın büyük varlıklarının tesbihatını temsil ederler",
+     metin_id: sozler/29/mukaddime/c006..c007}
+  - {id: a-sus, ust: a, tur: hakikat, olgu: canlilarin-guzelligi, ozellik: "kâinatın sayısız ince sanatlı süs ve nakışla süslenmesi",
+     etiket: "Kâinatın hesaba gelmez ince süslerle, manalı güzelliklerle, hikmetli nakışlarla donatılması, düşünüp beğenecek, hayranlıkla takdir edecek nazarlar ister",
+     metin_id: sozler/29/mukaddime/c008..c009}
+  - {id: a-asik, ust: a-sus, tur: temsil, etiket: "Güzellik elbette bir âşık ister; yemek aç olana verilir",
+     metin_id: sozler/29/mukaddime/c010..c011}
+  - {id: a-gida, ust: a-asik, tur: cozum,
+     etiket: "Bu nihayetsiz sanat güzelliği içinde ruhların gıdası, kalplerin azığı var; elbette meleklere ve ruhanîlere bakar, onları gösterir",
+     metin_id: sozler/29/mukaddime/c012}
+  - {id: a-yetmez, ust: a, tur: eksik, baslik: "Yetmeyen",
+     etiket: "Bu nihayetsiz süs nihayetsiz bir tefekkür ve ubûdiyet vazifesi ister; insanlar ve cinler bu vazifenin ancak milyonda birini yapabilir",
+     metin_id: sozler/29/mukaddime/c013..c014}
+  - {id: a-mescid, ust: a-yetmez, tur: netice,
+     etiket: "Bu çok çeşitli vazifelere ve ibadete nihayetsiz melek ve ruhanî çeşitleri lâzım ki âlemin büyük mescidini saflarıyla doldurup şenlendirsin",
+     metin_id: sozler/29/mukaddime/c015}
+  - {id: a-binek, ust: a, tur: hakikat, duzen: sutunlar,
+     etiket: "Kâinatın her cihetinde, her dairesinde onlardan bir taife bir ibadet vazifesiyle bulunur",
+     metin_id: sozler/29/mukaddime/c016..c020}
+  - {id: a-gemi, ust: a-binek, tur: hakikat, etiket: "Cansız seyyar cisimler: gemileri, binekleri",
+     alt: "Yıldızlardan yağmur damlalarına kadar. Bir kısım melek İlâhî izinle biner, görünen âlemi seyredip gezer, bineğinin tesbihatını temsil eder (bazı hadislerin işaretiyle ve âlemin intizamının hikmetiyle denilebilir)",
+     metin_id: sozler/29/mukaddime/c017..c018}
+  - {id: a-tayyare, ust: a-binek, tur: hakikat, etiket: "Canlı cisimler: tayyareleri",
+     alt: "Hadisin yeşil kuşlar diye işaret ettiği Cennet kuşlarından sineklere kadar. Bir cins ruh Hakk'ın emriyle girer, o cesetlerin göz ve kulaklarıyla cismanî âlemdeki fıtrat mucizelerini seyreder, kendine mahsus tesbihatını yapar",
+     metin_id: sozler/29/mukaddime/c019..c020}
+  - {id: a-hikmet, ust: a, tur: ister, baslik: "Hikmet de ister", esma: [Fâtır-ı Hakîm], olgu: [topraktan-bitkiler, sudan-canlilar], ozellik: "hayata münasebeti az toprak ve sudan durmadan canlıların yaratılması",
+     etiket: "Ruha münasebeti az, kesif topraktan ve bulanık sudan hummalı bir faaliyetle latif hayatı, nurlu idrak sahiplerini yaratan Fâtır-ı Hakîm'in, ruha çok daha lâyık nurdan, hattâ karanlıktan, havadan, elektrik gibi latif maddelerden de şuurlu mahlûkları vardır; hem pek çok",
+     metin_id: sozler/29/mukaddime/c021..c023}
+
+  # Birinci Maksad, Birinci Esâs
+  - {id: b, ust: kok, tur: hakikat, kisa: "Hayat", etiket: "Birinci Maksad, Birinci Esâs: hayat varlığın nurudur; küçücük yer hayatla doluysa gökler de doludur",
+     metin_id: sozler/29/maksad-01/esas-01/c001..c095}
+  - {id: b-nur, ust: b, tur: hakikat, esma: [Mâlik],
+     etiket: "Varlığın kemali, hattâ hakiki varlığı hayat iledir: hayat varlığın nuru, şuur hayatın ziyası. Hayat her şeyin başı ve esası; bir canlıyı bütün eşyaya sahip hükmüne geçirir: 'Dünya hanem, kâinat Mâlik'imin verdiği mülküm' diyebilir",
+     metin_id: sozler/29/maksad-01/esas-01/c001..c010}
+  - {id: b-ziya, ust: b, tur: temsil, olgu: [gorme, isigin-renkleri], ozellik: "ışığın cisimlerin görülmesine, bir görüşe göre renklerin varlığına sebep olması",
+     etiket: "Işık cisimlerin görülmesine, bir görüşe göre renklerin varlığına sebeptir",
+     metin_id: sozler/29/maksad-01/esas-01/c011}
+  - {id: b-ziya-c, ust: b-ziya, tur: cozum, esma: [Ehad],
+     etiket: "Hayat da varlıkları açığa çıkarır: küçük bir cüz'ü küll hükmüne getirir, küllî şeyleri bir cüz'e sığdırır, sayısız eşyayı birleştirip tek bir ruha mazhar yapar. Çokluk tabakalarında birliğin bir tecellisi, Ehadiyet'in bir aynasıdır",
+     metin_id: sozler/29/maksad-01/esas-01/c012..c017}
+  - {id: b-iki, ust: b, tur: hakikat, duzen: sutunlar, etiket: "Hayatsız büyük, hayatlı küçük",
+     metin_id: sozler/29/maksad-01/esas-01/c018..c024}
+  - {id: b-dag, ust: b-iki, tur: olgu, baslik: "Hayatsız: dağ", olgu: daglar, ozellik: "cansız cismin yalnız bulunduğu yerle ve ona karışan şeylerle münasebeti olması",
+     etiket: "Ne kadar büyük olsa da yetim, garip, yalnız: münasebeti yalnız oturduğu yerle ve ona karışan şeylerle; kâinatta başka ne varsa ona göre yok hükmünde",
+     metin_id: sozler/29/maksad-01/esas-01/c018..c021}
+  - {id: b-ari, ust: b-iki, tur: olgu, baslik: "Hayatlı: bal arısı", olgu: bal-arisi, ozellik: "arının yeryüzünün çiçek ve bitkileriyle alışverişi; bilinen duyularından başka sevk eden hisleri",
+     etiket: "Hayat girdiği anda bütün kâinatla münasebet kurar, yeryüzünün çiçekleriyle ticaret yapar: 'Şu yer benim bahçem, ticarethanem' diyebilir. Bilinen duyularından başka, sevk eden ve şevk veren hisleriyle dünyanın çoğu türüyle tanışır",
+     metin_id: sozler/29/maksad-01/esas-01/c022..c024}
+  - {id: b-insan, ust: b, tur: netice,
+     etiket: "En küçük canlıda böyleyse, insanda en yüksek mertebeye çıkan hayat elbette daha çok açılır: insan aklıyla yüce, ruhanî ve cismanî âlemlerde evinin odalarında gezer gibi gezer; o âlemler de ruhunun aynasına misafir gelir",
+     metin_id: sozler/29/maksad-01/esas-01/c025..c026}
+  - {id: b-burhan, ust: b, tur: hakikat, esma: [Zât-ı Zülcelâl], olgu: tohumun-curuyup-filizlenmesi, ozellik: "çekirdekteki hayat düğümünün uyanıp açılması; göz önünde ve bol olduğu hâlde hakikatinin gizli kalması",
+     etiket: "Hayat Zât-ı Zülcelâl'in birliğinin en parlak bürhanı, en büyük nimet madeni, en latif merhamet tecellisi ve en gizli sanat nakşı. En basit derecesi, çekirdekteki hayat düğümünün uyanıp açılması bile bu kadar göz önündeyken Âdem zamanından beri akla gizli kalmış",
+     metin_id: sozler/29/maksad-01/esas-01/c027..c030}
+  - {id: b-temiz, ust: b, tur: hakikat,
+     etiket: "Hayatın mülk yüzü de melekûtiyet yüzü de temiz ve şeffaf: Kudret eli arada sebep perdesi olmadan, doğrudan dokunur. Öteki şeylerde kudretin izzetine yakışmayan zâhirî hâller için sebepler perde edilmiş",
+     metin_id: sozler/29/maksad-01/esas-01/c031..c033}
+  - {id: b-elhasil, ust: b, tur: hakikat, baslik: "Elhâsıl",
+     etiket: "Hayat olmazsa varlık varlık değildir, yokluktan farkı olmaz",
+     metin_id: sozler/29/maksad-01/esas-01/c034..c037}
+  - {id: b-madem, ust: b-elhasil, tur: netice, olgu: [canli-turleri, sudan-canlilar], ozellik: "yerin sayısız canlıyla dolu olması; balığın suda yaşaması",
+     etiket: "Hayat ve şuur bu kadar mühim, âlemde tam bir intizam ve sağlamlık görünüyor, şu perişan küremiz bu kadar canlıyla dolu; öyleyse gök saraylarının da kendilerine uygun şuurlu sakinleri vardır. Balığın suda yaşaması gibi nuranî sakinler güneşin ateşinde bulunur: ateş nuru yakmaz, ona yardım eder",
+     metin_id: sozler/29/maksad-01/esas-01/c038..c045}
+  - {id: b-madde, ust: b, tur: netice, esma: [Kadîr-i Hakîm],
+     etiket: "Kudret en âdi, en kesif maddelerden sayısız canlı yaratıp onları hayatla latifleştiriyor; Kadîr-i Hakîm nur ve esîr gibi ruha yakın maddeleri de elbette cansız ve şuursuz bırakmaz. Nurdan, karanlıktan, havadan, manalardan, kelimelerden ruhanî mahlûklar yaratır: bir kısmı melek, bir kısmı ruhanî ve cin",
+     metin_id: sozler/29/maksad-01/esas-01/c046..c049}
+  - {id: b-sehir, ust: b, tur: temsil, duzen: sutunlar,
+     etiket: "Kabul etmenin ne kadar makul, inkârın ne kadar boş olduğuna temsil: biri bedevî, biri medenî iki adam İstanbul gibi haşmetli bir şehre gider. Uzak bir köşede işçilerle dolu perişan bir hane, bir fabrika; etrafındaki canlıların kimi yalnız ot, kimi yalnız balık yer. Uzakta binlerce süslü saray: uzaklıktan, göz zayıflığından ya da gizlendiklerinden sakinleri görünmez, buradaki hayat şartları da orada yok",
+     metin_id: sozler/29/maksad-01/esas-01/c050..c071}
+  - {id: b-bedevi, ust: b-sehir, tur: temsil, baslik: "Bedevî", etiket: "'O saraylar boştur, içinde canlı yok' der; vahşetin en ahmakça hezeyanı",
+     metin_id: sozler/29/maksad-01/esas-01/c063}
+  - {id: b-medeni, ust: b-sehir, tur: temsil, baslik: "Medenî",
+     etiket: "'Şu küçük hane işçilerle dolu, biri onları her vakit tazeleyip çalıştırıyor, çevresinde boş yer yok; o muntazam şehrin, sanatlı sarayların onlara lâyık yüce sakinleri olmasın mı? Orada başka hayat şartları var: ot yerine börek, balık yerine baklava yiyebilirler. Görünmemeleri olmamalarına delil olamaz'",
+     metin_id: sozler/29/maksad-01/esas-01/c064..c071}
+  - {id: b-kaide, ust: b, tur: hakikat, baslik: "Kaide", etiket: "Görülmemek yokluğa delil olmaz",
+     metin_id: sozler/29/maksad-01/esas-01/c072..c073}
+  - {id: b-cozum, ust: b, tur: cozum, olgu: curuyen-maddede-canlilar, ozellik: "yerin en değersiz, çürümüş parçalarının bile küçük canlılarla kaynaşması",
+     etiket: "Gök cisimleri içinde küçük ve kesif olan yer sayısız canlının vatanı; en değersiz, en kokuşmuş parçaları bile birer hayat kaynağı, küçücük canlıların mahşeri. Öyleyse nihayetsiz feza ve muhteşem gökler burçlarıyla, yıldızlarıyla şuurlu canlılarla doludur; ateşten, nurdan, havadan, sesten, kokudan, kelimelerden, esîrden, elektrikten yaratılanlarına Şeriat ve Kur'an melek, cin ve ruhanî der",
+     metin_id: sozler/29/maksad-01/esas-01/c074..c076}
+  - {id: b-cins, ust: b-cozum, tur: hakikat,
+     etiket: "Cinsleri de ayrı ayrı: bir yağmur damlasına müvekkel melek, güneşe müvekkel meleğin cinsinden değil; cin ve ruhanîlerin de pek çok cinsi var",
+     metin_id: sozler/29/maksad-01/esas-01/c077..c079}
+  - {id: b-hatime, ust: b, tur: hakikat, duzen: ic, etiket: "Hâtime: madde ne değildir, nedir?",
+     metin_id: sozler/29/maksad-01/esas-01/c080..c088}
+  - {id: bh-asil, ust: b-hatime, tur: hakikat, etiket: "Asıl değil; varlık ona münhasır kalmaz. Bir mana ile ayakta durur", metin_id: sozler/29/maksad-01/esas-01/c081}
+  - {id: bh-asil-n, ust: bh-asil, tur: hakikat, etiket: "hayat, ruh", metin_id: sozler/29/maksad-01/esas-01/c082}
+  - {id: bh-hadim, ust: b-hatime, tur: hakikat, etiket: "Hizmet edilen değil, hizmetçi: bir hakikatin olgunlaşmasına çalışır", metin_id: sozler/29/maksad-01/esas-01/c083}
+  - {id: bh-hadim-n, ust: bh-hadim, tur: hakikat, etiket: "hayat; esası da ruh", metin_id: sozler/29/maksad-01/esas-01/c084..c085}
+  - {id: bh-mahkum, ust: b-hatime, tur: hakikat, etiket: "Hâkim değil, mahkûm: bir esasın hükmüne, gösterdiği yola bakar", metin_id: sozler/29/maksad-01/esas-01/c086}
+  - {id: bh-mahkum-n, ust: bh-mahkum, tur: hakikat, etiket: "hayat, ruh, şuur", metin_id: sozler/29/maksad-01/esas-01/c087}
+  - {id: bh-kisir, ust: b-hatime, tur: hakikat, etiket: "Öz değil: yarılmaya, erimeye, yırtılmaya hazır bir kabuk, bir köpük, bir suret", metin_id: sozler/29/maksad-01/esas-01/c088}
+  - {id: b-hurde, ust: b, tur: olgu, olgu: buyuk-ve-kucuk-canli, ozellik: "gözle görülmeyen canlının keskin duyuları; madde küçülüp inceldikçe hayat eserlerinin artması",
+     etiket: "Gözle görülmeyen bir hayvancık arkadaşının sesini işitir, rızkını görür; duyuları pek keskin. Madde küçülüp inceldikçe hayat eserleri çoğalıyor, ruhun nuru şiddetleniyor; sanki maddemizden uzaklaştıkça ruh, hayat ve şuur âlemine yaklaşıyor",
+     metin_id: sozler/29/maksad-01/esas-01/c089..c091}
+  - {id: b-perde, ust: b, tur: netice,
+     etiket: "Madde perdesinde bu kadar hayat, şuur ve ruh sızıntısı varken perdenin altındaki âlem boş olamaz; bu sayısız parıltı ve meyve yalnız maddeye ve hareketine verilemez. Görünen âlem, melekût ve ruhlar âlemi üstüne serpilmiş tenteneli bir perdedir",
+     metin_id: sozler/29/maksad-01/esas-01/c092..c095}
+
+  # Birinci Maksad, İkinci ve Üçüncü Esâs
+  - {id: c, ust: kok, tur: hakikat, kisa: "İttifak", etiket: "İkinci ve Üçüncü Esâs: akıl ve nakil ehli meleklerin manasında birleşmiş",
+     metin_id: [sozler/29/maksad-01/esas-02/c001..c006, sozler/29/maksad-01/esas-02/c006/h1/c001..c002, sozler/29/maksad-01/esas-02/c007..c030, sozler/29/maksad-01/esas-03/c001..c018]}
+  - {id: c-adlar, ust: c, tur: hakikat, duzen: ic,
+     etiket: "Tabirde ayrılsalar da bütün akıl ve nakil ehli, bilerek bilmeyerek, meleklerin varlığında manevi bir icma ile birleşmiş denilebilir",
+     metin_id: [sozler/29/maksad-01/esas-02/c001..c006, sozler/29/maksad-01/esas-02/c006/h1/c001..c002]}
+  - {id: ca-messai, ust: c-adlar, tur: hakikat, etiket: "Maddiyatta çok ileri giden Meşşâiyyûn: 'her türün ruhanî, mücerred bir mahiyeti var'", metin_id: sozler/29/maksad-01/esas-02/c002..c003}
+  - {id: ca-israki, ust: c-adlar, tur: hakikat, etiket: "İşrâkiyyûn: kabule mecbur kalıp yanlış bir adla 'on akıl ve türlerin rableri' (Ukûl-ü Aşere ve Erbâbü'l-Envâ')", metin_id: sozler/29/maksad-01/esas-02/c004}
+  - {id: ca-din, ust: c-adlar, tur: hakikat, etiket: "Bütün din ehli: vahyin ilhamı ve irşadıyla her türe müvekkel bir melek; dağların, denizlerin, yağmurların meleği", metin_id: sozler/29/maksad-01/esas-02/c005}
+  - {id: ca-maddi, ust: c-adlar, tur: hakikat, etiket: "Maddiyyûn ve Tabîiyyûn: inkâra yol bulamayıp yanlış bir tasvirle 'cereyan eden kuvvetler' (Kuvâ-yı Sâriye)", metin_id: [sozler/29/maksad-01/esas-02/c006, sozler/29/maksad-01/esas-02/c006/h1/c001..c002]}
+  - {id: c-soru, ust: c, tur: soru,
+     etiket: "Ey tereddüt eden! Neye dayanıp bütün akıl ehlinin ittifakına karşı geliyorsun? Hayat varlıkların keşşafı, neticesi, özü; akıl ehli manen birleşmiş; şu yer bu kadar canlıyla şenlendirilmiş. O geniş feza, o latif gökler sakinsiz kalır mı?",
+     metin_id: sozler/29/maksad-01/esas-02/c007..c011}
+  - {id: c-kanun, ust: c, tur: hakikat,
+     etiket: "Yaratılışta işleyen kanunlar kâinatın hayatlı olmasına yetmez: kanunlar itibarî emirler, vehmî düsturlardır; onları temsil edecek, dizginlerini ellerinde tutacak melekler olmazsa bir varlık, bir hüviyet, haricî bir hakikat kazanamazlar. Hayat ise haricî bir hakikattir; vehmî bir emir onu yüklenemez",
+     metin_id: sozler/29/maksad-01/esas-02/c012..c016}
+  - {id: c-elhasil, ust: c, tur: hakikat, baslik: "Elhâsıl",
+     etiket: "Hikmet ve din ehli, varlıkların şu görünen âleme münhasır olmadığında birleşmiş; ruhlara uygun olmayan bu cansız âlem bile bu kadar canlıyla süslenmiş. Öyleyse nice varlık tabakaları var, görünen âlem onlara göre nakışlı bir perde; ruhlara uygun gayb ve mana âlemi, denizin balıkla dolu olması gibi ruhlarla dolu",
+     metin_id: sozler/29/maksad-01/esas-02/c017..c021}
+  - {id: c-kuran, ust: c-elhasil, tur: netice, baslik: "En makul suret",
+     etiket: "Aklıselimin kabul edip beğeneceği suret Kur'an'ın anlattığı: melekler ikram görmüş kullardır, emre karşı gelmez, ne emredilse yaparlar; nuranî latif cisimlerdir, ayrı ayrı türlere bölünürler",
+     metin_id: sozler/29/maksad-01/esas-02/c022..c027}
+  - {id: c-ummet, ust: c, tur: hakikat, duzen: sutunlar, etiket: "İki ümmet, iki şeriat",
+     metin_id: sozler/29/maksad-01/esas-02/c028..c030}
+  - {id: c-beser, ust: c-ummet, tur: hakikat, etiket: "Beşer", alt: "'Kelâm' sıfatından gelen İlâhî Şeriat'ın taşıyıcısı, mümessili",
+     metin_id: sozler/29/maksad-01/esas-02/c028}
+  - {id: c-melek, ust: c-ummet, tur: hakikat, etiket: "Melekler",
+     alt: "Amele kısmı 'İrade' sıfatından gelen Tekvinî Şeriat'ın taşıyıcısı, mümessili. Hakiki tesir sahibi Kudret'in ve Ezelî İrade'nin emirlerine uyan kullar; gök cisimlerinin her biri onlara bir mescit",
+     metin_id: sozler/29/maksad-01/esas-02/c029..c030}
+  - {id: c-tek, ust: c, tur: hakikat, baslik: "Üçüncü Esâs",
+     etiket: "Bu mesele, bir tek ferdin görülmesiyle bütün türün varlığı bilinen meselelerdendir: inkâr eden hepsini inkâr eder, bir tekini kabul eden hepsini kabule mecburdur",
+     metin_id: sozler/29/maksad-01/esas-03/c001..c005}
+  - {id: c-icma, ust: c-tek, tur: sahit,
+     etiket: "Bütün din ehli Âdem zamanından beri meleklerin varlığında, onlarla konuşulduğunda, görüldüklerinde, onlardan rivayet edildiğinde birleşmiş. Hiçbiri açıkça görülmeseydi böyle bir ittifak sürmezdi; hakikatsiz bir vehim bunca değişme içinde bekâ bulmazdı. Bu inancın senedi, pek çok defa görmekten doğan şüphesiz esaslardır",
+     metin_id: sozler/29/maksad-01/esas-03/c006..c012}
+  - {id: c-nebi, ust: c-tek, tur: sahit,
+     etiket: "İnsanlık semasının güneşleri, yıldızları, ayları hükmündeki nebîler ve velîler tevatürle haber veriyor; bu meselenin hem ihtisas hem ispat ehlidirler, iki ispat ehli binlerce inkâr edene tercih edilir. Hiç batmayan Kur'an'ın haberi ve risalet güneşi olan Zât-ı Ahmediye'nin (asm) şehadeti ve gördükleri şüphe kabul etmez",
+     metin_id: sozler/29/maksad-01/esas-03/c013..c017}
+  - {id: c-son, ust: c-tek, tur: netice,
+     etiket: "Bir tek ruhanînin bir zamanda varlığı tahakkuk etse bütün türünki tahakkuk eder; en güzel, en makul suretleri de Şeriat'ın anlattığı, Kur'an'ın gösterdiği, Mi'rac Sahibi'nin gördüğü gibidir",
+     metin_id: sozler/29/maksad-01/esas-03/c018}
+
+  # Birinci Maksad, Dördüncü Esâs
+  - {id: d, ust: kok, tur: hakikat, kisa: "Meleklerin vazifesi", etiket: "Dördüncü Esâs: her varlığın tesbihatını melekût âleminde temsil eden bir melek",
+     metin_id: sozler/29/maksad-01/esas-04/c001..c048}
+  - {id: d-kulli, ust: d, tur: hakikat, duzen: sutunlar,
+     etiket: "Dikkatle bakılsa fertler gibi bütünlerin de birer manevi şahsı, birer küllî vazifesi görünür",
+     metin_id: sozler/29/maksad-01/esas-04/c001..c006}
+  - {id: dk-cicek, ust: d-kulli, tur: temsil, baslik: "Çiçek → yerküre", esma: [Fâtır], olgu: canlilarin-guzelligi, ozellik: "çiçeğin sanatlı bir nakış göstermesi",
+     etiket: "Bir çiçek sanatlı nakşıyla hâl diliyle Fâtır'ın isimlerini zikreder; yerküre bahçesi de bir çiçek hükmünde, muntazam küllî bir tesbih vazifesi var",
+     metin_id: sozler/29/maksad-01/esas-04/c003..c004}
+  - {id: dk-meyve, ust: d-kulli, tur: temsil, baslik: "Meyve → ağaç",
+     etiket: "Bir meyve intizamı içinde bir ilan, bir tesbih ifade eder; koca ağacın da bütünüyle muntazam bir fıtrî vazifesi, bir ubûdiyeti var",
+     metin_id: sozler/29/maksad-01/esas-04/c005}
+  - {id: dk-agac, ust: d-kulli, tur: temsil, baslik: "Ağaç → gökler", esma: [Fâtır-ı Zülcelâl, Sâni'-i Zülcelâl], olgu: yildizlar, ozellik: "göklerin güneşleri, yıldızları ve aylarının ağacın yaprak ve çiçekleri gibi olması",
+     etiket: "Ağacın yaprak, meyve ve çiçek kelimeleriyle tesbihatı var; koca gökler denizi de güneş, yıldız ve ay kelimeleriyle Fâtır-ı Zülcelâl'ini tesbih eder, Sâni'-i Zülcelâl'ine hamd eder",
+     metin_id: sozler/29/maksad-01/esas-04/c006}
+  - {id: d-timsal, ust: d, tur: hakikat, baslik: "İki âlemde",
+     etiket: "Dıştaki varlıklar görünüşte cansız ve şuursuz, vazifeleri ise pek hayatlı ve şuurlu: melekler onları melekût âleminde temsil eder; onlar da görünen âlemde meleklerin timsali, hanesi, mescidi hükmünde",
+     metin_id: sozler/29/maksad-01/esas-04/c007..c008}
+  - {id: d-amele, ust: d, tur: hakikat, duzen: sutunlar, esma: [Sâni'-i Zülcelâl],
+     etiket: "Âlem sarayında çalıştırılan dört kısım işçi (Yirmidördüncü Söz, Dördüncü Dal)",
+     metin_id: sozler/29/maksad-01/esas-04/c009..c015}
+  - {id: da-bitki, ust: d-amele, tur: hakikat, etiket: "Bitkiler ve cansızlar", alt: "Bilmeden, bir bilenin emrinde; pek mühim ve ücretsiz hizmetlerde",
+     metin_id: sozler/29/maksad-01/esas-04/c010}
+  - {id: da-hayvan, ust: d-amele, tur: hakikat, etiket: "Hayvanlar", alt: "Bilmeden, küçük bir ücretle; pek küllî maksatlara",
+     metin_id: sozler/29/maksad-01/esas-04/c011}
+  - {id: da-insan, ust: d-amele, tur: hakikat, etiket: "İnsan", alt: "Bilerek, biri peşin biri ertelenmiş iki ücretle; her şeyde nefsine de pay çıkarır, öteki hizmetçilere nezaret eder",
+     metin_id: sozler/29/maksad-01/esas-04/c012}
+  - {id: da-melek, ust: d-amele, tur: hakikat, etiket: "Melekler: dördüncü, belki en birinci kısım", alt: "İnsan gibi Sâni'in küllî maksatlarını bilerek; ama nefis payından ve küçük ücretlerden uzak. O'nun nazarı, emri, teveccühü ve yakınlığıyla duydukları lezzet ve saadeti yeterli görüp ihlasla çalışırlar",
+     metin_id: sozler/29/maksad-01/esas-04/c013..c015}
+  - {id: d-daire, ust: d, tur: temsil,
+     etiket: "Bir hükûmetin ayrı dairelerindeki ayrı vazifeliler gibi, ibadetleri kâinattaki türlere göre çeşitlenir: Hz. Mîkâil yeryüzü tarlasında ekilen İlâhî masnuata Cenâb-ı Hakk'ın emriyle umumi nazır, tabir caizse çiftçi misali meleklerin reisi; hayvanların manevi çobanlarının da büyük bir müvekkel meleği var",
+     metin_id: sozler/29/maksad-01/esas-04/c016..c020}
+  - {id: d-hadis, ust: d, tur: hakikat, duzen: sutunlar,
+     etiket: "Her varlığın üstünde, tesbih hizmetini melekût âleminde temsil edip Ulûhiyet dergâhına bilerek sunan bir müvekkel melek lâzım gelir; öyleyse Muhbir-i Sâdık'ın rivayet ettiği suretler makul. Misali: kırk ya da kırk bin başlı, her başında kırk bin ağız, her ağzında kırk bin dille tesbih eden melek",
+     metin_id: sozler/29/maksad-01/esas-04/c021..c030}
+  - {id: dh-mana, ust: d-hadis, tur: hakikat, etiket: "Hadisin manası", alt: "Meleklerin ibadeti hem gayet muntazam ve mükemmel, hem gayet küllî ve geniş",
+     metin_id: sozler/29/maksad-01/esas-04/c026}
+  - {id: dh-suret, ust: d-hadis, tur: hakikat, etiket: "Hadisin sureti", olgu: yer, ozellik: "yerin tek bir varlık iken sayısız canlı ve bitkiyle ayrı ayrı vazife görmesi",
+     alt: "Bazı büyük cisimler kırk bin baş, kırk bin tarzla ibadet eder: gök güneşler ve yıldızlarla; yer tek mahlûk iken yüz bin baş, her başta yüz binler ağız, her ağızda yüz binler dille. Yere müvekkel melek de melekût âleminde bu manayı göstermek için öyle görülmeli",
+     metin_id: sozler/29/maksad-01/esas-04/c027..c030}
+  - {id: d-badem, ust: d, tur: olgu, baslik: "Bir badem ağacı", olgu: agacin-dallanmasi, ozellik: "kırka yakın büyük dal, her birinde kırka yakın küçük dal, her birinde kırk çiçek, her çiçekte kırka yakın püskül",
+     etiket: "Kırka yakın baş hükmünde büyük dal; bir dalında kırka yakın dil hükmünde küçük dal; birinde kırk çiçek; her çiçekte kırka yakın incecik, muntazam püskül. Her biri Sâni'-i Zülcelâl'in ayrı bir ismini okutuyor",
+     esma: [Sâni'-i Zülcelâl], metin_id: sozler/29/maksad-01/esas-04/c031..c034}
+  - {id: d-badem-n, ust: d-badem, tur: netice, esma: [Sâni'-i Zülcelâl, Hakîm-i Zülcemâl],
+     etiket: "Bu cansız ağaca bu kadar vazife yükleyen, ona manasını bilen, kâinata ilan eden, İlâhî dergâha sunan, ruhu hükmünde bir müvekkel melek bindirmez mi?",
+     metin_id: sozler/29/maksad-01/esas-04/c035}
+  - {id: d-davet, ust: d, tur: vazife, duzen: sutunlar, etiket: "Buraya kadarı kalbi kabule, nefsi teslime, aklı iz'ana hazırlayan bir mukaddimeydi. Kötü evhamdan temizlenip Kur'an âlemine gir, kapıları açık: her âyet bir menzil",
+     metin_id: sozler/29/maksad-01/esas-04/c036..c048}
+  - {id: dd-melek, ust: d-davet, tur: sahit, baslik: "Meleklerle görüşmek için", ayet: "Mürselât 1-5, Nâziât 1-5, Kadr 4, Tahrîm 6, Enbiyâ 26-27",
+     etiket: "Meleklerin göründüğü menziller ve senaları (Arapça âyetler)",
+     metin_id: sozler/29/maksad-01/esas-04/c044..c045}
+  - {id: dd-cin, ust: d-davet, tur: sahit, baslik: "Cinlerle görüşmek için", ayet: "Cin 1-2",
+     etiket: "Surlu sûreye gir, onları gör, ne dediklerini dinle, ibret al (sözleri Arapça)",
+     metin_id: sozler/29/maksad-01/esas-04/c046..c048}
+
+  # İkinci Maksad, temsilî Mukaddime
+  - {id: e, ust: kok, tur: hakikat, kisa: "Yıkılıp yapılacak saray", etiket: "İkinci Maksad'ın temsilî Mukaddimesi: kıyamet, dünyanın ölümü ve âhiret hayatı",
+     metin_id: [sozler/29/maksad-02/mukaddime/c001..c019, sozler/29/maksad-02/esas-02/c001..c009]}
+  - {id: e-temsil, ust: e, tur: temsil, duzen: sutunlar,
+     etiket: "Biri 'Şu saray ya da şehir yıkılıp yeniden, sağlam bir surette yapılacak' diye dava etse karşısına altı suâl çıkar:",
+     metin_id: [sozler/29/maksad-02/mukaddime/c001..c013, sozler/29/maksad-02/mukaddime/c015..c018, sozler/29/maksad-02/esas-02/c001..c006]}
+  - {id: e-nicin, ust: e-temsil, tur: soru, etiket: "Niçin yıkılacak? Bir sebep, bir gerektiren var mı?", metin_id: sozler/29/maksad-02/mukaddime/c003..c005}
+  - {id: e-nicin-c, ust: e-nicin, tur: cozum, baslik: "Dünya sarayı", etiket: "Var: ebedî saadeti gerektiren var (İkinci Esâs)", metin_id: [sozler/29/maksad-02/mukaddime/c015, sozler/29/maksad-02/esas-02/c001]}
+  - {id: e-usta, ust: e-temsil, tur: soru, etiket: "Onu yıkıp yapacak usta muktedir mi, yapabilir mi?", metin_id: sozler/29/maksad-02/mukaddime/c006..c008}
+  - {id: e-usta-c, ust: e-usta, tur: cozum, baslik: "Dünya sarayı", esma: [Fâil-i Zülcelâl], etiket: "O saadeti verecek Fâil-i Zülcelâl muktedir (Üçüncü Esâs)", metin_id: [sozler/29/maksad-02/mukaddime/c016, sozler/29/maksad-02/esas-02/c002]}
+  - {id: e-yikim, ust: e-temsil, tur: soru, etiket: "Yıkılması mümkün mü? Sonra yıkılacak mı?", metin_id: sozler/29/maksad-02/mukaddime/c009..c011}
+  - {id: e-yikim-c, ust: e-yikim, tur: cozum, baslik: "Dünya sarayı", etiket: "Dünyanın ölümü mümkün, hem olacak (Dördüncü Esâs, ilk iki mes'ele)", metin_id: [sozler/29/maksad-02/mukaddime/c017, sozler/29/maksad-02/esas-02/c003..c004]}
+  - {id: e-tamir, ust: e-temsil, tur: soru, etiket: "Tamiri mümkün mü? Mümkünse tamir edilecek mi?", metin_id: sozler/29/maksad-02/mukaddime/c012..c013}
+  - {id: e-tamir-c, ust: e-tamir, tur: cozum, baslik: "Dünya sarayı", etiket: "Âlemin yeniden ihyası ve haşir mümkün, hem olacak (Dördüncü Esâs, son iki mes'ele)", metin_id: [sozler/29/maksad-02/mukaddime/c018, sozler/29/maksad-02/esas-02/c005..c006]}
+  - {id: e-delik, ust: e, tur: netice, etiket: "Bunların hepsi ispat edilince meselenin hiçbir köşesinde şüphenin ve vesvesenin gireceği bir delik kalmaz",
+     metin_id: sozler/29/maksad-02/mukaddime/c014}
+  - {id: e-yol, ust: e, tur: not,
+     etiket: "Bu mes'eleler Birinci Esâs'tan (ruhun bekası) sonra, aklı ikna edecek kısa bir tarzda ispat edilir. Kalbi kâmil îmân derecesine çıkaracak bürhanlar Onuncu Söz'de; burada Eski Said'in Nokta Risalesi'ndeki tarzla yalnız akla hitap edilir",
+     metin_id: [sozler/29/maksad-02/mukaddime/c019, sozler/29/maksad-02/esas-02/c007..c009]}
+
+  # İkinci Maksad, Birinci Esâs
+  - {id: f, ust: kok, tur: hakikat, kisa: "Ruh bâkî", etiket: "Birinci Esâs: ruh kat'iyen bâkîdir",
+     metin_id: [sozler/29/maksad-02/esas-01/c001..c007, sozler/29/maksad-02/esas-01/mukaddime/c001..c013, sozler/29/maksad-02/esas-01/menba-01/c001..c011, sozler/29/maksad-02/esas-01/menba-02/c001..c018, sozler/29/maksad-02/esas-01/menba-03/c001..c008, sozler/29/maksad-02/esas-01/menba-04/c001..c012]}
+  - {id: f-berzah, ust: f, tur: sahit,
+     etiket: "Meleklerin varlığının hemen bütün delilleri ruhun bekasına da delil. Berzahta âhirete gitmeyi bekleyen ruhlarla aramız o kadar ince ki bürhana lüzum kalmaz: keşif ehli onlarla temas eder, kabir keşfi olanlar görür, avamın bir kısmı haberleşir, sadık rüyada herkes münasebet kurar. Maddiyyûn fikri en açık şeyde bile zihne vesvese verdiğinden bir mukaddime ve dört menba",
+     metin_id: sozler/29/maksad-02/esas-01/c001..c007}
+  - {id: f-ister, ust: f, tur: ister, baslik: "Mukaddime",
+     etiket: "Ebedî, misilsiz cemal ayna tutan müştakının; kusursuz, ebedî kemal düşünen dellâlının; nihayetsiz rahmet muhtaç müteşekkirinin devamını ister (Onuncu Söz, Dördüncü Hakikat). O müştak, o dellâl, o müteşekkir en başta insan ruhudur: ebed yolunda onlara refakat edecek, bâkî kalacak",
+     metin_id: sozler/29/maksad-02/esas-01/mukaddime/c001..c005}
+  - {id: f-cicek, ust: f, tur: olgu, baslik: "Bir çiçek", olgu: [tohumun-agaci-tasimasi, hafiza], ozellik: "giden çiçeğin suretinin hafızalarda, kuruluş kanununun tohumcuklarında kalması", esma: [Hafîz-i Hakîm],
+     etiket: "En basit varlıklar bile yokluk için yaratılmamış (Onuncu Söz, Altıncı Hakikat): ruhsuz bir çiçek görünüşte gitse de sureti sayısız hafızada, kuruluş kanunu yüzlerce tohumcuğunda kalır; bir Hafîz-i Hakîm onu çalkantılı değişmeler içinde tam intizamla korur",
+     metin_id: sozler/29/maksad-02/esas-01/mukaddime/c006..c011}
+  - {id: f-cicek-n, ust: f-cicek, tur: netice, esma: [Zât-ı Hakîm-i Zülcelâl, Zât-ı Hafîz-i Bîzevâl],
+     etiket: "Ruha azıcık benzeyen bu kanun korunuyorsa, haricî vücut giydirilmiş, şuurlu, hayatlı, nuranî bir emrî kanun olan insan ruhu elbette bekaya mazhar. Koca ağacın programını nokta gibi çekirdekte saklayan Zât için 'ölenlerin ruhlarını nasıl muhafaza eder' denilir mi?",
+     metin_id: sozler/29/maksad-02/esas-01/mukaddime/c012..c013}
+  - {id: f1, ust: f, tur: hakikat, duzen: sutunlar, etiket: "Birinci Menba, insanın kendisi: hayatına ve nefsine dikkat eden bâkî bir ruhu anlar",
+     metin_id: sozler/29/maksad-02/esas-01/menba-01/c001..c011}
+  - {id: f1-libas, ust: f1, tur: olgu, baslik: "Beden değişir, ruh kalır", olgu: bedenin-yenilenmesi, ozellik: "bedenin ömür boyu defalarca değişmesi",
+     etiket: "Her ruh kaç sene yaşamışsa o kadar beden değiştirdiği hâlde aynen bâkî kalmış. Hayatta ceset libasını yavaş yavaş değiştirir, ölümde birden soyunur; bütünüyle çıplak kalmak da bekasına dokunmaz, mahiyetini bozmaz",
+     metin_id: sozler/29/maksad-02/esas-01/menba-01/c003..c005}
+  - {id: f1-hane, ust: f1, tur: hakikat, etiket: "Ceset ruhla ayakta durur, ruh cesetle değil",
+     alt: "Ceset dağılıp toplansa da ruhun istiklaline zarar vermez. Ceset ruhun libası değil hanesi, yuvası; libası latif bir gılafı, bir misalî bedenidir. Ölüm vakti bütünüyle çıplak kalmaz: yuvasından çıkar, misalî bedenini giyer",
+     metin_id: sozler/29/maksad-02/esas-01/menba-01/c006..c011}
+  - {id: f2, ust: f, tur: hakikat, etiket: "İkinci Menba, dış âlem: tekrar tekrar görülen olaylardan ve münasebetlerden doğan tecrübî bir hüküm",
+     metin_id: sozler/29/maksad-02/esas-01/menba-02/c001..c018}
+  - {id: f2-tek, ust: f2, tur: hakikat, baslik: "Kaide",
+     etiket: "Bir tek ruhun ölümden sonra bekası anlaşılsa bütün ruhlarınki anlaşılır: mantıkça zâtî bir hassa bir tek fertte görülse bütün fertlerde vardır",
+     metin_id: sozler/29/maksad-02/esas-01/menba-02/c003..c005}
+  - {id: f2-amerika, ust: f2, tur: temsil,
+     etiket: "Yeni Dünya, yani Amerika'nın ve orada insanlar bulunduğunun hiç şüphe götürmemesi gibi, vefat etmiş insanların ruhları melekût ve ruhlar âleminde pek çoktur ve bizimle münasebettedir: manevi hediyelerimiz onlara gider, nuranî feyizleri bize gelir",
+     metin_id: sozler/29/maksad-02/esas-01/menba-02/c006..c007}
+  - {id: f2-fena, ust: f2, tur: hakikat, duzen: sutunlar, etiket: "İnsanın ölümden sonra bâkî kalan esası ruhtur. Fenası iki yolla olabilirdi, ikisi de kapalı:",
+     metin_id: sozler/29/maksad-02/esas-01/menba-02/c008..c018}
+  - {id: f2-dagilma, ust: f2-fena, tur: hakikat, etiket: "Dağılıp bozulmak", olgu: degisip-gecme, ozellik: "bozulup dağılmanın çok parçalı, birleşik şeylere has olması",
+     alt: "Bozulmak çokluğun, birleşik şeylerin hâlidir; ruh basittir, birliği var. Hayat da çoklukta bir birlik ve bir nevi beka sağlar: birlik ve beka ruhta esas, ondan çokluğa geçer",
+     metin_id: sozler/29/maksad-02/esas-01/menba-02/c010..c016}
+  - {id: f2-idam, ust: f2-fena, tur: hakikat, etiket: "Yok edilmek", esma: [Cevvâd-ı Mutlak],
+     alt: "Cevvâd-ı Mutlak'ın sınırsız merhameti ve nihayetsiz cömertliği, verdiği varlık nimetini ona bu kadar müştak ve lâyık insan ruhundan geri almaya müsaade etmez",
+     metin_id: sozler/29/maksad-02/esas-01/menba-02/c017..c018}
+  - {id: f3, ust: f, tur: hakikat, etiket: "Üçüncü Menba: ruh; hayatlı, şuurlu, nuranî, haricî vücut giydirilmiş, küllîleşmeye istidatlı bir emrî kanundur",
+     metin_id: sozler/29/maksad-02/esas-01/menba-03/c001..c008}
+  - {id: f3-tur, ust: f3, tur: olgu, olgu: dogum-ve-nesil, ozellik: "fertler ve suretler değişirken türün hakikatinin sürmesi",
+     etiket: "En zayıf emrî kanunlar bile sabit kalıyor: değişen bütün türlerde, bütün değişmeler içinde yuvarlanarak suret değiştirip ölmeden kalan sabit bir hakikat var",
+     metin_id: sozler/29/maksad-02/esas-01/menba-03/c002..c003}
+  - {id: f3-insan, ust: f3, tur: netice, esma: [Fâtır-ı Zülcelâl, Allah],
+     etiket: "Her insan mahiyetinin câmiiyeti ve küllî şuuruyla tek şahısken bir tür hükmünde; türde geçerli kanun onda da geçerli. Fâtır-ı Zülcelâl onu câmi' bir ayna, küllî bir ubûdiyetle yarattığından ruhu yüz binler suret değiştirse de Allah'ın emriyle, izniyle daima bâkîdir",
+     metin_id: sozler/29/maksad-02/esas-01/menba-03/c004..c008}
+  - {id: f4, ust: f, tur: hakikat, etiket: "Dördüncü Menba: türlerde hükmeden kanunlar ruha benzer; ikisi de emir âleminden ve iradeden gelir. O kanun haricî vücut giyseydi türün ruhu olurdu; hiçbir değişme onun birliğini bozmaz, daima bâkîdir",
+     metin_id: sozler/29/maksad-02/esas-01/menba-04/c001..c012}
+  - {id: f4-incir, ust: f4, tur: olgu, olgu: [tohumun-agaci-tasimasi, incir-ve-zeytin], ozellik: "ağaç ölse de kuruluş kanununun zerre gibi çekirdeğinde kalması",
+     etiket: "Bir incir ağacı ölüp dağılsa, ruhu hükmündeki kuruluş kanunu zerre gibi bir çekirdeğinde ölmeden kalır",
+     metin_id: sozler/29/maksad-02/esas-01/menba-04/c004}
+  - {id: f4-n, ust: f4, tur: netice, ayet: "İsrâ 85",
+     etiket: "En âdi emrî kanunlar bekayla alâkadarsa insan ruhu ebedle alâkadar olmalı. O, emir âleminden gelmiş şuurlu, hayatlı bir kanundur; Ezelî Kudret ona haricî vücut giydirmiş. Kardeşi olan şuursuz kanunlardan vücuduyla kuvvetli, şuuruyla yüce, hayatıyla daha daimî ve kıymetli",
+     metin_id: sozler/29/maksad-02/esas-01/menba-04/c005..c012}
+
+  # İkinci Maksad, İkinci Esâs: Birinci–Dokuzuncu Medâr
+  - {id: g, ust: kok, tur: hakikat, kisa: "On medâr", etiket: "İkinci Esâs: ebedî saadeti gerektiren var; on menba ve medârdan süzülen bir hads",
+     metin_id: [sozler/29/maksad-02/esas-02/c010..c011, sozler/29/maksad-02/esas-02/medar-01/c001..c008, sozler/29/maksad-02/esas-02/medar-02/c001..c004, sozler/29/maksad-02/esas-02/medar-03/c001..c008, sozler/29/maksad-02/esas-02/medar-04/c001..c015, sozler/29/maksad-02/esas-02/medar-05/c001..c003, sozler/29/maksad-02/esas-02/medar-06/c001..c011, sozler/29/maksad-02/esas-02/medar-07/c001..c004, sozler/29/maksad-02/esas-02/medar-08/c001..c007, sozler/29/maksad-02/esas-02/medar-09/c001..c005, sozler/29/maksad-02/esas-02/medar-10/c046..c047]}
+  - {id: g-tablo, ust: g, tur: hakikat, duzen: karsilastirma, kisa: "Medâr",
+     etiket: "İlk sekiz medâr kâinata ve insana bakar (çoğunu Onuncu Söz'ün bir hakikati açar)",
+     metin_id: [sozler/29/maksad-02/esas-02/medar-01/c001..c008, sozler/29/maksad-02/esas-02/medar-02/c001..c004, sozler/29/maksad-02/esas-02/medar-03/c001..c008, sozler/29/maksad-02/esas-02/medar-04/c001..c015, sozler/29/maksad-02/esas-02/medar-05/c001..c003, sozler/29/maksad-02/esas-02/medar-06/c001..c011, sozler/29/maksad-02/esas-02/medar-07/c001..c004, sozler/29/maksad-02/esas-02/medar-08/c001..c007]}
+  - {id: g1, ust: g-tablo, tur: hakikat, etiket: "1. Nizam", metin_id: sozler/29/maksad-02/esas-02/medar-01/c001..c008,
+     okunuslar: [{nazar: gorunen, metin_id: sozler/29/maksad-02/esas-02/medar-01/c001..c003,
+                  etiket: "Bütün kâinatta tam bir nizam, kasıtlı bir intizam; her şeyde kasıt, irade, ihtiyar ve hikmet parıltısı"},
+                 {nazar: yoksa, metin_id: sozler/29/maksad-02/esas-02/medar-01/c004..c006,
+                  etiket: "O esaslı nizam zayıf bir suretten ibaret, yalancı ve esassız kalır; ruhu olan maneviyat, bağlar ve nispetler heba olur"},
+                 {nazar: demek, metin_id: sozler/29/maksad-02/esas-02/medar-01/c007..c008,
+                  etiket: "Nizamı nizam eden ebedî saadettir; âlemin nizamı ona işaret eder"}]}
+  - {id: g2, ust: g-tablo, tur: hakikat, etiket: "2. Hikmet", metin_id: sozler/29/maksad-02/esas-02/medar-02/c001..c004,
+     okunuslar: [{nazar: gorunen, metin_id: sozler/29/maksad-02/esas-02/medar-02/c001, etiket: "Kâinatın yaratılışında tam bir hikmet"},
+                 {nazar: yoksa, metin_id: sozler/29/maksad-02/esas-02/medar-02/c003, etiket: "Apaçık sabit olan hikmetleri ve faydaları inatla inkâr etmek gerekir"},
+                 {nazar: demek, metin_id: [sozler/29/maksad-02/esas-02/medar-02/c002, sozler/29/maksad-02/esas-02/medar-02/c004],
+                  etiket: "İlâhî Hikmet, her yerde gözettiği fayda ve hikmetlerin diliyle ebedî saadeti ilan eder (Onuncu Söz, Onuncu Hakikat)"}]}
+  - {id: g3, ust: g-tablo, tur: hakikat, etiket: "3. Abes ve israf yok", esma: [Sâni'-i Zülcelâl], olgu: uzuvlarin-tenasubu, ozellik: "yaratılışta en kısa yolun ve en hafif suretin seçilmesi; insanın uzuvlarında israf bulunmaması",
+     metin_id: sozler/29/maksad-02/esas-02/medar-03/c001..c008,
+     okunuslar: [{nazar: gorunen, metin_id: [sozler/29/maksad-02/esas-02/medar-03/c001..c002, sozler/29/maksad-02/esas-02/medar-03/c005], esma: [Sâni'-i Zülcelâl],
+                  etiket: "Her şeyin yaratılışında en kısa yol, en yakın cihet, en hafif suret, en güzel keyfiyet seçilmiş; bir şeye yüz vazife, ince bir şeye bin meyve takılmış. Uzuvların faydalarını inceleyen fen de insanda israf olmadığına şahit: istidatları ve emelleri de israf edilmeyecek"},
+                 {nazar: yoksa, metin_id: [sozler/29/maksad-02/esas-02/medar-03/c004, sozler/29/maksad-02/esas-02/medar-03/c007],
+                  etiket: "Dönmemek üzere yokluk her şeyi abes ve israf eder; insanın mahiyetini teşkil eden yüce emeller kurur, heba olur"},
+                 {nazar: demek, metin_id: [sozler/29/maksad-02/esas-02/medar-03/c003, sozler/29/maksad-02/esas-02/medar-03/c006, sozler/29/maksad-02/esas-02/medar-03/c008],
+                  etiket: "İnsandaki tekemmül meyli bir kemalin varlığını, saadet meyli ebedî saadete namzet olduğunu gösterir (Onbirinci Hakikat)"}]}
+  - {id: g4, ust: g-tablo, tur: hakikat, etiket: "4. Küçük kıyametler", olgu: [gece-gunduz, mevsimler, bedenin-yenilenmesi, baharda-canlanma], ozellik: "gece ile gündüzün, kış ile baharın, uyku ile uyanmanın, bedenin zerrelerinin yenilenmesinin birer küçük kıyamet ve haşir olması",
+     metin_id: sozler/29/maksad-02/esas-02/medar-04/c001..c015,
+     okunuslar: [{nazar: gorunen, metin_id: sozler/29/maksad-02/esas-02/medar-04/c002..c006, esma: [Allah],
+                  etiket: "Gün, sene, insan ömrü ve dünyanın devri, haftalık saatin saniye, dakika, saat ve gün çarkları gibi birbirini haber verir: geceden sonra sabah, kıştan sonra bahar. İnsan her gece bir nevi ölür, her sabah dirilir; beş altı senede bütün zerrelerini değiştirir. Her baharda üç yüz binden çok bitki ve hayvan türü haşrolur"},
+                 {nazar: demek, metin_id: [sozler/29/maksad-02/esas-02/medar-04/c001, sozler/29/maksad-02/esas-02/medar-04/c007..c015], esma: [Sâni'-i Hakîm],
+                  etiket: "Büyük kıyameti haber verirler. Türlerde kökler aynen, yaprak ve çiçekler misliyle döner; insanın ise bir ferdi başkasının bir türü gibidir: fikri geçmişi ve geleceği kuşatır, dünyayı yutsa doymaz. Öyleyse her insan aynıyla haşredilecek (Dokuzuncu Hakikat)"}]}
+  - {id: g5, ust: g-tablo, tur: hakikat, etiket: "5. İnsanın istidadı", metin_id: sozler/29/maksad-02/esas-02/medar-05/c001..c003,
+     okunuslar: [{nazar: gorunen, metin_id: sozler/29/maksad-02/esas-02/medar-05/c001,
+                  etiket: "Ruhun cevherinde sınırsız istidatlar, onlarda kabiliyetler, onlardan meyiller, emeller ve fikirler: hepsi görünen âlemin arkasındaki ebedî saadete el uzatmış, göz dikmiş"},
+                 {nazar: demek, metin_id: sozler/29/maksad-02/esas-02/medar-05/c002..c003,
+                  etiket: "Hiç yalan söylemeyen fıtratın bu sarsılmaz meyli, ebedî saadetin geleceğine dair vicdana kat'î bir hads verir (Onbirinci Hakikat)"}]}
+  - {id: g6, ust: g-tablo, tur: hakikat, etiket: "6. Rahmet", metin_id: sozler/29/maksad-02/esas-02/medar-06/c001..c011,
+     okunuslar: [{nazar: gorunen, metin_id: [sozler/29/maksad-02/esas-02/medar-06/c001, sozler/29/maksad-02/esas-02/medar-06/c005], esma: [Rahmân, Rahîm, Sâni'-i Zülcemâl],
+                  etiket: "Varlıkların Sâni'-i Zülcemâl'inin rahmeti güneşten daha parlak, sabit bir hakikat"},
+                 {nazar: yoksa, metin_id: [sozler/29/maksad-02/esas-02/medar-06/c003..c004, sozler/29/maksad-02/esas-02/medar-06/c006..c009],
+                  etiket: "Bütün nimetler azaba döner, görünen rahmeti inkâr etmek gerekir. Rahmetin en latif eserlerinden aşk en büyük musibet, şefkat en büyük illet, akıl en büyük bela olur"},
+                 {nazar: demek, metin_id: [sozler/29/maksad-02/esas-02/medar-06/c002, sozler/29/maksad-02/esas-02/medar-06/c010..c011],
+                  etiket: "Nimeti nimet eden, varlıkları ebedî ayrılığın feryadından kurtaran ebedî saadeti rahmet insandan esirgemez (İkinci Hakikat)"}]}
+  - {id: g7, ust: g-tablo, tur: hakikat, etiket: "7. Güzellikler", metin_id: sozler/29/maksad-02/esas-02/medar-07/c001..c004,
+     okunuslar: [{nazar: gorunen, metin_id: sozler/29/maksad-02/esas-02/medar-07/c001, esma: [Sâni'-i Zülcelâl],
+                  etiket: "Kâinattaki bütün letafetler, güzellikler, kemaller, cezbeler, iştiyaklar ve merhametler birer manevi kelime: Sâni'-i Zülcelâl'in lütuf ve kereminin cilvelerini kalbe gösterir"},
+                 {nazar: demek, metin_id: sozler/29/maksad-02/esas-02/medar-07/c002..c004,
+                  etiket: "Âlemde bir hakikat varsa hakiki rahmet vardır; hakiki rahmet varsa ebedî saadet olacaktır (Dördüncü ve İkinci Hakikat)"}]}
+  - {id: g8, ust: g-tablo, tur: hakikat, etiket: "8. Vicdan", olgu: cekim-kuvvetleri, ozellik: "çekilmenin ancak bir çekenin çekmesiyle olması",
+     metin_id: sozler/29/maksad-02/esas-02/medar-08/c001..c007,
+     okunuslar: [{nazar: gorunen, metin_id: sozler/29/maksad-02/esas-02/medar-08/c002..c004,
+                  etiket: "Kendi uyanık vicdanını dinleyen 'Ebed! Ebed!' sesini işitir; bütün kâinat ona verilse ebede olan ihtiyacının yeri dolmaz"},
+                 {nazar: demek, metin_id: [sozler/29/maksad-02/esas-02/medar-08/c001, sozler/29/maksad-02/esas-02/medar-08/c005..c007],
+                  etiket: "Vicdan ebed için yaratılmış; bu çekiliş ancak hakiki bir gayenin, cazibeli bir hakikatin çekmesiyle olabilir (Onbirinci Hakikat'in sonu)"}]}
+  - {id: g-nebi, ust: g, tur: sahit, baslik: "Dokuzuncu Medâr",
+     etiket: "Doğru sözlü, doğruluğu tasdik edilmiş Muhammed-i Arabî'nin (asm) haberi: sözleri ebedî saadetin kapılarını açar, ona açılan birer penceredir. Bütün nebîlerin icmaı ve velîlerin tevatürü elinde; bütün davaları İlâhî Tevhid'den sonra haşirde ve saadette toplanır. Bu kuvveti ne sarsabilir? (Onuncu Söz, Onikinci Hakikat)",
+     metin_id: sozler/29/maksad-02/esas-02/medar-09/c001..c005}
+  - {id: g-netice, ust: g, tur: netice, esma: [Sâni'-i Zülcelâl, Hakîm, Rahîm, Hafîz, Âdil],
+     etiket: "On medâr (onuncusu Kur'an'ın haberi, sonraki kapıda) kat'î bir hads ve pek kuvvetli bir bürhan verir; Hakîm, Rahîm, Hafîz, Âdil gibi isimlerin çoğu da haşri ve ebedî saadeti ister. Kıyameti gerektiren hiçbir şüphe bırakmayacak kadar kuvvetli",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c046..c047}
+
+  # Onuncu Medâr
+  - {id: h, ust: kok, tur: hakikat, kisa: "Kur'an'ın iki kıyası", etiket: "Onuncu Medâr: Kur'an'ın kat'î haberi ve aklî bürhanları",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c001..c045}
+  - {id: h-haber, ust: h, tur: sahit, ayet: "Yâsîn 79, Nûh 14, Fussilet 46",
+     etiket: "On üç asırdır i'câzını koruyan Kur'an'ın (Yirmibeşinci Söz) yalnız haberi bile cismanî haşrin keşşafı, âlemin kapalı tılsımının anahtarı; tefekküre çağırıp göz önüne koyduğu aklî bürhanlar binlerce. Bunlardan biri temsilî bir kıyas (Nokta Risalesi'nden), biri adalete işaret eden bir delil",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c001..c005}
+  - {id: h-ula, ust: h, tur: hakikat, etiket: "Temsilî kıyas: birinci yaratılış ikinci yaratılışı gösterir",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c006..c029}
+  - {id: h-nutfe, ust: h-ula, tur: olgu, olgu: [insanin-sekillenmesi, omrun-evreleri], ozellik: "nutfeden insan suretine her tavrın kendine mahsus kanunları ve düzenli hareketi",
+     etiket: "İnsan nutfeden alakaya, mudgaya, kemik ve ete, insan suretine geçer; her tavır ince düsturlara bağlı, cam gibi altından bir kasıt, irade, ihtiyar ve hikmet gösterir",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c006..c008}
+  - {id: h-beden, ust: h-ula, tur: olgu, olgu: [bedenin-yenilenmesi, hucre], ozellik: "dağılan hücrelerin yerini rızıkla gelen yeni zerrelerin doldurması", esma: [Sâni'-i Hakîm, Rezzâk-ı Hakîkî],
+     etiket: "Bu vücut her sene bir libas gibi değiştirilir; düzenle yıkılan hücrelerin tamiri için rızık, uzuvların ayrı ayrı ihtiyacına göre bir kanunla dağıtılır",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c009..c011}
+  - {id: h-rizik, ust: h-ula, tur: olgu, olgu: [zerrelerin-dolasimi, besinin-bedene-donusmesi], ozellik: "havada, toprakta ve suda dağılmış zerrelerin toplanıp canlıya geçmesi, sindirilip uzuvlara dağılması", esma: [Rezzâk-ı Hakîm, Fâil-i Muhtar, Rezzâk-ı Hakîkî],
+     etiket: "Havada, toprakta, suda dağılmış zerreler emir almış bir kafile gibi toplanır; cansızlar âleminden canlılar âlemine girer, bedende dört mutfakta pişer, dört değişimden ve dört süzgeçten geçip muhtaç uzuvlara yayılır",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c012..c015}
+  - {id: h-goz, ust: h-ula, tur: hakikat, esma: [Sâik-i Hakîm],
+     etiket: "Hangi zerreye bakılsa görerek, işiterek, bilerek sevk ediliyor: kör tesadüf, sağır tabiat, şuursuz sebepler ona karışamaz. Girdiği her tavrın kanununa göre muntazam adım atar; sonunda lâyık makamına, meselâ Tevfik'in göz bebeğine girip oturur, çalışır",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c016..c019}
+  - {id: h-kader, ust: h-goz, tur: netice,
+     etiket: "O zerreler baştan belirli, vazifeli, o makama namzetti: alınlarında 'filan hücrenin rızkı olacak' yazılı gibi. Bu, herkesin rızkının kader kalemiyle alnında, adının da rızkının üstünde yazılı olduğuna işaret eder",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c020..c021}
+  - {id: h-uhra, ust: h-ula, tur: netice, ayet: "Yâsîn 79", esma: [Sâni'-i Zülcelâl],
+     etiket: "Zerrelerden gezegenlere bütün varlıkları elinde tutup intizam ve mîzanla döndüren Sâni'-i Zülcelâl ikinci yaratılışı yapmaz ya da yapamaz mı? Kur'an hikmetli birinci yaratılışı göz önüne koyup haşirdeki ikinciyi ona benzetir, akıldan uzak görmeyi giderir",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c022..c024}
+  - {id: h-tabur, ust: h-ula, tur: temsil, ayet: "Rûm 27", esma: [Hàlık-ı Zülcelâl],
+     etiket: "İstirahate dağılan taburun bir boruyla bayrak altında toplanması, yeni bir tabur kurmaktan çok kolay. Bir bedende birbirine alışmış asıl zerrelerin Hz. İsrâfil'in Sûr'uyla Hàlık-ı Zülcelâl'in emrine 'Lebbeyk' deyip toplanması da aklen ilk yaratılıştan daha kolay",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c025..c026}
+  - {id: h-acb, ust: h-tabur, tur: hakikat, esma: [Sâni'-i Hakîm],
+     etiket: "Belki bütün zerrelerin toplanması da gerekmez: çekirdek ve tohum hükmündeki asıl zerreler (hadisteki acbü'z-zeneb) ikinci yaratılışa yeterli temeldir; Sâni'-i Hakîm bedeni onların üstüne bina eder",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c027..c029}
+  - {id: h-adl, ust: h, tur: hakikat, ayet: "Fussilet 46", etiket: "Adlî kıyas: burada görünmeyen adalet başka bir toplanma yeri ister",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c030..c044}
+  - {id: h-zulum, ust: h-adl, tur: eksik,
+     etiket: "Zalim, günahkâr, gaddar insanlar refah ve rahatla; mazlum, dindar insanlar zahmet ve zilletle ömür geçirir; ölüm gelip ikisini eşitler. Bu eşitliğin bir sonu olmasa zulüm görünür",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c031..c033}
+  - {id: h-mahkeme, ust: h-adl, tur: ister,
+     etiket: "Zulümden uzak oldukları kâinatın şehadetiyle sabit İlâhî Adalet ve Hikmet bunu kabul etmez: biri cezasını, öteki mükâfatını görsün; beşer istidadına uygun karşılığı alıp tam adalete medar, hikmetli varlıkların büyük kardeşi olsun",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c034..c035}
+  - {id: h-cevher, ust: h-adl, tur: netice,
+     etiket: "Bu dünya, insanın ruhundaki sayısız istidadın sünbüllenmesine yetmez. Cevheri büyük, öyleyse ebede namzet; mahiyeti yüce, öyleyse cinayeti de büyük: başıboş kalamaz, mutlak yokluğa kaçamaz. Cehennem ağzını, Cennet nazlı kucağını açmış bekliyor (Onuncu Söz, Üçüncü Hakikat)",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c036..c044}
+  - {id: h-vazife, ust: h, tur: vazife, etiket: "Bunlar iki misal: aklî bürhanlar taşıyan öteki âyetleri de kıyas et, araştır",
+     metin_id: sozler/29/maksad-02/esas-02/medar-10/c045}
+
+  # İkinci Maksad, Üçüncü Esâs
+  - {id: i, ust: kok, tur: hakikat, kisa: "Kudret", etiket: "Üçüncü Esâs: Fâil muktedirdir",
+     metin_id: [sozler/29/maksad-02/esas-03/c001..c015, sozler/29/maksad-02/esas-03/mesele-01/c001..c018, sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c001..c024, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/c001..c004, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c001..c004, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-05/c001..c006, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c001..c018, sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c001..c011]}
+  - {id: i-kadir, ust: i, tur: hakikat, esma: [Kadîr, Kadîr-i Zülcelâl], olgu: [baharda-canlanma, degisip-gecme], ozellik: "her asır, sene ve günde yeni ve muntazam bir dünyanın gelip değişmesi; baharın bir tek çiçek gibi yere takılması",
+     etiket: "Haşri yapacak Zât'ın kudretinde noksan yok; en büyük ile en küçük O'na göre bir, bir bahar bir çiçek kadar kolay. Her asırda bir dünya, her senede bir kâinat, her günde bir âlem yaratıp zaman ipine asan, yüz bin haşir nakışlı koca baharı yerin başına bir tek çiçek gibi takan Zât için 'kıyameti nasıl getirecek' denilir mi?",
+     metin_id: sozler/29/maksad-02/esas-03/c001..c008}
+  - {id: i-ayet, ust: i, tur: hakikat, ayet: "Lokmân 28",
+     etiket: "Âyet ilan ediyor: hiçbir şey O'nun kudretine ağır gelmez, sayısız fert bir tek fert gibi kolay gelir. Hakikati Onuncu Söz'ün Hâtimesi'nde, Nokta Risalesi'nde ve Yirminci Mektup'ta; burada üç mes'ele ile",
+     metin_id: [sozler/29/maksad-02/esas-03/c009..c011, sozler/29/maksad-02/esas-03/c015]}
+  - {id: i1, ust: i, tur: hakikat, baslik: "Birinci Mes'ele",
+     etiket: "Kudret zâtîdir, acz giremez: Zât'ın zarurî lâzımıdır, ondan ayrılamaz. Zıddı olan acz Zât'a ârız olamaz (iki zıt bir araya gelirdi), kudretin içine de giremez; öyleyse o kudrette mertebe olmaz",
+     metin_id: [sozler/29/maksad-02/esas-03/c012, sozler/29/maksad-02/esas-03/mesele-01/c001..c018]}
+  - {id: i1-derece, ust: i1, tur: olgu, olgu: sicaklik-dereceleri, ozellik: "sıcaklığın derecelerinin soğukluğun girmesiyle olması",
+     etiket: "Her şeyin mertebeleri zıddının girmesiyle olur: sıcaklığın dereceleri soğukluğun, güzelliğin dereceleri çirkinliğin girmesiyle. Mümkün varlıklarda zıtlar birbirine girebildiğinden mertebeler doğmuş, âlemin değişmeleri ortaya çıkmış",
+     metin_id: sozler/29/maksad-02/esas-03/mesele-01/c008..c011}
+  - {id: i1-n, ust: i1, tur: netice, esma: [Vâhid-i Ehad],
+     etiket: "Mertebesi olmayan kudrete göre her şey bir: zerreler yıldızlar gibi, bütün insanların haşri bir tek nefsin ihyası gibi, bir bahar bir çiçek gibi kolay. Yaratılış Vâhid-i Ehad'e verilse bütün eşya bir şey kadar kolay, sebeplere verilse bir tek çiçek bir bahar kadar ağır (Yirmiikinci Söz, Yirminci Mektup)",
+     metin_id: sozler/29/maksad-02/esas-03/mesele-01/c012..c018}
+  - {id: i2, ust: i, tur: hakikat, baslik: "İkinci Mes'ele",
+     etiket: "Kudret eşyanın melekûtiyetine taalluk eder, mâniler giremez",
+     metin_id: [sozler/29/maksad-02/esas-03/c013, sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c001..c024]}
+  - {id: i2-ayna, ust: i2, tur: temsil, duzen: sutunlar, etiket: "Kâinatın ayna gibi iki yüzü var",
+     metin_id: sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c002..c019}
+  - {id: i2-mulk, ust: i2-ayna, tur: hakikat, etiket: "Mülk: aynanın renkli yüzü", esma: [Sâni'-i Zülcelâl, Ehad],
+     alt: "Zıtların dolaştığı yer: güzel ile çirkin, hayır ile şer, küçük ile büyük, ağır ile kolay. Azamet ve izzet istediğinden zâhirî sebepler Kudret'in tasarrufuna perde edilmiş, zâhir akla hasis görünen işlere bizzat dokunması görünmesin diye. Ama onlara hakiki tesir verilmemiş; Ehadiyet'in birliği öyle ister",
+     metin_id: [sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c003, sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c005..c011]}
+  - {id: i2-melekut, ust: i2-ayna, tur: hakikat, etiket: "Melekûtiyet: aynanın parlak yüzü", esma: [Hàlık],
+     alt: "Her şeyde parlak ve temiz; teşahhusların renkleri ona karışmaz. Vasıtasız, kendi Hàlık'ına dönük: sebepler ve illetler zinciri yok, eğri büğrüsü yok, mâniler karışamaz; zerre Güneş'e kardeş olur",
+     metin_id: [sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c004, sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c012..c019]}
+  - {id: i2-n, ust: i2, tur: netice, baslik: "Elhâsıl",
+     etiket: "Kudret basit, nihayetsiz, zâtî; taalluk ettiği yer vasıtasız, lekesiz, isyansız. O dairede büyük küçüğe büyüklenemez, cemaat ferde üstün gelemez, küll cüz'den fazla nazlanamaz",
+     metin_id: sozler/29/maksad-02/esas-03/ikinci-mesele-ki/c020..c024}
+  - {id: i3, ust: i, tur: hakikat, baslik: "Üçüncü Mes'ele",
+     etiket: "Kudretin nisbeti kanunîdir: çoğa aza, büyüğe küçüğe bir bakar; cüz' külle eşit gelir",
+     metin_id: [sozler/29/maksad-02/esas-03/c014, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/c001..c004, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c001..c004, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-05/c001..c006, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c001..c018]}
+  - {id: i3-sir, ust: i3, tur: temsil, duzen: sutunlar, etiket: "Kâinatta altı emir çoğu aza, büyüğü küçüğe eşit kılar; altı temsil bu derin meseleyi zihne yaklaştırır",
+     metin_id: [sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/c003..c004, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c001..c004, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c001..c002, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-05/c001..c006, sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c001..c002]}
+  - {id: s-seffaf, ust: i3-sir, tur: temsil, baslik: "Şeffafiyet sırrı", olgu: gunesin-aksi, ozellik: "güneşin aksinin denizin yüzünde de her damlasında da bölünmeden ve eksilmeden aynı olması",
+     etiket: "Güneş'in aksi denizin yüzünde de her damlasında da aynı; yer parça parça camlardan olsa her parçada engelsiz, bölünmeden, eksilmeden bir olur. Güneş ihtiyar sahibi olup ışığını iradesiyle verseydi, bütün yere verdiği feyiz bir zerreye verdiğinden ağır olmazdı",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-01/c001..c004}
+  - {id: s-mukabele, ust: i3-sir, tur: temsil, baslik: "Mukabele sırrı", olgu: aynalarda-aks, ozellik: "merkezdeki mumun çevredeki her aynaya aynı nispette yansıması",
+     etiket: "İnsanlardan büyük bir halka: ortadakinin elinde bir mum, çevredekilerin elinde birer ayna. Mumun aynalara verdiği feyiz engelsiz, bölünmeden, eksilmeden birdir",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-02/c001..c002}
+  - {id: s-muvazene, ust: i3-sir, tur: temsil, baslik: "Muvazene sırrı", olgu: terazi-ve-denge, ozellik: "kefelerdeki eşit ağırlık ne olursa olsun aynı kuvvetin terazinin dengesini değiştirmesi",
+     etiket: "Pek büyük, hakiki ve hassas bir terazinin iki gözünde iki güneş de olsa iki yumurta, iki zerre de olsa aynı kuvvetle biri göğe, biri yere iner",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-03/c001..c002}
+  - {id: s-intizam, ust: i3-sir, tur: temsil, baslik: "İntizam sırrı", olgu: kucuk-kuvvetle-gemi, ozellik: "en büyük geminin en küçük oyuncak gibi çevrilebilmesi",
+     etiket: "En büyük bir gemi en küçük bir oyuncak gibi çevrilebilir",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-04/c001..c002}
+  - {id: s-tecerrud, ust: i3-sir, tur: temsil, baslik: "Tecerrüd sırrı", olgu: buyuk-ve-kucuk-canli, ozellik: "iğne gibi balık ile balinanın, mikrop ile gergedanın aynı hayvanî mahiyeti taşıması",
+     etiket: "Teşahhuslardan soyutlanmış bir mahiyet en küçük ferdine de en büyüğüne de eksilmeden, bölünmeden bir bakar: iğne gibi balık balina gibi, mikrop gergedan gibi aynı mahiyeti taşır",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-05/c001..c006}
+  - {id: s-itaat, ust: i3-sir, tur: temsil, baslik: "İtaat sırrı",
+     etiket: "Bir kumandan 'Arş!' emriyle bir neferi yürüttüğü gibi aynı emirle bir orduyu yürütür",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c001..c002}
+  - {id: i3-itaat, ust: i3, tur: hakikat, duzen: akis,
+     etiket: "İtaat sırrının hakikati: her şeyin bir kemal noktası var. Ona yönelen şu dört hâl, Cenâb-ı Hakk'ın tekvinî emirlerine eşya tarafından itaatin çekirdekleri; varlıkların mutlak kemali varlık, hususi kemali istidadını fiile çıkaran varlıktır. Bütün kâinatın 'Kün' emrine itaati bir zerrenin itaati gibi",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c003..c012}
+  - {id: it-meyil, ust: i3-itaat, tur: hakikat, etiket: "Meyil", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c004}
+  - {id: it-ihtiyac, ust: i3-itaat, tur: hakikat, etiket: "İhtiyaç: katlanmış meyil", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c005}
+  - {id: it-istiyak, ust: i3-itaat, tur: hakikat, etiket: "İştiyak: katlanmış ihtiyaç", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c006}
+  - {id: it-incizab, ust: i3-itaat, tur: hakikat, etiket: "İncizab: katlanmış iştiyak", metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c007}
+  - {id: i3-su, ust: i3, tur: olgu, olgu: suyun-donarken-genlesmesi, ozellik: "latif suyun donma emrini alınca demiri parçalaması",
+     etiket: "Latif su nazik bir meyille donma emrini aldığı vakit demiri parçalar: itaat sırrının kuvveti",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c013}
+  - {id: i3-n, ust: i3, tur: netice,
+     etiket: "Nâkıs, sınırlı, zayıf, hakiki tesiri olmayan varlıkların fiilinde bu görünüyorsa, nihayetsiz, ezelî ve ebedî kudrete göre elbette her şey eşit; hiçbir şey ağır gelmez. Gaflet olunmasın: o kudret bu altı sırrın küçük mîzanlarıyla tartılmaz; yalnız anlayışa yaklaştırmak ve uzak görmeyi gidermek için anılırlar",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-mesele-ki/temsil-06/c014..c018}
+  - {id: i-n, ust: i, tur: netice, baslik: "Üçüncü Esâs'ın hülâsası", ayet: "Lokmân 28", olgu: sinekler, ozellik: "bir sineğin baharda ihyası",
+     etiket: "Kudret nihayetsiz ve Zât'a lâzım; her şeyin melekûtiyet yüzü ona dönük, ona karşı, dengede, fıtrî şeriata itaatli ve mücerred. Öyleyse haşirde bütün ruh sahiplerinin ihyası baharda bir sineğin ihyasından ağır değil; âyetin fermanı mübalağasız haktır, Fâil muktedirdir",
+     metin_id: sozler/29/maksad-02/esas-03/ucuncu-esasin-netice-ve-hulasasi/c001..c011}
+
+  # İkinci Maksad, Dördüncü Esâs: Birinci ve İkinci Mes'ele
+  - {id: j, ust: kok, tur: hakikat, kisa: "Dünyanın ölümü", etiket: "Dördüncü Esâs, ilk iki mes'ele: dünya ölebilir ve ölecek",
+     metin_id: [sozler/29/maksad-02/esas-04/c001..c006, sozler/29/maksad-02/esas-04/mesele-01/c001..c030, sozler/29/maksad-02/esas-04/mesele-02/c001..c008]}
+  - {id: j-kabil, ust: j, tur: hakikat,
+     etiket: "Haşri gerektiren var, Fâil muktedir; dünyanın da kıyamet ve haşre kabiliyeti var. Dört mes'ele: ölümünün imkânı, ölmesi, âhiret olarak dirilmesinin imkânı, dirilmesi",
+     metin_id: sozler/29/maksad-02/esas-04/c001..c006}
+  - {id: j-tekamul, ust: j, tur: hakikat, duzen: akis, baslik: "Birinci Mes'ele", etiket: "Kâinatın ölümü mümkündür; geniş bir araştırmayla sabit kural:",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c001..c005}
+  - {id: jt-buyume, ust: j-tekamul, tur: hakikat, etiket: "Tekâmül kanununa giren şeyde büyüme var", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c002}
+  - {id: jt-omur, ust: j-tekamul, tur: hakikat, etiket: "Büyüyenin fıtrî bir ömrü var", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c003}
+  - {id: jt-ecel, ust: j-tekamul, tur: hakikat, etiket: "Fıtrî ömrü olanın fıtrî bir eceli var", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c004}
+  - {id: jt-olum, ust: j-tekamul, tur: hakikat, olgu: [olum, omrun-evreleri], ozellik: "büyüyen her şeyin fıtrî ömrünün ve ecelinin olması; ölümden kurtulamaması", etiket: "Ölümün pençesinden kurtulamaz", metin_id: sozler/29/maksad-02/esas-04/mesele-01/c005}
+  - {id: j-insan, ust: j, tur: temsil, olgu: olum, ozellik: "insanın bedeninin yıkılmaktan kurtulamaması",
+     etiket: "İnsan küçük bir âlemdir, yıkılmaktan kurtulamaz; âlem de büyük bir insandır, ölümden kurtulamaz: ölecek, sonra dirilecek ya da yatıp haşir sabahıyla gözünü açacak",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c006..c007}
+  - {id: j-agac, ust: j, tur: temsil, olgu: degisip-gecme, ozellik: "canlı ağacın bozulup dağılmaktan kurtulamaması",
+     etiket: "Kâinatın küçültülmüş bir nüshası olan canlı ağaç dağılmaktan kurtulamaz; yaratılış ağacından dallanan kâinat zinciri de tamir ve yenilenme için dağılmaktan kurtulamaz",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c008}
+  - {id: j-ecel, ust: j, tur: netice, ayet: "Tekvîr 1-3, İnfitâr 1-3", esma: [Sâni'-i Hakîm, Kadîr-i Ezelî],
+     etiket: "Fıtrî ecelinden önce haricî bir hastalık, yıkıcı bir hâdise gelmese ve Sâni'i onu bozmasa bile, fennî bir hesapla da bir gün gelecek: bu âyetlerin manaları Kadîr-i Ezelî'nin izniyle görünecek, dünya denilen büyük insan can çekişip müthiş bir sesle fezayı çınlatarak ölecek, sonra İlâhî emirle dirilecek",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c009..c010}
+  - {id: j-nukte, ust: j, tur: hakikat, etiket: "İnce remizli bir mes'ele: âlem inceldikçe hakikati kuvvetleniyor",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c011..c030}
+  - {id: j-ters, ust: j-nukte, tur: temsil, olgu: donma-ve-erime, ozellik: "suyun kendi zararına donması, buzun kendi zararına erimesi",
+     etiket: "Su kendi zararına donar, buz buzun zararına erir; öz kabuğun zararına kuvvetlenir; lafız mananın zararına kalınlaşır; ruh ceset hesabına zayıflar, ceset ruh hesabına incelir",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c011..c016}
+  - {id: j-latif, ust: j-ters, tur: cozum, olgu: curuyen-maddede-canlilar, ozellik: "cansız, sönmüş, ölmüş parçalarda hayatın durmadan ortaya çıkması",
+     etiket: "Kesif dünya da latif âhiret hesabına, hayat makinesinin işlemesiyle şeffaflaşır: Kudret'in sönmüş, ölmüş parçalara hayat nuru serpmesi, bu kesif âlemi hayatla eritip yandırdığının, ışıklandırıp hakikatini kuvvetlendirdiğinin bir işareti",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c017..c018}
+  - {id: j-kanun, ust: j-nukte, tur: hakikat, duzen: sutunlar, baslik: "Kanun",
+     etiket: "Hakikat ile suret ters orantılıdır: suret kalınlaştıkça hakikat incelir, suret inceldikçe hakikat kuvvet bulur. Tekâmül kanununa giren bütün eşyada geçerli",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c019..c027}
+  - {id: jk-hakikat, ust: j-kanun, tur: hakikat, etiket: "Hakikat", alt: "Ne kadar zayıf olsa da ölmez; teşahhuslarda, suretlerde yolculuk eder, büyür, açılır, genişler",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c019..c021}
+  - {id: jk-suret, ust: j-kanun, tur: hakikat, etiket: "Kabuk ve suret", alt: "Eskir, incelir, parçalanır; büyümüş hakikatin boyuna yakışmak için daha güzel tazelenir",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c022..c023}
+  - {id: j-tazelenme, ust: j-nukte, tur: netice, ayet: "İbrâhîm 48", esma: [Fâtır-ı Zülcelâl],
+     etiket: "Bir zaman gelecek, kâinatın büyük hakikatinin kabuğu ve sureti olan görünen âlem Fâtır-ı Zülcelâl'in izniyle parçalanacak, sonra daha güzel tazelenecek: dünyanın ölümü mümkündür",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-01/c028..c030}
+  - {id: j-vuku, ust: j, tur: hakikat, baslik: "İkinci Mes'ele", etiket: "Dünya ölecek",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-02/c001..c008}
+  - {id: jv-sahit, ust: j-vuku, tur: sahit,
+     etiket: "Bütün semavî dinlerin icmaı, bütün selim fıtratların şehadeti, kâinattaki bütün değişmelerin işareti; asırlar ve seneler sayısınca canlı dünyaların, gezici âlemlerin bu misafirhanede ölmesi",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-02/c002..c003}
+  - {id: jv-sekerat, ust: j-vuku, tur: olgu, baslik: "Can çekişmesi", olgu: [yorungeler, cekim-kuvvetleri], ozellik: "gök cisimlerinin ince ve gizli bir bağla birbirine bağlı olması; birinin mihverinden çıkmasıyla düzenin bozulması",
+     etiket: "Kur'an'ın işaret ettiği suret: kâinatın parçaları ince bir nizam, gizli ve latif bir bağla tutunmuş. Tek bir gök cismi 'Kün' emrini ya da 'Mihverinden çık' hitabını alsa dünya can çekişir: yıldızlar çarpışır, dağlar uçar, denizler yanar, yeryüzü düzlenir",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-02/c004..c007}
+  - {id: jv-calkalama, ust: jv-sekerat, tur: netice, esma: [Kadîr-i Ezelî],
+     etiket: "Kadîr-i Ezelî bu ölümle kâinatı çalkalayıp tasfiye eder: Cehennem ve maddeleri bir tarafa, Cennet ve ona uygun maddeler başka tarafa çekilir, âhiret âlemi ortaya çıkar",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-02/c008}
+
+  # İkinci Maksad, Dördüncü Esâs: Üçüncü ve Dördüncü Mes'ele
+  - {id: k, ust: kok, tur: hakikat, kisa: "Âhiret olarak dirilmesi", etiket: "Dördüncü Esâs, son iki mes'ele: ölen âlem dirilebilir ve dirilecek",
+     metin_id: [sozler/29/maksad-02/esas-04/mesele-03/c001..c040, sozler/29/maksad-02/esas-04/mesele-04/c001..c019]}
+  - {id: k-mumkun, ust: k, tur: hakikat, baslik: "Üçüncü Mes'ele",
+     etiket: "Dirilmesi mümkün: kudrette noksan yok, gerektiren gayet kuvvetli, mesele de mümkün olanlardan. Böyle bir meseleye yalnız mümkün değil, olmuş gözüyle bakılabilir",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c001..c005}
+  - {id: k-iki, ust: k, tur: hakikat, baslik: "Remizli Nükte", olgu: degisip-gecme, ozellik: "zıtların çarpışmasıyla kâinatın sürekli değişmesi",
+     etiket: "Kâinatın her tarafına uzanıp kök atmış iki unsur var. Hayır ile şer, güzel ile çirkin, kemal ile noksan, ziya ile zulmet, hidayet ile dalalet, îmân ile küfür çarpışıyor; kâinat daima değişiyor, çarkları başka bir âlemin mahsullerinin tezgâhı gibi dönüyor",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c006..c008}
+  - {id: k-meyve, ust: k-iki, tur: netice,
+     etiket: "Bâkî âlem bu fâni âlemden yapılacağından o iki unsurun zıt dalları ebede gidecek, birbirinden ayrılıp Cennet ve Cehennem olarak görünecek. İkisi, yaratılış ağacının ebede uzanan dalının iki meyvesi, kâinat zincirinin iki neticesi, olaylar selinin iki mahzeni, lütuf ile kahrın iki tecelli yeri; Kudret eli kâinatı çalkaladığında o iki havuz uygun maddelerle dolacak",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c009..c012}
+  - {id: k-sir, ust: k, tur: hakikat, duzen: akis, baslik: "Nüktenin sırrı", esma: [Hakîm-i Ezelî],
+     etiket: "Hakîm-i Ezelî bu dünyayı tecrübe ve imtihan meydanı, Esmâ-i Hüsnâ'sına ayna, kader ve kudret kalemine sahife olmak için yaratmış; imtihandan başlayıp her biri sonrakine sebep",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c013..c019}
+  - {id: ks-1, ust: k-sir, tur: hakikat, etiket: "İmtihan: büyüyüp gelişme", metin_id: sozler/29/maksad-02/esas-04/mesele-03/c015}
+  - {id: ks-2, ust: k-sir, tur: hakikat, etiket: "İstidatların açılması", metin_id: sozler/29/maksad-02/esas-04/mesele-03/c016}
+  - {id: ks-3, ust: k-sir, tur: hakikat, etiket: "Kabiliyetlerin görünmesi", metin_id: sozler/29/maksad-02/esas-04/mesele-03/c017}
+  - {id: ks-4, ust: k-sir, tur: hakikat, etiket: "Nisbî hakikatlerin ortaya çıkması", metin_id: sozler/29/maksad-02/esas-04/mesele-03/c018}
+  - {id: ks-5, ust: k-sir, tur: hakikat, esma: [Sâni'-i Zülcelâl], etiket: "İsimlerin tecelli nakışlarının görünmesi, kâinatın Samedânî mektuplara dönmesi", metin_id: sozler/29/maksad-02/esas-04/mesele-03/c019}
+  - {id: k-elmas, ust: k, tur: temsil,
+     etiket: "Bu imtihan ve teklif sırrıyla yüce ruhların elmas gibi cevherleri, alçak ruhların kömür gibi maddelerinden süzülüp ayrılır",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c020}
+  - {id: k-hamur, ust: k, tur: hakikat,
+     etiket: "Bunlar gibi daha bilmediğimiz çok ince hikmetler için âlemin değişmesini irade etti: zıtları hikmetle karıştırıp karşı karşıya getirdi; zararı menfaatle, şerri hayırla, çirkini güzelle hamur gibi yoğurup kâinatı değişme kanununa, tekâmül düsturuna bağladı",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c021..c023}
+  - {id: k-bitti, ust: k, tur: hakikat, baslik: "İmtihan kapanınca", esma: [Sâni'-i Kadîr],
+     etiket: "İsimler hükmünü icra etti, kader kalemi yazısını tamamladı, kudret nakışlarını bitirdi, varlıklar vazifesini yaptı, her şey manasını ifade etti, dünya âhiret fidanlarını yetiştirdi, yer Sâni'-i Kadîr'in kudret mucizelerini sergiledi, bu fâni âlem sermedî manzaraların levhalarını zaman şeridine taktı",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c024..c034}
+  - {id: k-tasfiye, ust: k-bitti, tur: ister, esma: [Sâni'-i Zülcelâl, Hàlık-ı Zülcelâl],
+     etiket: "Sâni'-i Zülcelâl'in hikmeti ve inayeti imtihanın neticelerini, tecellilerin ve kader yazılarının hakikatlerini, nakışların asıllarını, hizmetlerin ücretlerini, istidat çekirdeklerinin sünbüllenmesini, büyük bir mahkemeyi, sebepler perdesinin yırtılmasını ister. Kâinatı değişme ve zevalden kurtarıp ebedîleştirmek için zıtları ayıracak: elbette kıyameti koparacak",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c035..c036}
+  - {id: k-hane, ust: k, tur: netice, duzen: sutunlar, esma: [Hakîm-i Ezelî],
+     etiket: "Tasfiyenin neticesi iki hane. Hakîm-i Ezelî sakinlerine ebedî, sabit bir vücut verir: ne dağılır, ne değişir, ne ihtiyarlarlar; çünkü değişmenin sebepleri kalmaz (Yirmisekizinci Söz, İkinci Suâl)",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c037..c040}
+  - {id: kh-cehennem, ust: k-hane, tur: hakikat, etiket: "Cehennem", alt: "Ebedî ve dehşetli bir suret alır; taifeleri âyetin tehdidine mazhar olur", ayet: "Yâsîn 59",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c037}
+  - {id: kh-cennet, ust: k-hane, tur: hakikat, etiket: "Cennet", alt: "Ebedî ve haşmetli bir suret giyer; ehli âyetin selâm hitabına mazhar olur", ayet: "Zümer 73",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-03/c038}
+  - {id: k-vuku, ust: k, tur: hakikat, baslik: "Dördüncü Mes'ele",
+     etiket: "Bu mümkün olacaktır: dünyayı yapan Zât, onu yıktıktan sonra daha güzel bir surette tamir edecek, âhiretten bir menzil yapacak",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-04/c001..c009}
+  - {id: kv-sahit, ust: k-vuku, tur: sahit, esma: [Zât-ı Zülcelâl],
+     etiket: "Başta Kur'an, bütün semavî kitaplar; Zât-ı Zülcelâl'in celâlî ve cemalî vasıfları ve isimleri; nebîlere gönderdiği fermanlardaki va'di: va'detmişse yapacak (Onuncu Söz, Sekizinci Hakikat). Başta Muhammed-i Arabî (asm) bin mucizesinin kuvvetiyle bütün nebîler, velîler, sıddıklar; kâinat da bütün tekvinî âyetleriyle haber veriyor",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-04/c004..c008}
+  - {id: kv-gunes, ust: k-vuku, tur: temsil, olgu: gece-gunduz, ozellik: "batan güneşin sabahleyin yeniden doğması",
+     etiket: "Batmış güneşin sabah yeniden doğacağı kadar kat'î: dünya hayatının batışından sonra hakikat güneşi âhiret hayatı suretinde çıkacak (Onuncu Söz; Yirmisekizinci Söz'ün İkinci Makamı, Lâsiyyemâlar)",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-04/c009}
+  - {id: k-dinle, ust: k, tur: vazife, esma: [Hakîm, Hàlık, Mâlik],
+     etiket: "Bu 'Dört Esâs' Hakîm isminden yardım dileyip Kur'an'dan istifadeyle kalbi kabule, nefsi teslime, aklı iknaya hazırlamak için söylendi. Asıl söz dünyanın sahibinin, kâinatın Hàlık'ının, varlıkların Mâlik'inin: O'nu dinleyip 'Âmennâ ve saddaknâ' demeli",
+     metin_id: [sozler/29/maksad-02/esas-04/mesele-04/c010..c014, sozler/29/maksad-02/esas-04/mesele-04/c016]}
+  - {id: k-hutbe, ust: k-dinle, tur: sahit, baslik: "Ezelî hutbe", ayet: "Zilzâl 1-8, Bakara 25", esma: [Sâni'-i Hakîm, Mâlikü'l-Mülk],
+     etiket: "Dünya mescidinde, yer mektebinde, asırların arkasında oturan bütün saflara hitap: biri kâinatı sarsan, biri bütün mahlûkatı neşelendirip şevke getiren iki ferman, binlercesinden misal",
+     metin_id: sozler/29/maksad-02/esas-04/mesele-04/c015}
+  - {id: k-dua, ust: k-hutbe, tur: not, ayet: "Bakara 32, Bakara 286", etiket: "Kapanış: Arapça iki âyet ve salavat", metin_id: sozler/29/maksad-02/esas-04/mesele-04/c017..c019}
+dogrulama_notlari: []

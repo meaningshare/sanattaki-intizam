@@ -1,0 +1,62 @@
+id: ayet.enam.76
+tur: ayet
+
+ad:
+  tr: "Batanları sevmem"
+  en: "I do not love things that set"
+
+oz:
+  tr: >-
+    Gece basınca bir yıldız gören İbrahim'in yıldız batınca "batanları sevmem" dediği anlatılır.
+  en: >-
+    It is told that Abraham, seeing a star when night fell, said when it set: "I do not love things that set."
+
+sure:
+  numara: 6
+  ad: En'âm
+
+ayetler:
+  baslangic: 76
+  bitis: 76
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: İbrahim Aleyhisselâm'ın Na'yinin tefsir ettiği söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "yıldız batınca"
+    arapca: ['6:76:10-11']
+  - meal: "batanları sevmem"
+    arapca: ['6:76:13-15']
+
+konu: [peygamberler, gök ve gök cisimleri]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onyedinci Söz'ün Zeyli'ndeki Na'y bu ayetle açılır ve onun bir nev'i tefsiridir: batmakla gâib olan mahbûb güzel değildir; zevâle mahkûm olan hakikî güzel olamaz, ebedî aşk için yaratılmış kalple sevilmez ve sevilmemeli.
+    metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c011..c015
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Dünya ve mevcûdât fânî olsa da her fânî şeyde bâkîye götüren iki yol vardır: ni'metten in'âma geçen Mün'im'i bulur; her eser bir mektup gibi Sâni'in isimlerini bildirir, nakıştan mânâya geçen esmâ yoluyla müsemmâyı bulur.
+    metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c054..c060
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Na'y bu ayetle açılır ve kendini onun tefsiri olarak tanıtır).

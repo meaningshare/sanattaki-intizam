@@ -1,0 +1,40 @@
+id: hadis.tevhid-kelimesi
+tur: hadis
+
+ad:
+  tr: On bir cümlelik tevhid kelimesi
+  en: The eleven-phrase word of divine unity
+
+oz:
+  tr: >-
+    Risale, tevhid kelimesinin on bir cümlesinin her birinde bir tevhid mertebesi ve bir müjde bulunduğunu söyler ve
+    "lâ şerîke leh" cümlesini, zerreden yıldızlara her mevcudun Rab olmak isteyen bir ortağı reddettiği bir muhavereyle
+    açıklar.
+  en: >-
+    The Risale says that each of the eleven phrases of the word of divine unity holds a degree of unity and a glad
+    tidings, and explains the phrase "He has no partner" through a dialogue in which every being, from the particle to
+    the stars, rejects a would-be partner.
+
+risale_yeri:
+  eser: Sözler
+  bolum: Otuzikinci Söz › Birinci Mevkıf
+  metin_id: sozler/32/mevkif-01/c003..c004
+
+yerler: []
+
+risale_kaynagi: "Buharî, Ezân: 155; Teheccüd: 21; Müslim, Zikir: 28, 30, 74, 75, 76; Tirmizî, Mevâkıt: 108; Hac: 104; Nesâî, Sehiv: 83-86; İbni Mâce, Dua: 10, 14, 16; Ebû Dâvud, Menâsik: 56; Dârîmî, Salât: 88, 90; Muvatta', Hac: 121, 243; Kur'an: 20, 22; Müsned, 1:47; 2:5; 3:320; 4:4; 5:191"
+sunnah: null
+
+# Maddi olgular (K-049, K-070): Risale'nin bu hadisi anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    sunnah.com kimliği araştırılmalı (eklentinin hadis desteği: partly_found); sıhhat hükmü verilmez (K-024).
+    Risale'nin bu kelimenin öteki cümlelerini açıkladığı yerler (Mektubat taranınca) `yerler`e eklenecek.

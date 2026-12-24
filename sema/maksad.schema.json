@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Maksad sözlüğü",
+  "description": "maksadlar/*.yaml (K-067): manevi çekirdekler. Kur'an'ın takip ettiği asıl maksatlar, Risale'nin kendi sayışıyla (İşârâtü'l-İ'câz, Sûre-i Fâtiha: Tevhid, Nübüvvet, Haşir, Adâlet ile İbâdet). Kur'an eserlerden ve fiillerden Esmâ'yı çıkarır ya da haşir ve tevhid gibi bir maksadı ispat eder (Sözler, Yirmibeşinci Söz, İkinci Şu'le, İkinci Nur). Sözlük kapalıdır: iki kattan fazla olmaz; ikinci kat ('ust') yalnız birkaç bölüm aynı kavrama ihtiyaç duyunca ve danışman kararıyla açılır.",
+  "type": "object",
+  "properties": {
+    "maksadlar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "ad": {
+            "$ref": "ortak.schema.json#/$defs/iki_dil"
+          },
+          "ust": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "İkinci kattaki düğümün bağlı olduğu maksat (ör. namaz → adalet-ibadet); birinci katta yazılmaz."
+          },
+          "kaynak": {
+            "type": "object",
+            "description": "Maksadın metinde sayıldığı yer: birebir ifade ve cümle kimliği (cite ile denetlenir).",
+            "properties": {
+              "ifade": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metin_id": {
+                "$ref": "ortak.schema.json#/$defs/metin_id"
+              }
+            },
+            "required": [
+              "ifade",
+              "metin_id"
+            ],
+            "additionalProperties": false
+          },
+          "anis": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 3
+            },
+            "description": "Metnin bu maksadı andığı sözler (kök ya da baş, küçük harf). Çizgedeki maksat ifadesi bunlardan biriyle başlayan bir kelime içermeli; liste ekip okumasıdır."
+          },
+          "not": {
+            "type": "string"
+          },
+          "durum": {
+            "$ref": "ortak.schema.json#/$defs/durum"
+          }
+        },
+        "required": [
+          "id",
+          "ad",
+          "kaynak",
+          "anis",
+          "durum"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "maksadlar"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,80 @@
+id: yasa.faraday-induksiyon
+tur: yasa
+
+ad:
+  tr: Faraday indüksiyon yasası
+  en: Faraday's law of induction
+
+denklem:
+  latex: '\mathcal{E} = -\frac{d\Phi_B}{dt}'
+  aciklama: >-
+    ℰ: devrede indüklenen elektromotor kuvvet (gerilim); Φ_B = ∫ B · dA: devreden geçen manyetik
+    akı. N sarımlı bir bobinde ℰ = −N dΦ_B/dt olur. Eksi işareti Lenz kuralıdır: indüklenen akım,
+    kendisini doğuran akı değişimine karşı koyar. Diferansiyel biçimi Maxwell denklemlerinden biridir:
+    ∇ × E = −∂B/∂t.
+
+oz:
+  tr: >-
+    Bir devreden geçen manyetik akı değiştiğinde devrede, akının değişim hızıyla orantılı ve bu
+    değişime karşı koyan bir gerilim doğar.
+  en: >-
+    When the magnetic flux through a circuit changes, a voltage arises in the circuit that is
+    proportional to the rate of change of the flux and opposes that change.
+
+etiketler:
+  alan: [elektromanyetizma]
+  statu: temel_ilke
+  olcek: [olcekten_bagimsiz]
+  kalip: [degisime_direnc]
+
+calisma_prensibi: >-
+  Değişen bir manyetik alan, çevresinde dolanan bir elektrik alanı doğurur; bu alan iletkendeki
+  yükleri iterek gerilim oluşturur. MR'da RF darbesiyle enine düzleme yatırılan mıknatıslanma, Larmor
+  frekansında dönen küçük bir mıknatıs gibi davranır. Alıcı bobinden geçen akı bu frekansta değişir ve
+  bobinde aynı frekansta küçük bir gerilim indüklenir. Bu gerilim MR sinyalidir; relaksasyonla
+  sönümlendiği için serbest indüksiyon sönümü (FID) adını alır. Sinyal hem net mıknatıslanmayla
+  (M₀ ∝ B₀) hem de dönme frekansıyla (ω₀ ∝ B₀) büyüdüğü için alan şiddetiyle kabaca karesel artar;
+  gürültü de frekansla arttığından sinyal-gürültü oranındaki kazanç daha azdır.
+
+gecerlilik: >-
+  Akı kuralı, devre ve akının geçtiği yüzey iyi tanımlı olduğu sürece geçerlidir; kayan kontaklı
+  düzeneklerde (homopolar üreteç gibi) doğrudan uygulanamaz ve Lorentz kuvvetiyle birlikte ele
+  alınmalıdır. Diferansiyel biçimi (∇ × E = −∂B/∂t) Maxwell denklemlerinin parçasıdır ve özel
+  görelilikle uyumludur. MR'da çok yüksek frekanslarda bobin ve beden boyutları RF dalga boyuna
+  yaklaştığında yarı durağan yaklaşım bozulur; 7 T ve üzerinde RF alanını homojen tutmanın
+  zorlaşmasının bir nedeni budur.
+
+kesif:
+  kim: [Michael Faraday, Joseph Henry]
+  yil: 1831
+  nasil: >-
+    Faraday 1831'de ortak bir demir halkaya sarılmış iki bobinden birinin akımını açıp kapatırken
+    diğerinde kısa süreli bir akım gözledi; aynı yıl bir mıknatısı bobinin içinde hareket ettirerek de
+    akım üretti. Joseph Henry'nin aynı olguyu aynı dönemde bağımsız olarak bulduğu kabul edilir.
+    Yasanın bugünkü matematiksel biçimi Maxwell'in elektromanyetik kuramıyla yerleşti.
+
+kullanim:
+  - MR'da sinyalin alıcı bobinle okunması
+  - Elektrik üreteçleri ve transformatörler
+  - İndüksiyonlu ocaklar ve kablosuz şarj
+  - MR güvenliği (gradyan anahtarlamasının dokuda indüklediği akımlar ve sinir uyarımı sınırları)
+
+kaynaklar: [faraday1832, jackson1999, hoult1976, haacke1999]
+
+tefekkur_notu:
+  metin: >-
+    Görünmeyen bir hareket, ancak bir değişim doğurduğunda ölçülebilir olur: protonların sessiz
+    yalpalaması bobinde bir gerilim olarak kendini gösterir.
+  yazan: ekip
+  durum: taslak
+
+durum: taslak
+sorumlu: doktora-ogrencisi
+son_guncelleme: '2026-12-04'
+
+dogrulama_notlari:
+  - faraday1832 kaynakça girdisi (cilt, sayfa) orijinalinden kontrol edilecek.
+  - Joseph Henry'nin bağımsız keşfinin tarihi (1831-1832) bir bilim tarihi kaynağıyla doğrulanacak.
+  - >-
+    Sinyalin B₀ ile kabaca karesel artması ve sinyal-gürültü oranındaki daha düşük kazanç ifadesi,
+    Hoult ve Richards 1976'daki (hoult1976) sonuçlarla karşılaştırılıp gerekirse düzeltilecek.

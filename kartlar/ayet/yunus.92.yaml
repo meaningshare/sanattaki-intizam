@@ -1,0 +1,58 @@
+id: ayet.yunus.92
+tur: ayet
+
+ad:
+  tr: "Fir'avun'un bedeninin kurtarılması"
+  en: "Pharaoh's body preserved"
+
+oz:
+  tr: >-
+    Boğulan Fir'avun'un bedeni, sonrakilere bir ibret olsun diye kurtarılır.
+  en: >-
+    The drowned Pharaoh's body is saved so that it may be a sign for those who come after.
+
+sure:
+  numara: 10
+  ad: Yûnus
+
+ayetler:
+  baslangic: 92
+  bitis: 92
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin gaybî işaretini açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "bugün sadece senin cesedini çıkarıp (sahile) atacağız"
+    arapca: ['10:92:1-3']
+  - meal: "Senden sonrakilere bir ibret teşkil etmesi için"
+    arapca: ['10:92:4-7']
+
+konu: [peygamberler]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Risale, gark olan Fir'avun'a cesedine necât verileceğinin söylenmesinin, firavunların cenazelerini mumyalayıp gelecek nesillerin temaşasına gönderme düsturunu ifade ettiğini ve bu asırda keşfolunan cesedin asırların denizinden sahile atılacağına mucizevî bir gaybî işaret olduğunu söyler.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-04/misal-02/c005
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Dördüncü Işık, cüz'î hâdise ve küllî düstur).

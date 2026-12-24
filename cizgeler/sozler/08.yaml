@@ -1,0 +1,151 @@
+# Çizge (K-072): Sekizinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+# Muvazenede satır adları (Akıbet, Kalb, ...) ekip tertibidir; her satırın iki yanı metnin kendi çiftleridir.
+id: cizge.sozler.08
+bolum: sozler/8
+ad: {tr: "Sekizinci Söz", en: "The Eighth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "Zât-ı Ehad-i Samed", metin_id: sozler/8/c162, dugum: birden}
+  - {maksad: hasir, ifade: "Âhiret ni'metlerine bir liste", metin_id: sozler/8/c160, dugum: cozum-yemis}
+nazarlar:
+  - {id: bedbaht, ad: "Sol yolun bedbaht yolcusu", metin_id: sozler/8/c107}
+  - {id: bahtiyar, ad: "Sağ yolun bahtiyar yolcusu", metin_id: sozler/8/c108}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Din-i Hak olmazsa dünya bir zindan, dinsiz insan en bedbaht mahlûktur; âlemin tılsımını açan ve rûhu karanlıktan kurtaran: Yâ Allah, Lâ ilâhe illallah",
+     alt: "Açılış: Allah'tan başka ilâh yoktur, Hayy ve Kayyûm O'dur; Allah katında din İslâm'dır", ayet: "Bakara 255, Âl-i İmrân 19",
+     esma: [Allah, Hayy, Kayyûm], metin_id: sozler/8/c002..c003}
+
+  # Temsil
+  - {id: t, ust: kok, tur: temsil, etiket: "Uzun yolculukta iki kardeş, ikiye ayrılan yol",
+     alt: "Yol başındaki ciddi adam: sağ yolda kanuna ve nizama uyma külfeti içinde emniyet ve saâdet var; sol yolda serbestlik içinde tehlike ve şekâvet; seçim sizin",
+     duzen: sutunlar, metin_id: sozler/8/c004..c012}
+  - {id: t-sol, ust: t, tur: temsil, etiket: "Ahlaksız kardeş serbestlik için sol yola gider", alt: "Görünüşte hafif, mânâda ağır", metin_id: sozler/8/c015..c016}
+  - {id: t-sol-kuyu, ust: t-sol, tur: temsil,
+     etiket: "Çölde arslandan kaçıp altmış arşınlık susuz kuyuya atlar, yarıda bir ağaca tutunur",
+     alt: "Ağacın iki kökünü beyaz ve siyah iki fare keser; yukarıda arslan bekler, aşağıda ağzı kuyu ağzı kadar bir ejderha; duvarlarda ısırıcı haşerat; ağaç incir ağacı ama başında cevizden nara kadar çok ağacın meyveleri",
+     metin_id: sozler/8/c017..c032}
+  - {id: t-sol-gaflet, ust: t-sol, tur: temsil,
+     etiket: "Bu işlerin tesadüf olmadığını, garip sırlar ve büyük bir işleyici bulunduğunu anlamaz; nefsi kalbin ağlamasına kulak tıkayıp bahçedeymiş gibi meyveleri yer, bir kısmı zehirli",
+     metin_id: sozler/8/c033..c038}
+  - {id: t-sol-akibet, ust: t-sol, tur: temsil,
+     etiket: "Hadis-i kudsî: Kulum beni nasıl tanırsa onunla öyle muamele ederim. Sû-i zannıyla gördüğünü öyle sandı, öyle muamele görür: ne ölüp kurtulur ne yaşar",
+     metin_id: sozler/8/c039..c045}
+  - {id: t-sag, ust: t, tur: temsil, etiket: "Güzel huylu kardeş tevekkülle sağ yola gider, nizama uyar", metin_id: sozler/8/c013..c014}
+  - {id: t-sag-yol, ust: t-sag, tur: temsil,
+     etiket: "Güzel ahlakı güzel düşünceler verir; nizamı bilir, kolaylık görür; yoldaki bahçede iyisine bakar, pisliklerle uğraşmaz (kardeşi uğraşıp midesini bulandırmıştı)",
+     metin_id: sozler/8/c046..c060}
+  - {id: t-sag-zan, ust: t-sag, tur: temsil,
+     etiket: "Arslan sesine korkar ama kardeşi kadar değil: sahranın bir hâkimi var, arslan onun hizmetkârı olabilir; o da kuyuya düşer, aynı hâli görür, dehşeti bin derece hafif",
+     metin_id: sozler/8/c061..c075}
+  - {id: t-sag-tilsim, ust: t-sag, tur: temsil,
+     etiket: "Bu işler birbirine bağlı, bir emirle dönüyor; gizli bir hâkim beni tecrübe edip bir maksada çağırıyor. Korku meraka, merak muhabbete, muhabbet tılsımı açma arzusuna, arzu rızasını kazanma iradesine döner",
+     metin_id: sozler/8/c076..c084}
+  - {id: t-sag-incir, ust: t-sag, tur: temsil,
+     etiket: "Binlerce ağacın meyvesini taşıyan incir ağacı bir liste, bir fihrist, bir sergi: gizli hâkim bostanının numunelerini misafirlerine işaret olarak takmış; tek ağaç binlerce ağacın meyvesini vermez",
+     metin_id: sozler/8/c085..c090}
+  - {id: t-sag-niyaz, ust: t-sag, tur: temsil,
+     etiket: "Niyaz eder, tılsımın anahtarı ilham olur: ey bu yerlerin hâkimi, sana sığındım, rızanı istiyorum. Kuyu duvarı yarılıp güzel bir bahçeye kapı açılır, ejderhanın ağzı kapı olur, arslan musahhar at",
+     metin_id: sozler/8/c091..c102}
+
+  - {id: muvazene, ust: kok, tur: hakikat, kisa: "Hâl", duzen: karsilastirma,
+     etiket: "İki kardeşin hâlini karşılaştıralım: iyilik iyilik, fenalık fenalık getirir", metin_id: sozler/8/c103..c106}
+  - id: m-akibet
+    ust: muvazene
+    tur: hakikat
+    etiket: "Akıbet"
+    okunuslar:
+      - {nazar: bedbaht, etiket: "Her an ejderhanın ağzına girmeyi bekler, titrer", metin_id: sozler/8/c107}
+      - {nazar: bahtiyar, etiket: "Meyveli, parlak bir bahçeye davet edilir", metin_id: sozler/8/c108}
+    metin_id: sozler/8/c107..c108
+  - id: m-kalb
+    ust: muvazene
+    tur: hakikat
+    etiket: "Kalb"
+    okunuslar:
+      - {nazar: bedbaht, etiket: "Elîm bir dehşet ve büyük bir korkuyla kalbi parçalanır", metin_id: sozler/8/c109}
+      - {nazar: bahtiyar, etiket: "Lezzetli bir ibret, tatlı bir korku, sevimli bir marifetle garip şeyleri seyreder", metin_id: sozler/8/c110}
+    metin_id: sozler/8/c109..c110
+  - id: m-ruh
+    ust: muvazene
+    tur: hakikat
+    etiket: "Rûh hâli"
+    okunuslar:
+      - {nazar: bedbaht, etiket: "Vahşet, ümitsizlik ve kimsesizlik içinde azap çeker", metin_id: sozler/8/c111}
+      - {nazar: bahtiyar, etiket: "Ünsiyet, ümit ve iştiyak içinde lezzet alır", metin_id: sozler/8/c112}
+    metin_id: sozler/8/c111..c112
+  - id: m-kendini
+    ust: muvazene
+    tur: hakikat
+    etiket: "Kendini nasıl görür"
+    okunuslar:
+      - {nazar: bedbaht, etiket: "Canavarların saldırısına açık bir mahpus", metin_id: sozler/8/c113}
+      - {nazar: bahtiyar, etiket: "Mihmandâr-ı Kerîm'in aziz misafiri; O'nun acîb hizmetkârlarıyla ünsiyet eder", esma: [Kerîm], metin_id: sozler/8/c114}
+    metin_id: sozler/8/c113..c114
+  - id: m-meyve
+    ust: muvazene
+    tur: hakikat
+    etiket: "Meyveler"
+    okunuslar:
+      - {nazar: bedbaht, etiket: "Görünüşte lezzetli, mânâda zehirli meyveleri yutup azabını çabuklaştırır; oysa onlar numune: asıllarına müşteri olsun diye tatmaya izin var, yutmaya yok", metin_id: sozler/8/c115..c118}
+      - {nazar: bahtiyar, etiket: "Tadar, işi anlar, yemeyi erteler, bekleyişle lezzet alır", metin_id: sozler/8/c119..c120}
+    metin_id: sozler/8/c115..c120
+  - id: m-hakikat
+    ust: muvazene
+    tur: hakikat
+    etiket: "Hakikat"
+    okunuslar:
+      - {nazar: bedbaht, etiket: "Kendine zulmetti: gündüz gibi güzel bir hakikati karanlık evhama, bir Cehenneme çevirdi; yaz ziyafetinde sarhoş olup kendini kışta aç ve çıplak sanıp ağlayan gibi şefkate lâyık değil", metin_id: sozler/8/c121..c127}
+      - {nazar: bahtiyar, etiket: "Hakikati görür; hakikat güzeldir; güzelliğini anlayınca sahibinin kemâline hürmet eder, rahmetine müstahak olur", metin_id: sozler/8/c128..c131}
+    metin_id: sozler/8/c121..c131
+  - {id: hukum, ust: kok, tur: hakikat, etiket: "'Fenalığı kendinden, iyiliği Allah'tan bil' hükmünün sırrı görünür", esma: [Allah], metin_id: sozler/8/c132}
+  - {id: muvazene-netice, ust: kok, tur: netice,
+     etiket: "Birinin nefs-i emmâresi ona manevî bir Cehennem hazırladı; ötekinin iyi niyeti, iyi zannı, iyi huyu ve iyi fikri onu büyük ihsana ve saâdete mazhar etti",
+     metin_id: sozler/8/c133..c134}
+  - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen", alt: "Bahtiyar kardeş olmak istersen Kur'an'ı dinle, hükmüne itaat et, ona yapış, ahkâmıyla amel et",
+     metin_id: sozler/8/c135..c139}
+
+  - {id: cozum, ust: kok, tur: cozum, etiket: "Temsilin hakikatlerini din, dünya, insan ve îmâna uygula: mühimlerini ben söylerim, incelerini sen çıkar",
+     duzen: ic, metin_id: sozler/8/c140..c143}
+  - {id: cozum-kardes, ust: cozum, tur: cozum, etiket: "İki kardeş: mü'min rûh ve salih kalb ile kâfir rûh ve fâsık kalb", metin_id: sozler/8/c144..c145}
+  - {id: cozum-yol, ust: cozum, tur: cozum, etiket: "Sağ yol Kur'an ve îmân yolu; sol yol isyan ve küfran yolu", metin_id: sozler/8/c146..c147}
+  - {id: cozum-bahce, ust: cozum, tur: cozum, etiket: "Bahçe: iyi ve kötünün bir arada bulunduğu geçici toplum hayatı; akıllı, safını alıp bulanığını bırakır",
+     metin_id: sozler/8/c148..c149}
+  - {id: cozum-sahra, ust: cozum, tur: cozum, etiket: "Sahra: yeryüzü ve dünya", metin_id: sozler/8/c150}
+  - {id: cozum-arslan, ust: cozum, tur: cozum, etiket: "Arslan: ölüm ve ecel", olgu: olum, ozellik: "kaçılamayan, arkadan bekleyen", metin_id: sozler/8/c151}
+  - {id: cozum-kuyu, ust: cozum, tur: cozum, etiket: "Kuyu: insan bedeni ve hayat zamanı; altmış arşın: ortalama ömür olan altmış seneye işaret",
+     olgu: omrun-evreleri, ozellik: "ortalama ömür altmış sene", metin_id: sozler/8/c152..c153}
+  - {id: cozum-agac, ust: cozum, tur: cozum, etiket: "Ağaç: ömür müddeti ve hayatın maddesi", metin_id: sozler/8/c154}
+  - {id: cozum-fare, ust: cozum, tur: cozum, etiket: "Siyah ve beyaz iki hayvan: gece ve gündüz", olgu: gece-gunduz, ozellik: "ömrün köklerini sırayla keser", metin_id: sozler/8/c155}
+  - {id: cozum-ejderha, ust: cozum, tur: cozum, etiket: "Ejderha: ağzı kabir olan berzah yolu; mü'min için o ağız zindandan bahçeye açılan bir kapı", metin_id: sozler/8/c156..c157}
+  - {id: cozum-haserat, ust: cozum, tur: cozum, etiket: "Haşerat: dünya musîbetleri; mü'min için gaflete dalmasın diye tatlı İlâhî ikazlar, Rahmânî iltifatlar",
+     esma: [Rahmân], metin_id: sozler/8/c158..c159}
+  - {id: cozum-yemis, ust: cozum, tur: cozum,
+     etiket: "Ağaçtaki yemişler: dünya nimetleri; Kerîm-i Mutlak onları âhiret nimetlerine liste, hatırlatıcı, benzer ve Cennet meyvelerine müşteri çağıran numuneler yapmış",
+     esma: [Kerîm], metin_id: sozler/8/c160}
+  - {id: cozum-tek-agac, ust: cozum, tur: cozum, etiket: "Tek ağacın çeşit çeşit meyve vermesi: Samedânî kudretin sikkesi, Rubûbiyet'in mührü, Ulûhiyet saltanatının tuğrası",
+     esma: [Samed, Rab, Allah], metin_id: sozler/8/c161}
+  - {id: cozum-tilsim, ust: cozum, tur: cozum, etiket: "Tılsım: îmân sırrıyla açılan yaratılış hikmetinin sırrı; anahtar: Yâ Allah, Lâ ilâhe illallah, Allahu lâ ilâhe illâ Hüve'l-Hayyü'l-Kayyûm",
+     ayet: "Bakara 255", esma: [Allah, Hayy, Kayyûm], metin_id: sozler/8/c164..c165}
+  - {id: cozum-kapi, ust: cozum, tur: cozum,
+     etiket: "Ejderha ağzının bahçe kapısına dönmesi: kabir dalâlet ehline dar bir zindan, îmân ehline dünya zindanından bekâ bostanına, Rahmân'ın rahmetine açılan kapı",
+     esma: [Rahmân], metin_id: sozler/8/c166}
+  - {id: cozum-at, ust: cozum, tur: cozum,
+     etiket: "Arslanın musahhar at olması: ölüm dalâlet ehline sevdiklerinden ebedî ayrılık; hidayet ehline dostlara kavuşma, asıl vatana giriş, Cennete davet, Rahmân-ı Rahîm'den ücret alma nöbeti, hayat vazifesinden terhis, ubûdiyet talimlerinden paydos",
+     olgu: olum, ozellik: "dalâlete ebedî ayrılık, îmâna kavuşma ve terhis", esma: [Rahmân, Rahîm], metin_id: sozler/8/c167..c173}
+
+  - {id: birden, ust: kok, tur: hakikat, baslik: "Tek ağaçta binlerce meyve",
+     etiket: "Bir şeyi her şey, her şeyi bir şey yapmak, her şeyin Hâlık'ına, Kâdir-i Külli Şey'e mahsus bir nişan ve âyettir",
+     esma: [Hâlık, Kadîr], metin_id: sozler/8/c163}
+  - {id: o-birden, ust: birden, tur: olgu, olgu: [topraktan-bitkiler, sudan-canlilar, besinin-bedene-donusmesi],
+     etiket: "Bir topraktan bütün bitkiler ve meyveler, bir sudan bütün hayvanlar, basit bir yemekten bütün cihazlar; çeşit çeşit yiyecekten tek bir et, basit bir deri: Ehad-i Samed'in taklit edilmez tuğrası",
+     ozellik: "bir şeyden her şey, her şeyden bir şey", esma: [Ehad, Samed], metin_id: sozler/8/c162}
+
+  - {id: netice, ust: kok, tur: netice,
+     etiket: "Fânî hayatı asıl maksat yapan görünüşte Cennette olsa da mânâda Cehennemdedir; bâkî hayata yönelen iki dünyada mutludur, dünyasını Cennetin bekleme salonu görüp sabırla şükreder",
+     metin_id: sozler/8/c174..c176}
+  - {id: o-ses, ust: kok, tur: olgu, olgu: ses, baslik: "Kapanış duâsında",
+     etiket: "Kur'an'ın her kelimesi okununca Rahmân'ın izniyle havanın dalgalanmalarında, aynalardaki gibi temessül eder",
+     ozellik: "okunan kelime havanın dalgalarında çoğalır", esma: [Rahmân], metin_id: sozler/8/c177}

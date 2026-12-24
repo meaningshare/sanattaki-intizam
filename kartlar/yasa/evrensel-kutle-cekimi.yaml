@@ -1,0 +1,69 @@
+id: yasa.evrensel-kutle-cekimi
+tur: yasa
+
+ad:
+  tr: "Newton'un evrensel kütle çekimi yasası"
+  en: "Newton's law of universal gravitation"
+
+denklem:
+  latex: 'F = G\,\frac{m_1 m_2}{r^2}'
+  aciklama: >-
+    F: iki kütle arasındaki çekim kuvveti; m₁, m₂: kütleler; r: kütle merkezleri arasındaki
+    uzaklık; G = 6,674 × 10⁻¹¹ m³·kg⁻¹·s⁻² (CODATA 2018). Kuvvet, iki cismi birleştiren doğru
+    boyunca ve çekicidir.
+
+oz:
+  tr: >-
+    Her iki kütle, kütlelerinin çarpımıyla doğru, aralarındaki uzaklığın karesiyle ters orantılı
+    bir kuvvetle birbirini çeker.
+  en: >-
+    Every two masses attract each other with a force proportional to the product of their masses
+    and inversely proportional to the square of the distance between them.
+
+etiketler:
+  alan: [mekanik, yer_uzay]
+  statu: temel_ilke
+  olcek: [gezegen, yildiz, galaksi]
+  kalip: [ters_kare]
+
+calisma_prensibi: >-
+  Elmanın düşmesini sağlayan çekim ile Ay'ı yörüngede tutan çekim aynı kuvvettir. Uzaklık iki
+  katına çıkınca kuvvet dörtte bire iner. Yörüngedeki bir uydu sürekli düşer ama yanlamasına hızı
+  yüzünden yere hiç varamaz; çekim onu düz yolundan saptırıp çembere çevirir. Yakın yörüngede
+  çekim güçlüdür ve uydu hızlı döner; uzaklaştıkça yavaşlar.
+
+gecerlilik: >-
+  Zayıf çekim alanlarında ve ışık hızından küçük hızlarda çok iyi bir yaklaşımdır. Güçlü
+  alanlarda ve yüksek doğrulukta genel görelilik gerekir: Merkür'ün günberi kayması, kütle
+  çekimsel mercekleme, GPS saatlerindeki zaman düzeltmeleri. G, temel sabitler arasında en az
+  kesinlikle bilinenidir.
+
+kesif:
+  kim: ["Isaac Newton", "Henry Cavendish"]
+  yil: 1687
+  nasil: >-
+    Newton yasayı Principia'da (1687), Kepler'in gezegen yasalarını ve Ay'ın hareketini açıklayarak
+    ortaya koydu. Sabit G ilk kez Cavendish'in 1798'deki burulma terazisi deneyinde, kurşun küreler
+    arasındaki çekimin ölçülmesiyle dolaylı olarak belirlendi.
+
+kullanim:
+  - "Uydu ve uzay aracı yörüngelerinin hesaplanması"
+  - "Gelgitlerin açıklanması"
+  - "Gezegen ve yıldız kütlelerinin ölçülmesi"
+
+kavramlar: []
+
+kaynaklar: [newton1687, cavendish1798, codata, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    G değeri CODATA 2018 önerilen değeridir (6,67430(15) × 10⁻¹¹); kaynakçadaki codata girdisine
+    sürüm yazılacak.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

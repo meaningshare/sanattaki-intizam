@@ -1,0 +1,91 @@
+# Çizge (K-072): Altıncı Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+# Beş kâr ile beş hasâretin yan yana konması ve Üçüncü Kâr'ın misallerinin ayrı kutuda açılması ekip tertibidir.
+id: cizge.sozler.06
+bolum: sozler/6
+ad: {tr: "Altıncı Söz", en: "The Sixth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: adalet-ibadet, ifade: "Bütün o a'zâ ve âletlerin ibâdeti", metin_id: sozler/6/kar-05/c001, dugum: kar-5}
+  - {maksad: nubuvvet, ifade: "Resûl-i Kerîm’dir", metin_id: sozler/6/c048, dugum: cozum-yaver}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Nefsi ve malı Allah'a satmak, O'na kul ve asker olmak çok kârlı bir ticaret ve şerefli bir rütbedir",
+     alt: "Açılış: Allah mü'minlerden canlarını ve mallarını Cennet karşılığında satın almıştır", ayet: "Tevbe 111",
+     esma: [Hak], metin_id: sozler/6/c002..c003}
+
+  # Temsil
+  - {id: t, ust: kok, tur: temsil, etiket: "Pâdişah iki adama emanet birer çiftlik verir; fırtınalı bir harp zamanı, hiçbir şey yerinde kalmaz",
+     alt: "Çiftlikte fabrika, makine, at, silah var; pâdişah merhametinden yâverini fermanla gönderir", metin_id: sozler/6/c004..c008}
+  - {id: ferman, ust: t, tur: temsil, etiket: "Ferman: emanetimi bana satın", duzen: sutunlar, metin_id: sozler/6/c009..c011}
+  - {id: ferman-kar, ust: ferman, tur: temsil, etiket: "Satarsanız beş kat kâr",
+     alt: "Muhafaza ederim; harpten sonra daha güzel iade ederim; büyük fiat veririm; âletler benim namımla, tezgâhımda işler, fiatları ve ücretleri bin kat artar; masrafı ben üstlenirim, kârı size veririm; terhise kadar elinizde kalır",
+     metin_id: sozler/6/c012..c022}
+  - {id: ferman-hasaret, ust: ferman, tur: temsil, etiket: "Satmazsanız beş kat hasâret",
+     alt: "Kimse elindekini koruyamıyor, sizden de çıkacak; boşa gider, fiattan mahrum kalırsınız; ince âletler iş bulamayıp değerini yitirir; idare ve koruma zahmeti size kalır; emanete hıyanet cezası görürsünüz",
+     metin_id: sozler/6/c023..c029}
+  - {id: ferman-asker, ust: t, tur: temsil, etiket: "Satmak bana asker olup benim namımla tasarruf etmektir; âdi bir esir yerine pâdişahın hâs yâveri olursunuz",
+     metin_id: sozler/6/c030..c031}
+  - {id: t-iki, ust: t, tur: temsil, etiket: "Fermanı dinleyen iki adam", duzen: sutunlar, metin_id: sozler/6/c032}
+  - {id: t-akilli, ust: t-iki, tur: temsil, etiket: "Aklı başında olan: baş üstüne, iftiharla satarım, bin teşekkür",
+     alt: "Herkesin gıpta ettiği mertebeye çıkar; pâdişahın lütfuyla hâs sarayında saâdetle yaşar", metin_id: [sozler/6/c033..c034, sozler/6/c040..c041]}
+  - {id: t-magrur, ust: t-iki, tur: temsil, etiket: "Mağrur, firavunlaşmış, ebedî kalacağını sanan: pâdişah kim, mülkümü satmam",
+     alt: "Mülkü ve saâdeti gider, ceza ve azap çeker; herkes acır, 'müstahak' der", metin_id: [sozler/6/c035..c039, sozler/6/c042..c043]}
+  - {id: cozum, ust: kok, tur: cozum, etiket: "Ey hevesli nefis, bu misalin dürbünüyle hakikate bak", duzen: ic, metin_id: sozler/6/c044..c045}
+  - {id: cozum-padisah, ust: cozum, tur: cozum, etiket: "Pâdişah: ezel ve ebed Sultanı Rabbin, Hâlık'ın", esma: [Rab, Hâlık], metin_id: sozler/6/c046}
+  - {id: cozum-ciftlik, ust: cozum, tur: cozum,
+     etiket: "Çiftlik, makineler, âletler, teraziler: hayat dairendeki malın, cismin, rûhun, kalbin; göz, dil, akıl, hayal gibi dış ve iç duyuların",
+     metin_id: sozler/6/c047}
+  - {id: cozum-yaver, ust: cozum, tur: cozum, etiket: "Yâver: Resûl-i Kerîm", metin_id: sozler/6/c048}
+  - {id: cozum-ferman, ust: cozum, tur: cozum, etiket: "Ferman: bu büyük ticareti âyetle ilan eden Kur'ân-ı Hakîm", ayet: "Tevbe 111", metin_id: sozler/6/c049}
+  - {id: o-dunya, ust: kok, tur: olgu, olgu: degisip-gecme,
+     etiket: "Harp meydanı: fırtınalı dünya yüzü; durmaz, döner, bozulur; her akla 'her şey elden çıkacak, bâkîye çevirmenin çaresi yok mu?' diye düşündürür",
+     ozellik: "durmadan döner, bozulur, elden çıkar", metin_id: sozler/6/c050}
+  - {id: cevap, ust: o-dunya, tur: hakikat, etiket: "Kur'an'ın sesi: çaresi var, beş kat kârla: emaneti asıl sahibine satmak", duzen: sutunlar,
+     metin_id: sozler/6/c051..c054}
+  - {id: kar, ust: cevap, tur: hakikat, etiket: "Satışta beş kat kâr", duzen: ic, metin_id: sozler/6/c055}
+  - {id: kar-1, ust: kar, tur: hakikat, etiket: "Fânî mal bekâ bulur: Kayyûm-u Bâkî'ye verilen geçici ömür bâkî meyveler verir",
+     esma: [Kayyûm, Bâkî, Celîl], metin_id: sozler/6/kar-01/c001..c003}
+  - {id: o-tohum, ust: kar-1, tur: olgu, olgu: tohumun-curuyup-filizlenmesi,
+     etiket: "Ömür dakikaları tohum gibi görünüşte çürür; bekâ âleminde saâdet çiçekleri açar, berzahta nurlu manzara olur",
+     ozellik: "çürüyerek başka âlemde açar", metin_id: sozler/6/kar-01/c004..c006}
+  - {id: kar-2, ust: kar, tur: hakikat, etiket: "Cennet gibi bir fiat verilir", metin_id: sozler/6/kar-02/c001}
+  - {id: kar-3, ust: kar, tur: hakikat, etiket: "Her uzvun ve duyunun kıymeti birden bine çıkar", metin_id: sozler/6/kar-03/c001}
+  - {id: kar-4, ust: kar, tur: hakikat,
+     etiket: "İnsan zayıf, fakir, âciz, hayat yükü ağır; Kadîr-i Zülcelâl'e dayanıp tevekkül etmezse vicdanı daima azap içinde kalır, ya sarhoş ya canavar olur",
+     esma: [Kadîr, Celîl], metin_id: sozler/6/kar-04/c001..c004}
+  - {id: kar-5, ust: kar, tur: hakikat, etiket: "Uzuvların ibâdeti, tesbihi ve yüksek ücretleri en muhtaç zamanda Cennet yemişleri olarak verilir; ehl-i zevk, keşf, ihtisas ve müşahede ittifak etmiş",
+     metin_id: sozler/6/kar-05/c001}
+  - {id: hasaret, ust: cevap, tur: hakikat, etiket: "Satmazsan beş kat hasâret", duzen: ic, metin_id: sozler/6/kar-05/c002}
+  - {id: hasaret-1, ust: hasaret, tur: hakikat, etiket: "Sevdiğin mal, evlat, nefis, hevâ, gençlik ve hayat elinden çıkar; günahları ve elemleri boynunda kalır",
+     metin_id: sozler/6/hasaret-01/c001..c003}
+  - {id: hasaret-2, ust: hasaret, tur: hakikat, etiket: "Emanete hıyanet cezası: en kıymetli âletleri en kıymetsiz şeylere harcayıp nefsine zulmettin",
+     metin_id: sozler/6/hasaret-02/c001..c002}
+  - {id: hasaret-3, ust: hasaret, tur: hakikat, etiket: "İnsanın kıymetli cihazlarını hayvanlıktan aşağı düşürüp İlâhî hikmete iftira ettin",
+     metin_id: sozler/6/hasaret-03/c001}
+  - {id: hasaret-4, ust: hasaret, tur: hakikat, etiket: "Acz ve fakrınla ağır hayat yükünü zayıf beline yükleyip zeval ve ayrılık tokadı altında daima feryat edersin",
+     metin_id: sozler/6/hasaret-04/c001}
+  - {id: hasaret-5, ust: hasaret, tur: hakikat, etiket: "Ebedî hayat için verilen akıl, kalb, göz, dil gibi Rahmânî hediyeleri Cehennem kapısını açan çirkin bir sûrete çevirmek",
+     esma: [Rahmân], metin_id: sozler/6/hasaret-05/c001}
+
+  - {id: uzuvlar, ust: kok, tur: hakikat, baslik: "Üçüncü Kâr'ın misalleri",
+     etiket: "Uğursuz bir âlet nerede, kâinatın anahtarı nerede? Âdi bir hizmetkâr nerede, İlâhî kütüphanenin nâzırı nerede?",
+     duzen: sutunlar, metin_id: sozler/6/kar-03/c012..c020}
+  - {id: akil, ust: uzuvlar, tur: hakikat, etiket: "Akıl",
+     alt: "Nefis hesabına: geçmişin hüznünü, geleceğin korkusunu başına yükleyen uğursuz bir âlet; fâsık ondan sarhoşluğa, eğlenceye kaçar. Mâlik-i Hakîki'ye satılırsa: kâinattaki rahmet hazinelerini, hikmet definelerini açan tılsımlı bir anahtar, Rabbânî bir mürşid",
+     esma: [Mâlik], metin_id: sozler/6/kar-03/c002..c006}
+  - {id: o-goz, ust: uzuvlar, tur: olgu, olgu: gorme, etiket: "Göz",
+     alt: "Rûhun âlemi seyrettiği pencere. Nefis hesabına: geçici güzelliklere bakıp şehvete hizmet eder. Sâni'-i Basîr'e satılırsa: kâinat kitabının okuyucusu, san'at mucizelerinin seyircisi, yeryüzü bahçesindeki rahmet çiçeklerinin arısı",
+     ozellik: "rûhun âleme açılan penceresi", esma: [Sâni', Basîr], metin_id: sozler/6/kar-03/c007..c009}
+  - {id: o-dil, ust: uzuvlar, tur: olgu, olgu: tat-alma, etiket: "Dildeki tat alma",
+     alt: "Mide namına: midenin kapıcısı derecesine iner. Rezzâk-ı Kerîm'e satılırsa: İlâhî rahmet hazinelerinin mâhir nâzırı, Samedânî kudret mutfaklarının şükreden müfettişi",
+     ozellik: "rahmet hazinelerinin tadına bakan nâzır", esma: [Fâtır, Hakîm, Rezzâk, Kerîm, Samed], metin_id: sozler/6/kar-03/c010..c011}
+  - {id: uzuvlar-netice, ust: kok, tur: netice,
+     etiket: "Öteki uzuvlar da böyle: mü'min Hâlık'ının emanetini O'nun namına ve izniyle kullandığı için Cennete, kâfir nefs-i emmâre hesabına çalıştırdığı için Cehenneme lâyık bir mahiyet kazanır",
+     esma: [Hâlık], metin_id: sozler/6/kar-03/c021..c023}
+  - {id: hafif, ust: kok, tur: hakikat, etiket: "Satmak ağır değil: helâl dairesi keyfe yeter, harama girmeye lüzum yok; farzlar az ve hafif; Allah'a kul ve asker olmak anlatılmaz lezzetli bir şeref",
+     esma: [Allah], metin_id: sozler/6/hasaret-05/c002..c010}
+  - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen",
+     alt: "Asker gibi Allah namına başlamak ve işlemek, Allah hesabına vermek ve almak, izni ve kanunu dairesinde hareket etmek; kusurda istiğfar: Yâ Rab, affet, bizi kul kabul et, emanetini alıncaya kadar emanette emin kıl",
+     esma: [Allah, Rab], metin_id: sozler/6/hasaret-05/c011..c016}

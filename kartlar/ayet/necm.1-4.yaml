@@ -1,0 +1,70 @@
+id: ayet.necm.1-4
+tur: ayet
+
+ad:
+  tr: Battığında yıldıza yemin
+  en: By the star when it sets
+
+oz:
+  tr: >-
+    Batarken yıldız üzerine yeminle Peygamber'in yolunu şaşırmadığı ve konuştuklarının ancak
+    vahiy olduğu bildirilir.
+  en: >-
+    It is sworn by the star when it sets that the Prophet has not gone astray and that what he
+    speaks is only revelation.
+
+sure:
+  numara: 53
+  ad: Necm
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [kasem]
+
+vurgu:
+  - meal: 'Batmakta olan yıldıza'
+    arapca: ['53:1:1-3']
+
+anahtar_kelimeler:
+  - kelime: en-necm izâ hevâ
+    anlam: battığında (düştüğünde) yıldız
+
+konu: [kasem, gök ve gök cisimleri, vahiy]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidokuzuncu Mektûb: 've'n-necmi izâ hevâ' kasemi, yıldızların düşmesiyle cin ve şeytanların gaybî haberlerden kesilmesine alamet olduğuna işaretle beraber yıldızları azametle ve kemâl-i intizamla yerlerine yerleştirmekteki azamet-i kudret ve kemâl-i hikmeti hatırlatır.
+    metin_id: mektubat/29/kisim-01/nukte-02/c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, Kur'an'da kâinâtın Sâni'inin ciddi ve hak olarak konuştuğunu, taklidi gösterecek hiçbir emâre
+      bulunmadığını söyler ve bu hakikati yeminle ilan eden ayet olarak Necm 1-4'e bakmayı ister.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-05/c010..c015
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: yildizlar, arapca: ['53:1:1-3'], ozellik: "Yıldızlar azametle ve kemâl-i intizamla yerlerine yerleştirilmiştir; düşmeleri cin ve şeytanların gaybî haberlerden kesilmesine alamettir.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: mektubat/29/kisim-01/nukte-02/c001}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
+  - >-
+    'En-necm'in belirli bir yıldız (Süreyyâ), yıldızlar ya da Kur'an'ın parça parça inişi olarak
+    yorumları Risale'de anılıyorsa ondan kontrol edilecek (K-044).
+  - >-
+    Yıldızlar olgusunun ismi Yirmidokuzuncu Mektûb'un İkinci Nüktesi'nden (c001, Cenâb-ı Hak) okundu; c006 cümlesi isim anmıyor (K-064).

@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hadis kartı",
+  "description": "Risale-i Nur'un andığı ve açıkladığı hadis (K-046) ya da Risale'nin bir temada topladığı hadisler (ör. 19. Mektup'un bir İşâret'i; K-047). Hadis metni karta yazılmaz (K-024): kartta kısa ad, tek cümlelik öz, Risale'deki yeri, varsa e-Risale dipnotundaki kaynak gösterimi ve sunnah.com kimliği bulunur. Tema kartında hadislerin çeşitleri 'vecheler' alanındadır. Sıhhat hükmü verilmez.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^hadis\\.[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "tur": {
+      "const": "hadis"
+    },
+    "ad": {
+      "$ref": "ortak.schema.json#/$defs/iki_dil"
+    },
+    "oz": {
+      "$ref": "ortak.schema.json#/$defs/iki_dil"
+    },
+    "risale_yeri": {
+      "type": "object",
+      "description": "Risale'nin hadisi (tema kartında hadisleri) andığı ve açıkladığı yer.",
+      "properties": {
+        "eser": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bolum": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metin_id": {
+          "$ref": "ortak.schema.json#/$defs/metin_id"
+        }
+      },
+      "required": [
+        "eser",
+        "bolum",
+        "metin_id"
+      ],
+      "additionalProperties": false
+    },
+    "yerler": {
+      "type": "array",
+      "description": "Hadisin Risale'de anıldığı öteki yerler.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "bolum": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metin_id": {
+            "$ref": "ortak.schema.json#/$defs/metin_id"
+          }
+        },
+        "required": [
+          "bolum",
+          "metin_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "vecheler": {
+      "type": "array",
+      "description": "Tema kartında (K-038, K-047) çeşitler: kısa ad, tek cümlelik öz ve Risale'de anlatıldığı yerler (ör. Birinci Misâl) cümle kimlikleriyle.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Kart içinde tekil kısa kimlik."
+          },
+          "ad": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Kısa ad, ör. 'Yerinden çıkıp gelmesi'."
+          },
+          "oz": {
+            "$ref": "ortak.schema.json#/$defs/iki_dil"
+          },
+          "yerler": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "bolum": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "metin_id": {
+                  "$ref": "ortak.schema.json#/$defs/metin_id"
+                },
+                "sunnah": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+:[0-9a-z]+$"
+                  },
+                  "description": "Bu yerde (misâlde) Risale'nin anlattığı rivayetin sunnah.com kimlikleri (K-062), ör. [bukhari:3572, muslim:2279c]. Yalnız sunnah.com sayfasında ravi ve hâdise misâlle karşılaştırılarak doğrulananlar; numara sayfadaki 'Reference' satırından, harf ekiyle. Metin ve dereceler hadis_al.py ile önbelleğe gelir."
+                }
+              },
+              "required": [
+                "bolum"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "olgular": {
+            "$ref": "ortak.schema.json#/$defs/olgu_atiflari"
+          }
+        },
+        "required": [
+          "id",
+          "ad",
+          "oz",
+          "yerler"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "kuran_atiflari": {
+      "type": "array",
+      "description": "Risale'nin bu yerde andığı ayetler; metin_id ayetin anıldığı cümle.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sure": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 114
+          },
+          "ayet": {
+            "type": "string",
+            "pattern": "^[0-9]+(-[0-9]+)?$"
+          },
+          "metin_id": {
+            "$ref": "ortak.schema.json#/$defs/metin_id"
+          }
+        },
+        "required": [
+          "sure",
+          "ayet"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "olgular": {
+      "$ref": "ortak.schema.json#/$defs/olgu_atiflari"
+    },
+    "risale_kaynagi": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "e-Risale dipnotunda gösterilen kaynak (eklentinin 'source' alanı), olduğu gibi. Yoksa null."
+    },
+    "sunnah": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9-]+:[0-9a-z]+$",
+      "description": "sunnah.com kimliği (ör. bukhari:6227). Bilinmiyorsa null (K-024); metin hadis_al.py ile önbelleğe gelir."
+    },
+    "kavramlar": {
+      "$ref": "ortak.schema.json#/$defs/kavram_listesi"
+    },
+    "kaynaklar": {
+      "$ref": "ortak.schema.json#/$defs/kaynak_listesi"
+    },
+    "tefekkur_notu": {
+      "$ref": "ortak.schema.json#/$defs/tefekkur_notu"
+    },
+    "durum": {
+      "$ref": "ortak.schema.json#/$defs/durum"
+    },
+    "sorumlu": {
+      "type": "string"
+    },
+    "son_guncelleme": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "dogrulama_notlari": {
+      "$ref": "ortak.schema.json#/$defs/dogrulama_notlari"
+    }
+  },
+  "required": [
+    "id",
+    "tur",
+    "ad",
+    "oz",
+    "risale_yeri",
+    "kaynaklar",
+    "durum"
+  ],
+  "additionalProperties": false
+}

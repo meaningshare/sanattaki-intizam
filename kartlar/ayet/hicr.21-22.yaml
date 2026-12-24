@@ -1,0 +1,67 @@
+id: ayet.hicr.21-22
+tur: ayet
+
+ad:
+  tr: "Her şeyin hazinesi O'nun katındadır"
+  en: "The treasuries of all things are with Him"
+
+oz:
+  tr: >-
+    Âyetler, hazinesi Allah katında olmayan hiçbir şey bulunmadığını, O'nun her şeyi ancak belli bir ölçüyle indirdiğini, rüzgârları aşılayıcı olarak gönderip yukarıdan su indirerek insanları suladığını ve onların o suyu toplayamayacağını bildirir.
+  en: >-
+    The verses declare that there is nothing whose treasuries are not with God, that He sends it down only in a known measure, that He sends the fertilizing winds and sends down water from above to give people drink, and that they could not store it.
+
+sure:
+  numara: 15
+  ad: Hicr
+
+ayetler:
+  baslangic: 21
+  bitis: 22
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin her şeyin tek bir Hâlık'a muhtaç olması ve fakr içinde gına diye açıkladığı hazineler; Yirminci Pencere'nin küllî unsurlarından rüzgârlar ve yağmur (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Hazinesi Bizim katımızda olmayan hiçbir şey yoktur"
+    arapca: ['15:21:1-6']
+  - meal: "Rüzgarları aşılayıcı olarak gönderdik"
+    arapca: ['15:22:1-3']
+  - meal: "yukarıdan su indirdik de sizi onunla suladık"
+    arapca: ['15:22:4-8']
+
+konu: [tevhid, nizam]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Ondördüncü Pencere bu âyetin ve Mü'minûn 88, Hûd 56-57'nin sırlarınca açılır: her şey, her şeyinde ve her işinde tek bir Hâlık-ı Zülcelâl'e muhtaçtır. Mevcudatta mutlak zaaf ve acz içinde mutlak kuvvet ve kudret (tohum ve köklerin uyanması), mutlak fakr içinde mutlak gına (kıştan bahara geçen toprak ve ağaçlar), mutlak cümud içinde hayat (câmid unsurların canlı maddeye dönüşmesi), mutlak cehil içinde kuşatıcı bir şuur (zerrelerden yıldızlara hikmetli hareket) görünür.
+    metin_id: sozler/33/pencere-14/c001..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirminci Pencere bu âyetlerle (Yâsîn 83 ile birlikte) açılır: cüz'î neticelerde kemâl-i hikmet
+      ve cemâl-i san'at göründüğü gibi, tesadüfî ve karışık sanılan küllî unsurlar da hikmet ve san'atla vaziyet
+      alır; ziyanın parlaması yeryüzündeki ilahî san'at eserlerini sergiler. Pencere ziyadan Kamer'e kadar
+      rüzgârları, kaynakları, madenleri, çiçek ve meyveleri, kuşları ve yağmuru sayar.
+    metin_id: sozler/33/pencere-20/c001..c008
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin iki bölümünü onların sırrınca açtığı ayetler için açıldı (K-069, K-070: Otuzüçüncü Söz, Ondördüncü Pencere Hicr 21 ile, Yirminci Pencere Hicr 21-22 ile).

@@ -1,0 +1,63 @@
+id: ayet.araf.54
+tur: ayet
+
+ad:
+  tr: "Gökleri ve yeri altı günde yaratan"
+  en: "Who created the heavens and the earth in six days"
+
+oz:
+  tr: >-
+    Rabbin gökleri ve yeri altı günde yarattığı, güneşi, ayı ve yıldızları emrine boyun eğdirdiği bildirilir.
+  en: >-
+    It is declared that your Lord created the heavens and the earth in six days and subjected the sun, the moon and the stars to His command.
+
+sure:
+  numara: 7
+  ad: A'râf
+
+ayetler:
+  baslangic: 54
+  bitis: 54
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin nazîresiyle açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "gökleri ve yeri altı günde yaratan"
+    arapca: ['7:54:5-10']
+
+konu: [gök ve gök cisimleri, zaman]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Ondördüncü Söz, Birinci Mes'ele: "Altı günde gökleri ve yeri yarattık" ve bin ve elli bin sene gibi uzun olan Kur'ânî günlerle insan ve hayvan âleminin altı günde yaşayacağına işaret eden hakikate kanaat getirmek için, gün hükmündeki her asırda, senede ve günde yaratılan seyyâl âlemler gösterilir; dünyalar da insanlar gibi misafirdir, her mevsimde âlem dolar, boşanır.
+    metin_id: sozler/14/bes-mesele/c001..c003
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, ayetin Güneş'i, Ay'ı ve yıldızları emirber askerler gibi emre hazır, gece ile gündüzü beyaz ve
+      siyah iki şerit gibi birbiri ardınca döndürülmüş gösterdiğini; böylece Arş-ı Rubûbiyet'inde duran bir Kadîr-i
+      Zülcelâl'i gösterdiği için 'Âlemlerin Rabbi Allah ne yücedir' fezlekesinin öncekilerin hülâsası ve meyvesi
+      olduğunu söyler.
+    metin_id: sozler/25/sule-02/nur-02/nukte-04/c009..c011
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Birinci Mes'ele bu ayetin hakikatini açıklar). Aynı söz başka sûrelerde de geçer; eklenti bu yeri A'râf 54'e bağlar. Risale ayetin "Yuğşi'l-leyle'n-nehâr" kısmını Onüçüncü Söz'de de anar.

@@ -1,0 +1,114 @@
+# Çizge: Ondördüncü Lem'a'nın İkinci Makamı (Birinci Söz'ün arkasına alınmış kısım; Besmele'nin altı sırrı)
+# Metin baştan sona okunarak çıkarıldı; bütün cümle kimlikleri e-Risale eklentisiyle denetlendi (2026-12-24).
+# Birinci Söz'ün asıl kısmı ayrı çizgededir (cizge.sozler.01). Her sır bir kapı; sırların sırası metnindir.
+# İki sütunlu tabloların nazarları metnin kendi çiftidir: "Vâhidiyet" ve onun içinde gösterilen "Ehadiyet" (İkinci ve
+# Dördüncü Sır). Tek cümle iki tarafı birden söylediğinde iki hücre aynı cümleye dayanır; satır adları ekibindir.
+# Altıncı Sır'da salavattan rahmete giden zincir metnin üç cümlesinden bir akışa dizildi (tertip ekibin).
+id: cizge.sozler.01-makam-02
+bolum: sozler/1/makam-02
+ad: {tr: "Ondördüncü Lem'a'nın İkinci Makamı", en: "The Second Station of the Fourteenth Flash"}
+kapsam: "Birinci Söz'ün arkasına alınan kısım: İhtar ve Besmele'nin altı sırrı."
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "vâhidiyetteki Sikke-i Ehadiyet’i nazara veriyor", metin_id: sozler/1/makam-02/sir-02/c007, dugum: s2-son}
+  - {maksad: nubuvvet, ifade: "Resûl-ü Ekrem Aleyhissalâtü Vesselâm’ın sünnetidir ve tebaiyetidir", metin_id: sozler/1/makam-02/sir-06/c015, dugum: s6-resul}
+nazarlar:
+  - {id: vahidiyet, ad: "Vâhidiyet: bütünü kuşatan", metin_id: [sozler/1/makam-02/sir-02/c001, sozler/1/makam-02/sir-02/c006, sozler/1/makam-02/sir-04/c001]}
+  - {id: ehadiyet, ad: "Ehadiyet: her birinde görünen", metin_id: [sozler/1/makam-02/sir-02/c001, sozler/1/makam-02/sir-02/c006, sozler/1/makam-02/sir-04/c004]}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Neml 29-30",
+     etiket: "Besmele'nin altı sırrı: rahmetin ünvanı, tercümanı ve anahtarı",
+     alt: "Nefse hitap eden, akıldan ziyade kalbe, delilden ziyade zevke bakan bir ders: rahmet noktasında uzaktan görünen bir nuru yirmi otuz sırla çevreleme arzusu beş altı sırra inmiş",
+     metin_id: [sozler/1/makam-02/c001..c010, sozler/1/makam-02/sir-01/c001..c009, sozler/1/makam-02/sir-02/c001..c007, sozler/1/makam-02/sir-03/c001..c042, sozler/1/makam-02/sir-04/c001..c020, sozler/1/makam-02/sir-05/c001..c014, sozler/1/makam-02/sir-06/c001..c024]}
+
+  # Birinci Sır
+  - {id: s1, ust: kok, tur: hakikat, kisa: "1 · Üç sikke", etiket: "Birinci Sır: kâinatın, yerin ve insanın sîmâsında iç içe üç Rubûbiyet sikkesi", metin_id: sozler/1/makam-02/sir-01/c001..c009}
+  - {id: s1-akis, ust: s1, tur: hakikat, duzen: akis, etiket: "Birbiri içinde, biri ötekinin nümunesi", metin_id: sozler/1/makam-02/sir-01/c001..c004}
+  - {id: s1-kainat, ust: s1-akis, tur: hakikat, baslik: "Kâinatın sîmâsı", olgu: kainatin-yardimlasmasi, ozellik: "kâinatın bütünündeki yardımlaşma, dayanışma, kucaklaşma, cevaplaşma", esma: [Allah],
+     etiket: "Bütünündeki yardımlaşma, dayanışma, kucaklaşma ve cevaplaşma: Ulûhiyet'in büyük sikkesi. \"Bismillâh\" ona bakar", metin_id: sozler/1/makam-02/sir-01/c001..c002}
+  - {id: s1-arz, ust: s1-akis, tur: hakikat, baslik: "Yerin sîmâsı", olgu: canli-turleri, ozellik: "bitki ve hayvanların idaresindeki benzeyiş, tenasüp, intizam, lütuf ve merhamet", esma: [Rahmân],
+     etiket: "Bitki ve hayvanların idaresindeki benzeyiş, tenasüp, intizam, lütuf ve merhamet: Rahmâniyet'in büyük sikkesi. \"er-Rahmân\" ona bakar", metin_id: sozler/1/makam-02/sir-01/c003}
+  - {id: s1-insan, ust: s1-akis, tur: hakikat, baslik: "İnsanın sîmâsı", esma: [Rahîm],
+     etiket: "Toplayıcı mahiyetindeki re'fet, şefkat ve merhamet incelikleri: Rahîmiyet'in en yüksek sikkesi. \"er-Rahîm\" ona bakar", metin_id: sozler/1/makam-02/sir-01/c004}
+  - {id: s1-son, ust: s1, tur: netice, esma: [Ehad], etiket: "Besmele bu üç sikkenin âlem sayfasında nurlu bir satır olan kudsî ünvanı, kuvvetli ipi: yukarıdan iner, ucu kâinatın meyvesi insana dayanır; ferşi arşa bağlar, insana arşa çıkacak bir yol olur", metin_id: sozler/1/makam-02/sir-01/c005..c009}
+
+  # İkinci Sır
+  - {id: s2, ust: kok, tur: hakikat, kisa: "2 · Güneş ve parlak şeyler", etiket: "İkinci Sır: Vâhidiyet içinde Ehadiyet cilvesi", metin_id: sozler/1/makam-02/sir-02/c001..c007}
+  - {id: s2-hak, ust: s2, tur: hakikat, esma: [Vâhid, Ehad], etiket: "Hadsiz çoklukta görünen Vâhidiyet içinde akılları boğmamak için Kur'an daima Ehadiyet cilvesini gösterir", metin_id: sozler/1/makam-02/sir-02/c001}
+  - {id: s2-tablo, ust: s2, tur: hakikat, duzen: karsilastirma, kisa: "Bakılan", etiket: "Güneş misali", metin_id: sozler/1/makam-02/sir-02/c002..c006}
+  - {id: s2-gunes, ust: s2-tablo, tur: temsil, etiket: "Güneş", olgu: [gunesin-aksi, isigin-renkleri], ozellik: "ışığın, ısının, yedi rengin her şeyi kuşatması; her parlak şeyin Güneş'i aksiyle göstermesi", metin_id: sozler/1/makam-02/sir-02/c002..c005,
+     okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-02/c002..c005, etiket: "Işığı, ısısı, yedi rengi karşısındaki her şeyi kuşatır; ama Güneş'in zâtını o bütünde düşünmek çok geniş bir tasavvur ister"},
+       {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-02/c003..c005, etiket: "Zâtını unutturmamak için her parlak şeyde aksiyle görünür: her biri kabiliyetince onun cilvesini, ışığını, ısısını gösterir"}]}
+  - {id: s2-cozum, ust: s2-tablo, tur: cozum, etiket: "İlâhî isimler", ayet: "Nahl 60", metin_id: sozler/1/makam-02/sir-02/c006,
+     okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-02/c006, esma: [Vâhid], etiket: "Varlıklarla alâkalı her bir ismi bütün mevcûdâtı kuşatır"},
+       {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-02/c006, esma: [Ehad, Samed], etiket: "Her şeyde, hele canlıda, hele insanın mahiyet âyinesinde bütün isimleriyle bir cilvesi var"}]}
+  - {id: s2-son, ust: s2, tur: netice, esma: [Zât-ı Akdes, Ehad], etiket: "Akıllar boğulmasın, kalpler Zât'ı unutmasın diye Vâhidiyet'teki Ehadiyet sikkesi nazara verilir; o sikkenin üç mühim düğümünü gösteren Besmele'dir", metin_id: sozler/1/makam-02/sir-02/c007}
+
+  # Üçüncü Sır
+  - {id: s3, ust: kok, tur: hakikat, kisa: "3 · Rahmet", etiket: "Üçüncü Sır: güneş kadar zâhir bir hakikat, rahmet", metin_id: sozler/1/makam-02/sir-03/c001..c042}
+  - {id: s3-ne, ust: s3, tur: hakikat, duzen: ic, etiket: "Rahmettir", metin_id: sozler/1/makam-02/sir-03/c001..c006}
+  - {id: s3-ne1, ust: s3-ne, tur: hakikat, etiket: "Hadsiz kâinatı şenlendiren", metin_id: sozler/1/makam-02/sir-03/c001}
+  - {id: s3-ne2, ust: s3-ne, tur: hakikat, etiket: "Karanlıklı varlıkları ışıklandıran", metin_id: sozler/1/makam-02/sir-03/c002}
+  - {id: s3-ne3, ust: s3-ne, tur: olgu, olgu: gunluk-ihtiyaclar, ozellik: "hadsiz ihtiyaç içindeki varlıkların terbiye edilmesi", etiket: "Hadsiz ihtiyaç içinde yuvarlananları terbiye eden", metin_id: sozler/1/makam-02/sir-03/c003}
+  - {id: s3-ne4, ust: s3-ne, tur: temsil, olgu: agacin-meyveye-yonelmesi, ozellik: "ağacın bütün heyetiyle meyvesine yönelmesi", etiket: "Ağacın bütünüyle meyvesine yönelmesi gibi, bütün kâinatı insana yönelten, yardımına koşturan", metin_id: sozler/1/makam-02/sir-03/c004}
+  - {id: s3-ne5, ust: s3-ne, tur: hakikat, etiket: "Boş ve ıssız fezayı dolduran, nurlandıran", metin_id: sozler/1/makam-02/sir-03/c005}
+  - {id: s3-ne6, ust: s3-ne, tur: hakikat, etiket: "Fâni insanı ebede namzet eden, ezelî ve ebedî bir Zât'a muhatap ve dost yapan", metin_id: sozler/1/makam-02/sir-03/c006}
+  - {id: s3-yapis, ust: s3, tur: vazife, esma: [Sultan-ı Ezel ve Ebed], etiket: "Besmele'yi söyle, bu sevimli hakikate yapış: vahşetten, ihtiyaçların eleminden kurtul; o Sultan'a muhatap ve dost ol", metin_id: sozler/1/makam-02/sir-03/c007..c009}
+  - {id: s3-iki, ust: s3, tur: hakikat, duzen: sutunlar, etiket: "Kâinatın bütün türleri insanın imdadına koşuyor: iki hâlden biri", metin_id: sozler/1/makam-02/sir-03/c010..c022}
+  - {id: s3-ya, ust: s3-iki, tur: hakikat, baslik: "Ya her tür insanı kendi kendine tanıyor", etiket: "Akıldan yüz derece uzak: mutlak âciz insanda en kuvvetli bir sultanın kudreti bulunmak gerekir", metin_id: sozler/1/makam-02/sir-03/c010..c012}
+  - {id: s3-yada, ust: s3-iki, tur: hakikat, baslik: "Ya da perde arkasında bir ilimle", olgu: kainatin-yardimlasmasi, ozellik: "kâinatın türlerinin insanın etrafında toplanıp ihtiyaçlarına intizamla koşması", esma: [Kadîr-i Mutlak], etiket: "Kâinatın türleri insanı tanımıyor; insanı tanıyan, merhamet eden bir Zât'ın bilmesinin delilleri", metin_id: sozler/1/makam-02/sir-03/c013..c014}
+  - {id: s3-bil, ust: s3-iki, tur: vazife, esma: [Zât-ı Zülcelâl, Rahmân], etiket: "Seni biliyor, rahmetiyle bildiğini bildiriyor; sen de O'nu bil, hürmetle bildir. Koca kâinatı küçük bir mahlûka hizmetkâr eden rahmet hâlis şükür ister: tercümanı Besmele'yi şefaatçi yap", metin_id: sozler/1/makam-02/sir-03/c015..c022}
+  - {id: s3-zahir, ust: s3, tur: hakikat, duzen: sutunlar, etiket: "Rahmetin varlığı güneş kadar zâhir", metin_id: sozler/1/makam-02/sir-03/c023..c029}
+  - {id: s3-nakis, ust: s3-zahir, tur: temsil, etiket: "Merkezî bir nakış, her taraftan gelen atkı ve iplerin intizamından doğar", metin_id: sozler/1/makam-02/sir-03/c023..c024}
+  - {id: s3-atki, ust: s3-zahir, tur: cozum, etiket: "Bin bir ismin cilvesinden uzanan nurlu atkılar kâinatın sîmâsında bir rahmet sikkesi, bir şefkat nakşı dokur", metin_id: sozler/1/makam-02/sir-03/c025}
+  - {id: s3-sefaat, ust: s3-zahir, tur: hakikat, etiket: "Şefaatçi", olgu: [annelerin-sefkati, gunes, ay], ozellik: "Güneş'in, Ay'ın, unsurların, bitki ve hayvanların hayata hizmet etmesi; bitki ve hayvan bütün annelerin fedakâr şefkati", esma: [Rahmân-ı Zülcemâl],
+     alt: "Güneş'i, Ay'ı, unsurları, bitki ve hayvanları hayata hizmet ettiren, şefkatini bütün annelerin şefkatiyle gösteren, kendi mutlak istiğnasına karşı rahmetini mutlak muhtaç canlıya şefaatçi yapmış. İnsan isen Besmele'yi söyle, o şefaatçiyi bul", metin_id: sozler/1/makam-02/sir-03/c026..c029}
+  - {id: s3-sikke, ust: s3, tur: hakikat, duzen: sutunlar, etiket: "Yerin ve insanın sîmâsındaki sikkesi", metin_id: sozler/1/makam-02/sir-03/c030..c037}
+  - {id: s3-arz, ust: s3-sikke, tur: hakikat, etiket: "Yerde", olgu: canli-turleri, ozellik: "dört yüz bin türün hiçbiri unutulmadan, vakti vaktine idare edilmesi", esma: [Ehad], alt: "Dört yüz bin ayrı taifeyi unutmadan, şaşırmadan, vakti vaktine terbiye eden rahmettir; varlıklar adedince delili var", metin_id: sozler/1/makam-02/sir-03/c030..c031}
+  - {id: s3-insan, ust: s3-sikke, tur: hakikat, etiket: "İnsanda", alt: "Manevî mahiyetindeki rahmet sikkesi yerdekinden, kâinattakinden aşağı değil: bin bir ismin cilvesine odak noktası gibi", metin_id: sozler/1/makam-02/sir-03/c032..c033}
+  - {id: s3-soru, ust: s3-sikke, tur: soru, etiket: "Sana bu sîmâyı veren seni başıboş bırakır, kâinatı abes, yaratılış ağacının meyvesini çürük yapar, güneş gibi rahmetini inkâr ettirir mi? Hâşâ", metin_id: sozler/1/makam-02/sir-03/c034..c037}
+  - {id: s3-mirac, ust: s3, tur: netice, etiket: "Rahmetin arşına bir mi'rac var: Besmele. Yüz on dört sûrenin, mübarek kitapların ve işlerin başına bak; İmâm-ı Şâfiî gibi müçtehidler, tek bir âyet olduğu hâlde yüz on dört defa indiğini söylemişler", metin_id: sozler/1/makam-02/sir-03/c038..c042}
+
+  # Dördüncü Sır
+  - {id: s4, ust: kok, tur: hakikat, kisa: "4 · Doğrudan hitap", etiket: "Dördüncü Sır: çokluk içinde Zât'a doğrudan hitap edebilmek", ayet: "Fâtiha 5", metin_id: sozler/1/makam-02/sir-04/c001..c020}
+  - {id: s4-tablo, ust: s4, tur: hakikat, duzen: karsilastirma, kisa: "Nerede", etiket: "\"Ancak Sana\" diyebilmek için Vâhidiyet yetmez, Ehadiyet sikkesi gerekir", metin_id: sozler/1/makam-02/sir-04/c001..c014}
+  - {id: s4-hitap, ust: s4-tablo, tur: hakikat, etiket: "Hitap", metin_id: sozler/1/makam-02/sir-04/c001..c004,
+     okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-04/c001..c003, etiket: "Herkese yetmez, fikir dağılır: bütündeki birliğin arkasında Zât'ı düşünmeye yeryüzü genişliğinde bir kalp lâzım"},
+       {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-04/c004, esma: [Ehad, Rahmân], etiket: "Cüz'îlerde olduğu gibi her türde de, Rahmâniyet mührü içinde gösterilir: herkes her mertebede külfetsiz, doğrudan Zât'a hitap eder"}]}
+  - {id: s4-kuran, ust: s4-tablo, tur: olgu, etiket: "Kur'an'ın bahsi", olgu: [dil-ve-renk, simalarin-farkliligi], ozellik: "göklerin ve yerin yaratılışı yanında insanın sesinin ve sîmâsının inceliklerinden bahsedilmesi", ayet: "Rûm 22", metin_id: sozler/1/makam-02/sir-04/c005..c008,
+     okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-04/c005..c006, etiket: "En büyük daire: göklerin ve yerin yaratılışı"},
+       {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-04/c005..c008, esma: [Ma'bûd], etiket: "Birden en küçük daire: insanın yaratılışı, sesi, sîmâsındaki nimet ve hikmet incelikleri. Fikir dağılmaz, kalp boğulmaz, ruh Ma'bûd'unu doğrudan bulur"}]}
+  - {id: s4-sikke, ust: s4-tablo, tur: hakikat, etiket: "Sikkeler", metin_id: sozler/1/makam-02/sir-04/c009..c014,
+     okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-04/c009..c011, etiket: "İç içe daireler gibi büyükten küçüğe mertebeleri var; ama yine çokluk içinde bir birlik, hakiki hitabı tam temin edemez"},
+       {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-04/c012..c014, etiket: "Birliğin arkasında bulunur: çokluğu hatıra getirmez, kalbe doğrudan Zât'a yol açar"}]}
+  - {id: s4-alt, ust: s4, tur: hakikat, duzen: sutunlar, etiket: "Nazarı çeken rahmet", metin_id: sozler/1/makam-02/sir-04/c015..c020}
+  - {id: s4-rahmet, ust: s4-alt, tur: hakikat, etiket: "Ehadiyet sikkesinin üstünde", esma: [Ehad, Rahîm], alt: "Cazibeli bir nakış, parlak bir nur, şirin bir tat, sevimli bir güzellik, kuvvetli bir hakikat olan rahmet sikkesi: şuur sahiplerini kendine çeker, Zât'a ve hakiki hitaba ulaştırır", metin_id: sozler/1/makam-02/sir-04/c015..c017}
+  - {id: s4-besmele, ust: s4-alt, tur: netice, esma: [Rahmân, Rahîm], etiket: "Fâtiha'nın fihristesi, Kur'an'ın kısa bir özeti olan Besmele bu büyük sırrın ünvanı ve tercümanı: eline alan rahmetin tabakalarında gezer, konuşturan sırlarını öğrenir", metin_id: sozler/1/makam-02/sir-04/c018..c020}
+
+  # Beşinci Sır
+  - {id: s5, ust: kok, tur: hakikat, kisa: "5 · Rahmân sûreti", etiket: "Beşinci Sır: insanın Rahmân sûretinde yaratıldığını bildiren hadisin manası", metin_id: sozler/1/makam-02/sir-05/c001..c014}
+  - {id: s5-olcu, ust: s5, tur: hakikat, duzen: sutunlar, etiket: "Yanlış anlayış ve ölçü", metin_id: sozler/1/makam-02/sir-05/c001..c009}
+  - {id: s5-yanlis, ust: s5-olcu, tur: hakikat, baslik: "Bir kısım tarikat ehli", etiket: "Hadisi îmân akidelerine uymayan bir tarzda tefsir etmiş, insanın manevî sîmâsına Rahmân sûreti diye bakmışlar. Sekr ve istiğrak hâlinde belki mazurlar; aklı başında olan o manayı kabul ederse hata eder", metin_id: sozler/1/makam-02/sir-05/c001..c006}
+  - {id: s5-benzer, ust: s5-olcu, tur: hakikat, etiket: "Zât'ının benzeri yok", ayet: "Şûrâ 11", esma: [Zât-ı Akdes, Semî', Basîr], alt: "Kâinatı bir saray gibi idare eden, yıldızları zerreler gibi kolay çeviren, zerreleri memur gibi çalıştıranın ortağı olmadığı gibi sûreti, misli, benzeri de olamaz", metin_id: sozler/1/makam-02/sir-05/c007}
+  - {id: s5-mesel, ust: s5-olcu, tur: hakikat, etiket: "Şe'nlerine temsille bakılır", ayet: "Rûm 27", esma: [Azîz, Hakîm], alt: "Mesel ve temsil şe'nleri, sıfatları, isimleri bakımından vardır", metin_id: sozler/1/makam-02/sir-05/c008..c009}
+  - {id: s5-mana, ust: s5, tur: hakikat, duzen: sutunlar, etiket: "Hadisin birçok maksadından", metin_id: sozler/1/makam-02/sir-05/c010..c013}
+  - {id: s5-goster, ust: s5-mana, tur: hakikat, etiket: "Rahmân ismini tamamıyla gösterir", esma: [Rahmân], alt: "Kâinatın sîmâsında bin bir ismin şualarından, yerin yüzünde Rubûbiyet'in hadsiz cilvelerinden görünen Rahmân ismi, insanın toplayıcı sûretinde küçük ölçüde en tam cilvesiyle görünür", metin_id: sozler/1/makam-02/sir-05/c010..c011}
+  - {id: s5-ayna, ust: s5-mana, tur: temsil, olgu: gunesin-aksi, ozellik: "parlak aynanın Güneş'in aksini açıkça gösterip \"o ayna güneştir\" dedirtmesi", esma: [Zât-ı Rahmânürrahîm, Zât-ı Vâcibü'l-Vücûd], etiket: "Güneş'in aksini tutan aynaya \"o ayna güneştir\" denildiği gibi, delaletinin açıklığına ve münasebetinin kemaline işaret için insanda Rahmân sûreti var denilir. Vahdet-i vücûd ehlinin mutedil kısmı da \"Lâ mevcûde illâ Hû\"yu bu sırla söylemiş", metin_id: sozler/1/makam-02/sir-05/c012..c013}
+  - {id: s5-dua, ust: s5, tur: not, etiket: "Besmele hakkı için rahmet ve Besmele'nin sırlarını anlama istenen Arapça dua (metinde)", metin_id: sozler/1/makam-02/sir-05/c014}
+
+  # Altıncı Sır
+  - {id: s6, ust: kok, tur: hakikat, kisa: "6 · Vesile ve şefaatçi", etiket: "Altıncı Sır: rahmet ne kadar kıymetli bir vesile, ne kadar makbul bir şefaatçi", metin_id: sozler/1/makam-02/sir-06/c001..c024}
+  - {id: s6-kime, ust: s6, tur: hakikat, duzen: sutunlar, etiket: "Hadsiz acz ve fakr içindeki insanı kime ulaştırır?", metin_id: sozler/1/makam-02/sir-06/c001..c012}
+  - {id: s6-sultan, ust: s6-kime, tur: hakikat, etiket: "Hiçbir şeye muhtaç olmayan", olgu: yorungeler, ozellik: "yıldızların zerrelerle beraber tam bir intizam ve itaatle hizmet etmesi", esma: [Sultan-ı Zülcelâl, Sultan-ı Ezel ve Ebed, Ganiyy-i Ale'l-Itlâk], alt: "Yıldızlarla zerreler beraber ordusunda hizmet eder. Zâtı mutlak istiğna içinde; bütün kâinat emri altında, celâline karşı itaatte", metin_id: sozler/1/makam-02/sir-06/c001..c006}
+  - {id: s6-dost, ust: s6-kime, tur: hakikat, etiket: "Rahmet huzuruna çıkarır", esma: [Müstağnî-i Ale'l-Itlâk, Sultan-ı Sermedî], alt: "O'na dost ve muhatap yapar, sevgili bir kul vaziyetini verir", metin_id: sozler/1/makam-02/sir-06/c007..c009}
+  - {id: s6-gunes, ust: s6-kime, tur: temsil, olgu: gunesin-aksi, ozellik: "ulaşılamayan Güneş'in aksini ışığın aynayla ele vermesi", etiket: "Güneş'e yetişemezsin, çok uzaksın; ama ışığı, aynan vasıtasıyla aksini eline verir", metin_id: sozler/1/makam-02/sir-06/c010..c011}
+  - {id: s6-yakin, ust: s6-kime, tur: cozum, esma: [Zât-ı Akdes, Şems-i Ezel ve Ebed], etiket: "Biz O'na nihayetsiz uzağız, yanaşamayız; rahmetinin ışığı O'nu bize yakın eder", metin_id: sozler/1/makam-02/sir-06/c012}
+  - {id: s6-akis, ust: s6, tur: hakikat, duzen: akis, etiket: "Tükenmez nur hazinesine giden yol", metin_id: sozler/1/makam-02/sir-06/c013..c019}
+  - {id: s6-salavat, ust: s6-akis, tur: vazife, baslik: "Salavat", etiket: "Manası rahmettir: O'na rahmet duası, O'na ulaşmaya vesile. Kendine vesile yap", metin_id: sozler/1/makam-02/sir-06/c016..c019}
+  - {id: s6-resul, ust: s6-akis, tur: hakikat, baslik: "Resûl-ü Ekrem (a.s.m.)", etiket: "Rahmetin en parlak misali, en beliğ dili ve dellâlı; Kur'an'ın âlemlere rahmet dediği Zât. Çare, sünnetine uymak", metin_id: sozler/1/makam-02/sir-06/c015}
+  - {id: s6-hazine, ust: s6-akis, tur: hakikat, baslik: "Rahmet", etiket: "Bulan, ebedî tükenmez bir nur hazinesi bulur", metin_id: sozler/1/makam-02/sir-06/c013..c014}
+  - {id: s6-alt, ust: s6, tur: hakikat, duzen: sutunlar, etiket: "Hazinenin anahtarları", metin_id: sozler/1/makam-02/sir-06/c020..c024}
+  - {id: s6-ummet, ust: s6-alt, tur: sahit, etiket: "Bütün ümmetin hadsiz salavatı, rahmetin ne kadar kıymetli bir hediye, dairesinin ne kadar geniş olduğunu isbat eder", metin_id: sozler/1/makam-02/sir-06/c020}
+  - {id: s6-anahtar, ust: s6-alt, tur: netice, etiket: "Rahmet hazinesinin en kıymetli pırlantası ve kapıcısı Zât-ı Ahmediye (a.s.m.), birinci anahtarı Besmele, en kolay anahtarı salavat", metin_id: sozler/1/makam-02/sir-06/c021..c022}
+  - {id: s6-dua, ust: s6-alt, tur: not, ayet: "Bakara 32", etiket: "Besmele'nin sırları hakkı için salavat ve başkasının rahmetine muhtaç etmeyen bir rahmet istenen Arapça dua (metinde)", metin_id: sozler/1/makam-02/sir-06/c023..c024}

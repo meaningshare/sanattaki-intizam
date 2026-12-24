@@ -1,0 +1,187 @@
+# Çizge (K-072): Dokuzuncu Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+# Kolları metin ilan eder: Beş Nükte. Dördüncü Nükte'de her vakit üç büyük devrin misalidir; metin bunu
+# "birbirine bakarlar, birbirinin misâlidirler" diye kurar, tablo ondan çıkar. Satır ve sütun düzeni ekibindir.
+# Beşinci Nükte'de her namaz bir kapıdır; kapının kimliği bütün kısmını kapsar, içindeki kutular parçalarını.
+id: cizge.sozler.09
+bolum: sozler/9
+ad: {tr: "Dokuzuncu Söz", en: "The Ninth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: namaz, ifade: "namazın şu muayyen beş vakte", metin_id: sozler/9/c004, dugum: kok}
+  - {maksad: hasir, ifade: "haşrin sabahı", metin_id: sozler/9/nukte-04/c016, dugum: n4-hasir}
+nazarlar:
+  - {id: yil, ad: "Yılda", metin_id: sozler/9/nukte-04/c002}
+  - {id: omur, ad: "İnsanın ömründe", metin_id: sozler/9/nukte-04/c002}
+  - {id: alem, ad: "Dünyanın ömründe", metin_id: sozler/9/nukte-04/c002}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Namaz neden beş vakitte? Her vakit büyük bir değişimin başı, büyük bir İlâhî tasarrufun aynası, külli ihsanların yansıması",
+     alt: "O vakitlerde Kadîr-i Zülcelâl'i tesbih ve tazim, iki vakit arasında toplanan nimetlere şükür olan namaz emredilmiştir. Açılış: akşam ve sabah, ikindi ve öğle tesbih",
+     ayet: "Rûm 17-18", esma: [Kadîr, Celîl], metin_id: sozler/9/c002..c007}
+
+  # Birinci ve İkinci Nükte
+  - {id: n1, ust: kok, tur: hakikat, baslik: "Birinci Nükte", etiket: "Namazın mânâsı: Allah'ı tesbih, tazim ve şükür", duzen: ic,
+     esma: [Hak], metin_id: sozler/9/nukte-01/c001}
+  - {id: n1-tesbih, ust: n1, tur: hakikat, etiket: "Celâline karşı Sübhânallah: takdis", metin_id: sozler/9/nukte-01/c002}
+  - {id: n1-tekbir, ust: n1, tur: hakikat, etiket: "Kemâline karşı Allâhu Ekber: tazim", metin_id: sozler/9/nukte-01/c003}
+  - {id: n1-hamd, ust: n1, tur: hakikat, etiket: "Cemâline karşı Elhamdülillah: şükür", metin_id: sozler/9/nukte-01/c004}
+  - {id: n1-cekirdek, ust: n1, tur: hakikat, etiket: "Bu üçü namazın çekirdekleri: hareket ve zikirlerinde her yerde bulunur; namazdan sonra otuz üçer kez tekrar edilir",
+     metin_id: sozler/9/nukte-01/c005..c008}
+  - {id: n2, ust: kok, tur: hakikat, baslik: "İkinci Nükte",
+     etiket: "İbâdetin mânâsı: kul kusurunu, acz ve fakrını görüp Rubûbiyet'in kemâli, Samedânî kudret ve İlâhî rahmet önünde hayret ve muhabbetle secde eder",
+     duzen: ic, esma: [Rab, Samed], metin_id: sozler/9/nukte-02/c001}
+  - {id: n2-kudsiyet, ust: n2, tur: hakikat, etiket: "Rubûbiyet'in kudsiyeti: kul kusurunu görüp istiğfar eder, Rabbini her noksandan pâk bilip Sübhânallah ile ilan eder",
+     metin_id: sozler/9/nukte-02/c002}
+  - {id: n2-kudret, ust: n2, tur: hakikat, etiket: "Rubûbiyet'in kudreti: kul zaafını ve mahlûkatın aczini görüp Allâhu Ekber der, rükûa gider, O'na sığınır",
+     metin_id: sozler/9/nukte-02/c003}
+  - {id: n2-rahmet, ust: n2, tur: hakikat, etiket: "Rubûbiyet'in rahmet hazinesi: kul ihtiyacını duâ ile söyler, nimetleri Elhamdülillah ile ilan eder",
+     metin_id: sozler/9/nukte-02/c004}
+  - {id: n2-namaz, ust: n2, tur: hakikat, etiket: "Namazın fiil ve sözleri bu mânâları taşır", metin_id: sozler/9/nukte-02/c005}
+  - {id: n3, ust: kok, tur: hakikat, baslik: "Üçüncü Nükte",
+     etiket: "İnsan büyük âlemin küçük misali, Fâtiha Kur'an'ın nurlu timsali olduğu gibi namaz bütün ibadet çeşitlerinin nurlu fihristi, bütün mahlûkatın ibadet renklerini gösteren kutsî bir haritadır",
+     metin_id: sozler/9/nukte-03/c001..c004}
+
+  # Dördüncü Nükte: büyük saat
+  - {id: n4, ust: kok, tur: hakikat, baslik: "Dördüncü Nükte",
+     etiket: "Dünya Allah'ın büyük bir saati: gece-gündüz saniyeleri, yıllar dakikaları, insan ömrünün tabakaları saatleri, dünyanın devirleri günleri sayar; birbirine bakar, birbirinin misalidir",
+     esma: [Hak], olgu: [gece-gunduz, omrun-evreleri], ozellik: "saniye gibi döner, büyük devirleri hatırlatır", metin_id: sozler/9/nukte-04/c002}
+  - {id: n4-saat, ust: n4, tur: temsil, etiket: "Haftalık saat", alt: "Saniye, dakika, saat ve günleri sayan milleri birbirine bakar, birbirinin misalidir",
+     metin_id: sozler/9/nukte-04/c001}
+  - {id: n4-vakitler, ust: n4, tur: hakikat, kisa: "Vakit", duzen: karsilastirma, etiket: "Her vakit, aynı değişimi büyük devirlerde hatırlatır",
+     metin_id: sozler/9/nukte-04/c003}
+  - id: v-fecir
+    ust: n4-vakitler
+    tur: olgu
+    olgu: [gunun-vakitleri, mevsimler, omrun-evreleri]
+    etiket: "Fecir"
+    ozellik: "başlangıç"
+    okunuslar:
+      - {nazar: yil, etiket: "Baharın başı", metin_id: sozler/9/nukte-04/c004}
+      - {nazar: omur, etiket: "Ana rahmine düşüş", metin_id: sozler/9/nukte-04/c004}
+      - {nazar: alem, etiket: "Gök ve yerin altı günde yaratılışının ilk günü", metin_id: sozler/9/nukte-04/c004}
+    metin_id: sozler/9/nukte-04/c004..c005
+  - id: v-zuhr
+    ust: n4-vakitler
+    tur: olgu
+    olgu: [gunun-vakitleri, mevsimler, omrun-evreleri]
+    etiket: "Zuhr"
+    ozellik: "kemâl, rahmet ve nimetin zuhuru"
+    okunuslar:
+      - {nazar: yil, etiket: "Yazın ortası", metin_id: sozler/9/nukte-04/c006}
+      - {nazar: omur, etiket: "Gençliğin kemâli", metin_id: sozler/9/nukte-04/c006}
+      - {nazar: alem, etiket: "Dünya ömründe insanın yaratılış devri", metin_id: sozler/9/nukte-04/c006}
+    metin_id: sozler/9/nukte-04/c006..c007
+  - id: v-asr
+    ust: n4-vakitler
+    tur: olgu
+    olgu: [gunun-vakitleri, mevsimler, omrun-evreleri]
+    etiket: "Asr"
+    ozellik: "son çağ"
+    okunuslar:
+      - {nazar: yil, etiket: "Güz", metin_id: sozler/9/nukte-04/c008}
+      - {nazar: omur, etiket: "İhtiyarlık", metin_id: sozler/9/nukte-04/c008}
+      - {nazar: alem, etiket: "Âhirzaman Peygamberi'nin (asm) Asr-ı Saâdeti", metin_id: sozler/9/nukte-04/c008}
+    metin_id: sozler/9/nukte-04/c008..c009
+  - id: v-magrib
+    ust: n4-vakitler
+    tur: olgu
+    olgu: [gunun-vakitleri, mevsimler, olum]
+    etiket: "Mağrib"
+    ozellik: "batış ve vedâ; gaflet uykusundan uyandırır"
+    okunuslar:
+      - {nazar: yil, etiket: "Güzün sonunda pek çok mahlûkatın batışı", metin_id: sozler/9/nukte-04/c010}
+      - {nazar: omur, etiket: "Vefat", metin_id: sozler/9/nukte-04/c010}
+      - {nazar: alem, etiket: "Kıyametin başında dünyanın harap oluşu", metin_id: sozler/9/nukte-04/c010}
+    metin_id: sozler/9/nukte-04/c010
+  - id: v-isa
+    ust: n4-vakitler
+    tur: olgu
+    olgu: [gece-gunduz, mevsimler]
+    etiket: "İşâ"
+    ozellik: "gündüzün eserlerini siyah kefenle örter"
+    okunuslar:
+      - {nazar: yil, etiket: "Kış, beyaz kefeniyle ölü yeryüzünü örter", metin_id: sozler/9/nukte-04/c011}
+      - {nazar: omur, etiket: "Ölenin kalan eserleri de unutuluş perdesine girer", metin_id: sozler/9/nukte-04/c011}
+      - {nazar: alem, etiket: "İmtihan yurdu dünyanın bütün bütün kapanması; Kahhâr-ı Zülcelâl'in celâlli tasarrufu", esma: [Kahhâr, Celîl], metin_id: sozler/9/nukte-04/c011}
+    metin_id: sozler/9/nukte-04/c011
+  - id: v-gece
+    ust: n4-vakitler
+    tur: olgu
+    olgu: [gece-gunduz, mevsimler]
+    etiket: "Gece"
+    ozellik: "rûhun rahmete muhtaçlığını hatırlatır"
+    okunuslar:
+      - {nazar: yil, etiket: "Kış", metin_id: sozler/9/nukte-04/c012}
+      - {nazar: omur, etiket: "Kabir", metin_id: sozler/9/nukte-04/c012}
+      - {nazar: alem, etiket: "Berzah âlemi; rûh Rahmân'ın rahmetine ne kadar muhtaç", esma: [Rahmân], metin_id: sozler/9/nukte-04/c012}
+    metin_id: sozler/9/nukte-04/c012
+  - id: v-teheccud
+    ust: n4-vakitler
+    tur: olgu
+    etiket: "Teheccüd"
+    okunuslar:
+      - {nazar: omur, etiket: "Kabir gecesinde ve berzah karanlığında lüzumlu bir ışık", metin_id: sozler/9/nukte-04/c013}
+    metin_id: sozler/9/nukte-04/c013
+  - id: v-sabah
+    ust: n4-vakitler
+    tur: olgu
+    olgu: gece-gunduz
+    etiket: "İkinci sabah"
+    ozellik: "gecenin ardından gelen sabah"
+    okunuslar:
+      - {nazar: alem, etiket: "Haşrin sabahı", metin_id: sozler/9/nukte-04/c015}
+    metin_id: sozler/9/nukte-04/c015
+  - {id: n4-hasir, ust: n4, tur: netice, etiket: "Bu gecenin sabahı ve bu kışın baharı ne kadar kesinse haşrin sabahı ve berzahın baharı da öyle kesindir",
+     olgu: [gece-gunduz, baharda-canlanma], ozellik: "gecenin sabahı, kışın baharı kesin gelir", metin_id: sozler/9/nukte-04/c016}
+  - {id: n4-netice, ust: n4, tur: netice,
+     etiket: "Her vakit bir değişimin başında büyük değişimleri hatırlatır; Mün'im-i Hakîki'nin nimetlerini andırır; asıl fıtrat vazifesi ve ubûdiyetin esası olan farz namaz en çok bu vakitlere yakışır",
+     esma: [Mün'im-i Hakîki, Samed], metin_id: [sozler/9/nukte-04/c014, sozler/9/nukte-04/c017..c018]}
+
+  # Beşinci Nükte: her vaktin namazı
+  - {id: n5, ust: kok, tur: hakikat, baslik: "Beşinci Nükte",
+     etiket: "İnsan fıtraten zayıf, âciz, fakir ve tembel; her şey ona ilişir, belası, ihtiyacı, hayat yükü ağır; sevdiklerinin zevali onu incitir; akıl yüksek maksatlar gösterir ama eli, ömrü, gücü, sabrı kısa",
+     duzen: secmeli, metin_id: sozler/9/nukte-05/c001..c012}
+  - {id: sabah, ust: n5, tur: hakikat, kisa: "Sabah", etiket: "Sabah namazı",
+     esma: [Kadîr, Celîl, Rahîm, Cemîl], metin_id: sozler/9/nukte-05/c013}
+  - {id: sabah-1, ust: sabah, tur: vazife, etiket: "Fecirde Kadîr-i Zülcelâl'in, Rahîm-i Zülcemâl'in dergâhına namazla başvurup hâlini arz etmek, yardım istemek; gündüzün yükleri için bir dayanak noktası",
+     metin_id: sozler/9/nukte-05/c013}
+  - {id: ogle, ust: n5, tur: hakikat, kisa: "Öğle", etiket: "Öğle namazı", duzen: akis, esma: [Kayyûm, Bâkî], metin_id: sozler/9/nukte-05/c014..c015}
+  - {id: ogle-1, ust: ogle, tur: olgu, olgu: gunun-vakitleri,
+     etiket: "Gündüzün kemâli ve zevale meyli; günlük işlerin tamamlanma ânı, geçici bir dinlenme, rûhun nefes alma ihtiyacı, nimetlerin göründüğü an",
+     ozellik: "günün doruğu, nimetlerin görünmesi", metin_id: sozler/9/nukte-05/c014}
+  - {id: ogle-2, ust: ogle, tur: vazife,
+     etiket: "Kayyûm-u Bâkî, Mün'im-i Hakîki'nin dergâhında el bağlayıp nimetlerine şükretmek, celâline karşı rükûda aczini, kemâl ve cemâline karşı secdede hayret ve muhabbetini ilan etmek",
+     metin_id: sozler/9/nukte-05/c015}
+  - {id: ikindi, ust: n5, tur: hakikat, kisa: "İkindi", etiket: "İkindi namazı", duzen: akis, esma: [Kadîm, Bâkî, Kayyûm, Samed], metin_id: sozler/9/nukte-05/c016..c018}
+  - {id: ikindi-1, ust: ikindi, tur: olgu, olgu: [gunun-vakitleri, gunes],
+     etiket: "Güzü, ihtiyarlığı, âhirzamanı andırır; günlük işlerin neticelendiği, nimetlerin yekûnunun toplandığı vakit; koca Güneş'in batışa meyliyle insanın misafir, her şeyin geçici olduğunu ilan eder",
+     ozellik: "batışa meyleden güneş, her şeyin geçiciliğini ilan eder", metin_id: sozler/9/nukte-05/c016..c017}
+  - {id: ikindi-2, ust: ikindi, tur: vazife,
+     etiket: "Ebediyeti isteyen rûh abdest alıp Kadîm-i Bâkî, Kayyûm-u Sermedî'nin dergâhına münâcât eder; şükür, rükû ve secdeyle kalbine teselli, rûhuna rahat bulur",
+     metin_id: sozler/9/nukte-05/c018}
+  - {id: aksam, ust: n5, tur: hakikat, kisa: "Akşam", etiket: "Akşam namazı", duzen: akis, esma: [Bâkî, Rab, Cemîl, Celîl, Sâni'], metin_id: sozler/9/nukte-05/c019..c026}
+  - {id: aksam-1, ust: aksam, tur: olgu, olgu: [gunun-vakitleri, mevsimler, olum],
+     etiket: "Kış başında yaz ve güzün güzel mahlûkatının vedâ ile batışı; insanın vefatla sevdiklerinden ayrılıp kabre girişi; dünyanın ölümüyle imtihan lambasının sönmesi; batanlara tapanlara şiddetli ikaz",
+     ozellik: "vedâ ile batış", metin_id: sozler/9/nukte-05/c019..c022}
+  - {id: aksam-2, ust: aksam, tur: vazife,
+     etiket: "Cemâl-i Bâkî'ye ayna olan rûh, fânîlerin üstünde Allâhu Ekber deyip el çeker; hamd, iyyâke na'büdü, rükû ve secdeyle ubûdiyetini ilan eder; teşehhüdde Sâni'-i Zülcelâl'in vahdâniyetine ve Muhammed'in (asm) risaletine şehâdet eder",
+     ayet: "Fâtiha 5", metin_id: sozler/9/nukte-05/c023..c026}
+  - {id: yatsi, ust: n5, tur: hakikat, kisa: "Yatsı", etiket: "Yatsı namazı", duzen: akis, esma: [Mukallib, Müsahhir, Kadîr, Hakîm, Hâlık], metin_id: sozler/9/nukte-05/c027..c039}
+  - {id: yatsi-1, ust: yatsi, tur: olgu, olgu: [gece-gunduz, mevsimler],
+     etiket: "Gündüzün kalan izleri de kaybolur, gece kâinatı kaplar: gece ile gündüzü çeviren Kadîr-i Zülcelâl beyaz sahifeyi siyaha, Güneş'i ve Ay'ı emre bağlayan Hakîm-i Zülkemâl yazın yeşil sahifesini kışın beyazına çevirir",
+     ozellik: "sahife gibi çevrilir", metin_id: sozler/9/nukte-05/c027..c028}
+  - {id: yatsi-2, ust: yatsi, tur: hakikat,
+     etiket: "Kabir ehlinin kalan izleri silinir, fânî dünya harap olup bâkî âhiret açılır; gece-gündüzü, kışı-yazı, dünya ve âhireti kitap sahifesi gibi kolayca çeviren ancak Kadîr-i Mutlak olabilir",
+     metin_id: sozler/9/nukte-05/c029..c031}
+  - {id: yatsi-3, ust: yatsi, tur: vazife,
+     etiket: "Âciz, fakir, karanlık istikbale dalan rûh İbrahim gibi 'batanları sevmem' deyip Bâkî-i Sermedî ile münâcât eder; Fâtiha, iyyâke na'büdü, ihdinâ ile doğru yola hidayet ister",
+     ayet: "En'âm 76, Fâtiha 5-6", esma: [Rahmân, Rahîm, Hafîz, Kerîm], metin_id: sozler/9/nukte-05/c032..c036}
+  - {id: yatsi-4, ust: yatsi, tur: olgu, olgu: [yildizlar, baharda-canlanma],
+     etiket: "Uyuyan bitkiler ve hayvanlar, gizlenen güneşler, uyanık yıldızlar emre musahhar nefer; mahlûkat her devirde terhis edilip batış seccadesinde secde eder, baharda kalkar; insan onlara uyup secdeye gider: bir nevi mi'rac",
+     ozellik: "emre musahhar; terhis edilir, baharda kalkar", ayet: "Bakara 117", esma: [Rahmân, Rahîm, Celîl], metin_id: sozler/9/nukte-05/c037..c039}
+
+  - {id: netice, ust: kok, tur: netice,
+     etiket: "Beş vaktin her biri büyük bir değişimin işareti, Rabbânî icraatın emaresi, külli nimetlerin alameti olduğundan farz namazın o vakitlere tahsisi tam hikmettir",
+     metin_id: sozler/9/nukte-05/c040}

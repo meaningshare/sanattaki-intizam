@@ -1,0 +1,78 @@
+id: ayet.rum.17-18
+tur: ayet
+
+ad:
+  tr: Akşam, sabah, ikindi ve öğle vakitlerinde tesbih
+  en: Glorifying God at evening, morning, afternoon and noon
+
+oz:
+  tr: >-
+    Akşam, sabah, ikindi ve öğle vakitlerinde Allah'ı tesbih edip namaz kılmak emredilir.
+  en: >-
+    Believers are commanded to glorify God and pray at evening, morning, afternoon and noon.
+
+sure:
+  numara: 30
+  ad: Rûm
+
+ayetler:
+  baslangic: 17
+  bitis: 18
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: ayetin andığı vakitler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Akşamlarken"
+    arapca: ['30:17:3-4']
+  - meal: "sabahlarken"
+    arapca: ['30:17:5-6']
+  - meal: "ikindi vaktinde"
+    arapca: ['30:18:6']
+  - meal: "öğle"
+    arapca: ['30:18:7-8']
+
+konu: [zaman, tesbih]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Dokuzuncu Söz bu ayetle açılır: her namaz vakti mühim bir inkılâb başı, azîm bir tasarruf-u İlâhî'nin aynası ve o
+      tasarruftaki küllî ihsanların yansımasıdır; bu yüzden o vakitlerde tesbih, tazim ve şükür olan namaz emredilmiştir.
+    metin_id: sozler/9/c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Dördüncü Nükte: günün vakitleri büyük bir saatin milleri gibi yılın mevsimlerini, insan ömrünün evrelerini ve
+      dünyanın devirlerini hatırlatır; fecir baharın başını, zuhr yazın ortasını, asr güzü, mağrib güzün sonunu, işâ kışı anar.
+    metin_id: sozler/9/nukte-04/c004..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Söz'ün Zeyli (Dokuzuncu Şuâ'nın Mukaddimesi) Rûm 17-27 ile açılır: haşri isbât eden bu büyük ayetlerin
+      tefsiri "Dokuz Àlî Makam" ile bir Mukaddime'dir. Zeylin İkinci Parçası'na göre 17-19. ayetlerin haşir bürhânına
+      dair Birinci Makam yazılmamıştır (hâşiye).
+    metin_id: sozler/10/parca-01/c009..c010
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gunun-vakitleri, arapca: ['30:17:3-6', '30:18:6-8'], ozellik: "Akşam, sabah, ikindi ve öğle vakitleri; Risale'ye göre her vakit mühim bir inkılâb başı ve azîm bir tasarruf-u İlâhî'nin aynasıdır.", rol: dayanak, esma: [{isimler: [kadir, celil], ifade: "Kadîr-i Zülcelâl’e", metin_id: sozler/9/c006}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - >-
+    Onuncu Söz'ün Zeyli'nin notu eklendi; Dokuzuncu Şuâ'nın Makamları tarama oraya gelince eklenecek.
+  - >-
+    Vurguların Arapça kelime eşlemesi ekip okumasıdır (Diyanet meali "öğle ve ikindi" sırasıyla çevirir; Arapçada önce ikindi
+    gelir); gözden geçirilecek.

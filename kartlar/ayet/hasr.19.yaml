@@ -1,0 +1,56 @@
+id: ayet.hasr.19
+tur: ayet
+
+ad:
+  tr: "Allah'ı unutanlar gibi olmayın"
+  en: "Do not be like those who forgot God"
+
+oz:
+  tr: >-
+    Âyet, Allah'ı unutup Allah'ın da kendilerini kendilerine unutturduğu kimseler gibi olmamayı emreder.
+  en: >-
+    The verse commands not to be like those who forgot God, so that He made them forget themselves.
+
+sure:
+  numara: 59
+  ad: Haşr
+
+ayetler:
+  baslangic: 19
+  bitis: 19
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin dört hatvenin ikincisi diye açıkladığı ders (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Allah'ı unutup da, Allah'ın da kendilerini kendilerine unutturduğu kimseler gibi olmayın"
+    arapca: ['59:19:1-7']
+
+konu: [nefis, tezkiye]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmialtıncı Söz'ün Zeyli: İkinci hatvede bu âyet ders verir: nefis kendini unutmuştur; ölümü düşünse başkasına verir, fenâ ve zevâli görse kendine almaz; hizmette nefsini unutup ücret ve zevkte düşünmek nefs-i emmârenin muktezasıdır. Bu makamda tezkiyesi bunun aksidir: zevklerde ve hırslarda unutmak, ölümde ve hizmette düşünmek.
+    metin_id: sozler/26/zeyl/hatve-02-2/c001..c007
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmialtıncı Söz, Zeyl).

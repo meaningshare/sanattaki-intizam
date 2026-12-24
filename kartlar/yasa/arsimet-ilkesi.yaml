@@ -1,0 +1,66 @@
+id: yasa.arsimet-ilkesi
+tur: yasa
+
+ad:
+  tr: "Arşimet ilkesi (kaldırma kuvveti)"
+  en: "Archimedes' principle (buoyancy)"
+
+denklem:
+  latex: 'F_k = \rho_s \, V_b \, g'
+  aciklama: >-
+    F_k: kaldırma kuvveti; ρ_s: sıvının yoğunluğu; V_b: cismin sıvıya batan hacmi (yerini
+    değiştirdiği sıvı hacmi); g: yerçekimi ivmesi. Kaldırma kuvveti, yeri değişen sıvının
+    ağırlığına eşittir.
+
+oz:
+  tr: >-
+    Bir sıvıya batan cisme, yerini değiştirdiği sıvının ağırlığı kadar yukarı doğru bir kaldırma
+    kuvveti etki eder.
+  en: >-
+    A body immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid
+    it displaces.
+
+etiketler:
+  alan: [mekanik]
+  statu: turetilmis_yasa
+  olcek: [organizma, gezegen]
+  kalip: [denge_geri_besleme]
+
+calisma_prensibi: >-
+  Sıvının basıncı derinlikle artar; cismin alt yüzüne üst yüzünden daha büyük basınç etki eder ve
+  fark yukarı doğru bir kuvvet doğurur. Cismin yoğunluğu sıvınınkinden küçükse cisim, kendi
+  ağırlığı kadar sıvının yerini değiştirene kadar batar ve yüzer: batan kısmın oranı iki
+  yoğunluğun oranına eşittir. Yoğunluğu büyükse kaldırma kuvveti ağırlığı karşılayamaz ve cisim
+  batar. Çelik bir gemi, içi boş gövdesiyle büyük hacimde suyun yerini değiştirdiği için yüzer.
+
+gecerlilik: >-
+  Durgun sıvılarda ve gazlarda (balonlar), çekim alanında geçerlidir. Akan sıvılarda ek kuvvetler
+  (sürükleme, kaldırma) devreye girer; çok küçük cisimlerde yüzey gerilimi baskın olabilir.
+  Serbest düşen bir ortamda (yörüngedeki uzay istasyonu) kaldırma kuvveti oluşmaz.
+
+kesif:
+  kim: ["Arşimet (Archimedes)"]
+  yil: "MÖ 3. yüzyıl"
+  nasil: >-
+    Arşimet ilkeyi Yüzen Cisimler Üzerine adlı eserinde geometrik olarak ispatladı. Kral Hieron'un
+    tacının saflığını sınamasıyla ilgili Evreka hikâyesi sonraki bir anlatıdır (Vitruvius); ilkenin
+    kendisi Arşimet'in eserinde yer alır.
+
+kullanim:
+  - "Gemi ve denizaltı tasarımı (yüzerlik ve denge)"
+  - "Balonlar ve zeplinler"
+  - "Yoğunluk ölçümü (hidrometre)"
+
+kavramlar: []
+
+kaynaklar: [heath1897, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

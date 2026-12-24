@@ -1,0 +1,84 @@
+id: yasa.bloch-denklemleri
+tur: yasa
+
+ad:
+  tr: Bloch denklemleri ve relaksasyon
+  en: Bloch equations and relaxation
+
+denklem:
+  latex: '\frac{d\mathbf{M}}{dt} = \gamma\,\mathbf{M}\times\mathbf{B} - \frac{M_x\,\hat{\mathbf{x}} + M_y\,\hat{\mathbf{y}}}{T_2} - \frac{(M_z - M_0)\,\hat{\mathbf{z}}}{T_1}'
+  aciklama: >-
+    M: birim hacimdeki net mıknatıslanma; B: toplam manyetik alan (B₀ + RF + gradyanlar);
+    γ M × B: presesyon terimi (Larmor); M₀: dengedeki mıknatıslanma (Boltzmann dağılımından gelir);
+    T1: boyuna (spin-örgü) relaksasyon süresi; T2: enine (spin-spin) relaksasyon süresi. Bir darbeden
+    sonra çözüm: M_z(t) = M₀ + (M_z(0) − M₀)·e^(−t/T1) ve |M_xy(t)| = |M_xy(0)|·e^(−t/T2).
+    Genel olarak T2 ≤ 2T1'dir; dokularda T2 çoğunlukla T1'den çok daha kısadır.
+
+oz:
+  tr: >-
+    Manyetik alandaki net mıknatıslanma alanın etrafında yalpalarken, enine bileşeni T2, boyuna
+    bileşeni T1 zaman sabitiyle dengeye üstel olarak döner.
+  en: >-
+    Net magnetization in a magnetic field precesses about the field while its transverse component
+    decays with time constant T2 and its longitudinal component recovers with time constant T1.
+
+etiketler:
+  alan: [elektromanyetizma, istatistiksel_fizik]
+  statu: ampirik_baginti
+  olcek: [atom, molekul]
+  kalip: [ustel_bozunma, denge_geri_besleme]
+
+calisma_prensibi: >-
+  Denklem üç etkiyi bir araya getirir. Birincisi presesyondur: mıknatıslanma alanın etrafında Larmor
+  frekansıyla döner. İkincisi enine sönümdür (T2): komşu spinlerin küçük yerel alanları nedeniyle
+  protonlar birbirinden biraz farklı hızlarda döner, zamanla aynı fazda dönmeyi bırakır ve enine
+  mıknatıslanma kaybolur; bu süreçte enerji kaybı olmaz, yalnızca düzen dağılır. Üçüncüsü boyuna
+  toparlanmadır (T1): spinler fazla enerjilerini çevredeki moleküllere ("örgü") verir ve yeniden
+  B₀ yönünde dizilir. Dokular arasındaki T1 ve T2 farkları MR kontrastının ana kaynağıdır: tekrarlama
+  süresi (TR) ve yankı süresi (TE) seçilerek görüntü T1'e veya T2'ye göre ağırlıklandırılır. Örneğin
+  beyin omurilik sıvısının T1 ve T2'si uzundur, yağ dokusunun T1'i kısadır.
+
+gecerlilik: >-
+  Relaksasyon terimleri fenomenolojiktir ve molekül hareketinin hızlı ve yönden bağımsız olduğu
+  sıvılarda iyi çalışır. Katılarda, büyük moleküllerde veya yavaş harekette relaksasyon tek bir üstel
+  ile anlatılamayabilir; mikroskobik açıklama Bloembergen-Purcell-Pound (BPP) ve Redfield kuramlarıyla
+  yapılır. Manyetik alan homojen değilse gözlenen enine sönüm T2 yerine daha kısa olan T2* ile olur;
+  spin yankısı bu ek kaybı geri kazanır. Su moleküllerinin difüzyonunu hesaba katmak için denkleme
+  bir difüzyon terimi eklenir (Bloch-Torrey denklemi).
+
+kesif:
+  kim: [Felix Bloch]
+  yil: 1946
+  nasil: >-
+    Bloch, "çekirdek indüksiyonu" deneyini açıklarken mıknatıslanmanın hareket denklemini, klasik
+    presesyon terimine iki fenomenolojik sönüm terimi ekleyerek yazdı. Bloembergen, Purcell ve Pound
+    1948'de relaksasyon sürelerini molekül hareketine bağlayan kuramı verdi. Bloch ve Purcell 1952
+    Nobel Fizik Ödülü'nü paylaştı.
+
+kullanim:
+  - MR'da görüntü kontrastı (T1-, T2- ve proton yoğunluğu ağırlıklı görüntüler)
+  - Kontrast maddeler (gadolinyum çevresindeki suyun T1'ini kısaltır)
+  - Puls dizisi tasarımı ve benzetimi
+  - NMR relaksometrisi (gıda analizi, petrol kuyusu ölçümleri)
+
+kaynaklar: [bloch1946, bpp1948, levitt2008, haacke1999]
+
+tefekkur_notu:
+  metin: >-
+    Uyarılan her düzen, kendine özgü bir sürede dengeye geri döner; MR görüntüsünde dokular,
+    bu dönüşün sürelerindeki farklarla birbirinden ayrılır.
+  yazan: ekip
+  durum: taslak
+
+durum: taslak
+sorumlu: doktora-ogrencisi
+son_guncelleme: '2026-12-04'
+
+dogrulama_notlari:
+  - >-
+    statu etiketi için danışman görüşü alınacak: presesyon terimi türetilmiş, relaksasyon terimleri
+    fenomenolojik; 'ampirik_baginti' seçildi.
+  - bpp1948 kaynakça girdisi (cilt, sayfa) orijinalinden kontrol edilecek.
+  - >-
+    BOS ve yağ dokusu için verilen nitel T1/T2 karşılaştırması bir MR ders kitabından (ör. haacke1999)
+    sayfa numarasıyla doğrulanacak; sayısal değer eklenecekse alan şiddeti belirtilecek.

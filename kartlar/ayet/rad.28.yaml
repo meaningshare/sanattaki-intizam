@@ -1,0 +1,56 @@
+id: ayet.rad.28
+tur: ayet
+
+ad:
+  tr: "Kalpler ancak Allah'ı anmakla huzura kavuşur"
+  en: "Hearts find rest only in the remembrance of God"
+
+oz:
+  tr: >-
+    Âyet, inananların kalplerinin Allah'ı anmakla huzura kavuştuğunu ve kalplerin ancak Allah'ı anmakla huzur bulacağını bildirir.
+  en: >-
+    The verse declares that the hearts of the believers find rest in the remembrance of God, and that hearts find rest only in the remembrance of God.
+
+sure:
+  numara: 13
+  ad: Ra'd
+
+ayetler:
+  baslangic: 28
+  bitis: 28
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin bir tek Hàlık'ı tanımakla ızdıraplardan kurtulmak diye açıkladığı kısım (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "kalbler ancak Allah'ı anmakla huzura kavuşur"
+    arapca: ['13:28:7-11']
+
+konu: [tevhid, insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Onbirinci Pencere bu âyetle açılır: bütün ruhların ve kalplerin dalâletten doğan ızdıraplardan ve manevî elemlerden kurtulması bir tek Hàlık'ı tanımakla olur; bütün mevcudatı bir tek Sâni'e vermekle necat bulur, bir tek Allah'ın zikriyle mutmain olurlar. Çünkü mevcudat bir tek Zât'a verilmezse her şeyi hadsiz sebebe isnat etmek lazım gelir; bir nefer yüz adamın idaresine verilse yüz müşkülat olur, yüz nefer bir zâbite verilse bir nefer gibi kolay olur.
+    metin_id: sozler/33/pencere-11/c001..c008
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir bölümünü onunla açtığı ve açıkladığı ayet için açıldı (K-069, K-070: Otuzüçüncü Söz).

@@ -1,0 +1,56 @@
+id: ayet.nahl.66-69
+tur: ayet
+
+ad:
+  tr: "Süt, hurma ve üzüm, bal arısı"
+  en: "Milk, dates and grapes, the honeybee"
+
+oz:
+  tr: >-
+    Hayvanlardan halis süt, hurma ve üzümden güzel rızık, arının karnından şifalı bal çıkarılır; düşünenler için bunda ibret vardır.
+  en: >-
+    Pure milk from cattle, good provision from dates and grapes and healing honey from the bee: in this is a sign for those who reflect.
+
+sure:
+  numara: 16
+  ad: Nahl
+
+ayetler:
+  baslangic: 66
+  bitis: 69
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin tefekküre ve kıyasa teşvik ettiğini söylediği fezleke (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Düşünen bir millet için bunda ibret vardır"
+    arapca: ['16:69:19-24']
+
+konu: [tefekkür, hayat]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, bu ayetlerin koyun, keçi, inek, manda ve deveyi insanlara halis bir süt çeşmesi, üzüm ve hurmayı nimet tablaları, küçük bir kudret mucizesi olan arıyı şifalı bir şerbetçi yaptığını gösterdikten sonra tefekküre ve kıyasa teşvik için 'düşünen bir kavim için bunda bir delil vardır' fezlekesiyle bittiğini söyler.
+    metin_id: sozler/25/sule-02/nur-02/nukte-04/c022..c024
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Beşinci Meziyet).

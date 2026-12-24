@@ -1,0 +1,65 @@
+id: ayet.rahman.33-35
+tur: ayet
+
+ad:
+  tr: "Göklerin ve yerin çevresini aşıp geçebilirseniz geçin"
+  en: "Pass beyond the regions of the heavens and the earth, if you can"
+
+oz:
+  tr: >-
+    Cin ve insana, göklerin ve yerin çevresini aşmaya güçleri yetiyorsa geçmeleri söylenir; ancak bir güçle geçebilecekleri ve üzerlerine alev ve duman gönderileceği bildirilir.
+  en: >-
+    Jinn and men are told to pass beyond the regions of the heavens and the earth if they are able, that they cannot but with an authority, and that flame and smoke will be sent against them.
+
+sure:
+  numara: 55
+  ad: Rahmân
+
+ayetler:
+  baslangic: 33
+  bitis: 35
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin azametli inzar diye açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Göklerin ve yerin çevresini aşıp geçmeye gücünüz yetiyorsa geçin!"
+    arapca: ['55:33:4-12']
+  - meal: "dumansız bir alev ve ateşsiz bir duman"
+    arapca: ['55:35:3-6']
+
+konu: [gök ve gök cisimleri, insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onbeşinci Söz, Altıncı Basamak: bu ayet "emirlerime itaat etmezseniz hudud-u mülkümden çıkınız" meseline işaret eden azametli bir inzardır; ins ve cinnin mağrur temerrüdünü kırar, Rubûbiyet'in genişliği karşısında acizlerini gösterir. Mülk 5 ile birlikte, yıldızları emirber nefer gibi itaat ettiren bir Sultan'a karşı isyan edildiğini söyler.
+    metin_id: sozler/15/basamak-06/c004..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, İkinci Nokta: Onbeşinci Söz'de isbat edilen bu ayetler manasındaki belâgatin
+      misalidir; ins ve cine 'Emirlerime itaat etmezseniz elinizden gelirse mülkümün hudutlarından çıkınız' der;
+      yıldızlar, aylar, güneşler emirber neferler gibi itaat eden bir Sultan'ın askerleri, dayanabilseler şeytanları
+      dağ gibi güllelerle recmedebilir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-02/c005..c011
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Altıncı Basamak bu ayetleri açıkça açıklar). Rahmân 7-9 kartı ayrıdır.

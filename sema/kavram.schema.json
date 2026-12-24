@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kavram sözlüğü",
+  "description": "kavramlar/*.yaml dosyaları. Kavramlar bilgi çizgesinde kartları birbirine bağlayan ortak düğümlerdir (K-023). Kart, 'kavramlar' alanıyla bir kavrama bağlanır; 'eslesme' ise kartların mevcut etiketlerinden (ör. yasa kalıbı, ayet konusu) kavrama otomatik bağ kurar.",
+  "type": "object",
+  "properties": {
+    "kavramlar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "ad": { "$ref": "ortak.schema.json#/$defs/iki_dil" },
+          "tanim": { "type": ["string", "null"], "description": "Tek cümlelik tanım." },
+          "ust": {
+            "type": "array",
+            "description": "Daha geniş kavramlar (kimlikleri).",
+            "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+            "uniqueItems": true
+          },
+          "eslesme": {
+            "type": "object",
+            "description": "Kartların mevcut etiket değerlerinden bu kavrama otomatik bağ.",
+            "properties": {
+              "yasa.kalip": { "$ref": "#/$defs/etiket_listesi" },
+              "ayet.konu": { "$ref": "#/$defs/etiket_listesi" },
+              "ayet.yapi": { "$ref": "#/$defs/etiket_listesi" }
+            },
+            "additionalProperties": false
+          },
+          "wikidata": { "type": ["string", "null"], "pattern": "^Q[0-9]+$" },
+          "durum": { "$ref": "ortak.schema.json#/$defs/durum" },
+          "not": { "type": "string" }
+        },
+        "required": ["id", "ad", "durum"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["kavramlar"],
+  "additionalProperties": false,
+  "$defs": {
+    "etiket_listesi": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  }
+}

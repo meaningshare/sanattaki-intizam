@@ -1,0 +1,64 @@
+id: yasa.hooke-yasasi
+tur: yasa
+
+ad:
+  tr: "Hooke yasası"
+  en: "Hooke's law"
+
+denklem:
+  latex: 'F = -k\,x'
+  aciklama: >-
+    F: yayın uyguladığı geri getirici kuvvet; x: denge konumundan uzama ya da sıkışma; k: yay
+    sabiti (N/m). Eksi işareti kuvvetin daima dengeye doğru olduğunu gösterir.
+
+oz:
+  tr: >-
+    Bir yay ya da esnek cisim, esneklik sınırı içinde, uzama ya da sıkışmayla orantılı ve dengeye
+    doğru bir kuvvetle eski hâline dönmeye çalışır.
+  en: >-
+    Within its elastic limit, a spring or elastic body pulls back toward equilibrium with a force
+    proportional to its extension or compression.
+
+etiketler:
+  alan: [mekanik]
+  statu: ampirik_baginti
+  olcek: [molekul, organizma]
+  kalip: [denge_geri_besleme]
+
+calisma_prensibi: >-
+  Yayı iki kat çekersen iki kat güçlü geri çeker. Kuvvet hep dengeye doğru olduğu için ucuna
+  bağlı kütle dengeyi geçip öbür yana gider ve geri döner: basit harmonik hareket. Salınımın
+  periyodu T = 2π√(m/k) genliğe bağlı değildir; düzenli işleyen saatlerin sırrı budur. Atomlar
+  arasındaki bağlar da küçük titreşimlerde yay gibi davranır; katıların esnekliği buradan gelir.
+
+gecerlilik: >-
+  Yalnız küçük deformasyonlarda, esneklik sınırının altında geçerlidir; bu sınır aşılınca malzeme
+  kalıcı şekil değiştirir ve sonunda kopar. Lastik ve biyolojik dokular gibi malzemelerde kuvvet
+  ile uzama arasındaki ilişki baştan doğrusal değildir.
+
+kesif:
+  kim: ["Robert Hooke"]
+  yil: 1678
+  nasil: >-
+    Hooke 1676'da yasayı Latince bir anagramla (ceiiinosssttuv) duyurdu ve 1678'de Lectures de
+    Potentia Restitutiva, or of Spring adlı eserinde açıkladı: ut tensio, sic vis (uzama ne kadarsa
+    kuvvet o kadar).
+
+kullanim:
+  - "Kantar ve dinamometre (yaylı terazi)"
+  - "Araç süspansiyonları ve titreşim yalıtımı"
+  - "Yapı mühendisliğinde esneklik hesapları"
+
+kavramlar: []
+
+kaynaklar: [hooke1678, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

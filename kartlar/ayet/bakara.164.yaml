@@ -1,0 +1,64 @@
+id: ayet.bakara.164
+tur: ayet
+
+ad:
+  tr: "Düşünen kimseler için deliller"
+  en: "Signs for people who use their reason"
+
+oz:
+  tr: >-
+    Göklerin ve yerin yaratılışında, gece ile gündüzün değişmesinde, gemilerde, yağmurda, canlılarda, rüzgârlarda ve bulutlarda düşünenler için deliller vardır.
+  en: >-
+    In the creation of the heavens and earth, the alternation of night and day, ships, rain, living creatures, winds and clouds there are signs for those who reason.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 164
+  bitis: 164
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin aklı tefekküre sevk ettiğini söylediği fezleke (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "düşünen kimseler için deliller vardır"
+    arapca: ['2:164:41-43']
+
+konu: [tefekkür, gök, yer]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, bu ayetin göklerin ve yerin yaratılışındaki Ulûhiyet, gece ile gündüzün değişmesindeki Rubûbiyet, gemideki rahmet, ölü yeri dirilten yağmurdaki kudret, canlılardaki rahmet ve kudret, rüzgârlardaki rahmet ve hikmet ve bulutlardaki Rubûbiyet tecellilerini saydıktan sonra aklı onların hakikatine sevk etmek için 'düşünen bir kavim için deliller vardır' dediğini söyler.
+    metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c009..c011
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Altıncı Pencere bu âyetle açılır: âyet vücûb ve vahdeti gösterdiği gibi bir ism-i a'zamı
+      gösteren büyük bir penceredir. Hülâsası, kâinatın ulvî ve süflî tabakalarındaki bütün âlemlerin ayrı ayrı
+      lisanla bir tek Sâni'-i Hakîm'in Rubûbiyetini göstermesidir: göklerdeki muntazam hareketler, zemindeki mevsim
+      değişmeleri, karada ve denizde rızıklandırılan hayvanlar, bağlardaki çiçek ve meyveler, bulutlardan gönderilen
+      katreler ve öteki vecihlerle on iki renkli bir ziya-yı hakikat açılır.
+    metin_id: sozler/33/pencere-06/c002..c009
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, İkinci Nükte).

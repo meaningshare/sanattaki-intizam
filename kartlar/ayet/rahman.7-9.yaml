@@ -1,0 +1,82 @@
+id: ayet.rahman.7-9
+tur: ayet
+
+ad:
+  tr: Göğü yükseltti ve mîzanı koydu
+  en: He raised the sky and set the balance
+
+oz:
+  tr: >-
+    Allah'ın göğü yükseltip mîzanı koyduğu bildirilir ve insanlara tartıda haddi aşmamaları,
+    tartıyı doğru yapıp eksik tutmamaları emredilir.
+  en: >-
+    It is declared that God raised the sky and set the balance, and people are commanded not to
+    transgress in the balance but to weigh justly and not fall short.
+
+sure:
+  numara: 55
+  ad: Rahmân
+
+ayetler:
+  baslangic: 7
+  bitis: 9
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+vurgu:
+  - meal: 'göğü'
+    arapca: ['55:7:1']
+  - meal: 'tartıyı koymuştur'
+    arapca: ['55:7:3-4']
+  - meal: 'tartıda'
+    arapca: ['55:8:3-4']
+  - meal: 'Tartmayı'
+    arapca: ['55:9:2']
+  - meal: 'tartıyı'
+    arapca: ['55:9:6']
+
+# Kelime anlamları quran.ai biçimbilim aracının karşılıklarından (fetch_word_morphology).
+anahtar_kelimeler:
+  - kelime: mîzân
+    anlam: tartı, denge
+  - kelime: vezn
+    anlam: tartma, ağırlık
+  - kelime: kıst
+    anlam: adalet, doğruluk
+
+konu: [gök, nizam]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzuncu Lem'a: ayette dört defa mîzan zikredilmesi dört mertebe mîzana işaretle kâinatta mîzanın azametini gösterir; hiçbir şeyde israf olmadığı gibi hakikî mîzansızlık da yoktur.
+    metin_id: lemalar/30/nukte-02/c033..c034
+
+# Risale-i Nur ayetteki dört mîzanı kâinattaki muvâzenenin dört mertebesine işaret sayar
+# (Otuzuncu Lem'a, İkinci Nükte): tefsir notuna ve bağlantı aşamasında (K-040)
+# tefsir_eder bağlantısına girecek.
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gok, arapca: ['55:7:1'], ozellik: "Göğün yükseltilip mîzanın konulması; kâinatta mîzanın derece-i azameti.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+  - {olgu: terazi-ve-denge, arapca: ['55:7:3-4'], ozellik: "Ayetteki dört mîzan dört mertebe mîzana işaret eder; hiçbir şeyde hakikî mîzansızlık yoktur.", rol: dayanak, esma: [{isimler: [adl, kadir, celil], ifade: "Adl ve Kadîr olan Zât‑ı Zülcelâl", metin_id: lemalar/30/nukte-02/c016}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - >-
+    Diyanet meali "mîzân"ı "tartı" diye çevirir (55:7'de de); Risale'nin "mîzân"ı
+    nasıl açıkladığı tefsir notuna yazılmalı (Otuzuncu Lem'a, İkinci Nükte; K-044).
+  - >-
+    Olguların ismi Otuzuncu Lem'a'nın İkinci Nüktesi'nden (c016) okundu; c033 cümlesi isim anmıyor (K-064).

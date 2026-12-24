@@ -1,0 +1,60 @@
+id: ayet.mulk.2
+tur: ayet
+
+ad:
+  tr: "Ölümü ve hayatı yaratan"
+  en: "He who created death and life"
+
+oz:
+  tr: >-
+    Âyet, hanginizin daha iyi iş işlediğini belirtmek için ölümü ve hayatı yaratanın Allah olduğunu ve O'nun güçlü ve bağışlayan olduğunu bildirir.
+  en: >-
+    The verse declares that it is God who created death and life to show which of you is best in deed, and that He is the Mighty, the Forgiving.
+
+sure:
+  numara: 67
+  ad: Mülk
+
+ayetler:
+  baslangic: 2
+  bitis: 2
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin hayatı Samediyet'in aynası, ölümü de hayat kadar bir Rubûbiyet bürhanı diye açıkladığı ölüm ve hayat (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "ölümü ve dirimi (hayatı) yaratan"
+    arapca: ['67:2:2-4']
+
+konu: [tevhid, hayat]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmiüçüncü Pencere bu âyetle açılır: hayat kudret-i Rabbâniye mucizelerinin en nuranisi, Vahdâniyet burhanlarının en kuvvetlisi ve Tecelliyât-ı Samedâniye aynalarının en câmiidir; tek başına bir Hayy-ı Kayyûm'u bütün isim ve şuunatıyla bildirir. Yedi rengin ziyada, muhtelif ilaçların tiryakta karışık bulunması gibi hayat da pek çok sıfattan yapılmış bir hakikattir.
+    metin_id: sozler/33/pencere-23/c001..c007
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidördüncü Pencere bu âyetin delâletince ölümün de hayat kadar bir Rubûbiyet burhanı ve kuvvetli bir Vahdâniyet hücceti olduğunu söyler: ölüm yokluk ve faili olmayan bir sönüş değil, bir Fâil-i Hakîm tarafından hizmetten terhis, yer değiştirme, beden değiştirme, vazifeden paydos ve beden hapsinden azat edilmektir; metin bunun Birinci Mektûb'da gösterildiğini söyler.
+    metin_id: sozler/33/pencere-24/c002..c004
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir bölümünü onunla açtığı ayet için açıldı (K-069, K-070: Otuzüçüncü Söz, Yirmiüçüncü Pencere).

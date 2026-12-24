@@ -1,0 +1,60 @@
+id: ayet.enbiya.46
+tur: ayet
+
+ad:
+  tr: "Azaptan bir esinti"
+  en: "A breath of punishment"
+
+oz:
+  tr: >-
+    Rabbin azabından bir esinti onlara dokunsa 'Vah bize, biz haksızdık' derler.
+  en: >-
+    Should a breath of the Lord's punishment touch them, they would say, 'Woe to us, we were wrongdoers.'
+
+sure:
+  numara: 21
+  ad: Enbiyâ
+
+ayetler:
+  baslangic: 46
+  bitis: 46
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Birinci Nokta'nın kelime kelime açıkladığı cümle (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Rabbinin azabından onlara bir esinti dokunsa"
+    arapca: ['21:46:1-6']
+
+konu: [ahiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Birinci Nokta: cümle azabın en azının şiddetli tesirini göstererek azabı dehşetli göstermek ister; bütün heyetleri bu azlığa bakar: 'le'in' şüphe ile, 'messe' azıcık dokunmakla, 'nefha' bir kokucuk ve 'biricik' manasıyla azlığı ifade eder.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/c006..c013
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Nefha'daki nekrelik tenvini, teb'iz için 'min', ikaba nisbetle hafif ceza olan 'azab' ve Kahhâr, Cebbâr yerine şefkati hissettiren 'Rabbike' lafzı da azlığa işaret eder; bu kadar az bir azap böyle tesirliyse İlâhî ikabın ne dehşetli olduğu kıyas edilir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/c014..c021
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

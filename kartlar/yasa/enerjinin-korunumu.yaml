@@ -1,0 +1,66 @@
+id: yasa.enerjinin-korunumu
+tur: yasa
+
+ad:
+  tr: "Enerjinin korunumu (termodinamiğin birinci yasası)"
+  en: "Conservation of energy (first law of thermodynamics)"
+
+denklem:
+  latex: '\Delta U = Q - W'
+  aciklama: >-
+    Kapalı bir sistem için: ΔU iç enerjideki değişim; Q sisteme verilen ısı; W sistemin yaptığı iş.
+    Mekanikte, sürtünme yokken kinetik ve potansiyel enerjinin toplamı sabittir: ½mv² + mgh =
+    sabit.
+
+oz:
+  tr: >-
+    Enerji yoktan var edilemez, vardan yok edilemez; yalnız bir biçimden başka bir biçime dönüşür
+    ve yalıtılmış bir sistemin toplam enerjisi sabit kalır.
+  en: >-
+    Energy can be neither created nor destroyed; it only changes from one form to another, and the
+    total energy of an isolated system stays constant.
+
+etiketler:
+  alan: [mekanik, termodinamik]
+  statu: temel_ilke
+  olcek: [olcekten_bagimsiz]
+  kalip: [simetri_korunum]
+
+calisma_prensibi: >-
+  Salınan bir sarkaç en yüksek noktada bir an durur: enerjisi tümüyle konumundadır (potansiyel).
+  En alçak noktada en hızlıdır: enerjisi hareketindedir (kinetik). İkisinin toplamı değişmez.
+  Sürtünme varsa sarkaç yavaşça durur ama enerji kaybolmaz, ısıya dönüşür; Joule'ün deneyleri
+  ısının da bir enerji biçimi olduğunu gösterdi. Noether teoremine göre enerjinin korunumu, fizik
+  yasalarının zaman içinde değişmemesinin (zaman öteleme simetrisinin) sonucudur.
+
+gecerlilik: >-
+  Yalıtılmış sistemlerde her ölçekte geçerli olduğu kabul edilen en genel ilkelerden biridir;
+  özel görelilikte kütle de enerjinin bir biçimidir (E = mc²). Genişleyen evren ölçeğinde küresel
+  bir enerji tanımı kurmak güçtür; genel görelilikte korunum yerel biçimde ifade edilir.
+
+kesif:
+  kim: ["Julius Robert Mayer", "James Prescott Joule", "Hermann von Helmholtz"]
+  yil: 1847
+  nasil: >-
+    Mayer (1842) ve Joule (1840'lar) ısı ile mekanik iş arasındaki eşdeğerliği ortaya koydu; Joule,
+    düşen ağırlıklarla döndürülen bir kanatçığın suyu ısıtmasını ölçtü. Helmholtz 1847'de ilkeyi
+    mekanik, ısı, elektrik ve manyetizmayı kapsayan genel bir yasa olarak yazdı.
+
+kullanim:
+  - "Enerji santralleri ve motor verimlerinin hesabı"
+  - "Hidroelektrik: suyun potansiyel enerjisinin elektriğe dönüşümü"
+  - "Besinlerin enerji değeri ve metabolizma hesapları"
+
+kavramlar: []
+
+kaynaklar: [helmholtz1847, joule1850, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

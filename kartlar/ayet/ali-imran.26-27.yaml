@@ -1,0 +1,60 @@
+id: ayet.ali-imran.26-27
+tur: ayet
+
+ad:
+  tr: "Mülkün sahibi, hesapsız rızık veren"
+  en: "Master of sovereignty, who provides without measure"
+
+oz:
+  tr: >-
+    Mülkün sahibi Allah mülkü dilediğine verir, dilediğini aziz ya da zelil kılar, geceyi gündüze geçirir ve dilediğini hesapsız rızıklandırır.
+  en: >-
+    God, Master of sovereignty, gives power to whom He wills, honours or abases whom He wills, merges night into day and provides for whom He wills without measure.
+
+sure:
+  numara: 3
+  ad: Âl-i İmrân
+
+ayetler:
+  baslangic: 26
+  bitis: 27
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin tafsilatlı fiilleri icmal ettiğini söylediği fezleke (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "dilediğini hesapsız rızıklandırırsın"
+    arapca: ['3:27:17-21']
+
+konu: [tevhid, insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, ayetin izzet ve zilletin, fakirlik ve servetin doğrudan doğruya Allah'ın dilemesine bağlı olduğunu gösterdiğini söyler; rızık yerin hayatına, yerin dirilmesi bahara, bahar da Güneş'i ve Ay'ı musahhar kılıp gece ile gündüzü çevirenin elindedir; öyleyse bir elmayı rızık olarak ancak yeryüzünü meyvelerle dolduran verebilir.
+    metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c020..c027
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Sonra 'dilediğini hesapsız rızıklandırırsın' cümlesiyle bu tafsilatlı fiilleri icmal ve ispat eder: hesapsız rızık veren, bu fiilleri yapandır.
+    metin_id: sozler/25/sule-02/nur-02/nukte-02/fikra-04/c028..c031
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Üçüncü Meziyet).

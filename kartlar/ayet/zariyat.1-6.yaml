@@ -1,0 +1,83 @@
+id: ayet.zariyat.1-6
+tur: ayet
+
+ad:
+  tr: Savurup dağıtanlara yemin
+  en: By those that scatter
+
+oz:
+  tr: >-
+    Savurup dağıtanlar, yük taşıyanlar, kolayca akanlar ve işi paylaştıranlar üzerine yeminle
+    vaat edilenin doğru, hesabın mutlaka gerçekleşeceği bildirilir.
+  en: >-
+    It is sworn by those that scatter, those that bear loads, those that glide with ease and
+    those that apportion that what is promised is true and the Judgement will come.
+
+sure:
+  numara: 51
+  ad: Zâriyât
+
+ayetler:
+  baslangic: 1
+  bitis: 6
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [kasem]
+
+vurgu:
+  - meal: 'Esip savuran rüzgarlara'
+    arapca: ['51:1:1-2']
+  - meal: 'yağmur yüklü bulutlara'
+    arapca: ['51:2:1-2']
+  - meal: 'kolayca süzülen gemiler'
+    arapca: ['51:3:1-2']
+  - meal: 'işleri yöneten meleklere'
+    arapca: ['51:4:1-2']
+
+anahtar_kelimeler:
+  - kelime: ez-zâriyât
+    anlam: savurup dağıtanlar
+  - kelime: el-hâmilât
+    anlam: yük taşıyanlar
+  - kelime: el-câriyât
+    anlam: kolayca akanlar
+  - kelime: el-mukassimât
+    anlam: işi paylaştıranlar
+
+konu: [kasem, melekler ve rüzgârlar, ahiret]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidokuzuncu Mektûb: zâriyât ve mürselât kaseminde havanın dalgalanması ve döndürülmesindeki mühim hikmetler hatırlatılır; tesadüfî sanılan unsurlar nazik hikmetler ve ehemmiyetli vazifeler görür.
+    metin_id: mektubat/29/kisim-01/nukte-02/c007
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz: Kur'an rüzgârların esmesindeki vazifelerden âhirete kadar bütün esaslı meseleleri bir Zât-ı Zülcelâl'e yakışır bir tarzda beyan eder.
+    metin_id: sozler/25/sule-01/sua-02/lema-04/c001
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: ruzgar, arapca: ['51:1:1-2'], ozellik: "Havanın dalgalanması ve rüzgârların döndürülmesinde mühim hikmetler vardır; rüzgârlar vazifeli esip tesadüfî değildir.", rol: dayanak, esma: [{isimler: [celil], ifade: "bir Zât-ı Zülcelâl’e", metin_id: sozler/25/sule-01/sua-02/lema-04/c001}]}
+  - {olgu: bulut-ve-yagmur, arapca: ['51:2:1-2'], ozellik: "Yağmur yüklü bulutlar üzerine yemin edilir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+  - {olgu: gemilerin-yuzmesi, arapca: ['51:3:1-2'], ozellik: "Kolayca süzülen gemiler üzerine yemin edilir.", rol: dayanak, esma_notu: isim bağlamda anılmıyor}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
+  - >-
+    Yemin edilenlerin rüzgârlar, bulutlar, gemiler ve melekler olarak yorumlanışı Risale'de anılıyorsa
+    ondan kontrol edilecek (K-044).
+  - >-
+    Risale bulut ve gemi olgularını açıklamıyor; isimleri Risale'den okunamadı (K-064).

@@ -1,0 +1,60 @@
+id: ayet.ali-imran.154
+tur: ayet
+
+ad:
+  tr: "Kederden sonra emniyet"
+  en: "Security after sorrow"
+
+oz:
+  tr: >-
+    Kederden sonra bir takım müminlere kendinden geçirecek bir huzur ve emniyet indirildi.
+  en: >-
+    After sorrow, a calm and security that overcame a party of the believers was sent down.
+
+sure:
+  numara: 3
+  ad: Âl-i İmrân
+
+ayetler:
+  baslangic: 154
+  bitis: 154
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Dördüncü Nokta'nın harfleriyle açıkladığı ayetin başı (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Kederden sonra, bir takımınızı kendinden geçirecek şekilde size huzur ve emniyet indirdi"
+    arapca: ['3:154:1-11']
+
+konu: [kitap ve yazı]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Dördüncü Nokta: lafzındaki fesahate numune olarak bu ayetteki harflerin vaziyeti gösterilir; ayette bütün hecâ harfleri vardır; ağır harflerin hepsi bir arada olduğu hâlde selâsetini bozmamış, mütenasip bir fesahat nağmesi katmıştır.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-04/c022..c026
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Harflerin sayılarındaki hârikulâde intizam, gizli münasebet ve ince nazım beşer fikrinin işi olamaz, tesadüf de karışamaz; harflerinde böyle intizam gözetilen kelâmın kelime, cümle ve manalarında da esrarlı bir intizam gözetilmiştir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-04/c037..c040
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

@@ -1,0 +1,60 @@
+id: ayet.bakara.25
+tur: ayet
+
+ad:
+  tr: "Altlarından ırmaklar akan cennetler"
+  en: "Gardens with rivers flowing beneath"
+
+oz:
+  tr: >-
+    Âyet, inanıp yararlı işler yapanlara altlarından ırmaklar akan cennetleri, oradaki benzer rızıkları, tertemiz eşleri ve orada temelli kalışı müjdeler.
+  en: >-
+    The verse gives those who believe and do good the glad tidings of gardens with rivers flowing beneath, of provision there resembling what they knew, of pure spouses, and of abiding there forever.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 25
+  bitis: 25
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin Cennet'in cismani lezzetlerine medar oluşu diye açıkladığı müjde (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "altlarından ırmaklar akan cennetler"
+    arapca: ['2:25:8-12']
+  - meal: "Onlara buranın bir ürünü rızık olarak verildiğinde"
+    arapca: ['2:25:13-18']
+  - meal: "Bunlar, söylediklerinin benzerleri olarak sunulmuştur"
+    arapca: ['2:25:25-27']
+
+konu: [cennet, âhiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmisekizinci Söz (Cennet'e dair) bu âyetle açılır: Cennet'e dair Kur'ân âyetlerinin beyanı kimseye söz bırakmamıştır; Risale o âyetleri anlamaya basamak olarak beş suâl ve cevapla birkaç nükte söyler: Cennet bütün manevi lezzetlere medar olduğu gibi bütün cismani lezzetlere de medardır.
+    metin_id: sozler/28/c006..c011
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir bölümünü onunla açtığı ayet için açıldı (K-069, K-070: Yirmisekizinci Söz).

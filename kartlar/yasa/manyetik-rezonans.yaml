@@ -1,0 +1,80 @@
+id: yasa.manyetik-rezonans
+tur: yasa
+
+ad:
+  tr: Manyetik rezonans (Rabi formülü)
+  en: Magnetic resonance (Rabi formula)
+
+denklem:
+  latex: 'P(t) = \frac{\omega_1^2}{\omega_1^2 + \Delta\omega^2}\,\sin^2\left(\frac{\sqrt{\omega_1^2 + \Delta\omega^2}}{2}\,t\right)'
+  aciklama: >-
+    P(t): spinin t süre sonunda ters çevrilmiş bulunma olasılığı; ω₁ = γB₁: RF alanının (B₁)
+    gücünü veren açısal frekans; Δω = ω − ω₀: RF frekansının Larmor frekansından sapması.
+    Rezonansta (Δω = 0) olasılık tam 1'e ulaşabilir; sapma büyüdükçe en yüksek değer
+    ω₁² / (ω₁² + Δω²) oranında küçülür. Klasik resimde rezonanstaki bir RF darbesi mıknatıslanmayı
+    α = γB₁τ açısı kadar çevirir (τ: darbe süresi).
+
+oz:
+  tr: >-
+    Manyetik alandaki bir spini, ancak kendi Larmor frekansında dönen bir RF alanı tam olarak
+    çevirebilir; frekans bu değerden saptıkça çevirme gücü hızla azalır.
+  en: >-
+    A spin in a magnetic field can be fully flipped only by an RF field rotating at its own Larmor
+    frequency; the further the frequency departs from it, the weaker the flipping becomes.
+
+etiketler:
+  alan: [elektromanyetizma, kuantum]
+  statu: turetilmis_yasa
+  olcek: [atom]
+  kalip: [rezonans]
+
+calisma_prensibi: >-
+  Larmor frekansıyla dönen bir gözlem çerçevesinden bakıldığında B₀ alanının etkisi kaybolur;
+  geriye yalnızca RF bobininin ürettiği küçük B₁ alanı kalır ve mıknatıslanma onun etrafında
+  ω₁ = γB₁ hızıyla döner (nütasyon). Darbe süresi ayarlanarak istenen çevirme açısı elde edilir:
+  90° darbesi mıknatıslanmayı enine düzleme yatırır, 180° darbesi tersine çevirir. RF frekansı
+  Δω kadar kaydığında dönen çerçevede Δω/γ büyüklüğünde artık bir alan kalır; etkin alan eğilir ve
+  mıknatıslanma artık tam çevrilemez. Bu frekans seçiciliği sayesinde, gradyan alanı altında yalnızca
+  frekansı uyan kesit uyarılır (kesit seçimi). Kuantum dilinde aynı olay iki enerji düzeyi arasındaki
+  geçiştir ve Rabi formülü bu geçişin olasılığını verir.
+
+gecerlilik: >-
+  Formül, iki düzeyli bir sistem (spin-1/2) ve relaksasyonun ihmal edilebildiği kısa darbeler için
+  geçerlidir. Darbe T2'ye göre uzunsa veya mıknatıslanma darbe sırasında relaksasyonla değişiyorsa
+  Bloch denklemlerinin tamamı çözülmelidir. Dönen alan yerine doğrusal salınan bir alan kullanıldığında
+  ters yönde dönen bileşen rezonans frekansını biraz kaydırır (Bloch-Siegert kayması); MR'daki alan
+  şiddetlerinde bu etki genellikle ihmal edilir.
+
+kesif:
+  kim: [Isidor Isaac Rabi]
+  yil: 1937
+  nasil: >-
+    Rabi 1937'de dönen bir manyetik alandaki spinin yön değiştirme olasılığını hesapladı. Ertesi yıl
+    ekibiyle birlikte moleküler ışın deneylerinde bu rezonans yöntemini kullanarak çekirdeklerin
+    manyetik momentlerini ölçtü ve 1944 Nobel Fizik Ödülü'nü aldı. Yoğun maddede çekirdek manyetik
+    rezonansı 1946'da Bloch ile Purcell, Torrey ve Pound tarafından birbirinden bağımsız olarak gözlendi.
+
+kullanim:
+  - MR'da RF uyarma ve çevirme açısının ayarlanması
+  - MR'da kesit seçimi (frekansa göre seçici uyarma)
+  - Atom saatleri (Rabi ve Ramsey yöntemleri)
+  - Kuantum bilgisayarlarda kübitlerin kontrolü (Rabi salınımları)
+
+kaynaklar: [rabi1937, rabi1938, bloch1946, purcell1946, levitt2008, haacke1999]
+
+tefekkur_notu:
+  metin: >-
+    Spin, kendi frekansıyla çağrılana cevap verir; frekans biraz kaydığında aynı alan onu artık
+    tam çeviremez.
+  yazan: ekip
+  durum: taslak
+
+durum: taslak
+sorumlu: doktora-ogrencisi
+son_guncelleme: '2026-12-04'
+
+dogrulama_notlari:
+  - >-
+    Kapsam kararı: Bu kart MR'a özgü rezonansı (Rabi formülü) anlatıyor. Genel rezonans ilkesi
+    (zorlanmış ve sönümlü salınıcı) ayrı bir kart olarak açılacak mı, danışmanla konuşulacak.
+  - rabi1937 ve rabi1938 kaynakça girdileri (cilt, sayfa, yazarlar) orijinallerinden kontrol edilecek.

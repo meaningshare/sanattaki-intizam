@@ -1,0 +1,60 @@
+id: ayet.mumin.60
+tur: ayet
+
+ad:
+  tr: "Bana dua edin, icabet edeyim"
+  en: "Call on Me and I will answer you"
+
+oz:
+  tr: >-
+    Rabbiniz kendisine dua edilmesini ve duaya icabet edeceğini bildirir; kulluğu büyüklüklerine yediremeyenler alçalmış olarak cehenneme girecektir.
+  en: >-
+    Your Lord bids you call on Him and promises to answer; those too proud to worship Him will enter Hell abased.
+
+sure:
+  numara: 40
+  ad: Mü'min
+
+ayetler:
+  baslangic: 60
+  bitis: 60
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Yirmiüçüncü Söz'ün Beşinci Noktası'nın açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Bana dua edin ki duanıza icabet edeyim"
+    arapca: ['40:60:3-5']
+
+konu: [insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmiüçüncü Söz, Birinci Mebhas, Beşinci Nokta: îmân duâyı kat'î bir vesile olarak ister ve Cenâb-ı Hak duâyı emreder. 'Çok duâ ediyoruz, kabul olmuyor; hâlbuki ayet her duâya cevap var diyor' denirse: cevap vermek ayrıdır, kabul etmek ayrıdır; her duâya cevap vardır, istenenin aynen verilmesi ise Cenâb-ı Hakk'ın hikmetine tâbidir.
+    metin_id: sozler/23/mebhas-01/nokta-05/c001..c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Cenâb-ı Hak hâzır ve nâzır olduğu için kulun duâsına cevap verir, yalnızlık dehşetini huzuruyla ünsiyete çevirir; fakat insanın heveskâr tahakkümüyle değil, hikmetinin gereğiyle ya isteneni ya daha iyisini verir ya da hiç vermez.
+    metin_id: sozler/23/mebhas-01/nokta-05/c013..c015
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Beşinci Nokta ayetin 'her duâya cevap' ifadesini açıklar).

@@ -1,0 +1,62 @@
+id: ayet.muminun.97-98
+tur: ayet
+
+ad:
+  tr: "Şeytanların kışkırtmalarından sığınma"
+  en: "Seeking refuge from the incitements of devils"
+
+oz:
+  tr: >-
+    Rabbe, şeytanların kışkırtmalarından ve yanında bulunmalarından sığınılması öğretilir.
+  en: >-
+    One is taught to seek refuge with the Lord from the incitements of devils and from their presence.
+
+sure:
+  numara: 23
+  ad: Mü'minûn
+
+ayetler:
+  baslangic: 97
+  bitis: 98
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Yirmibirinci Söz'ün İkinci Makamı'nın açıldığı istiâze (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Şeytanların kışkırtmalarından Sana sığınırım"
+    arapca: ['23:97:3-7']
+  - meal: "Yanımda bulunmalarından da Sana sığınırım"
+    arapca: ['23:98:1-5']
+
+konu: [insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibirinci Söz'ün İkinci Makamı bu ayetlerle açılır: vesvese musîbete benzer; ehemmiyet verdikçe şişer, verilmezse söner; korkulursa ağırlaşır. Cehil onu davet eder, ilim onu kovar: tanınmazsa gelir, tanınırsa gider. Söz vesvesenin sık görülen beş vechini ve her yarasının merhemini anlatır.
+    metin_id: sozler/21/makam-02/c006..c013
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Beşinci Vecih'in sonu: ifrata varmamak şartıyla vesvese uyanıklığa ve ciddiyete vesiledir; Hakîm-i Mutlak onu bu imtihan meydanında bir teşvik kamçısı olarak şeytanın eline vermiştir. Ziyade incitirse Hakîm-i Rahîm'e şikâyet edip istiâze etmelidir.
+    metin_id: sozler/21/makam-02/vecih-05/c038..c041
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Makam bu ayetlerle açılır).

@@ -1,0 +1,92 @@
+id: ayet.isra.42-44
+tur: ayet
+
+ad:
+  tr: "Her şey O'nu tesbih eder"
+  en: "Everything glorifies Him"
+
+oz:
+  tr: >-
+    Allah'la beraber ilâhlar olsaydı Arş'ın sahibine yol ararlardı; yedi gök, yer ve içlerindekiler O'nu tesbih eder; O Halîm ve Gafûr'dur.
+  en: >-
+    Had there been gods besides God they would have sought a way to the Lord of the Throne; the seven heavens, the earth and all within them glorify Him; He is Forbearing, Forgiving.
+
+sure:
+  numara: 17
+  ad: İsrâ
+
+ayetler:
+  baslangic: 42
+  bitis: 44
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin tesbihini ve ümit kapısını açan fezlekesini açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Yedi gök, yer ve bunlarda bulunanlar O'nu tesbih eder"
+    arapca: ['17:44:1-7']
+  - meal: "Doğrusu O Halim olandır, Bağışlayan'dır"
+    arapca: ['17:44:18-21']
+
+konu: [tesbih, tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, ortak olsaydı Arş-ı Rubûbiyet'e müdahale eseri bir intizamsızlık görüneceğini, hâlbuki yedi gökten mikroskobik canlılara kadar her mahlûkun mazhar olduğu isimlerin dilleriyle O'nu tesbih ettiğini söyler: semâ güneşler ve yıldızlarla, hava bulutların, şimşek ve gök gürültüsünün ve damlaların kelimeleriyle, zemin hayvan ve bitkilerle, her ağaç yaprak, çiçek ve meyveleriyle O'nu tesbih eder.
+    metin_id: sozler/25/sule-02/nur-02/nukte-10/c002..c007
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Bütün kâinat Hâlık'ını tesbih ederken onun meyvesi olan insanın küfür ve şirkinin ne kadar çirkin olduğunu gösterip onu ümitsizliğe düşürmemek ve kâinatın başlarına yıkılmamasının hikmetini göstermek için ayet 'O Halîm ve Gafûr'dur' fezlekesiyle bir ümit kapısı açık bırakır.
+    metin_id: sozler/25/sule-02/nur-02/nukte-10/c008..c009
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, Üçüncü Mevkıf, Birinci Mebhas bu ayet sırrınca açılır: her şeyden Cenâb-ı Hakk'a karşı
+      pencereler hükmünde çok vecihler vardır; bütün mevcudatın ve kâinatın hakikati Esmâ-i İlâhiye'ye dayanır, her
+      şeyin hakikati bir ya da çok isme, eşyadaki sıfatlar ve san'atlar da birer isme dayanır. Mebhasın sonunda
+      (c103) hakâik-ı eşyanın esmânın cilveleri olduğunu ve her şeyin çok cihetlerle, çok dillerle Sâni'ini zikr ve
+      tesbih ettiğini anlamak, bu ayetin bir mânâsını bilmek diye anılır.
+    metin_id: sozler/32/mevkif-03/mebhas-01/c001..c004
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Onüçüncü Pencere bu âyetin sırrınca açılır: her şey kendine mahsus lisanla Hâlık'ını anar ve
+      takdis eder; bütün mevcudatın lisan-ı hâl ve kàl ile tesbihatı bir tek mukaddes Zât'ın vücudunu gösterir.
+      Mevcudatın muntazam suretleri birer dil, ölçülü heyetleri birer şehadet lisanı, mükemmel hayatları birer
+      tesbih lisanıdır; ziya güneşi gösterdiği gibi bu diller Vâcibü'l-Vücûd'u gösterir ve kemâl-i Ulûhiyetine
+      delalet eder.
+    metin_id: sozler/33/pencere-13/c001..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Ondokuzuncu Pencere bu âyetin sırrınca açılır: Sâni'-i Zülcelâl göklerin cirimlerine, güneş,
+      ay ve yıldızlara, göğün boşluğundaki şimşek, gök gürültüsü ve yağmur damlalarına hikmetler ve manalar takmış,
+      sanki onları celal ve cemalini ifade eden kelimeler gibi konuşturur; yeryüzünü hayvan ve bitkilerle, ağaçları
+      yaprak, çiçek ve meyvelerle, çiçek ve meyveleri tohumcuklarla konuşturup kemâl-i san'atını, cemâl-i rahmetini
+      ve kemâl-i Rubûbiyetini ilan eder.
+    metin_id: sozler/33/pencere-19/c001..c005
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Yirmidokuzuncu Pencere bu âyetle açılır: baharda bir tepecikte görülen sarıçiçek, zemin
+      yüzündeki aynı nevin bütün çiçeklerinin aynı Sâni'in mührü olduğunu hatırlatır; mühür mektubun sahibini
+      gösterdiği gibi çiçek Rahmânî bir mühür, onu taşıyan tepecik de o Sâni'in mektubudur.
+    metin_id: sozler/33/pencere-29/c001..c008
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Onuncu Nükte).

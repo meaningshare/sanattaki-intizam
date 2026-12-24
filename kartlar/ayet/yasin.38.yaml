@@ -1,0 +1,104 @@
+id: ayet.yasin.38
+tur: ayet
+
+ad:
+  tr: Güneş kendisi için belirlenen yerde akar
+  en: The sun runs to its appointed resting place
+
+oz:
+  tr: >-
+    Güneşin kendisi için belirlenen yerde akıp gitmesinin, güçlü ve bilen Allah'ın takdiri olduğu
+    bildirilir.
+  en: >-
+    It is declared that the sun's running to its appointed place is the decree of the Mighty, the
+    All-Knowing.
+
+sure:
+  numara: 36
+  ad: Yâsîn
+
+ayetler:
+  baslangic: 38
+  bitis: 38
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+vurgu:
+  - meal: 'Güneş'
+    arapca: ['36:38:1']
+  - meal: 'yörüngesinde'
+    arapca: ['36:38:3-4']
+  - meal: 'kanunudur'
+    arapca: ['36:38:6']
+
+# Kelime anlamları quran.ai biçimbilim aracının karşılıklarından (fetch_word_morphology).
+anahtar_kelimeler:
+  - kelime: tecrî
+    anlam: akar, yürür
+  - kelime: müstekarr
+    anlam: belirlenmiş yer, süre
+  - kelime: takdîr
+    anlam: ölçüyle belirleme; Diyanet meali "kanun" der
+
+konu: [gök ve gök cisimleri, nizam]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz'ün Yirmibirinci Penceresi bu ayetle açılır: kâinatın lambası Güneş, Sâni'in vücûduna ve vahdâniyetine bir penceredir; seyyareler Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla döner.
+    metin_id: sozler/33/pencere-21/c002..c003
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Muhakemat: 'tecrî' bir üslûba, 'li-müstekarr' bir hakikate işaret eder; Güneş müstakarrında mihveri üzerinde döner, seyyareleriyle birlikte seyr ü sefer eder; maksad nizam ve intizamı göstermektir.
+    metin_id: muhakemat/makale-01/mesele-08/ayet-02/c001..c002
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Ondokuzuncu Söz, Ondördüncü Reşha: Kur'ân Güneş'ten Güneş için değil, intizamın zembereği ve nizamın merkezi olduğu
+      için bahseder; 'Güneş döner' tâbiriyle kış-yaz ve gece-gündüzün devrindeki muntazam tasarrufları hatırlatıp Sâni'in
+      azametini anlatır; dönmenin hakikati ne olursa olsun maksud olan intizama tesir etmez.
+    metin_id: sozler/19/resha-14/c048..c053
+
+# Risale-i Nur bu ayeti câzibe kanunuyla açıklar (Yirmibeşinci Söz, Otuzüçüncü Söz Yirmibirinci
+# Pencere): tefsir notuna ve bağlantı aşamasında (K-040)
+# tefsir_eder bağlantısına girecek.
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Üçüncü Nokta: 'tecrî' kelimesi yüksek bir üslûba pencere açar; 'Güneş döner'
+      tabiriyle kış ve yaz, gece ve gündüzün dönmesindeki muntazam kudret tasarruflarını hatırlatıp Sâni'in
+      azametini anlatır ve mevsim sahifelerinde kudret kaleminin yazdığı mektuplara nazarı çevirir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c073..c075
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, lâm harfinin hem kendi manasını hem fî hem ilâ manasını ifade ettiğini gösterir: avam Güneş'in bir
+      gün seyrinin bitip karar yerine yetişeceğini, âlim onun bahar ve yaz tezgâhında bir mekik olduğunu,
+      kozmoğrafyacı kendi merkezinde ve mihveri üzerinde zemberek gibi dönerek manzûmesini düzenlediğini anlar.
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c020..c026
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Dikkatli hakîm lâmı illet ve zarfiyet manasında tutup Güneş'in kendi merkezindeki hareketinin, seyyâreleri
+      sapan taşları gibi ona bağlayan câzibeye zâhirî sebep olduğunu anlar: hareket harâreti, harâret kuvveti,
+      kuvvet câzibeyi doğurur gibi bir kanun-u Rabbânî vardır.
+    metin_id: sozler/25/sule-01/sua-02/lema-01/c027..c030
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gunes, arapca: ['36:38:1'], ozellik: "Kâinatın lambası Güneş, Sâni'in vücûduna ve vahdâniyetine parlak bir penceredir.", rol: dayanak, esma: [{isimler: [sani, vahid], ifade: "kâinât Sâni'inin vücûduna ve vahdâniyetine", metin_id: sozler/33/pencere-21/c002}]}
+  - {olgu: yorungeler, arapca: ['36:38:3-4'], ozellik: "Seyyareler Güneş'e câzibe kanunuyla bağlanıp kemâl-i intizam ve mîzanla, bir saniye şaşmadan döner.", rol: dayanak, esma: [{isimler: [allah, vahid, rabb], ifade: "azamet-i kudret-i İlâhiye’yi ve vahdâniyet-i Rabbâniye’yi", metin_id: sozler/33/pencere-21/c003}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    "li-müstekarrin lehâ"nın Risale'deki açıklaması (Yirmibeşinci Söz, câzibe kanunu) tefsir
+    notuna yazılmalı; Diyanet meali "yörüngesinde" der (K-044).

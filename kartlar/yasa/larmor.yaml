@@ -1,0 +1,70 @@
+id: yasa.larmor
+tur: yasa
+
+ad:
+  tr: Larmor presesyonu
+  en: Larmor precession
+
+denklem:
+  latex: '\omega_0 = \gamma B_0'
+  aciklama: >-
+    ω₀: presesyon (açısal) frekansı; γ: jiromanyetik oran (çekirdeğe özgü sabit);
+    B₀: dış manyetik alan. Proton için γ/2π ≈ 42,58 MHz/T; buna göre 1,5 T'da ≈ 63,9 MHz,
+    3 T'da ≈ 127,7 MHz.
+
+oz:
+  tr: >-
+    Manyetik alana konan bir proton, alanın şiddetiyle orantılı bir frekansta yalpalar;
+    aynı alandaki her proton aynı frekansı seçer.
+  en: >-
+    A proton placed in a magnetic field precesses at a frequency proportional to the field
+    strength; every proton in the same field picks the same frequency.
+
+etiketler:
+  alan: [elektromanyetizma, kuantum]
+  statu: turetilmis_yasa
+  olcek: [atom]
+  kalip: [rezonans]
+
+calisma_prensibi: >-
+  Protonun bir spin açısal momentumu ve buna bağlı bir manyetik momenti vardır (μ = γJ).
+  Manyetik alan bu momente bir tork uygular (τ = μ × B). Tork, açısal momentumu her an alana
+  dik yönde değiştirdiği için moment alanla hizalanmak yerine alanın etrafında döner; tıpkı
+  yerçekimi altındaki topacın yalpalaması gibi. Kuantum resminde aynı frekans Zeeman enerji
+  yarılmasından gelir (ħω₀ = ΔE). Bu yüzden ω₀ sistemin rezonans frekansıdır: yalnızca bu
+  frekanstaki bir RF dalgası spinlerle enerji alışverişi yapabilir.
+
+gecerlilik: >-
+  Formüldeki B, çekirdeğin bizzat hissettiği yerel alandır. Elektron bulutunun perdelemesi
+  frekansı milyonda birkaç oranında kaydırır (kimyasal kayma); NMR spektroskopisi buna dayanır.
+  MR'da gradyan alanları, frekansı konuma göre bilerek değiştirerek konum kodlaması yapar.
+
+kesif:
+  kim: [Joseph Larmor]
+  yil: 1897
+  nasil: >-
+    Larmor, manyetik alandaki yüklü parçacıkların hareketini klasik elektrodinamikle incelerken
+    bu presesyonu türetti. Çekirdek manyetik rezonansı 1946'da Bloch ile Purcell, Torrey ve
+    Pound'un birbirinden bağımsız deneyleriyle gözlendi.
+
+kullanim:
+  - MR görüntüleme
+  - NMR spektroskopisi
+  - Proton presesyon manyetometresi (jeofizik, arkeoloji)
+
+kaynaklar: [larmor1897, bloch1946, purcell1946, levitt2008]
+
+tefekkur_notu:
+  metin: >-
+    MR görüntüsü, aynı alandaki her protonun istisnasız aynı frekansı seçmesine dayanır.
+    Görüntüyü mümkün kılan şey, sayısız zerrenin aynı kanuna tam uymasıdır.
+  yazan: ekip
+  durum: taslak
+
+durum: taslak
+sorumlu: doktora-ogrencisi
+son_guncelleme: '2026-12-02'
+
+dogrulama_notlari:
+  - Proton jiromanyetik oranı güncel CODATA değeriyle karşılaştırılacak.
+  - Kaynakça girdileri (cilt, sayfa) orijinal makalelerden kontrol edilecek.

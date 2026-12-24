@@ -1,0 +1,164 @@
+# Çizge (K-072): Onbirinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-21). Etiketler ekip sözüdür, alıntı değildir.
+# Kolları metin ilk sözünde ilan eder: âlemin hikmeti, insanın yaratılışı, namazın hakikati; anahtar bir temsildir.
+# Hâzırâne mukâbelede her satır metnin "…ına karşı … ile mukâbele" cümlesidir; iki sütuna ayırış ekibin tertibidir.
+id: cizge.sozler.11
+bolum: sozler/11
+ad: {tr: "Onbirinci Söz", en: "The Eleventh Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: namaz, ifade: "ibâdâtın fihristesi olan “Namaz”", metin_id: sozler/11/c092, dugum: namaz}
+  - {maksad: nubuvvet, ifade: "resûldür; risalet noktasında", metin_id: sozler/11/c090, dugum: resul}
+nazarlar:
+  - {id: tecelli, ad: "O'nun tanıttırması", metin_id: sozler/11/c101}
+  - {id: mukabele, ad: "Kulun mukâbelesi", metin_id: sozler/11/c101}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Âlemin hikmetinin tılsımı, insanın yaratılışının muammâsı ve namazın hakikatinin remizleri bir temsille açılır",
+     ayet: "Şems 1-7", metin_id: sozler/11/c002..c004}
+
+  # Temsil: sultanın sarayı
+  - {id: t, ust: kok, tur: temsil,
+     etiket: "Hazineleri, gizli defineleri, harika san'atları ve hadsiz ilimleri olan bir sultan, cemâl ve kemâlini hem kendi nazarıyla görmek hem başkalarına göstermek için muhteşem bir saray kurdu",
+     alt: "Dairelerini hazineleri ve en latif eserleriyle süsledi, her taifeye nimetlerle dolu bir sofra serdi, bütün ahaliyi seyre ve ziyafete çağırdı",
+     metin_id: sozler/11/c005..c020}
+  - {id: t-ustad, ust: t, tur: temsil, etiket: "Bir Yâver-i Ekrem'ini sarayın Sâni'ini, nakışların remizlerini ve girmenin âdâbını tarif edecek muarrif üstad tayin etti",
+     alt: "Üstad'ın tebliği: Seyyidimiz bu sarayla kendini tanıttırmak ve sevdirmek istiyor; ihsanıyla muhabbetini, ikramıyla şefkatini, eserleriyle cemâlini, her şeye vurduğu sikkeyle tekliğini gösteriyor. Siz de tanıyın, san'atını takdir edin, itaatle sevin, şükürle hürmet edin, görmeye iştiyak gösterin, tek bilin",
+     metin_id: sozler/11/c021..c038}
+  - {id: t-iki, ust: t, tur: temsil, etiket: "Giren ahali iki gürûha ayrıldı", duzen: sutunlar, metin_id: sozler/11/c039}
+  - {id: t-birinci, ust: t-iki, tur: temsil, etiket: "Birinci gürûh",
+     alt: "Aklı başında, kalbi yerinde; 'bunda büyük bir iş var' deyip tılsımını merak etti, Üstad'a gidip dinledi, Pâdişah'ın rızası dairesinde amel etti; daha yüksek bir saraya davet olunup daimî saadete erdi",
+     metin_id: sozler/11/c040..c050}
+  - {id: t-ikinci, ust: t-iki, tur: temsil, etiket: "İkinci gürûh",
+     alt: "Aklı bozuk, kalbi sönük; yalnız yemeklere baktı, güzelliklere gözünü, Üstad'a kulağını kapadı; yiyip uyudu, sarhoş olup misafirleri rahatsız etti; edepsizlere lâyık bir hapse atıldı",
+     metin_id: sozler/11/c051..c057}
+  - {id: t-iki-sey, ust: t, tur: temsil, etiket: "Sarayın maksatları iki şeye bağlı", duzen: sutunlar, metin_id: sozler/11/c058..c060}
+  - {id: t-vucud, ust: t-iki-sey, tur: temsil, etiket: "Üstad'ın varlığı", alt: "O olmazsa bütün maksatlar boşa gider; muallimsiz bir kitap manasız bir kâğıt kalır",
+     metin_id: sozler/11/c061..c063}
+  - {id: t-istima, ust: t-iki-sey, tur: temsil, etiket: "Ahalinin onu dinlemesi", metin_id: sozler/11/c064}
+  - {id: t-netice, ust: t, tur: netice, etiket: "Üstad'ın varlığı sarayın varlığına sebep, ahalinin dinlemesi bekasına sebep: Üstad olmasaydı saray yapılmazdı; dinlenmezse saray değiştirilir",
+     metin_id: sozler/11/c065..c067}
+
+  # Hakikat
+  - {id: cozum, ust: kok, tur: cozum, etiket: "Temsilin sırrını anladınsa hakikatin yüzünü gör", duzen: ic, metin_id: sozler/11/c068..c070}
+  - {id: cz-saray, ust: cozum, tur: cozum, olgu: [gok, yildizlar, yer], ozellik: "tavanı yıldızlarla aydınlanmış, tabanı çiçeklerle süslü bir saray",
+     etiket: "Saray: bu âlem; tavanı yıldızlarla aydınlanmış gökyüzü, tabanı doğudan batıya çiçeklerle süslü yeryüzü", metin_id: sozler/11/c071..c072}
+  - {id: cz-melik, ust: cozum, tur: cozum, olgu: [gece-gunduz, gunes, ay, yildizlar], ozellik: "kâinat sahifesine sıra sıra yazılan siyah ve beyaz iki hat; emre musahhar Güneş, Ay ve yıldızlar",
+     etiket: "Melik: Ezel ve Ebed Sultanı; her şey kendi diliyle O'nu tesbih eder; gece ve gündüzü iki hat gibi döndürüp kâinat sahifesine âyetlerini yazar, Güneş, Ay ve yıldızlar emrine musahhardır",
+     esma: [Kadîr], metin_id: sozler/11/c073..c074}
+  - {id: cz-menzil, ust: cozum, tur: cozum, etiket: "Menziller: her biri kendine lâyık tarzda süslenmiş on sekiz bin âlem", metin_id: sozler/11/c075}
+  - {id: cz-sanayi, ust: cozum, tur: cozum, etiket: "Garip san'atlar: kudretin mucizeleri", metin_id: sozler/11/c076}
+  - {id: cz-taam, ust: cozum, tur: cozum, olgu: mevsimler, ozellik: "yaz mevsiminde rahmetin harika meyveleri",
+     etiket: "Yemekler: hele yaz mevsiminde, hele Barla bahçelerinde rahmetin harika meyveleri", metin_id: sozler/11/c077}
+  - {id: cz-ocak, ust: cozum, tur: cozum, olgu: yerin-ici-ates, ozellik: "kalbinde ateş olan mutfak ocağı",
+     etiket: "Ocak ve mutfak: kalbinde ateş olan yer ve yeryüzü", metin_id: sozler/11/c078}
+  - {id: cz-define, ust: cozum, tur: cozum, etiket: "Gizli definelerin cevherleri: Esmâ-i Kudsiye'nin cilveleri", metin_id: sozler/11/c079}
+  - {id: cz-nakis, ust: cozum, tur: cozum, etiket: "Nakışlar ve remizleri: âlemi süsleyen muntazam masnûat; Kadîr-i Zülcelâl'in isimlerine delalet eder",
+     esma: [Kadîr, Celîl], metin_id: sozler/11/c080}
+  - {id: cz-ustad, ust: cozum, tur: cozum, etiket: "Üstad: Seyyidimiz Muhammed (asm); avanesi peygamberler, şâkirdleri velîler ve asfiyâ", metin_id: sozler/11/c081..c083}
+  - {id: cz-hizmetkar, ust: cozum, tur: cozum, etiket: "Hizmetkârlar: melekler", metin_id: sozler/11/c084}
+  - {id: cz-misafir, ust: cozum, tur: cozum, etiket: "Misafirler: cin, ins ve insanın hizmetkârı hayvanlar", metin_id: sozler/11/c085}
+  - {id: cz-firka, ust: cozum, tur: cozum, etiket: "İki fırka: kâinat kitabının müfessiri Kur'an'ın şâkirdleri ehl-i îmân; yalnız dünya hayatını tanıyan ehl-i küfür ve tuğyan",
+     metin_id: sozler/11/c086..c087}
+
+  # Birinci kafile ve namaz
+  - {id: kafile, ust: kok, tur: hakikat, baslik: "Birinci kafile", etiket: "Saîdler ve iyiler iki kanatlı Üstad'ı dinlediler", duzen: sutunlar, metin_id: sozler/11/c088}
+  - {id: abd, ust: kafile, tur: hakikat, etiket: "Abd", alt: "Ubûdiyet noktasında Rabbini tavsif eder; Hakk'ın dergâhında ümmetinin elçisi", esma: [Rab], metin_id: sozler/11/c089}
+  - {id: resul, ust: kafile, tur: hakikat, etiket: "Resûl", alt: "Risalet noktasında Rabbinin hükümlerini Kur'an'la cin ve inse tebliğ eder", esma: [Rab], metin_id: sozler/11/c090}
+  - {id: namaz, ust: kok, tur: hakikat, baslik: "Namaz",
+     etiket: "Resûl'ü dinleyip Kur'an'a kulak verenler, ibadetlerin fihristi olan namazla nice yüksek makamda latif vazifeler giydiklerini gördüler",
+     metin_id: sozler/11/c091..c094}
+  - {id: gaibane, ust: namaz, tur: hakikat, duzen: ic, etiket: "Gâibâne: eserlere bakıp", metin_id: sozler/11/c095..c100}
+  - {id: g-1, ust: gaibane, tur: hakikat, etiket: "Rubûbiyet saltanatının güzelliklerini seyir makamında tekbir ve tesbih: Allâhu ekber", esma: [Rab], metin_id: sozler/11/c095}
+  - {id: g-2, ust: gaibane, tur: hakikat, etiket: "İsimlerin cilvesi olan eserlere dellâllık makamında takdis ve tahmid: Sübhânallah, Velhamdülillah", metin_id: sozler/11/c096}
+  - {id: g-3, ust: gaibane, tur: hakikat, etiket: "Rahmet hazinelerindeki nimetleri zâhir ve bâtın duygularla tatma makamında şükür ve senâ", metin_id: sozler/11/c097}
+  - {id: g-4, ust: gaibane, tur: hakikat, etiket: "İsimlerin definelerindeki cevherleri manevî terazilerle tartma makamında tenzih ve medih", metin_id: sozler/11/c098}
+  - {id: g-5, ust: gaibane, tur: hakikat, etiket: "Kader mistarı üstünde kudret kalemiyle yazılan Rabbânî mektupları okuma makamında tefekkür ve istihsan", metin_id: sozler/11/c099}
+  - {id: g-6, ust: gaibane, tur: hakikat, etiket: "Yaratılıştaki incelik ve güzellikleri seyir makamında Fâtır-ı Zülcelâl, Sâni'-i Zülcemâl'e muhabbet ve iştiyak",
+     esma: [Fâtır, Celîl, Sâni', Cemîl], metin_id: sozler/11/c100}
+  - {id: hazir, ust: namaz, tur: hakikat, duzen: karsilastirma, kisa: "Vazife", etiket: "Hâzırâne: Sâni'in muâmelesine ve fiillerine bakıp", metin_id: sozler/11/c101..c112}
+  - {id: h-marifet, ust: hazir, tur: hakikat, etiket: "Mârifet", metin_id: sozler/11/c101..c102,
+     okunuslar: [{nazar: tecelli, etiket: "San'atının mucizeleriyle kendini tanıttırır", esma: [Hâlık, Celîl], metin_id: sozler/11/c101},
+                 {nazar: mukabele, etiket: "Hayret içinde bir mârifetle: Seni hakkıyla tanıyamadık", metin_id: sozler/11/c101..c102}]}
+  - {id: h-muhabbet, ust: hazir, tur: hakikat, etiket: "Muhabbet", ayet: "Fâtiha 5", metin_id: sozler/11/c103,
+     okunuslar: [{nazar: tecelli, etiket: "Rahmetinin güzel meyveleriyle kendini sevdirir", esma: [Rahmân], metin_id: sozler/11/c103},
+                 {nazar: mukabele, etiket: "Muhabbet ve aşkla: yalnız Sana kulluk ederiz", metin_id: sozler/11/c103}]}
+  - {id: h-sukur, ust: hazir, tur: hakikat, etiket: "Şükür", metin_id: sozler/11/c104..c107,
+     okunuslar: [{nazar: tecelli, etiket: "Tatlı nimetleriyle merhamet ve şefkatini gösterir", esma: [Mün'im-i Hakîki], metin_id: sozler/11/c104},
+                 {nazar: mukabele, etiket: "Şükür ve hamdle: Senin hak şükrünü nasıl edâ edebiliriz? Bütün ihsanlar şükrünü okur", metin_id: sozler/11/c104..c107}]}
+  - {id: h-tazim, ust: hazir, tur: hakikat, etiket: "Ta'zîm", metin_id: sozler/11/c108,
+     okunuslar: [{nazar: tecelli, etiket: "Değişen mevcudat aynalarında cemâl, celâl, kemâl ve kibriyâsını gösterir", metin_id: sozler/11/c108},
+                 {nazar: mukabele, etiket: "Allâhu ekber deyip aczle rükû, muhabbet ve hayretle secde", metin_id: sozler/11/c108}]}
+  - {id: h-dua, ust: hazir, tur: hakikat, etiket: "Duâ", ayet: "Fâtiha 5", metin_id: sozler/11/c109,
+     okunuslar: [{nazar: tecelli, etiket: "Servetinin çokluğunu, rahmetinin genişliğini gösterir", esma: [Ganî], metin_id: sozler/11/c109},
+                 {nazar: mukabele, etiket: "Fakr ve ihtiyacını bildirip istemek: yalnız Senden yardım dileriz", metin_id: sozler/11/c109}]}
+  - {id: h-istihsan, ust: hazir, tur: hakikat, etiket: "İstihsân", metin_id: sozler/11/c110,
+     okunuslar: [{nazar: tecelli, etiket: "San'atının harikalarını sergilerde teşhir eder", esma: [Sâni', Celîl], metin_id: sozler/11/c110},
+                 {nazar: mukabele, etiket: "Mâşâallah, bârekallah, âmennâ deyip hayranlıkla herkesi şahit tutmak", metin_id: sozler/11/c110}]}
+  - {id: h-tevhid, ust: hazir, tur: hakikat, etiket: "Tevhid", ayet: "Bakara 285", metin_id: sozler/11/c111,
+     okunuslar: [{nazar: tecelli, etiket: "Kâinatın her yanında Rubûbiyet saltanatını ilan eder, Vahdâniyet'ini gösterir", esma: [Rab], metin_id: sozler/11/c111},
+                 {nazar: mukabele, etiket: "Tevhid ve tasdik: işittik ve itaat ettik", metin_id: sozler/11/c111}]}
+  - {id: h-ubudiyet, ust: hazir, tur: hakikat, etiket: "Ubûdiyet", metin_id: sozler/11/c112,
+     okunuslar: [{nazar: tecelli, etiket: "Ulûhiyet'ini gösterir", esma: [Rab, Allah], metin_id: sozler/11/c112},
+                 {nazar: mukabele, etiket: "Zaaf içinde acz, ihtiyaç içinde fakr: ubûdiyet ve onun hülâsası namaz", metin_id: sozler/11/c112}]}
+  - {id: halife, ust: namaz, tur: netice, etiket: "Bu vazifelerle dünya denen büyük mescitte ömür farizasını edip ahsen-i takvîm suretini aldılar; îmânla emin bir halife-i arz oldular",
+     metin_id: sozler/11/c113..c114}
+  - {id: saadet, ust: namaz, tur: netice, etiket: "Rabb-i Kerîm onları îmânlarına mükâfat olarak ebedî saadete, Dârüsselâm'a davet eder; ebedî bir cemâlin müştak seyircisi elbette ebede gider. Kur'an şâkirdlerinin âkıbeti budur",
+     esma: [Rab, Kerîm], metin_id: sozler/11/c115..c118}
+  - {id: diger, ust: kok, tur: hakikat, baslik: "Diğer gürûh",
+     etiket: "Vahdâniyet delillerine küfür, nimetlere küfran, mevcudata tahkir, isimlerin tecellilerine inkâr: az vakitte nihayetsiz cinayet, nihayetsiz azaba müstehak",
+     metin_id: sozler/11/c119}
+
+  # İnsanın yaratılışı
+  - {id: sermaye, ust: kok, tur: hakikat, baslik: "İnsan",
+     etiket: "Ömür sermayesi ve insanî cihazlar bu vazifeler için verilmiştir; hayatın vazifesi yalnız nefsin ve midenin hizmeti midir? Hâşâ",
+     metin_id: sozler/11/c120..c124}
+  - {id: esas, ust: sermaye, tur: hakikat, etiket: "Bu cihazların yaratılışının iki esası", duzen: sutunlar, metin_id: sozler/11/c125}
+  - {id: esas-1, ust: esas, tur: hakikat, etiket: "Şükür", alt: "Mün'im-i Hakîki'nin bütün nimetlerini hissettirip şükrettirmek: siz de hissedip şükür ve ibadet etmelisiniz",
+     esma: [Mün'im-i Hakîki], metin_id: sozler/11/c126..c127}
+  - {id: esas-2, ust: esas, tur: hakikat, etiket: "Îmân", alt: "Âleme tecelli eden isimlerin bütün çeşitlerini o cihazlarla bildirip tattırmak: siz de tatmakla tanıyıp îmân etmelisiniz",
+     metin_id: sozler/11/c128..c129}
+  - {id: esas-netice, ust: sermaye, tur: netice, etiket: "İnsanî kemâlat bu iki esas üzerinde gelişir; insan bununla insan olur", metin_id: sozler/11/c130..c131}
+  - {id: t2, ust: sermaye, tur: temsil, etiket: "Yirmi altın ve bin altın",
+     alt: "Biri yirmi altınla en iyi kumaştan bir elbise aldı; ötekine bin altın ve cebine bir kâğıt verilip ticarete gönderildi. O kâğıdı okumayıp bütün parayı en çürük kumaştan bir elbiseye verse, en büyük ahmaklığı etmiş olur",
+     metin_id: sozler/11/c132..c138}
+  - {id: t2-cozum, ust: t2, tur: cozum, etiket: "Ömür sermayesini ve hayat istidadını hayvan gibi fâni lezzetlere harcarsanız, sermayece en iyi hayvandan elli derece yüksekken en aşağısından elli derece aşağı düşersiniz",
+     metin_id: sozler/11/c139..c142}
+
+  # Hayatın beş yönü
+  - {id: hayat, ust: kok, tur: hakikat, duzen: secmeli, etiket: "Hayatının gayesi, mâhiyeti, sureti, hakikatinin sırrı ve saadetteki kemâli", metin_id: sozler/11/c143..c144}
+  - {id: gaye, ust: hayat, tur: hakikat, kisa: "Gayesi", duzen: ic, etiket: "Hayatın gayeleri: dokuz emir", metin_id: sozler/11/c145..c157}
+  - {id: gy-1, ust: gaye, tur: hakikat, etiket: "Duygular terazileriyle rahmet hazinelerindeki nimetleri tartıp küllî şükretmek", metin_id: sozler/11/c146}
+  - {id: gy-2, ust: gaye, tur: hakikat, etiket: "Fıtrattaki cihazların anahtarlarıyla isimlerin gizli definelerini açıp Zât-ı Akdes'i o isimlerle tanımak", metin_id: sozler/11/c147}
+  - {id: gy-3, ust: gaye, tur: hakikat, etiket: "İsimlerin sana taktığı san'atları ve cilveleri bilerek hayatınla teşhir etmek", metin_id: sozler/11/c148}
+  - {id: gy-4, ust: gaye, tur: hakikat, etiket: "Hâl ve sözle Hâlık'ın Rubûbiyet dergâhına ubûdiyetini ilan etmek", esma: [Hâlık, Rab], metin_id: sozler/11/c149}
+  - {id: gy-5, ust: gaye, tur: hakikat, etiket: "Pâdişahın nişanlarını resmî günde takan asker gibi, isimlerin verdiği latif cihazlarla süslenip Şâhid-i Ezelî'nin nazarına görünmek",
+     metin_id: sozler/11/c150}
+  - {id: gy-6, ust: gaye, tur: hakikat, etiket: "Canlıların hayat tezahürleriyle Hâlık'a selamlarını, Sâni'e tesbihlerini, Vâhibü'l-Hayat'a ubûdiyetlerini bilerek görüp göstermek",
+     esma: [Hâlık, Sâni', Vâhibü'l-Hayat], metin_id: sozler/11/c151}
+  - {id: gy-7, ust: gaye, tur: hakikat, etiket: "Cüz'î ilim, kudret ve iradeyi ölçü birimi yapıp mutlak sıfatları bilmek: evini düzenle yapan sen, âlemin ustasını o nispette Kadîr, Alîm, Hakîm, Müdebbir bilmelisin",
+     esma: [Hâlık, Kadîr, Alîm, Hakîm, Müdebbir], metin_id: sozler/11/c152..c153}
+  - {id: gy-8, ust: gaye, tur: hakikat, etiket: "Her mevcudun kendine has diliyle Vahdâniyet'e ve Rubûbiyet'e dair manevî sözlerini anlamak", metin_id: sozler/11/c154}
+  - {id: gy-9, ust: gaye, tur: olgu, olgu: istah, ozellik: "açlığın derecesince yemeğin lezzeti anlaşılır",
+     etiket: "Acz ve fakrın ölçüsüyle kudret ve gınânın tecellilerini anlamak: açlık derecesince yemeğin lezzeti anlaşıldığı gibi", metin_id: sozler/11/c155..c156}
+  - {id: mahiyet, ust: hayat, tur: hakikat, kisa: "Mâhiyeti", etiket: "Hayatının mâhiyeti", metin_id: sozler/11/c158..c160}
+  - {id: mahiyet-ic, ust: mahiyet, tur: hakikat,
+     etiket: "İsimlerin harikalarının fihristi, sıfatların ölçeği, âlemlerin terazisi, büyük âlemin listesi ve haritası, büyük kitabın özeti, kudretin definelerini açan anahtar destesi, kemâlâtın en güzel kıvamı",
+     metin_id: sozler/11/c159}
+  - {id: suret, ust: hayat, tur: hakikat, kisa: "Sureti", etiket: "Hayatının sureti ve vazife tarzı", metin_id: sozler/11/c161..c165}
+  - {id: suret-ic, ust: suret, tur: hakikat, etiket: "Yazılmış bir kelime: kudret kalemiyle yazılmış hikmetli bir söz; görünüp işitilip Esmâ-i Hüsnâ'ya delalet eder",
+     metin_id: sozler/11/c162..c164}
+  - {id: sir, ust: hayat, tur: hakikat, kisa: "Hakikatinin sırrı", etiket: "Hayatının hakikatinin sırrı", metin_id: sozler/11/c166..c168}
+  - {id: sir-ic, ust: sir, tur: hakikat, etiket: "Ehadiyet'in tecellisine, Samediyet'in cilvesine aynalık: âleme tecelli eden isimlerin odak noktası gibi bir câmiiyetle Zât-ı Ehad-i Samed'e ayna olmak",
+     esma: [Ehad, Samed], metin_id: sozler/11/c167..c168}
+  - {id: kemal, ust: hayat, tur: hakikat, kisa: "Kemâli", etiket: "Hayatının saadetteki kemâli", metin_id: sozler/11/c169..c174}
+  - {id: kemal-ic, ust: kemal, tur: hakikat,
+     etiket: "Hayatının aynasında görünen Şems-i Ezelî'nin nurlarını hissedip sevmek, O'na şevk göstermek, muhabbetiyle kendinden geçmek, kalbin göz bebeğine nurunun aksini yerleştirmek",
+     metin_id: sozler/11/c170..c173}
+  - {id: kemal-hadis, ust: kemal, tur: sahit, etiket: "Bu sırdandır ki, insanı en yükseğe çıkaran bir Hadîs-i Kudsî'nin manası Farsça bir beyitle söylenmiştir",
+     metin_id: sozler/11/c174}
+
+  - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen",
+     alt: "Bu yüce gayelere yönelmiş, bu hazineleri toplamış hayatı geçici nefis lezzetlerine harcayıp zayi etme; Şems Sûresi'ndeki yemini ve cevabını düşünüp amel et",
+     ayet: "Şems 1-10", metin_id: sozler/11/c175..c178}

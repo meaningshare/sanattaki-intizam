@@ -1,0 +1,58 @@
+id: ayet.ali-imran.64
+tur: ayet
+
+ad:
+  tr: "Ey Kitap ehli, ortak bir söze gelin"
+  en: "People of the Book, come to a common word"
+
+oz:
+  tr: >-
+    Kitap ehli, yalnız Allah'a kulluk etmek ve O'na ortak koşmamak üzere ortak bir söze çağrılır.
+  en: >-
+    The People of the Book are called to a common word: to worship God alone and associate nothing with Him.
+
+sure:
+  numara: 3
+  ad: Âl-i İmrân
+
+ayetler:
+  baslangic: 64
+  bitis: 64
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin bu asra yöneldiğini söylediği hitap ve çağrı (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Ey Kitap ehli!"
+    arapca: ['3:64:2-3']
+  - meal: "bizimle sizin aranızda müşterek bir söze gelin"
+    arapca: ['3:64:4-9']
+
+konu: [kitap ve yazı, tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Üçüncü Şuâ, kendine en çok güvenen bu asrın ve onun ehl-i kitabının Kur'an'ın 'Ey ehl-i kitap' hitabına o kadar muhtaç olduğunu söyler ki, hitap doğrudan bu asra yönelmiş gibidir ve 'ehl-i kitap' lafzı 'ehl-i mektep' manasını da taşır; ayet ortak bir söze çağrısını bütün tazeliğiyle âlemin her yanına duyurur.
+    metin_id: sozler/25/sule-01/sua-03/cilve-02/c006..c007
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Cilve, Kur'an'ın şebâbeti).

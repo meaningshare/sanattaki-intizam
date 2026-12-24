@@ -1,0 +1,60 @@
+id: ayet.taha.8
+tur: ayet
+
+ad:
+  tr: "En güzel isimler O'nundur"
+  en: "The most beautiful names are His"
+
+oz:
+  tr: >-
+    Allah'tan başka tanrı yoktur; en güzel isimler O'nundur.
+  en: >-
+    There is no god but God; the most beautiful names are His.
+
+sure:
+  numara: 20
+  ad: Tâhâ
+
+ayetler:
+  baslangic: 8
+  bitis: 8
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Yirmidördüncü Söz'ün beş dalla açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "en güzel isimler O'nundur"
+    arapca: ['20:8:6-8']
+
+konu: [tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidördüncü Söz bu ayetle açılır ve ayetin nurânî ağacının çok hakikatlerinden bir hakikatinin beş dalına işaret eder.
+    metin_id: sozler/24/c005..c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Dal: isimler birbiri içinde görünür, ünvanlar birbirini ihsas eder; Cenâb-ı Hakk'ı bir isimle tanıyan öteki isim ve ünvanlarını inkâr etmemeli, her ismin cilvesinden öteki isimlere geçmelidir; Kadîr ve Hâlık isminin eserini görüp Alîm ismini görmeyen tabiat dalaletine düşebilir. Kur'an bu fermanla bu hakikatlere işaret eder.
+    metin_id: sozler/24/dal-01/c019..c025
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmidördüncü Söz ayetle açılır).

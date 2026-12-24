@@ -1,0 +1,73 @@
+# Çizge (K-072): Birinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+# Sıralama, gruplama, eşleştirme ve tertip ekibindir (danışman, 2026-12-20).
+id: cizge.sozler.01
+bolum: sozler/1
+ad: {tr: "Birinci Söz", en: "The First Word"}
+kapsam: "Asıl kısım; arkasındaki Ondördüncü Lem'a'nın İkinci Makamı ayrı çizgedir."
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "Ehad, Samed’in", metin_id: sozler/1/c071, dugum: fikir}
+gruplar:
+  gucunu-asan: "Olgu: kendi gücünü aşan iş"
+  nimet: "Olgu: Allah nâmına nimet getirir"
+dugumler:
+  - id: kok
+    tur: hakikat
+    etiket: "Bismillâh her hayrın başıdır"
+    alt: "İslâm nişanı; bütün mevcûdâtın lisân-ı hâl ile virdi"
+    duzen: sutunlar
+    metin_id: [sozler/1/c012..c013, sozler/1/c015]
+
+  # Kol 1: tükenmez kuvvet, bitmez bereket
+  - {id: kb, ust: kok, tur: hakikat, etiket: "Tükenmez bir kuvvet, bitmez bir bereket", metin_id: sozler/1/c016}
+  - {id: yolcu, ust: kb, tur: temsil, etiket: "Çöldeki iki yolcu",
+     alt: "Reisin ismini alan selâmetle gezer: şakî ilişemez, çadırda hürmet görür. Almayan daima titrer, daima dilenir",
+     metin_id: sozler/1/c018..c031}
+  - {id: cozum, ust: kb, tur: cozum, etiket: "Nefis yolcu, dünya çöl; sahrânın Mâlik'inin ismini al", duzen: ic,
+     esma: [Mâlik-i Ebedî, Hâkim-i Ezelî], metin_id: sozler/1/c032..c037}
+  - {id: acz, ust: cozum, tur: hakikat, etiket: "Kuvvet: acz hadsiz, düşman nihayetsiz; her hâdise karşısında titreme", metin_id: sozler/1/c035..c037}
+  - {id: kudret, ust: acz, tur: hakikat, etiket: "Kudrete bağlanır", esma: [Kadîr], metin_id: sozler/1/c038}
+  - {id: fakr, ust: cozum, tur: hakikat, etiket: "Bereket: fakr hadsiz, hâcât nihayetsiz; bütün kâinata dilencilik", metin_id: sozler/1/c035..c037}
+  - {id: rahmet, ust: fakr, tur: hakikat, etiket: "Rahmete bağlanır", esma: [Rahîm], metin_id: sozler/1/c038}
+  - {id: sefaat, ust: cozum, tur: hakikat, etiket: "Acz ve fakr Kadîr-i Rahîm'in dergâhında en makbul şefaatçi olur", metin_id: sozler/1/c038}
+  - {id: asker, ust: kb, tur: temsil, etiket: "Askere kaydolan",
+     alt: "Devlet nâmına hareket eder, kimseden pervâsı kalmaz, her şeye karşı dayanır", metin_id: sozler/1/c039..c041}
+
+  # Kol 2: bütün mevcûdât Bismillâh der
+  - {id: mevcudat, ust: kok, tur: hakikat, etiket: "Bütün mevcûdât lisân-ı hâl ile Bismillâh der", metin_id: sozler/1/c042..c043}
+  - {id: tek-asker, ust: mevcudat, tur: temsil, etiket: "Şehri çalıştıran tek asker",
+     alt: "Kendi nâmıyla, kendi kuvvetiyle değil; pâdişah kuvvetine dayanır", metin_id: sozler/1/c044..c048}
+  - {id: hak-namina, ust: mevcudat, tur: cozum, etiket: "Her şey Cenâb-ı Hakk'ın nâmına hareket eder", esma: [Hak], metin_id: sozler/1/c049}
+  - {id: o-tohum, ust: mevcudat, tur: olgu, grup: gucunu-asan, olgu: tohumun-agaci-tasimasi,
+     etiket: "Zerre gibi tohum ve çekirdek koca ağacı taşır", ozellik: "kendinden büyük yükü kaldırır", metin_id: sozler/1/c049}
+  - {id: o-kok, ust: mevcudat, tur: olgu, grup: gucunu-asan, olgu: koklerin-tasi-delmesi,
+     etiket: "İpek gibi kök sert taşı deler, yer altında yemiş verir", ozellik: "yumuşak olan serte galebe eder",
+     esma: [Allah, Rahmân], ayet: "Mûsâ'nın asası (Bakara 60)", metin_id: sozler/1/c054..c058}
+  - {id: o-yaprak, ust: mevcudat, tur: olgu, grup: gucunu-asan, olgu: yapraklarin-yas-kalmasi,
+     etiket: "İnce yaprak harârete karşı aylarca yaş kalır", ozellik: "harârete dayanır",
+     ayet: "İbrahim'in uzuvları (Enbiyâ 69)", metin_id: sozler/1/c056..c059}
+  - {id: emir, ust: mevcudat, tur: hakikat, grup: gucunu-asan, etiket: "Salâbet ve harâret de emir altında", metin_id: sozler/1/c056..c058}
+  - {id: o-agac, ust: mevcudat, tur: olgu, grup: nimet,
+     etiket: "Ağaç rahmet hazinesinden meyve sunar", ozellik: "nimeti getirip sunar", metin_id: sozler/1/c050}
+  - {id: o-bostan, ust: mevcudat, tur: olgu, grup: nimet,
+     etiket: "Bostan çeşit çeşit yemeği bir arada pişirir", ozellik: "çeşitli gıdayı bir arada hazırlar", metin_id: sozler/1/c051}
+  - {id: o-sut, ust: mevcudat, tur: olgu, grup: nimet, olgu: sut,
+     etiket: "İnek, deve, koyun, keçi süt çeşmesi olur", ozellik: "en latif gıdayı sunar", esma: [Rezzâk], metin_id: sozler/1/c052..c053}
+
+  # Kol 3: biz dahi Bismillâh demeliyiz
+  - {id: biz-de, ust: kok, tur: vazife, etiket: "Biz dahi Bismillâh demeliyiz",
+     alt: "Mâdem her şey Allah nâmına nimet getirip bize veriyor", girdi: [mevcudat], metin_id: sozler/1/c060..c062}
+  - {id: ver-al, ust: biz-de, tur: vazife, etiket: "Allah nâmına ver, al", alt: "Allah nâmına vermeyen gafilden alma", metin_id: sozler/1/c063..c064}
+  - {id: sual, ust: biz-de, tur: soru, etiket: "Tablacı insanlara fiat veriyoruz; asıl sahibi ne fiat ister?", metin_id: sozler/1/c065..c066}
+  - {id: fiat, ust: biz-de, tur: hakikat, etiket: "Fiat üç şey", duzen: ic, esma: [Mün'im-i Hakîki], metin_id: sozler/1/c067..c068}
+  - {id: zikir, ust: fiat, tur: vazife, etiket: "Başta Bismillâh: zikir", metin_id: sozler/1/c069}
+  - {id: fikir, ust: fiat, tur: vazife, etiket: "Ortada nimetin Ehad, Samed'in mucize-i kudreti ve hediye-i rahmeti olduğunu düşünmek: fikir",
+     esma: [Ehad, Samed], metin_id: sozler/1/c071}
+  - {id: sukur, ust: fiat, tur: vazife, etiket: "Sonda Elhamdülillâh: şükür", metin_id: sozler/1/c070}
+  - {id: hediye, ust: biz-de, tur: temsil, etiket: "Pâdişahın hediyesi",
+     alt: "Getiren miskinin ayağını öpüp sahibini tanımamak belâhet; zâhirî nimet verenleri övüp Mün'im-i Hakîki'yi unutmak bin kat belâhet",
+     metin_id: sozler/1/c072}
+  - {id: son, ust: biz-de, tur: vazife, etiket: "Son söz", alt: "Allah nâmına ver, al, başla, işle", metin_id: sozler/1/c073..c077}

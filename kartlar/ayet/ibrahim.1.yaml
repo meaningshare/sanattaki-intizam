@@ -1,0 +1,56 @@
+id: ayet.ibrahim.1
+tur: ayet
+
+ad:
+  tr: "İnsanları karanlıklardan aydınlığa çıkaran Kitap"
+  en: "The Book to bring people out of darkness into light"
+
+oz:
+  tr: >-
+    Âyet, Kur'an'ın insanları Rablerinin izniyle karanlıklardan aydınlığa, güçlü ve övülmeye layık olanın yoluna çıkarması için Peygamber'e indirilmiş bir Kitap olduğunu bildirir.
+  en: >-
+    The verse declares that the Quran is a Book sent down to the Prophet to bring people, by their Lord's permission, out of darkness into light, to the path of the Mighty, the Praiseworthy.
+
+sure:
+  numara: 14
+  ad: İbrâhîm
+
+ayetler:
+  baslangic: 1
+  bitis: 1
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin envâr-ı tevhidin kaynağı diye açıkladığı Kur'an (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "insanları karanlıklardan aydınlığa"
+    arapca: ['14:1:6-10']
+
+konu: [kitap ve yazı]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Otuzüçüncü Pencere bu âyetle ve Kehf 1-2 ile açılır: geçmiş bütün pencereler Kur'an denizinden birer katredir ve Kur'an'da âb-ı hayat hükmünde envâr-ı tevhid vardır; bütün pencerelerin kaynağı olan Kur'an, mücmel ve basit bir tarzda bakılsa bile parlak ve nurani bir pencere-i câmiadır.
+    metin_id: sozler/33/pencere-33/c001..c005
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir bölümünü onunla açtığı ayet için açıldı (K-069, K-070: Otuzüçüncü Söz, Otuzüçüncü Pencere). Diyanet meali İbrâhîm 1-2'yi tek cümleyle çevirdiği için gösterilen meal 2. âyetin içeriğini de taşır.

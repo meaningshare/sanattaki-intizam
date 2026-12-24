@@ -1,0 +1,56 @@
+id: ayet.fussilet.46
+tur: ayet
+
+ad:
+  tr: "Rabbin kullara karşı zalim değildir"
+  en: "Your Lord is not unjust to His servants"
+
+oz:
+  tr: >-
+    Âyet, yararlı işin kişinin lehine, kötülüğün aleyhine olduğunu ve Rabbin kullara karşı zalim olmadığını bildirir.
+  en: >-
+    The verse declares that good deeds are for one's own benefit, evil deeds against oneself, and that the Lord is not unjust to His servants.
+
+sure:
+  numara: 41
+  ad: Fussilet
+
+ayetler:
+  baslangic: 46
+  bitis: 46
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin kıyâs-ı adlî diye açıkladığı, haşri gerektiren adâlet (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Rabbin, kullara karşı zalim değildir"
+    arapca: ['41:46:8-11']
+
+konu: [haşir, adâlet]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidokuzuncu Söz, İkinci Maksad, İkinci Esâs, Onuncu Medâr: âyetin işaret ettiği kıyâs-ı adlî şudur: dünyada zalimler refahla, mazlum ve dindarlar zahmet ve zilletle ömür geçirir, sonra ölüm ikisini eşitler. Bu eşitlik sonsuz olsa zulüm görünür; zulümden münezzeh İlâhî Adâlet ve Hikmet, birincinin cezasını, ikincinin mükâfatını göreceği başka bir mahşeri gerektirir.
+    metin_id: sozler/29/maksad-02/esas-02/medar-10/c030..c035
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkça açıkladığı ayet için açıldı (K-069, K-070: Yirmidokuzuncu Söz, İkinci Esâs, Onuncu Medâr).

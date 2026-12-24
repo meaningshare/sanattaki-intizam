@@ -1,0 +1,81 @@
+id: ayet.bakara.74
+tur: ayet
+
+ad:
+  tr: "Taştan da katı kalpler"
+  en: "Hearts harder than stone"
+
+oz:
+  tr: >-
+    Kalplerin taş gibi, hatta daha katı olduğu; oysa taşlardan ırmaklar fışkıranın, yarılıp su çıkanın ve Allah korkusundan yuvarlananın bulunduğu bildirilir.
+  en: >-
+    It is declared that hearts became like stone or even harder, while among stones are some from which rivers gush, some that split and water comes out, and some that fall down for fear of God.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 74
+  bitis: 74
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Yirminci Söz'ün Üçüncü Nüktesi'nin açıkladığı taşların hâlleri (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "kalbleriniz yine katılaştı, taş gibi, hatta daha da katı oldu"
+    arapca: ['2:74:2-11']
+  - meal: "taşlar arasında kendisinden ırmaklar fışkıran vardır"
+    arapca: ['2:74:12-18']
+  - meal: "yarılıp su çıkan vardır"
+    arapca: ['2:74:19-25']
+  - meal: "Allah korkusundan yuvarlananlar vardır"
+    arapca: ['2:74:26-32']
+
+konu: [insan ve nefs, yer ve mekân]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirminci Söz, Birinci Makam, Üçüncü Nükte bu ayetle açılır: sert ve câmid taşlar İlâhî emirlere öyle musahhardır ki yer altında su damarları, bedendeki kan gibi muntazam ve mukavemet görmeden akar; köklerin nazik damarları da havadaki dallar gibi kolaylıkla taşlarda yayılır. Ayet, taştan katı kalplere bu dersi verir.
+    metin_id: sozler/20/makam-01/nukte-03/c009..c012
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      'Allah korkusundan yuvarlananlar' fıkrası: dağların zirvelerinden zelzele gibi hâdiselerle taşlar parçalanır; bir kısmı ufalanıp toprak olur, bitkilere menşe olur; bir kısmı derelere ve ovalara yuvarlanıp hizmet eder; bu intizamsızlık içinde gizli bir intizam vardır.
+    metin_id: sozler/20/makam-01/nukte-03/c023..c026
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      'Kendisinden ırmaklar fışkıran' fıkrası Nil, Dicle ve Fırat gibi dağlardan çıkan ırmakları hatırlatır: dağlar tamamen su olsa bu nehirlere birkaç ay ancak dayanır, yağmur da yetmez; demek bu ırmakları Fâtır-ı Zülcelâl onları hazine-i gaybdan akıtır.
+    metin_id: sozler/20/makam-01/nukte-03/c039..c046
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Beşinci Nokta: ayet irşad makamının misalidir; Mûsâ'nın asâsı gibi bir mucizeye
+      karşı sert taş on iki gözünden çeşme gibi yaş akıtırken İsrâiloğulları'nın bütün mucizelere karşı gözlerinin
+      kuru, kalplerinin katı durmasını kınar. Söz bu manayı Yirminci Söz'e havale eder.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c051..c053
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şuâ, taştan su çıkması, çay akması ve taşın yuvarlanmasının, toprak altındaki taş tabakasının su
+      damarlarına hazinedarlık ve toprağa analık ettiğini ifade ettiğini söyler.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-04/misal-01/c003
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Üçüncü Nükte bu ayetle açılır ve üç fıkrasını açıklar). Nil, Dicle ve Fırat'ın menbalarının Cennet'ten olduğuna dair rivayet (c044–c045) Türkçe anılıyor; hadis kartı açılmadı.

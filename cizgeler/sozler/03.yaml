@@ -1,0 +1,60 @@
+# Çizge (K-072): Üçüncü Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+# Temsilden sonraki dört kolun başlıkları, kolu temsilin hangi farkına bağladığımızı söyler (ekip tertibi).
+id: cizge.sozler.03
+bolum: sozler/3
+ad: {tr: "Üçüncü Söz", en: "The Third Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: adalet-ibadet, ifade: "İbâdet, ne büyük bir ticâret ve saâdet", metin_id: sozler/3/c003, dugum: kok}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "İbâdet büyük bir ticaret ve saâdet; fısk ve sefâhet büyük bir hasâret ve helâket",
+     alt: "Açılış: insanlara ibâdet emri", ayet: "Bakara 21", metin_id: sozler/3/c002..c003}
+
+  # Temsil
+  - {id: t, ust: kok, tur: temsil, etiket: "Uzak şehre giden iki asker, ikiye ayrılan yol", duzen: sutunlar,
+     alt: "Sağ yol zararsız, yolcusunun ondan dokuzu kâr eder; sol yol menfaatsiz, ondan dokuzu zarar eder; ikisi aynı uzunlukta. Fark: sol yolcu çantasız, silâhsız, yalancı bir hafiflikle gider; sağ yolcu askerî nizam altında erzak çantası ve mîrî silah taşır",
+     metin_id: sozler/3/c004..c012}
+  - {id: t-sag, ust: t, tur: temsil, etiket: "Bahtiyar nefer sağa gider",
+     alt: "Omzunda bir batman yük; kalbi ve rûhu binlerce batman minnet ve korkudan kurtulur; kimseden minnet almadan, korkmadan gider; şehirde nâmuslu askere lâyık mükâfat görür",
+     metin_id: [sozler/3/c013..c015, sozler/3/c024..c026]}
+  - {id: t-sol, ust: t, tur: temsil, etiket: "Bedbaht nefer askerliği bırakır, sola gider",
+     alt: "Cismi bir batmandan kurtulur; kalbi binlerce minnet, rûhu hadsiz korku altında ezilir; herkese dilenir, her hâdiseden titrer; şehirde âsî ve kaçak cezası görür",
+     metin_id: sozler/3/c016..c023}
+  - {id: cozum, ust: kok, tur: cozum, etiket: "Ey serkeş nefis, bil ki", duzen: ic, metin_id: sozler/3/c027}
+  - {id: cozum-yolcu, ust: cozum, tur: cozum, etiket: "İki yolcu: İlâhî kanuna itaat eden ile âsî, hevâsına uyan insan", metin_id: sozler/3/c028}
+  - {id: cozum-yol, ust: cozum, tur: cozum, etiket: "Yol: rûhlar âleminden gelip kabirden geçen, âhirete giden hayat yolu", metin_id: sozler/3/c029}
+  - {id: cozum-canta, ust: cozum, tur: cozum, etiket: "Çanta ve silah: ibâdet ve takvâ", metin_id: sozler/3/c030}
+
+  # Temsilin farkları hakikatte
+  - {id: agirlik, ust: kok, tur: hakikat, baslik: "Yükün hafifliği", etiket: "İbâdetin görünüşte ağırlığı var, mânâsında anlatılmaz bir rahatlık ve hafiflik var",
+     duzen: akis, metin_id: sozler/3/c031..c032}
+  - {id: rahmet-kapisi, ust: agirlik, tur: hakikat,
+     etiket: "Âbid namazında şehâdet eder: Hâlık ve Rezzâk O'dur, zarar ve menfaat O'nun elinde, O Hakîm ve Rahîm'dir; her şeyde bir rahmet hazinesinin kapısını bulur, duâ ile çalar",
+     esma: [Hâlık, Rezzâk, Hakîm, Rahîm], metin_id: sozler/3/c033..c036}
+  - {id: emniyet, ust: agirlik, tur: hakikat, etiket: "Her şeyi Rabbinin emrine musahhar görür, O'na sığınır, tevekkülle her musîbete karşı korunur; îmânı ona tam emniyet verir",
+     esma: [Rab], metin_id: sozler/3/c037..c040}
+  - {id: cesaret, ust: kok, tur: hakikat, baslik: "Korkudan emniyet", etiket: "Cesaretin kaynağı îmân ve ubûdiyet, korkaklığın kaynağı dalâlet",
+     duzen: sutunlar, metin_id: sozler/3/c041..c042}
+  - {id: abid, ust: cesaret, tur: hakikat, etiket: "Kalbi nurlu âbidi yerküre bomba gibi patlasa korkutmaz; hârika bir kudreti lezzetli bir hayretle seyreder",
+     esma: [Samed], metin_id: sozler/3/c043..c044}
+  - {id: o-kuyruklu, ust: cesaret, tur: olgu, olgu: kuyruklu-yildiz,
+     etiket: "Kalbsiz fâsık feylesof gökte kuyruklu yıldız görse titrer, arza çarpar diye vehme düşer; bir vakit Amerika titredi, çokları gece evini terk etti",
+     ozellik: "arza çarpma ihtimaliyle korku verir", metin_id: sozler/3/c045..c048}
+  - {id: acz, ust: kok, tur: hakikat, baslik: "Minnetten kurtuluş",
+     etiket: "İnsan nihayetsiz şeye muhtaç, sermayesi hiç; nihayetsiz musîbete maruz, iktidarı hiç; gücü eli kadar, emeli ve elemi hayali kadar geniş",
+     metin_id: sozler/3/c049..c052}
+  - {id: acz-netice, ust: acz, tur: netice, etiket: "Bu kadar âciz ve fakir rûha ibâdet, tevekkül, tevhid ve teslim azîm bir kâr, saâdet ve nimettir",
+     metin_id: sozler/3/c053}
+  - {id: hesap, ust: kok, tur: hakikat, baslik: "Ondan dokuzu", etiket: "Zararsız yol, on ihtimalden bir ihtimalle de olsa zararlı yola tercih edilir",
+     duzen: ic, metin_id: sozler/3/c054}
+  - {id: hesap-ubudiyet, ust: hesap, tur: hakikat, etiket: "Ubûdiyet yolu zararsız; dokuz ihtimalle ebedî saâdet hazinesi", metin_id: sozler/3/c055}
+  - {id: hesap-fisk, ust: hesap, tur: hakikat,
+     etiket: "Fısk yolu, fâsıkın itirafıyla da menfaatsiz; dokuz ihtimalle ebedî şekâvet; bunu sayısız ihtisas, müşahede, zevk ve keşif ehli haber verir",
+     metin_id: sozler/3/c056}
+
+  - {id: netice, ust: kok, tur: netice, etiket: "Âhiret gibi dünya saâdeti de ibâdette ve Allah'a asker olmaktadır", esma: [Allah], metin_id: sozler/3/c057}
+  - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen",
+     alt: "Tâat ve tevfik için daima hamd etmeli, Müslüman olduğumuza şükretmeliyiz", metin_id: sozler/3/c058}

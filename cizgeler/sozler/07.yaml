@@ -1,0 +1,85 @@
+# Çizge (K-072): Yedinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+# Kolları metin ilk cümlesinde ilan eder: iki tılsım, iki ilaç, bir bilet.
+id: cizge.sozler.07
+bolum: sozler/7
+ad: {tr: "Yedinci Söz", en: "The Seventh Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: hasir, ifade: "Âhiret’e îmândır", metin_id: sozler/7/c068, dugum: tilsim}
+  - {maksad: namaz, ifade: "başta namaz olarak", metin_id: sozler/7/c095, dugum: bilet}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Kâinatın tılsımını açan iki tılsım, iki şifalı ilaç ve ebedî yolculukta bir bilet",
+     alt: "Allah'a ve âhirete îmân; sabırla Hâlık'a tevekkül, şükürle Rezzâk'tan duâ; Kur'an'ı dinlemek, namaz, büyük günahları terk",
+     esma: [Hâlık, Rezzâk], metin_id: sozler/7/c001}
+
+  # Temsil
+  - {id: t, ust: kok, tur: temsil, etiket: "Harp ve imtihan meydanında bir asker",
+     alt: "Sağında ve solunda derin iki yara, arkasında saldırmaya hazır bir arslan, önünde sevdiklerini asan bir darağacı; üstelik uzun bir yolculuğa sürülüyor",
+     duzen: sutunlar, metin_id: sozler/7/c002..c007}
+  - {id: t-hizir, ust: t, tur: temsil, etiket: "Sağında Hızır gibi nurlu bir zat",
+     alt: "İki tılsım: arslan musahhar at, darağacı hoş bir salıncak olur. İki ilaç: yaralar iki gül olur. Bir bilet: bir senelik yol bir günde alınır. Tecrübe etti, doğru buldu; Said de tasdik eder",
+     metin_id: sozler/7/c008..c024}
+  - {id: t-dessas, ust: t, tur: temsil, etiket: "Solunda şeytan gibi dessas bir adam",
+     alt: "Süslerle, sarhoşluk verenlerle gelir: gel eğlenelim; tılsımı bırak, ilacı at, bileti yırt. Asker biraz meyleder; insan aldanır, Said de aldandı",
+     metin_id: sozler/7/c025..c054}
+  - {id: t-ses, ust: t-dessas, tur: temsil, etiket: "Sağdan gök gürültüsü gibi bir ses",
+     alt: "Aldanma; arslanı öldürüp darağacını kaldıracak, yaraları giderip yolculuğu önleyecek çaren varsa göster, yoksa sus",
+     metin_id: sozler/7/c055..c060}
+  - {id: cozum, ust: kok, tur: cozum, etiket: "Ey gençliğinde gülüp şimdi ağlayan nefsim, bil", duzen: ic, metin_id: sozler/7/c061..c062}
+  - {id: cozum-asker, ust: cozum, tur: cozum, etiket: "Asker: sen ve insan", metin_id: sozler/7/c063}
+  - {id: cozum-arslan, ust: cozum, tur: cozum, etiket: "Arslan: ecel", metin_id: sozler/7/c064}
+  - {id: cozum-daragaci, ust: cozum, tur: cozum, etiket: "Darağacı: ölüm, zeval ve ayrılık; gece-gündüz döndükçe her dost vedâ edip kaybolur",
+     olgu: [olum, gece-gunduz, degisip-gecme], ozellik: "gece-gündüz döndükçe her dost vedâ eder", metin_id: sozler/7/c065}
+  - {id: cozum-yara, ust: cozum, tur: cozum, etiket: "İki yara: hadsiz acz ve nihayetsiz fakr", metin_id: sozler/7/c066}
+  - {id: cozum-yolculuk, ust: cozum, tur: cozum,
+     etiket: "Yolculuk: rûhlar âleminden, ana rahminden, çocukluktan, ihtiyarlıktan, dünyadan, kabirden, berzahtan, haşirden, sırattan geçen uzun imtihan seferi",
+     olgu: omrun-evreleri, ozellik: "ana rahminden ihtiyarlığa uzanan durakları", metin_id: sozler/7/c067}
+
+  # İki tılsım
+  - {id: tilsim, ust: kok, tur: hakikat, etiket: "İki tılsım: Allah'a îmân ve âhirete îmân", esma: [Hak], metin_id: sozler/7/c068}
+  - {id: o-olum, ust: tilsim, tur: olgu, olgu: olum,
+     etiket: "Îmânla ölüm, mü'mini dünya zindanından cennet bahçesine, Rahmân'ın huzuruna götüren musahhar bir at, burak olur; kâmil insanlar ölümü sevmiş, ölmeden ölmek istemiş",
+     ozellik: "huzura götüren binek", esma: [Rahmân], metin_id: sozler/7/c069..c071}
+  - {id: o-zaman, ust: tilsim, tur: olgu, olgu: degisip-gecme,
+     etiket: "Zamanın akışı, îmânla Sâni'-i Zülcelâl'in taze taze, renk renk san'at mucizelerini ve rahmet tecellilerini zevkle seyretmeye vasıta olur",
+     ozellik: "tazelenen manzaraları seyrettirir", esma: [Sâni', Celîl], metin_id: sozler/7/c072}
+  - {id: o-ayna, ust: tilsim, tur: olgu, olgu: goruntunun-yenilenmesi,
+     etiket: "Güneş ışığındaki renkleri gösteren aynaların değişip tazelenmesi, sinema perdelerinin değişmesi daha güzel manzaralar yapar",
+     ozellik: "değişerek daha güzel manzara gösterir", metin_id: sozler/7/c073}
+
+  # İki ilaç
+  - {id: ilac, ust: kok, tur: hakikat, etiket: "İki ilaç", duzen: sutunlar, metin_id: sozler/7/c074}
+  - {id: sabir, ust: ilac, tur: hakikat, etiket: "Sabır ile tevekkül: Hâlık'ın kudretine dayanmak, hikmetine güvenmek", esma: [Hâlık], metin_id: sozler/7/c075}
+  - {id: sabir-dayanak, ust: sabir, tur: hakikat,
+     etiket: "'Kün feyekûn' emrine mâlik Sultan'a acz belgesiyle dayanan korkmaz; en müdhiş musîbette 'innâ lillâh' deyip Rabb-i Rahîm'ine güvenir",
+     ayet: "Bakara 117, Bakara 156", esma: [Rab, Rahîm], metin_id: sozler/7/c076..c078}
+  - {id: o-anne, ust: sabir, tur: olgu, olgu: annelerin-sefkati,
+     etiket: "Allah'ı bilen acz ve korkudan lezzet alır: akıllı bir bebek, annesinin tatlı tokadından korkup yine onun şefkatli göğsüne sığındığı hâli en tatlı hâl der; bütün annelerin şefkati rahmetin bir parıltısıdır",
+     ozellik: "korkulan yine sığınılan; rahmetin bir parıltısı", metin_id: sozler/7/c079..c083}
+  - {id: sabir-netice, ust: sabir, tur: netice, etiket: "Kâmiller kendi güç ve kuvvetlerinden teberri edip acz ile Allah'a sığınmış, acz ve korkuyu şefaatçi yapmış",
+     esma: [Allah], metin_id: sozler/7/c084..c085}
+  - {id: sukur, ust: ilac, tur: hakikat, etiket: "Şükür ve kanaat ile talep ve duâ: Rezzâk-ı Rahîm'in rahmetine güvenmek", esma: [Rezzâk, Rahîm], metin_id: sozler/7/c086}
+  - {id: o-sofra, ust: sukur, tur: olgu, olgu: [yer, baharda-canlanma],
+     etiket: "Yeryüzünü bir nimet sofrası, baharı bir çiçek destesi yapan Cevvâd-ı Kerîm'in misafirine fakr ve ihtiyaç ağır gelmez",
+     ozellik: "yeryüzü sofra, bahar çiçek destesi", esma: [Cevvâd, Kerîm], metin_id: sozler/7/c087..c088}
+  - {id: o-istah, ust: sukur, tur: olgu, olgu: istah, etiket: "Fakr ve ihtiyaç hoş bir iştah olur; iştah gibi artırılmaya çalışılır",
+     ozellik: "ihtiyaç lezzetli bir iştaha döner", metin_id: sozler/7/c089..c090}
+  - {id: sukur-netice, ust: sukur, tur: netice, etiket: "Kâmiller fakr ile övünmüş: Allah'a karşı fakrını hissedip yalvarmak; halka dilencilik değil",
+     esma: [Allah], metin_id: sozler/7/c091..c094}
+
+  # Bilet
+  - {id: bilet, ust: kok, tur: hakikat, etiket: "Bilet: başta namaz, farzları edâ ve büyük günahları terk", metin_id: sozler/7/c095}
+  - {id: bilet-sahit, ust: bilet, tur: sahit,
+     etiket: "Bütün ihtisas, müşahede, zevk ve keşif ehlinin ittifakıyla: ebedî yolda azık, ışık ve burak ancak Kur'an'ın emirlerine uyup yasaklarından kaçınmakla elde edilir; fen ve felsefe, san'at ve hikmet o yolda beş para etmez, ışıkları kabir kapısına kadardır",
+     metin_id: sozler/7/c096..c099}
+
+  - {id: netice, ust: kok, tur: netice, etiket: "Beş vakit namaz kılmak, yedi büyük günahı terk etmek ne kadar az ve hafif; neticesi ne kadar büyük",
+     metin_id: sozler/7/c100..c102}
+  - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen",
+     alt: "Fıska çağıran şeytana: ölümü öldürüp zevali kaldıracak, acz ve fakrı giderip kabir kapısını kapayacak çaren varsa söyle, yoksa sus! Kâinat mescidinde Kur'an kâinatı okuyor; onu dinleyelim, nuruyla nurlanalım, hidayetiyle amel edelim",
+     metin_id: sozler/7/c103..c110}
+  - {id: kuran, ust: kok, tur: hakikat, etiket: "Söz O'dur: Hak olup Hak'tan gelen, Hak diyen, hakikati gösteren ve nurlu hikmeti yayan Kur'an'dır",
+     esma: [Hak], metin_id: sozler/7/c111..c113}

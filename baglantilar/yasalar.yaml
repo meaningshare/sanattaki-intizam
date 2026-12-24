@@ -1,0 +1,9 @@
+# Yasalar arası bağlantılar (yasa → yasa)
+# Türler: turetilir, ayni_kalip. Yasa kartlarıyla birlikte öğrenci yürütür; danışman da ekleyebilir.
+# Her bağlantı: kimin kurduğu (kuran), dayanağı, güven düzeyi ve hakem onayları.
+# Yasa-yasa bağlantıları 'bilim' alanından bir hakem onayıyla onaylı sayılır.
+# Yasa ile yasa dışı kartlar arasındaki bağlantılar pilot-mr.yaml dosyasındadır.
+#
+# Bağlantı aşaması henüz açılmadı (K-040): Maddi ve Manevi kartların inşası tamamlanınca
+# bağlantılar kurulacak; öneriler
+# notlar/baglanti-onerileri.md içinde.

@@ -1,0 +1,62 @@
+id: ayet.ihlas.3-4
+tur: ayet
+
+ad:
+  tr: "Doğurmamış ve doğmamıştır"
+  en: "He begets not, nor was He begotten"
+
+oz:
+  tr: >-
+    Allah doğurmamış ve doğmamıştır; hiçbir şey O'na denk değildir.
+  en: >-
+    God neither begets nor was begotten, and nothing is comparable to Him.
+
+sure:
+  numara: 112
+  ad: İhlâs
+
+ayetler:
+  baslangic: 3
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin her tabakanın ayrı hisse aldığını gösterdiği iki cümle (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "O doğurmamış ve doğmamıştır"
+    arapca: ['112:3:1-4']
+  - meal: "Hiçbir şey O'na denk değildir"
+    arapca: ['112:4:1-5']
+
+konu: [tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Üçüncü Şuâ, bu ayetlerden her tabakanın ayrı bir hisse aldığını gösterir: avam Cenâb-ı Hakk'ın baba, evlat, denk ve eşten münezzeh olduğunu; orta tabaka Hz. Îsâ'nın, meleklerin ve doğurulan şeylerin ulûhiyetinin reddedildiğini anlar; bu sırdan İhlâs Sûresi herkese her vakit fayda verir.
+    metin_id: sozler/25/sule-01/sua-03/cilve-03/c009..c015
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Daha ileri tabaka, Cenâb-ı Hakk'ın mevcudata karşı doğurma ve doğurulmayı andıran bütün bağlardan, ortak ve yardımcıdan münezzeh olduğunu ve nisbetinin hallâkıyet olduğunu; daha yüksek tabaka O'nun zâtında, sıfatlarında ve fiillerinde hiçbir dengi ve benzeri bulunmadığını anlar.
+    metin_id: sozler/25/sule-01/sua-03/cilve-03/c016..c023
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Üçüncü Cilve, her tabakaya hitap).

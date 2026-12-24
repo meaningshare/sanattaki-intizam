@@ -1,0 +1,77 @@
+id: hadis.muskil-rivayetler
+tur: hadis
+
+ad:
+  tr: Müşkil rivayetler
+  en: Difficult narrations
+
+oz:
+  tr: 'Akla uzak görünen âhirzaman ve sevap rivayetlerinin hakikatleri olgularla açıklanır.'
+  en: 'The realities of end-time and reward narrations that seem far-fetched are explained through observed facts.'
+
+# Yirmidördüncü Söz'ün Üçüncü Dalı'nın kendisinin açıkladığı rivayetler (K-046, K-069); maddi olgusu olanlar veçhe
+# (K-050). Hadis metni karta yazılmaz, sıhhat hükmü verilmez (K-024). İsimler Risale'nin rivayeti açıkladığı yerden
+# (K-064); 'ifade'ler eklentiden birebir (e-Risale; cite ile denetlendi).
+risale_yeri:
+  eser: Sözler
+  bolum: 'Yirmidördüncü Söz › Üçüncü Dal'
+  metin_id: sozler/24/dal-03/c001..c004
+
+vecheler:
+  - id: deccalin-gunleri
+    ad: "Deccâl'in günleri"
+    oz:
+      tr: "Deccâl'in bir yıl, bir ay, bir hafta süren günleri, Güneş'in uzun süre batmadığı kuzey bölgelerine işarettir."
+      en: "The Antichrist's days lasting a year, a month and a week point to the northern regions where the Sun does not set for long."
+    yerler:
+      - {bolum: 'Sekizinci Asıl', metin_id: sozler/24/dal-03/asil-08/c039..c044}
+      - {bolum: 'Sekizinci Asıl', metin_id: sozler/24/dal-03/asil-08/c045..c052}
+      - {bolum: 'Sekizinci Asıl', metin_id: sozler/24/dal-03/asil-08/c053..c058}
+    olgular:
+      - {olgu: gece-gunduz, ozellik: "Kuzey kutbuna yakın bölgede bütün sene bir gece bir gündüzdür; güneye inildikçe Güneş'in bir ay, bir hafta batmadığı yerler vardır.", rol: dayanak, esma: [{isimler: [allah], ifade: "وَالْعِلْمُ عِنْدَ اللّٰهِ", metin_id: sozler/24/dal-03/asil-08/c044}]}
+      - {olgu: uzaktan-haberlesme, ozellik: "Deccâl çıktığında bütün dünyanın işitmesi kaydını telgraf ve radyo halletmiştir.", rol: dayanak, esma: [{isimler: [allah], ifade: "وَالْعِلْمُ عِنْدَ اللّٰهِ", metin_id: sozler/24/dal-03/asil-08/c044}]}
+      - {olgu: havada-yolculuk, ozellik: "Kırk günde dünyayı gezmesini şimendifer ve tayyare halletmiştir.", rol: dayanak, esma: [{isimler: [allah], ifade: "وَالْعِلْمُ عِنْدَ اللّٰهِ", metin_id: sozler/24/dal-03/asil-08/c044}]}
+  - id: yecuc-ve-mecuc
+    ad: "Ye'cüc ve Me'cüc"
+    oz:
+      tr: "Bir zaman dünyayı altüst eden tâifeler, mevsimi gelince çekirge gibi yeniden çoğalıp medeniyeti altüst edecektir."
+      en: "Peoples who once overturned the world will, when their season comes, multiply again like locusts and overturn civilization."
+    yerler:
+      - {bolum: 'Sekizinci Asıl', metin_id: sozler/24/dal-03/asil-08/c059..c066}
+    olgular:
+      - {olgu: cekirge-surusu, ozellik: "Çekirge gibi bir âfet bir mevsimde pek kesretle bulunur; mevsim değişince az fertte saklanır, zamanı gelince yine çoğalır.", rol: ornek, esma: [{isimler: [allah], ifade: "emr‑i İlâhî ile", metin_id: sozler/24/dal-03/asil-08/c063}]}
+  - id: surelerin-sevabi
+    ad: Sûrelerin sevabı
+    oz:
+      tr: "Fâtiha'nın, İhlâs'ın, Yâsîn'in Kur'an'a denk sevabı, her harfin sevabının sünbüllenmesiyle anlaşılır."
+      en: "The reward of al-Fātiḥa, al-Ikhlāṣ and Yā Sīn equal to the Qur'an is understood through the multiplying of each letter's reward."
+    yerler:
+      - {bolum: 'Dokuzuncu Asıl', metin_id: sozler/24/dal-03/asil-09/c016..c018}
+      - {bolum: 'Dokuzuncu Asıl', metin_id: sozler/24/dal-03/asil-09/c022..c028}
+    olgular:
+      - {olgu: tohumun-curuyup-filizlenmesi, ozellik: "Ekilen bir habbe yedi ya da on başak verir, her başakta yüzlerce dane olur; tek habbe bütün tarlaya denk gelebilir.", rol: ornek, esma: [{isimler: [allah], ifade: "Fazl-ı İlâhî’den", metin_id: sozler/24/dal-03/asil-09/c023}]}
+  - id: musa-ve-harun-sevabi
+    ad: "Mûsâ ve Hârûn'un sevabı"
+    oz:
+      tr: "Bir virde Mûsâ ve Hârûn'un sevabı kadar sevap verilmesi, onların bizim bildiğimiz sevaplarıyla mahiyetçe eşitliktir."
+      en: "Being given for one litany a reward like that of Moses and Aaron means equality in essence with their rewards as we know them."
+    yerler:
+      - {bolum: 'Onuncu Asıl', metin_id: sozler/24/dal-03/asil-10/c024..c027}
+      - {bolum: 'Onuncu Asıl', metin_id: sozler/24/dal-03/asil-10/c038..c042}
+    olgular:
+      - {olgu: gunesin-aksi, ozellik: "Deniz yüzü ile damlanın gözbebeği Güneş'in aksini tam tutmakta eşittir; fark keyfiyettedir.", rol: ornek, esma: [{isimler: [rahim], ifade: "Rahîm-i Mutlak", metin_id: sozler/24/dal-03/asil-10/c027}]}
+
+kavramlar: []
+kaynaklar: [nursi_kulliyat, erisale]
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır. Deccâl, Ye'cüc ve sûrelerin sevabı rivayetlerinin e-Risale'de kaynak dipnotu yok;
+    Mûsâ ve Hârûn rivayetinin dipnotu "Şeyh Ahmed Gümüşhanevî, Mecmuatü'l-Ahzâb, s. 263". sunnah.com kimlikleri
+    yazılmadı (K-062: sayfada ravi ve hâdiseyle karşılaştırılarak yazılmalı).
+  - >-
+    Üçüncü Dal'ın açıkladığı öteki rivayetler (dünyanın sinek kanadı kadar kıymeti, iki rekât namazın bir hacca denk
+    oluşu, gıybetin katil gibi oluşu, Cehennem'e düşen taşın sesi, Sevr ve Hût) maddi olgu taşımadığından veçhe
+    yapılmadı (K-050). Ye'cüc ve Me'cüc için metin, ayrıntıyı başka bir risaleye havale ediyor.

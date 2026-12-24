@@ -1,0 +1,879 @@
+# Olgu sözlüğü (K-049)
+#
+# Kur'an, hadis ve Risale-i Nur'un vurguladığı maddi olgular. Her olgu bir köprü düğümüdür:
+# bir yanında onu anan ayet ve hadis kartları ile Risale çizgeleri (manevi hakikat), öbür yanında Faz 2'de
+# bağlanacak bilimsel yasalar. Kartlar 'olgular' alanıyla, çizgeler olgu düğümleriyle buradaki kimliğe atıf yapar.
+#
+# Tanım, olgunun kendisini anlatan tarafsız, tek cümlelik betimlemedir (ekip yazımı); olgunun
+# bilimsel açıklaması yasa kartındadır. Hadislerdeki hârika hâdiselerde olgu, hâdisenin aştığı
+# olağan işleyiştir (ör. su kaynaktan akar). 'alan' bilim kanadının alanlarıdır.
+#
+# 'cevsen' (K-054, K-055): Cevşenü'l-Kebîr olguyu ya da olguda görünen işi anıyorsa o ifade (eklentiden birebir,
+# risaleoku.com), babı, cümle kimliği ve ifadenin çağırdığı isim (esmalar/esmalar.yaml). İfade fiil kalıbındaysa
+# ("yâ men yukallibu…") isim manayı taşıyan fiilin ism-i fâilidir (Mukallib); "ceale" (kılmak) gibi genel fiilden isim
+# türetilmez, isim ifadenin manasını taşıyan kelimeden okunur (K-058). Eşleme ekip okumasıdır. Kelimeye değil işe bakılır
+# (canlanma → ihyâ → Muhyî, Hayy); Cevşen ne olguyu ne işini anıyorsa yazılmaz.
+#
+# Kimlik: küçük harf, rakam ve '-'. Adlar ve eşlemeler ekip okumasıdır; durum taslak.
+
+olgular:
+
+  # --- Gök ---------------------------------------------------------------------
+
+  - id: gunes
+    ad: {tr: "Güneş ve ışığı", en: "The Sun and its light"}
+    tanim: Güneşin ışık ve ısı yayarak yeryüzünü aydınlatması.
+    alan: [yer_uzay, optik_dalgalar]
+    durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الشَّمْسَ سِرَاجًا"}
+      - {isimler: [halik], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا خَالِقَ الشَّمْسِ وَ الْقَمَرِ الْمُن۪يرِ"}
+
+  - id: ay
+    ad: {tr: "Ay ve evreleri", en: "The Moon and its phases"}
+    tanim: Ay'ın gökte görünmesi ve hilâlden dolunaya evreler geçirmesi.
+    alan: [yer_uzay]
+    durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الْقَمَرَ نُورًا"}
+      - {isimler: [halik], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا خَالِقَ الشَّمْسِ وَ الْقَمَرِ الْمُن۪يرِ"}
+
+  - id: tutulmalar
+    ad: {tr: "Güneş ve Ay tutulmaları", en: "Solar and lunar eclipses"}
+    tanim: Güneş'in ve Ay'ın belli vakitlerde kısmen ya da tamamen kararıp sonra yeniden açılması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: yildizlar
+    ad: {tr: "Yıldızlar ve yerleri", en: "Stars and their positions"}
+    tanim: Yıldızların gökte belirli yerlerde ve kümelerde görünüp doğması ve batması.
+    alan: [yer_uzay]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [bedi], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ فِى السَّمَٓاءِ بُرُوجًا"}
+
+  - id: kuyruklu-yildiz
+    ad: {tr: "Kuyruklu yıldız", en: "Comets"}
+    tanim: Gökte parlak bir kuyrukla görünüp bir süre sonra kaybolan gök cisimleri.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: sahaplar
+    ad: {tr: "Kayan yıldızlar (şahaplar)", en: "Shooting stars (meteors)"}
+    tanim: Gökte bir anda parlayıp bir ışık çizgisi bırakarak kaybolan kayan yıldızlar.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: gunes-lekeleri
+    ad: {tr: "Güneş lekeleri", en: "Sunspots"}
+    tanim: Güneş'in yüzeyinde zaman zaman görülen, büyüyüp küçülen koyu lekeler.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: gunes-firtinasi
+    ad: {tr: "Güneş fırtınası ve kızaran gök", en: "Solar storm and the reddened sky"}
+    tanim: Güneş kaynaklı bir hâdisenin yeryüzünde elektrikli makineleri durdurması ve gökyüzünü kızıl ışıklarla aydınlatması.
+    alan: [elektromanyetizma, yer_uzay]
+    durum: taslak
+
+  - id: gezegenler
+    ad: {tr: "Gezegenlerin görünür hareketi", en: "The apparent motion of the planets"}
+    tanim: Gezegenlerin gündüz görünmeyip gece sabit yıldızlar arasında yer değiştirerek görünmesi.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: yorungeler
+    ad: {tr: "Gök cisimlerinin yörüngeleri", en: "Orbits of heavenly bodies"}
+    tanim: Güneşin, gezegenlerin ve uyduların belirli yollarda düzenli olarak dolanması.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+    cevsen:
+      - {isimler: [musahhir], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ سَخَّرَ الشَّمْسَ وَ الْقَمَرَ"}
+
+  - id: gunes-sisteminin-olusumu
+    ad: {tr: "Güneş sisteminin oluşumu", en: "Formation of the solar system"}
+    tanim: Yerkürenin ve öteki gezegenlerin, başlangıçta Güneş'le karışık bir kütleden ayrılıp yörüngelerine yerleşmesi.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+
+  - id: cekim-kuvvetleri
+    ad: {tr: "Çekim ve cezbe", en: "Attraction and pull"}
+    tanim: Cisimlerin ve varlıkların birbirini çekmesinin ve birbirine çekilmesinin çeşitli suretlerde görünmesi.
+    alan: [mekanik, elektromanyetizma]
+    durum: taslak
+
+  - id: sapan-tasi
+    ad: {tr: "Sapanla döndürülen taş", en: "A stone whirled in a sling"}
+    tanim: İpe bağlı taşın döndürülürken merkeze bağlı kalarak dairesel yolda dolanması.
+    alan: [mekanik]
+    durum: taslak
+
+  - id: gok
+    ad: {tr: "Göğün yapısı", en: "The structure of the sky"}
+    tanim: Göğün katlı, yüksek ve çatlaksız bir kubbe gibi görünmesi.
+    alan: [yer_uzay]
+    durum: taslak
+    cevsen:
+      - {isimler: [bedi], bab: 25, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c057, ifade: "يَا بَد۪يعَ السَّمٰوَاتِ"}
+      - {isimler: [rafi], bab: 63, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c145, ifade: "يَا رَافِعَ السَّمَٓاءِ"}
+
+  - id: goklerle-yerin-ayrilmasi
+    ad: {tr: "Göklerle yerin ayrılması", en: "Separation of the heavens and the earth"}
+    tanim: Göklerin ve yerin, başlangıçta bitişik ve şekilsiz bir kütle iken birbirinden ayrılıp şekil alması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: gece-gunduz
+    ad: {tr: "Gece ile gündüzün ardışması", en: "The alternation of night and day"}
+    tanim: Gece ile gündüzün birbiri ardınca gelip birbirini örtmesi.
+    alan: [yer_uzay]
+    durum: taslak
+    cevsen:
+      - {isimler: [mukallib], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ يُقَلِّبُ الَّيْلَ وَ النَّهَارَ"}
+      - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الَّيْلِ وَ النَّهَارِ"}
+
+  - id: gunun-vakitleri
+    ad: {tr: "Tan, kuşluk, ikindi ve alacakaranlık", en: "Dawn, forenoon, afternoon and twilight"}
+    tanim: Güneşin gökteki yerine göre gün içinde ışığın ve vaktin değişmesi.
+    alan: [yer_uzay, optik_dalgalar]
+    durum: taslak
+    cevsen:
+      - {isimler: [halik], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ خَلَقَ الظُّلُمَاتِ وَ النُّورَ"}
+      - {isimler: [rabb], bab: 27, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c062, ifade: "يَا رَبَّ النُّورِ وَ الظَّلَامِ"}
+
+  - id: mevsimler
+    ad: {tr: "Mevsimlerin dönmesi", en: "The turning of the seasons"}
+    tanim: Yıl içinde baharın, yazın, güzün ve kışın sırayla gelip gitmesi.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: yerkurenin-hareketi
+    ad: {tr: "Yerkürenin hareketi", en: "The motion of the Earth"}
+    tanim: Yerkürenin büyük bir hızla yörüngesinde gezdiği hâlde üzerindeki eşyanın dağılmaması.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+
+  # --- Yer, su ve hava ---------------------------------------------------------
+
+  - id: yer
+    ad: {tr: "Yeryüzü ve yayılması", en: "The earth and its spreading"}
+    tanim: Yeryüzünün yayılıp döşenmiş, üzerinde yaşanabilir bir yüzey olması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: yer-kabugunun-olusumu
+    ad: {tr: "Yer kabuğunun oluşumu", en: "The formation of the earth's crust"}
+    tanim: Yerkürenin akışkan hâldeki maddesinin taşa, taştan toprağa dönüşerek üzerinde yaşanabilir bir kabuk oluşturması.
+    alan: [yer_uzay, kimya]
+    durum: taslak
+
+  - id: yerin-ici-ates
+    ad: {tr: "Yerin içindeki ateş", en: "The fire within the Earth"}
+    tanim: Yerin derinliklerinin çok sıcak, yer yer erimiş hâlde olması.
+    alan: [yer_uzay, termodinamik]
+    durum: taslak
+
+  - id: daglar
+    ad: {tr: "Dağlar", en: "Mountains"}
+    tanim: Dağların yeryüzünde yüksek ve sabit kütleler olarak durması.
+    alan: [yer_uzay]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [kayyum], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c154, ifade: "يَا مَنْ جَعَلَ الْجِبَالَ اَوْتَادًا"}
+
+  - id: sarsinti
+    ad: {tr: "Yerin ve dağların sarsılması", en: "Shaking of the ground and mountains"}
+    tanim: Yerin, dağların ve yapıların titreyip sarsılması.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+
+  - id: deniz
+    ad: {tr: "Deniz", en: "The sea"}
+    tanim: Denizlerin yeryüzünün büyük bölümünü kaplayan su kütleleri olması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: ruzgar
+    ad: {tr: "Rüzgâr", en: "Wind"}
+    tanim: Havanın yer değiştirerek esmesi ve yük taşıması.
+    alan: [yer_uzay, mekanik]
+    durum: taslak
+    cevsen:
+      - {isimler: [mursil], bab: 66, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c152, ifade: "يَا مَنْ يُرْسِلُ الرِّيَاحَ بُشْرًا بَيْنَ يَدَىْ رَحْمَتِه۪"}
+
+  - id: kar
+    ad: {tr: "Kar", en: "Snow"}
+    tanim: Soğuk havada suyun donarak kar taneleri hâlinde yağması ve yeri örtmesi.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: bulut-ve-yagmur
+    ad: {tr: "Bulut ve yağmur", en: "Clouds and rain"}
+    tanim: Su yüklü bulutların toplanıp yağmur yağdırması.
+    alan: [yer_uzay, termodinamik]
+    durum: taslak
+    cevsen:
+      - {isimler: [munsi], bab: 4, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c009, ifade: "يَا مَنْ هُوَ يُنْشِىُٔ السَّحَابَ الثِّقَالَ"}
+      - {isimler: [munzil], bab: 90, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c206, ifade: "يَا مَنْ لَا يُنَزِّلُ الْغَيْثَ اِلَّا هُوَ"}
+
+  - id: suyun-donarken-genlesmesi
+    ad: {tr: "Donan suyun demiri parçalaması", en: "Freezing water splitting iron"}
+    tanim: Kapalı demir bir kaptaki suyun donarken genişleyip kabı parçalaması.
+    alan: [termodinamik, mekanik]
+    durum: taslak
+    cevsen:
+      - {isimler: [kadir], bab: 6, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c013, ifade: "يَا مَنِ اسْتَسْلَمَ كُلُّ شَىْءٍ لِقُدْرَتِه۪"}
+
+  - id: irmaklarin-kaynagi
+    ad: {tr: "Büyük ırmakların dağlardan kesintisiz akması", en: "Great rivers flowing unceasingly from mountains"}
+    tanim: Nil, Dicle ve Fırat gibi büyük ırmakların dağlardaki kaynaklardan yıl boyu bol ve kesintisiz akması.
+    alan: [yer_uzay]
+    durum: taslak
+
+  - id: pinar
+    ad: {tr: "Suyun kaynaktan akması", en: "Water flowing from a spring"}
+    tanim: Suyun yerden ya da bir kaynaktan çıkıp akması.
+    alan: [yer_uzay]
+    durum: taslak
+    cevsen:
+      - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الْاَنْهَارِ وَ الْاَشْجَارِ"}
+
+  - id: tatli-ve-tuzlu-su
+    ad: {tr: "Tatlı ve acı su", en: "Fresh and brackish water"}
+    tanim: Suların içindeki maddelere göre tatlı ya da acı olması.
+    alan: [kimya]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-056)
+      - {isimler: [halik], bab: 16, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c037, ifade: "يَا مَنْ هُوَ خَالِقُ كُلِّ شَىْءٍ"}
+
+  - id: baharda-canlanma
+    ad: {tr: "Baharda canlanma", en: "The revival of spring"}
+    tanim: Baharda yeryüzündeki bitki ve canlıların topluca yeniden canlanması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [muhyi], bab: 93, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c213, ifade: "يَا مُحْيِىَ كُلِّ شَىْءٍ"}
+
+  # --- Madde, ışık ve hareket --------------------------------------------------
+
+  - id: gunesin-aksi
+    ad: {tr: "Güneşin parlak şeylerde aksi", en: "The Sun reflected in shining things"}
+    tanim: Güneşin görüntüsünün su damlasından denize kadar her parlak ve şeffaf yüzeyde yansıması.
+    alan: [optik_dalgalar]
+    durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
+
+  - id: aynalarda-aks
+    ad: {tr: "Aynalarda yansıma", en: "Reflection in mirrors"}
+    tanim: Merkezdeki bir ışığın çevresindeki her aynada eksiksiz ve aynı oranda yansıması.
+    alan: [optik_dalgalar]
+    durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
+
+  - id: uzakligin-kucultmesi
+    ad: {tr: "Uzaktaki şeyin küçük görünmesi", en: "Distant things appear small"}
+    tanim: Uzak mesafeden bakılan büyük bir cismin küçük görünmesi.
+    alan: [optik_dalgalar]
+    durum: taslak
+
+  - id: goruntunun-yenilenmesi
+    ad: {tr: "Görüntünün yenilenmesi", en: "The renewal of images"}
+    tanim: Aynalardaki ya da perdedeki görüntünün art arda değişerek her an yeni bir manzara oluşturması.
+    alan: [optik_dalgalar, bilgi_sinyal]
+    durum: taslak
+
+  - id: aynanin-rengi
+    ad: {tr: "Aynanın görüntüyü kendi rengine boyaması", en: "A mirror colouring the image with its own tint"}
+    tanim: Aynada görünen görüntünün aynanın rengine ve yüzeyinin düzgünlüğüne göre değişmesi.
+    alan: [optik_dalgalar]
+    durum: taslak
+
+  - id: isigin-renkleri
+    ad: {tr: "Işığın yedi rengi", en: "The seven colours of light"}
+    tanim: Beyaz ışığın yedi renkten oluşması.
+    alan: [optik_dalgalar]
+    durum: taslak
+    cevsen:
+      - {isimler: [mulevvin], bab: 17, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c040, ifade: "يَا مُلَوِّنُ"}
+
+  - id: isikta-kararma
+    ad: {tr: "Işıkta kararma", en: "Darkening in light"}
+    tanim: Güneş ışığı alan bazı maddelerin kararması ya da kokuşması.
+    alan: [optik_dalgalar, kimya]
+    durum: taslak
+
+  - id: isigin-karanlikla-fark-edilmesi
+    ad: {tr: "Işığın karanlıkla fark edilmesi", en: "Light being noticed through darkness"}
+    tanim: Hiç kesilmeyen, karanlıksız bir ışığın fark edilmeyip ancak karanlıkla bir sınırı çizilince bilinmesi.
+    alan: [optik_dalgalar, biyoloji]
+    durum: taslak
+
+  - id: fezadaki-latif-akislar
+    ad: {tr: "Fezada yayılan ışık, elektrik ve ısı", en: "Light, electricity and heat spreading through space"}
+    tanim: Işık, elektrik, ısı ve çekim gibi latif etkilerin boşlukta yayılması.
+    alan: [optik_dalgalar, elektromanyetizma]
+    durum: taslak
+
+  - id: isik-kaynagi
+    ad: {tr: "Işık saçan cisimler", en: "Light-emitting objects"}
+    tanim: Bazı cisimlerin kendiliğinden ışık yayması.
+    alan: [optik_dalgalar]
+    durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
+      - {isimler: [halik], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا خَالِقَ النُّورِ"}
+
+  - id: elektrik-lambalari
+    ad: {tr: "Bir merkezden yanan elektrik lambaları", en: "Electric lamps lit from one centre"}
+    tanim: Bir merkezden verilen elektrikle çok sayıda lambanın aynı anda yanması.
+    alan: [elektromanyetizma, muhendislik]
+    durum: taslak
+    cevsen:
+      - {isimler: [munevvir], bab: 47, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c108, ifade: "يَا مُنَوِّرَ النُّورِ"}
+
+  - id: uzaktan-haberlesme
+    ad: {tr: "Telefon, telgraf ve radyoyla haberleşme", en: "Communication by telephone, telegraph and radio"}
+    tanim: Telefon, telgraf ve radyoyla seslerin ve sözlerin uzaklara, aynı anda ve birbirine karışmadan iletilmesi.
+    alan: [elektromanyetizma, bilgi_sinyal]
+    durum: taslak
+
+  - id: bozmanin-kolayligi
+    ad: {tr: "Bozmanın yapmaktan kolaylığı", en: "Destruction is easier than construction"}
+    tanim: Bir şeyin var olmasının bütün şartlarına bağlı olması, yok olmasının ise tek bir şartın kalkmasıyla gerçekleşmesi.
+    alan: [termodinamik, istatistiksel_fizik]
+    durum: taslak
+
+  - id: sicaklik-dereceleri
+    ad: {tr: "Sıcaklığın dereceleri", en: "Degrees of heat"}
+    tanim: Sıcaklığın, içine giren soğuklukla derece derece azalıp artması.
+    alan: [termodinamik]
+    durum: taslak
+
+  - id: donma-ve-erime
+    ad: {tr: "Donma ve erime", en: "Freezing and melting"}
+    tanim: Suyun donarak buz olması ve buzun eriyerek yeniden suya dönmesi.
+    alan: [termodinamik]
+    durum: taslak
+
+  - id: degerli-taslarin-olusumu
+    ad: {tr: "Toprağın elmas ve değerli taşlara dönüşmesi", en: "Earth becoming diamond and gems"}
+    tanim: Sıradan toprak maddesinin elmas ve değerli taşlar mertebesine dönüşmesi.
+    alan: [yer_uzay, kimya]
+    durum: taslak
+
+  - id: taslar-ve-madenler
+    ad: {tr: "Taşlar, cevherler ve madenler", en: "Stones, gems and minerals"}
+    tanim: Yerdeki taş, cevher ve maden çeşitlerinin her birinin kendine has görünüş ve faydalı özellikler taşıması.
+    alan: [kimya, yer_uzay]
+    durum: taslak
+
+  - id: madenlerin-erimesi
+    ad: {tr: "Madenlerin ateşle yumuşayıp erimesi", en: "Metals softening and melting in fire"}
+    tanim: Demir, bakır ve altın gibi madenlerin ateşte yumuşayıp erimesi ve cevherin topraktan ayrılması.
+    alan: [kimya, mekanik]
+    durum: taslak
+
+  - id: yanma
+    ad: {tr: "Ateşin yanması ve sönmesi", en: "Fire burning and going out"}
+    tanim: Ateşin yakıtı ve havası oldukça yanıp bunlar kesilince sönmesi.
+    alan: [kimya, termodinamik]
+    durum: taslak
+
+  - id: surtunmeyle-ates
+    ad: {tr: "Sürtünmeyle ateş çıkması", en: "Fire from friction"}
+    tanim: İki ağaç dalının birbirine sürtülünce ısınıp ateş çıkarması.
+    alan: [termodinamik, mekanik]
+    durum: taslak
+
+  - id: yanki
+    ad: {tr: "Yankı", en: "Echo"}
+    tanim: Sesin dağ ve mağara gibi yüzeylerden yansıyıp geri gelmesi.
+    alan: [optik_dalgalar]
+    durum: taslak
+
+  - id: ses
+    ad: {tr: "Cisimlerden ses çıkması", en: "Sound from objects"}
+    tanim: Titreşen cisimlerin ses çıkarması.
+    alan: [mekanik, optik_dalgalar]
+    durum: taslak
+    cevsen:
+      - {isimler: [hamid], bab: 66, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c152, ifade: "يَا مَنْ يُسَبِّحُ الرَّعْدُ بِحَمْدِه۪"}
+
+  - id: olcu-aletleri
+    ad: {tr: "Termometre ve barometre", en: "Thermometer and barometer"}
+    tanim: Termometre ve barometre gibi ölçü aletlerinin sıcaklığın ve havanın derecelerini göstermesi.
+    alan: [termodinamik]
+    durum: taslak
+
+  - id: maddenin-miktari
+    ad: {tr: "Yiyecek ve suyun miktarı", en: "The amount of food and water"}
+    tanim: Bir kaptaki yiyecek ya da suyun, dışarıdan eklenmedikçe çoğalmaması.
+    alan: [mekanik, kimya]
+    durum: taslak
+    cevsen:
+      - {isimler: [munzil], bab: 25, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c057, ifade: "يَا مُنْزِلَ الْبَرَكَاتِ"}
+
+  - id: terazi-ve-denge
+    ad: {tr: "Terazi ve denge", en: "The balance and equilibrium"}
+    tanim: Terazinin iki kefesindeki ağırlıkların denkleşmesiyle dengede durması.
+    alan: [mekanik]
+    durum: taslak
+    cevsen:
+      - {isimler: [mukaddir], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ لِكُلِّ شَىْءٍ قَدْرًا"}
+
+  - id: kucuk-kuvvetle-gemi
+    ad: {tr: "Küçük kuvvetle büyük gemiyi çevirmek", en: "Turning a great ship with a small force"}
+    tanim: Düzenli bir düzenekte küçük bir kuvvetin koca bir gemiyi döndürebilmesi.
+    alan: [mekanik, muhendislik]
+    durum: taslak
+
+  - id: gemilerin-yuzmesi
+    ad: {tr: "Gemilerin suda yüzmesi", en: "Ships floating on water"}
+    tanim: Gemilerin su üzerinde yüzüp kolayca süzülmesi.
+    alan: [mekanik]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-056)
+      - {isimler: [kadir], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا مَنْ هُوَ عَلٰى كُلِّ شَىْءٍ قَد۪يرٌ"}
+
+  - id: havada-yolculuk
+    ad: {tr: "Havada uzun yol almak", en: "Travelling far through the air"}
+    tanim: Bir cismin havada taşınarak kısa zamanda uzun mesafe kat etmesi.
+    alan: [mekanik, muhendislik]
+    durum: taslak
+
+  - id: degisip-gecme
+    ad: {tr: "Her şeyin değişip geçmesi", en: "All things changing and passing away"}
+    tanim: Yeryüzündeki şeylerin yerinde durmayıp değişmesi, bozulması ve sonunda elden çıkıp yok olması.
+    alan: [termodinamik, biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [baki], bab: 16, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c038, ifade: "يَا مَنْ هُوَ يَبْقٰى وَ يَفْنٰى كُلُّ شَىْءٍ"}
+      - {isimler: [mukevvir, muhavvil], bab: 93, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c213, ifade: "يَا مُكَوِّرَ كُلِّ شَىْءٍ وَ مُحَوِّلَهُ"}
+
+  # --- Canlılar ----------------------------------------------------------------
+
+  - id: buyumede-bicimlenme
+    ad: {tr: "Büyümede biçimlenme", en: "Shaping during growth"}
+    tanim: Canlının büyürken belli sınırlarda durup yön değiştirerek kendine özgü ölçü ve biçimi alması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: tohumun-agaci-tasimasi
+    ad: {tr: "Tohumun ağacı taşıması", en: "The seed bearing the tree"}
+    tanim: Küçücük bir tohum ya da çekirdeğin, koca bir ağacın ve canlının programını taşıması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الْحُبُوبِ وَ الْاَثْمَارِ"}
+
+  - id: uzuvlarin-tenasubu
+    ad: {tr: "Uzuvlar arasındaki tenâsüp", en: "Proportion among the parts of a living thing"}
+    tanim: Bir ağacın dalları, yaprakları, çiçekleri ve meyveleri ile insanın azaları arasında bir orantı ve denge bulunması; her parçanın bütünün mahiyetine göre şekil alması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: asmanin-salkimlari
+    ad: {tr: "Asmanın salkımlarını beslemesi", en: "The vine feeding its clusters"}
+    tanim: İnce bir asma çubuğunun az bir suyla çok sayıda üzüm salkımını ve tanesini beslemesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: agacin-meyveye-yonelmesi
+    ad: {tr: "Ağacın meyvesine yönelmesi", en: "The tree directed towards its fruit"}
+    tanim: Ağacın kök, gövde, dal ve yapraklarıyla bütün yapısının meyvesini yetiştirmeye yönelmesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: meyvenin-kurumasi
+    ad: {tr: "Meyvenin kuruması", en: "Fruit drying out"}
+    tanim: Koparılan meyvenin zamanla tazeliğini ve suyunu kaybedip kuruması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+
+  - id: meyvenin-aksamasi
+    ad: {tr: "Ağacın bir yıl meyve verip öbür yıl vermemesi", en: "Fruit trees bearing one year and not the next"}
+    tanim: Bazı meyveli ağaçların bir yıl meyve verip ertesi yıl, dış şartlar hazırken az meyve vermesi ya da hiç vermemesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: tohumun-curuyup-filizlenmesi
+    ad: {tr: "Tohumun çürüyüp filizlenmesi", en: "The seed decaying and sprouting"}
+    tanim: Toprağa giren tohum ve çekirdeğin görünüşte çürüyüp filizlenerek çiçek ve başak vermesi.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [falik], bab: 20, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c046, ifade: "يَا فَالِقَ الْحَبِّ"}
+
+  - id: topraktan-bitkiler
+    ad: {tr: "Topraktan bitkilerin bitmesi", en: "Plants growing from soil"}
+    tanim: Bitkilerin aynı topraktan beslenerek birbirinden farklı gövde, yaprak ve meyveler oluşturması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+
+  - id: havanin-zerreleri
+    ad: {tr: "Hava zerrelerinin canlılarda işlemesi", en: "Air particles at work in living things"}
+    tanim: Havanın zerrelerinin çiçek, meyve ve yaprakların içine girip yapılarına katılması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+
+  - id: koklerin-tasi-delmesi
+    ad: {tr: "Yumuşak köklerin taşı delmesi", en: "Soft roots piercing stone"}
+    tanim: Bitkilerin yumuşak kök ve damarlarının sert taş ve toprağı delip ilerlemesi.
+    alan: [biyoloji, mekanik]
+    durum: taslak
+
+  - id: yapraklarin-yas-kalmasi
+    ad: {tr: "İnce yaprakların sıcakta yaş kalması", en: "Thin leaves staying moist in the heat"}
+    tanim: İnce yaprakların şiddetli sıcakta kurumadan yaş kalması.
+    alan: [biyoloji, termodinamik]
+    durum: taslak
+
+  - id: tohumlarin-yayilmasi
+    ad: {tr: "Tohumların yayılması", en: "Seed dispersal"}
+    tanim: Bitki tohumlarının kanatçık, etli meyve, çengel ya da patlayarak fırlama gibi yollarla ana bitkiden uzaklara taşınması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: dikenler
+    ad: {tr: "Bitkilerin dikenleri", en: "Thorns of plants"}
+    tanim: Bazı ağaç ve bitkilerin dikenlerle donanarak kendilerini koruması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: agacin-dallanmasi
+    ad: {tr: "Ağacın dallanması", en: "The branching of a tree"}
+    tanim: Bir ağacın gövdeden büyük dallara, küçük dallara, çiçeklere ve püsküllere doğru tekrar eden bir düzenle dallanması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: agaclarin-atiksiz-beslenmesi
+    ad: {tr: "Ağaçların kazuratsız beslenmesi", en: "Trees feeding without excrement"}
+    tanim: Ağaçların bol beslendikleri hâlde hayvanlar gibi dışkı çıkarmaması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: agaclarin-hareketi
+    ad: {tr: "Ağaçların hareketi", en: "The movement of trees"}
+    tanim: Ağaçların kökleriyle yerinde durup yalnız büyüme ve yönelmeyle hareket etmesi.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الْاَنْهَارِ وَ الْاَشْجَارِ"}
+
+  - id: agacin-tek-kanunla-teskili
+    ad: {tr: "Ağacın bütün meyvelerinin tek bir kanunla biçimlenmesi", en: "All the fruits of a tree formed by one law"}
+    tanim: Bir ağacın binlerce meyvesinin ve çekirdeğinin, ağacın her yerinde bulunan aynı biçimlendirici düzenle aynı anda ve birbirine engel olmadan oluşması.
+    alan: [biyoloji, bilgi_sinyal]
+    durum: taslak
+
+  - id: budama-ve-asilama
+    ad: {tr: "Budama ve aşılama", en: "Pruning and grafting"}
+    tanim: Ağacın daha iyi meyve vermesi için dallarının budanması, bazı kısımlarının kesilip yenilenmesi ve aşılanması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: incir-ve-zeytin
+    ad: {tr: "İncir ve zeytin", en: "The fig and the olive"}
+    tanim: İncir ve zeytin ağaçları ve meyveleri.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الْحُبُوبِ وَ الْاَثْمَارِ"}
+
+  - id: kainatin-yardimlasmasi
+    ad: {tr: "Kâinatın yardımlaşması", en: "Mutual aid in the universe"}
+    tanim: Kâinatın parçalarının birbirine yardım etmesi, dayanışması ve birbirinin ihtiyacına cevap vermesi.
+    alan: [biyoloji, yer_uzay]
+    durum: taslak
+
+  - id: canlilarin-guzelligi
+    ad: {tr: "Canlıların süslü ve güzel yaratılması", en: "The adornment and beauty of living things"}
+    tanim: Bitki ve hayvanların renk, desen ve biçimce süslü ve güzel olması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: canli-turleri
+    ad: {tr: "Canlı türlerinin çeşitliliği", en: "The diversity of living species"}
+    tanim: Yeryüzündeki yüz binlerce bitki ve hayvan türünün her birinin ayrı rızık, sûret ve donanımla yaşaması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [hay, rezzak], bab: 69, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c159, ifade: "يَا حَىُّ الَّذ۪ى يَرْزُقُ كُلَّ حَىٍّ"}
+
+  - id: curuyen-maddede-canlilar
+    ad: {tr: "Çürüyen maddede kaynaşan canlılar", en: "Life swarming in decaying matter"}
+    tanim: Çürüyen ve değersiz maddelerde sayısız küçük canlının yaşayıp çoğalması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [hay, muhyi], bab: 69, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c159, ifade: "يَا حَىُّ الَّذ۪ى يُحْيِى الْمَوْتٰى"}
+
+  - id: sinekler
+    ad: {tr: "Sineklerin çoğalması", en: "The multiplying of flies"}
+    tanim: Sineklerin her bahar kısa sürede sayısız yeni birey olarak ortaya çıkması ve yüzlerini, gözlerini, kanatlarını sürekli temizlemesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: buyuk-ve-kucuk-canli
+    ad: {tr: "Büyük ve küçük canlıda aynı yapı", en: "The same nature in great and small creatures"}
+    tanim: Küçük bir balıkla balinanın, bir mikropla gergedanın aynı canlılık yapısını taşıması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [rabb], bab: 53, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c122, ifade: "يَا رَبَّ الصِّغَارِ وَ الْكِبَارِ"}
+
+  - id: bal-arisi
+    ad: {tr: "Bal arısı", en: "The honeybee"}
+    tanim: Bal arısının çiçek ve meyvelerden topladığıyla bal yapması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: kuslarin-ucusu
+    ad: {tr: "Kuşların uçuşu", en: "The flight of birds"}
+    tanim: Kuşların kanatlarını açıp kapayarak havada durması ve uçması.
+    alan: [biyoloji, mekanik]
+    durum: taslak
+
+  - id: kus-tuyleri
+    ad: {tr: "Kuşların tüyleri", en: "The feathers of birds"}
+    tanim: Kuşların bedeninin tüylerle örtülü olması ve kuşun tüylerini her an kolayca oynatıp kullanması.
+    alan: [biyoloji, mekanik]
+    durum: taslak
+
+  - id: cekirge-surusu
+    ad: {tr: "Çekirge sürüleri", en: "Locust swarms"}
+    tanim: Çekirgelerin bazı mevsimlerde çok büyük sürüler hâlinde ortaya çıkması, öteki zamanlarda az sayıda bireyde kalması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: atesbocegi-isigi
+    ad: {tr: "Ateşböceğinin ışığı", en: "The firefly's light"}
+    tanim: Ateşböceğinin karanlıkta kendi bedeninden küçük bir ışık yayması.
+    alan: [biyoloji, optik_dalgalar]
+    durum: taslak
+
+  - id: gunluk-ihtiyaclar
+    ad: {tr: "Yeme, içme ve solumanın her gün tekrarı", en: "The daily repetition of eating, drinking and breathing"}
+    tanim: Canlının yiyecek, su ve hava ihtiyacının her gün yeniden doğması ve karşılanması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: zayif-canlilarin-beslenmesi
+    ad: {tr: "Zayıf canlıların kolay beslenmesi", en: "The weak being well fed"}
+    tanim: Meyve kurtları, balıklar ve yavrular gibi güçsüz canlıların, güçlülerden daha kolay beslenmesi.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [rezzak], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا رَازِقَ الطِّفْلِ الصَّغ۪يرِ"}
+
+  - id: yavrularin-gelisimi
+    ad: {tr: "Hayvan ve insan yavrusunun gelişimi", en: "The development of animal and human young"}
+    tanim: Hayvan yavrularının doğduktan kısa süre sonra hayat becerilerini kazanması, insan yavrusunun ise uzun yıllar âciz ve öğrenmeye muhtaç kalması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: annelerin-sefkati
+    ad: {tr: "Annelerin şefkati", en: "The compassion of mothers"}
+    tanim: İnsan ve hayvan annelerinin yavrularını kendilerini feda edercesine koruması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [sefik], bab: 58, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c133, ifade: "يَا شَف۪يقَ مَنْ لَا شَف۪يقَ لَهُ"}
+
+  - id: avci-ve-av
+    ad: {tr: "Yırtıcının avına musallat olması", en: "Predators set upon prey"}
+    tanim: Yırtıcı hayvanların başka hayvanları avlaması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: hayvan-davranisi
+    ad: {tr: "Hayvanların davranışı", en: "Animal behaviour"}
+    tanim: Hayvanların yuva kurma, ağ örme, yol bulma ve sesle anlaşma gibi davranışları.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [mukaddir, hadi], bab: 40, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c091, ifade: "يَا مَنْ هُوَ قَدَّرَ فَهَدٰى"}
+
+  - id: sut
+    ad: {tr: "Hayvanların süt vermesi", en: "Animals giving milk"}
+    tanim: Dişi hayvanların yavrularını beslemek için süt vermesi.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-056)
+      - {isimler: [rezzak], bab: 10, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c023, ifade: "يَا رَازِقَ كُلِّ مَرْزُوقٍ"}
+
+  - id: deve
+    ad: {tr: "Devenin yaratılışı", en: "The creation of the camel"}
+    tanim: Devenin kendine özgü beden yapısıyla yaratılması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-056)
+      - {isimler: [halik], bab: 16, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c037, ifade: "يَا مَنْ هُوَ خَالِقُ كُلِّ شَىْءٍ"}
+
+  - id: erkek-ve-disi
+    ad: {tr: "Erkek ve dişi", en: "Male and female"}
+    tanim: Canlıların erkek ve dişi olarak iki cins hâlinde yaratılması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [bari], bab: 67, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c155, ifade: "يَا مَنْ جَعَلَ الْاَشْيَٓاءَ اَزْوَاجًا"}
+
+  - id: dogum-ve-nesil
+    ad: {tr: "Doğum ve nesil", en: "Birth and lineage"}
+    tanim: Canlıların doğurup doğurulmasıyla neslin sürmesi.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [halik], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ مِنَ الْمَٓاءِ بَشَرًا"}
+
+  - id: sudan-canlilar
+    ad: {tr: "Canlıların sudan yaratılması", en: "Living things made from water"}
+    tanim: Canlıların bedeninin ve oluşumunun suya dayanması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+    cevsen:   # isim danışmanın okuması (K-059)
+      - {isimler: [halik], bab: 83, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c190, ifade: "يَا مَنْ جَعَلَ مِنَ الْمَٓاءِ بَشَرًا"}
+
+  - id: insanin-sekillenmesi
+    ad: {tr: "İnsanın şekillenmesi", en: "The shaping of man"}
+    tanim: İnsan bedeninin düzgün bir biçimde şekillendirilmesi.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [musavvir], bab: 82, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c188, ifade: "يَا مَنْ يُصَوِّرُ فِى الْاَرْحَامِ كَيْفَ يَشَٓاءُ"}
+
+  - id: simalarin-farkliligi
+    ad: {tr: "Yüzlerin birbirinden farklı olması", en: "The distinctness of faces"}
+    tanim: Aynı türün fertlerine, özellikle her insana, onu ötekilerden ayıran kendine özgü bir yüz verilmesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: dil-ve-renk
+    ad: {tr: "Dillerin ve renklerin çeşitliliği", en: "The diversity of tongues and colours"}
+    tanim: İnsanların dillerinin, seslerinin ve renklerinin birbirinden farklı olması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [mulevvin], bab: 17, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c040, ifade: "يَا مُلَوِّنُ"}
+
+  - id: iyilesme
+    ad: {tr: "Yaraların ve hastalıkların iyileşmesi", en: "The healing of wounds and illness"}
+    tanim: Yaralanan ya da hastalanan bedenin zamanla iyileşmesi.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [safi], bab: 40, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c092, ifade: "يَا مَنْ هُوَ يَشْفِى الْمَرْضٰى"}
+
+  - id: yaslanma
+    ad: {tr: "Yaşlanma", en: "Ageing"}
+    tanim: Canlının zamanla yaşlanması; insanda saçın ağarması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [rahim], bab: 78, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c179, ifade: "يَا رَاحِمَ الشَّيْخِ الْكَب۪يرِ"}
+
+  - id: omrun-evreleri
+    ad: {tr: "İnsan ömrünün evreleri", en: "The stages of human life"}
+    tanim: İnsan ömrünün ana rahminde başlayıp gençlik ve yaşlılıktan geçerek ölümle sona eren evrelerden oluşması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: olum
+    ad: {tr: "Canlıların ölümü", en: "The death of living beings"}
+    tanim: Canlıların hayatının sona erip yeryüzünden ayrılması.
+    alan: [biyoloji]
+    durum: taslak
+    cevsen:
+      - {isimler: [halik], bab: 61, metin_id: hizbu-envaril-hakaik/cevsen-ul-kebir/c140, ifade: "يَا مَنْ خَلَقَ الْمَوْتَ وَ الْحَيٰوةَ"}
+
+  - id: gorme
+    ad: {tr: "Görme", en: "Sight"}
+    tanim: Cisimlerin, ışığın göze ulaşmasıyla görülmesi.
+    alan: [optik_dalgalar, biyoloji]
+    durum: taslak
+
+  - id: tat-alma
+    ad: {tr: "Tat alma", en: "Taste"}
+    tanim: Dildeki tat alma duyusunun yiyecekleri tadıp birbirinden ayırt etmesi.
+    alan: [biyoloji, kimya]
+    durum: taslak
+
+  - id: ruya
+    ad: {tr: "Rüya", en: "Dreaming"}
+    tanim: Uykuda, kısa bir sürede uzun hâllerin yaşandığı ve uyanıkken yaşananların başka suretlerde görüldüğü rüya görme.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: hafiza
+    ad: {tr: "Hafızanın sûretleri saklaması", en: "Memory keeping images"}
+    tanim: İnsan hafızasının gördüğü ve yaşadığı şeylerin sûretlerini saklaması.
+    alan: [biyoloji, bilgi_sinyal]
+    durum: taslak
+
+  - id: istah
+    ad: {tr: "Açlık ve iştah", en: "Hunger and appetite"}
+    tanim: Bedenin besine ihtiyacının iştah olarak duyulması ve yemeğin iştahla lezzet vermesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: bedenin-yenilenmesi
+    ad: {tr: "Bedenin yenilenmesi", en: "The renewal of the body"}
+    tanim: Canlı bedenini oluşturan maddenin ömür boyunca tedricen değişip yenilenmesi.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: bilesiklerin-olusumu
+    ad: {tr: "Basit unsurlardan bileşiklerin oluşması", en: "Formation of compounds from simple elements"}
+    tanim: Az sayıdaki basit unsurdan sayısız, birbirinden ayrı ve düzenli bileşiklerin meydana gelmesi.
+    alan: [kimya]
+    durum: taslak
+
+  - id: maddenin-dongusu
+    ad: {tr: "Maddenin döngüsü", en: "The cycling of matter"}
+    tanim: Ölen canlıların maddesinin çözülüp yeni canlıların yapısında yeniden kullanılması.
+    alan: [biyoloji, kimya]
+    durum: taslak
+
+  - id: canlilarin-ortak-elementleri
+    ad: {tr: "Canlıların ortak elementleri", en: "The common elements of living things"}
+    tanim: Bütün canlıların ve tohumların hidrojen, oksijen, azot ve karbon gibi aynı birkaç elementten oluşması.
+    alan: [kimya, biyoloji]
+    durum: taslak
+
+  - id: zerrelerin-dolasimi
+    ad: {tr: "Zerrelerin yapılar arasında dolaşması", en: "Particles passing between structures"}
+    tanim: Maddenin en küçük parçalarının bir yapıdan ötekine geçip her birinde o yapının düzenine uygun işlemesi.
+    alan: [kimya, biyoloji]
+    durum: taslak
+
+  - id: kan-hucreleri
+    ad: {tr: "Kırmızı ve beyaz kan hücreleri", en: "Red and white blood cells"}
+    tanim: Kandaki kırmızı yuvarların hücrelere besin taşıması, akyuvarların hastalıklara karşı savunma yapması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: hucre
+    ad: {tr: "Hücre", en: "The cell"}
+    tanim: Canlı bedeninin, damarlarla, sinirlerle ve bedenin bütünüyle bağlantılı küçük yapı birimleri olan hücrelerden oluşması.
+    alan: [biyoloji]
+    durum: taslak
+
+  - id: kan-dolasimi
+    ad: {tr: "Kan dolaşımı", en: "Blood circulation"}
+    tanim: Kanın atardamarlarla temiz olarak dağıtılıp toplardamarlarla kirli olarak akciğere getirilmesi.
+    alan: [biyoloji, mekanik]
+    durum: taslak
+
+  - id: solunum
+    ad: {tr: "Solunum ve vücut ısısı", en: "Respiration and body heat"}
+    tanim: Solunan havadaki oksijenin kandaki karbonla birleşip karbondioksit olması, bu birleşmenin vücut ısısını sağlaması ve kanı temizlemesi.
+    alan: [kimya, biyoloji, termodinamik]
+    durum: taslak
+
+  - id: besinin-bedene-donusmesi
+    ad: {tr: "Besinin bedene dönüşmesi", en: "Food turning into the body"}
+    tanim: Yenen besinlerin sindirilip canlının kendine özgü doku ve organlarına dönüşmesi.
+    alan: [biyoloji, kimya]
+    durum: taslak

@@ -1,0 +1,367 @@
+# Çizge (K-072): Yirmialtıncı Söz (Kader Risalesi)
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-23). Etiketler ekip sözüdür, alıntı değildir; Arapça âyet, hadis,
+# salavat ve Hâtime'nin Beşinci Fıkrası (Arabî) tercüme edilmedi.
+# Kolları metin kendisi ilan eder: "Dört Mebhas"; ardından beş fıkralı Hâtime ve "Dört Hatve"li Zeyl. Birinci Mebhas'ta
+# kader ile cüz'-i ihtiyarî, seyyiât ile hasenât, ehl-i huzur ile ehl-i gaflet yan yana (karşılığı metin kurar);
+# İkinci Mebhas'ta yedi vecih alt alta; Üçüncü Mebhas'ta "vücûdundan evvel" ve "vücûdundan sonra" iki sütun;
+# Zeyl'de dört hatve, nefsin hâli ile tezkiyesi iki sütunda (her hatvede tezkiyeyi metin ayrıca söyler).
+id: cizge.sozler.26
+bolum: sozler/26
+ad: {tr: "Yirmialtıncı Söz", en: "The Twenty-Sixth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "delâil‑i Vahdâniyet’i", metin_id: sozler/26/mebhas-01/c055, dugum: m1-dumen-cozum}
+  - {maksad: adalet-ibadet, ifade: "kader, hakîki illetlere bakar, adâlet eder", metin_id: sozler/26/mebhas-01/c037, dugum: m1-adalet}
+  - {maksad: namaz, ifade: "namazı ta'dil-i erkân ile kılmak", metin_id: sozler/26/zeyl/c017, dugum: z-evrad}
+nazarlar:
+  - {id: nefis, ad: "Nefsin hâli", metin_id: sozler/26/zeyl/hatve-01-2/c002}
+  - {id: tezkiye, ad: "Tezkiyesi", metin_id: sozler/26/zeyl/hatve-01-2/c010}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Hicr 21, Yâsîn 12",
+     etiket: "Kader ile cüz'-i ihtiyarî iki mühim mesele; birkaç sırrı dört mebhasta açılır. Hâtime nefsi susturan beş fıkra, Zeyl Kur'an'dan alınan kısa bir yolun dört hatvesi",
+     metin_id: [sozler/26/c002..c005, sozler/26/mebhas-01/c001..c071, sozler/26/mebhas-02/c001..c046, sozler/26/mebhas-02/c046/h1/c001, sozler/26/mebhas-02/c047..c063, sozler/26/mebhas-02/c063/h1/c001, sozler/26/mebhas-02/c064..c088, sozler/26/mebhas-03/c001..c004, sozler/26/mebhas-03/mukaddime/c001..c026, sozler/26/mebhas-03/netice-i-meram/c001..c036, sozler/26/mebhas-04/c001..c020, sozler/26/hatime/fikra-01/c001..c005, sozler/26/hatime/fikra-02/c001..c004, sozler/26/hatime/fikra-03/c001..c004, sozler/26/hatime/fikra-04/c001..c016, sozler/26/hatime/fikra-05/c001..c006, sozler/26/zeyl/c002..c017, sozler/26/zeyl/hatve-01/c001, sozler/26/zeyl/hatve-02/c001, sozler/26/zeyl/hatve-03/c001, sozler/26/zeyl/hatve-04/c001..c002, sozler/26/zeyl/hatve-01-2/c001..c010, sozler/26/zeyl/hatve-02-2/c001..c007, sozler/26/zeyl/hatve-03-2/c001..c003, sozler/26/zeyl/hatve-04-2/c001..c012, sozler/26/zeyl/hatime/c001..c015]}
+
+  # Birinci Mebhas
+  - {id: m1, ust: kok, tur: hakikat, kisa: "Kader ve irade", etiket: "Birinci Mebhas: kader ve cüz'-i ihtiyarî îmânın son hududunda",
+     metin_id: sozler/26/mebhas-01/c001..c071}
+  - {id: m1-nicin, ust: m1, tur: hakikat, duzen: sutunlar,
+     etiket: "İkisi İslâmiyet'in ve îmânın son hududunu gösteren, hâlî ve vicdanî bir îmânın cüz'leri; ilmî ve nazarî değil. Mü'min her şeyi, fiilini ve nefsini de Cenâb-ı Hakk'a vere vere nihayette ikisiyle karşılaşır: biri sorumsuzluktan, öbürü gururdan kurtarmak için îmân meselelerine girmiş",
+     metin_id: [sozler/26/mebhas-01/c001..c002, sozler/26/mebhas-01/c007..c008]}
+  - {id: m1-irade, ust: m1-nicin, tur: hakikat, etiket: "Cüz'-i ihtiyarî: 'sorumlusun'",
+     alt: "Teklif ve sorumluluktan kaçılmasın diye önüne çıkar. Akideye, kötülüklere merci olmak için girmiş; iyiliklere kaynak sayılıp firavunlaşmak için değil",
+     metin_id: [sozler/26/mebhas-01/c003..c004, sozler/26/mebhas-01/c014..c015]}
+  - {id: m1-kader, ust: m1-nicin, tur: hakikat, etiket: "Kader: 'haddini bil'",
+     alt: "Kendisinden çıkan iyilik ve kemalatla gururlanmasın diye karşısına gelir: yapan sen değilsin. Îmâna sorumluluktan değil, övünmekten kurtarmak için girmiş. Manen terakki etmeyen avam için de yeri var: geçmişte ve musibetlerde ye'sin ve hüznün ilacı; günahlarda ve gelecekte değil, yoksa sefahete ve atalete sebep olur",
+     metin_id: [sozler/26/mebhas-01/c005..c006, sozler/26/mebhas-01/c010..c013]}
+  - {id: m1-ters, ust: m1, tur: hakikat, baslik: "Sırlarına zıt olan",
+     etiket: "Nefs-i emmârenin kötülüklerinin sorumluluğundan kurtulmak için kadere yapışması, kendine ihsan edilen güzelliklerle övünüp cüz'-i ihtiyarîye dayanması",
+     metin_id: sozler/26/mebhas-01/c009}
+  - {id: m1-iki, ust: m1, tur: hakikat, duzen: sutunlar,
+     etiket: "Kötülükte ve iyilikte insanın payı",
+     metin_id: sozler/26/mebhas-01/c016..c028}
+  - {id: m1-seyyie, ust: m1-iki, tur: hakikat, etiket: "Seyyiât: isteyen nefis",
+     alt: "Kur'an'ın dediği gibi insan kötülüğünden tamamen sorumlu, çünkü onu isteyen odur. Yaratan yine Hak'tır: çok maslahatı içine alan bir kanunla yaratır; yaratmanın başka güzel netice ve meyveleri olduğu için o hayırdır. Sebep olmak ve istemek nefisten, sorumluluğu da o çeker",
+     metin_id: [sozler/26/mebhas-01/c016..c017, sozler/26/mebhas-01/c026..c028]}
+  - {id: m1-kibrit, ust: m1-seyyie, tur: olgu, olgu: [bozmanin-kolayligi, yanma], ozellik: "bir kibritle bir evin yanması: küçük bir işin büyük bir yıkıma yol açması",
+     etiket: "Kötülük tahrip türünden: insan bir kötülükle, bir kibritle bir evi yakar gibi çok yıkım yapıp dehşetli bir cezaya müstahak olur",
+     metin_id: sozler/26/mebhas-01/c018..c019}
+  - {id: m1-kararma, ust: m1-seyyie, tur: olgu, olgu: isikta-kararma, ozellik: "aynı güzel ışıktan bazı maddelerin kendi istidadıyla kararması ve kokuşması",
+     etiket: "Kötülüğü nefis ya istidadıyla ya ihtiyarıyla ister: Güneş'in beyaz, güzel ışığından bazı maddeler siyahlık ve kokuşma alır, o siyahlık kendi istidatlarına ait",
+     metin_id: sozler/26/mebhas-01/c024..c025}
+  - {id: m1-hasene, ust: m1-iki, tur: hakikat, esma: [Hak], etiket: "Hasenât: isteyen rahmet, yaratan kudret",
+     alt: "İyiliği isteyen ve gerektiren Rahmet-i İlâhiye, yaratan kudret-i Rabbâniye; istek de cevap da, davet eden de sebep de Hak'tan. İnsanın hakkı pek az: ona yalnız dua, îmân, şuur ve rıza ile sahip olur",
+     metin_id: sozler/26/mebhas-01/c020..c023}
+  - {id: m1-ser, ust: m1, tur: hakikat,
+     etiket: "Şerri kesbetmek şerdir, şerri yaratmak şer değildir. Yaratmada cüz'î bir şerle beraber pek çok hayır var; cüz'î bir şer için çok hayrı terk etmek çok şer olur, onun için o şer hayır hükmüne geçer. İlâhî icatta şer ve çirkinlik yok; onlar kulun kesbine ve istidadına ait",
+     metin_id: [sozler/26/mebhas-01/c029, sozler/26/mebhas-01/c031..c035]}
+  - {id: m1-yagmur, ust: m1-ser, tur: olgu, olgu: bulut-ve-yagmur, ozellik: "yağmurun az bir zararla beraber pek çok fayda taşıması",
+     etiket: "Pek çok maslahatı olan yağmurdan zarar gören tembel adam 'yağmur rahmet değil' diyemez",
+     metin_id: sozler/26/mebhas-01/c030}
+  - {id: m1-adalet, ust: m1, tur: hakikat,
+     etiket: "Kader netice ve meyveleri bakımından şerden, sebep bakımından zulümden uzak: hakiki illetlere bakıp adalet eder. İnsanlar gördükleri illete göre hüküm verip kaderin adalet ettiği aynı işte zulme düşer",
+     metin_id: sozler/26/mebhas-01/c036..c038}
+  - {id: m1-hakim, ust: m1-adalet, tur: temsil,
+     etiket: "Hâkim seni hırsızlıkla mahkûm edip hapsetti; hırsız değilsin, ama kimsenin bilmediği gizli bir katlin var",
+     metin_id: sozler/26/mebhas-01/c039..c041}
+  - {id: m1-hakim-cozum, ust: m1-hakim, tur: cozum,
+     etiket: "Kader seni gizli katlin için mahkûm edip adalet etmiş; hâkim masum olduğun hırsızlık için mahkûm edip zulmetmiş. Tek bir işte kaderin ve İlâhî icadın adaleti ile insan kesbinin zulmü böyle iki cihetten görünür: kader ve icat başta ve sonda, asılda ve ayrıntıda, illette ve neticede şerden, çirkinlikten ve zulümden uzak",
+     metin_id: sozler/26/mebhas-01/c042..c046}
+  - {id: m1-soru, ust: m1, tur: soru, esma: [Hàlık-ı arz ve semâvât],
+     etiket: "Cüz'-i ihtiyarînin icada kabiliyeti yok, insanın elinde itibarî bir iş olan kesbden başka bir şey yokken Kur'an insana niçin göklerin ve yerin Hàlık'ına karşı âsi ve düşman vaziyeti veriyor, ondan büyük şikâyetler ediyor, mü'mine yardım için kendini ve meleklerini tahşid ediyor?",
+     metin_id: sozler/26/mebhas-01/c047..c049}
+  - {id: m1-cevap, ust: m1-soru, tur: hakikat, baslik: "Cevap",
+     etiket: "Küfür, isyan ve kötülük tahriptir, ademdir; büyük yıkımlar ve hadsiz ademler tek bir itibarî ve ademî işe bağlanabilir",
+     metin_id: sozler/26/mebhas-01/c050..c051}
+  - {id: m1-dumen, ust: m1-cevap, tur: temsil, olgu: bozmanin-kolayligi, ozellik: "tek bir vazifenin yapılmamasıyla koca bir geminin batması",
+     etiket: "Büyük bir geminin dümencisi vazifesini yapmazsa gemi batar, bütün hizmetkârların emeği boşa gider: o kadar yıkım bir ademe, bir yapmamaya bağlı",
+     metin_id: sozler/26/mebhas-01/c052..c053}
+  - {id: m1-dumen-cozum, ust: m1-dumen, tur: cozum,
+     etiket: "Öyle de cüz'-i ihtiyarî itibarî bir işle küfrü ve masiyeti harekete geçirip dehşetli neticelere sebep olabilir. Küfür bütün kâinatı kıymetsizlik ve abesiyetle tahkir, Vahdâniyet'in delillerini gösteren bütün mevcudatı tekzip, isimlerin bütün tecellilerini tezyif ettiğinden, kâinat, mevcudat ve İlâhî isimler namına kâfirden şiddetli şikâyet hikmetin, ebedî azap adaletin ta kendisi",
+     metin_id: sozler/26/mebhas-01/c054..c055}
+  - {id: m1-ates, ust: m1-cevap, tur: temsil,
+     etiket: "Küfür ve isyanla tahribe giden insan az bir hizmetle pek çok iş yapar: on kuvvetli adam bir evi koruyup onarsa, eve ateş vermeye çalışan haylaz bir çocuğa karşı velîsine, belki padişahına yalvarmaya mecbur olur. Mü'minler de ehl-i isyana dayanmak için Cenâb-ı Hakk'ın pek çok inayetine muhtaç",
+     metin_id: sozler/26/mebhas-01/c056..c058}
+  - {id: m1-kim, ust: m1, tur: hakikat, baslik: "Elhâsıl", duzen: sutunlar,
+     etiket: "Kaderden ve cüz'-i ihtiyarîden bahsetmek kimin hakkı?",
+     metin_id: sozler/26/mebhas-01/c059..c071}
+  - {id: m1-huzur, ust: m1-kim, tur: hakikat, etiket: "Huzur ehlinin, kâmil îmân sahibinin hakkı var",
+     alt: "Kâinatı ve nefsini Cenâb-ı Hakk'a verir, O'nun tasarrufunda bilir. Cüz'-i ihtiyarîye dayanıp sorumluluğu üstlenir, kötülüklere merci olmayı kabul edip Rabbini takdis eder, ubudiyet dairesinde kalır. İyilikleriyle gururlanmamak için kadere bakar, övünmek yerine şükreder; musibetinde kaderi görüp sabreder",
+     metin_id: sozler/26/mebhas-01/c059..c065}
+  - {id: m1-gaflet, ust: m1-kim, tur: hakikat, etiket: "Gaflet ehlinin hakkı yok",
+     alt: "Nefs-i emmâresi kâinatı esbaba, kendini kendine verir; fiilini kendine ve esbaba, sorumluluğu ve kusuru kadere yükler. Nihayette Cenâb-ı Hakk'a verilecek cüz'-i ihtiyarî ve en nihayette bakılacak kader bahsi onda manasız: yalnız sorumluluktan kurtulmak için bir nefis desisesi",
+     metin_id: sozler/26/mebhas-01/c066..c071}
+
+  # İkinci Mebhas
+  - {id: m2, ust: kok, tur: hakikat, kisa: "Yedi vecih", etiket: "İkinci Mebhas: kader ile cüz'-i ihtiyarî nasıl bağdaşır? (ilim ehline mahsus ince bir tetkik, yedi vecihle)",
+     metin_id: [sozler/26/mebhas-02/c001..c046, sozler/26/mebhas-02/c046/h1/c001, sozler/26/mebhas-02/c047..c063, sozler/26/mebhas-02/c063/h1/c001, sozler/26/mebhas-02/c064..c088]}
+  - {id: v1, ust: m2, tur: hakikat, esma: [Âdil-i Hakîm],
+     etiket: "Birincisi: kâinatın intizam ve mîzan diliyle hikmetine ve adaletine şehadet ettiği bir Âdil-i Hakîm, elbette sevap ve cezaya medar olacak, mahiyeti meçhul bir cüz'-i ihtiyarî vermiştir. Pek çok hikmetini bilmediğimiz gibi bunun kaderle nasıl bağdaştığını bilmememiz de olmadığına delil değil",
+     metin_id: sozler/26/mebhas-02/c003..c004}
+  - {id: v2, ust: m2, tur: hakikat,
+     etiket: "İkincisi: herkes kendinde bir ihtiyar hisseder, varlığını vicdanen bilir. Bir şeyin varlığını bilmek ayrı, mahiyetini bilmek ayrı: varlığı apaçık, mahiyeti meçhul çok şey var. Her şey bildiklerimizden ibaret değil; bilmememiz yokluğuna delil olmaz",
+     metin_id: sozler/26/mebhas-02/c005..c011}
+  - {id: v3, ust: m2, tur: hakikat,
+     etiket: "Üçüncüsü: kader ihtiyarı iptal etmez, teyit eder: kader İlâhî ilmin bir nev'i, İlâhî ilim de ihtiyarımıza taalluk etmiş",
+     metin_id: sozler/26/mebhas-02/c012..c016}
+  - {id: v4, ust: m2, tur: hakikat,
+     etiket: "Dördüncüsü: kader ilim nev'inden; ilim malûma tâbi, malûm ilme değil: nasıl olacaksa öyle bilinir. Bir şeyin zatı ve haricî varlığı ilmin düsturlarına değil, iradeye bakar, kudrete dayanır",
+     metin_id: sozler/26/mebhas-02/c017..c022}
+  - {id: v4-ezel, ust: v4, tur: hakikat,
+     etiket: "Ezel geçmiş silsilesinin bir ucu değil ki eşya ona göre mecbur sayılsın; geçmişi, hâli ve geleceği birden tutan, yüksekten bakan bir ayna gibi. Zamanın geçmiş tarafında bir uç hayal edip ona ezel demek, eşyanın o ilme sırayla girdiğini, kendinin onun dışında olduğunu vehmetmek hakikat değil",
+     metin_id: sozler/26/mebhas-02/c023..c025}
+  - {id: v4-temsil, ust: v4-ezel, tur: temsil, olgu: aynalarda-aks, ozellik: "ayna yükseldikçe karşıladığı dairenin genişleyip iki yanı birden tutması",
+     etiket: "Elindeki aynanın sağındaki mesafe geçmiş, solundaki gelecek farz edilse: ayna önce yalnız karşısını tutar, sonra iki tarafı sırayla, çoğunu tutamaz. Ne kadar aşağıdaysa o kadar az görür; yükseldikçe dairesi genişler, gitgide iki tarafı birden, bir anda tutar. O vaziyette oradaki hâllere birbirinden önce ya da sonra denilemez",
+     metin_id: sozler/26/mebhas-02/c026..c031}
+  - {id: v4-cozum, ust: v4-temsil, tur: cozum,
+     etiket: "Kader ezelî ilimden; ezelî ilim, hadisin tabiriyle, ezelden ebede olmuş ve olacak her şeyi birden tutup kuşatan yüce bir makamda. Biz ve muhakemelerimiz onun dışında değiliz ki geçmiş mesafesinde bir ayna gibi olsun",
+     metin_id: sozler/26/mebhas-02/c032..c033}
+  - {id: v5, ust: m2, tur: hakikat,
+     etiket: "Beşincisi: kaderin sebeple müsebbebe bir taalluku var: şu netice şu sebeple olacak",
+     metin_id: sozler/26/mebhas-02/c034..c035}
+  - {id: v5-soru, ust: v5, tur: soru,
+     etiket: "'Filanın ölmesi filan vakitte mukadder; iradesiyle tüfek atanın ne kabahati var, atmasaydı da ölecekti' niçin denilmesin?",
+     metin_id: sozler/26/mebhas-02/c036..c038}
+  - {id: v5-cevap, ust: v5-soru, tur: hakikat, baslik: "Cevap", duzen: sutunlar,
+     etiket: "Kader onun ölmesini onun tüfeğiyle tayin etmiş. Atmadığını farz edersen kaderin taalluk etmediğini farz edersin; o vakit ölmesine neyle hükmedeceksin? Ya sebebe ayrı, müsebbebe ayrı kader tasavvur eder ya kaderi inkâr eder, Ehl-i Sünnet ve Cemaat'ten ayrılırsın. Atmasaydı:",
+     metin_id: sozler/26/mebhas-02/c039..c042}
+  - {id: v5-hak, ust: v5-cevap, tur: hakikat, etiket: "Ehl-i hak", alt: "Ölmesi bizce meçhul",
+     metin_id: sozler/26/mebhas-02/c043}
+  - {id: v5-cebri, ust: v5-cevap, tur: hakikat, etiket: "Cebrî", alt: "Yine ölecekti",
+     metin_id: sozler/26/mebhas-02/c044}
+  - {id: v5-mutezile, ust: v5-cevap, tur: hakikat, etiket: "Mu'tezile", alt: "Ölmeyecekti",
+     metin_id: sozler/26/mebhas-02/c045}
+  - {id: v6, ust: m2, tur: hakikat,
+     etiket: "Altıncısı: cüz'-i ihtiyarînin temeli olan meyelan Mâturidî'ce itibarî bir iş, kula verilebilir; Eş'arî onu mevcut saydığı için kula vermemiş, ama ondaki tasarrufu itibarî saymış. O hâlde ikisi de nisbî, kesin bir haricî varlıkları yok; tam bir illet istemezler ki zorunluluk girip ihtiyarı kaldırsın. İlleti bir tercih derecesine gelince sabit olabilir, o anda terk de edilebilir; Kur'an o anda 'şu şerdir, yapma' diyebilir (hâşiye: çok müdakkik âlimlere mahsus bir hakikat)",
+     metin_id: [sozler/26/mebhas-02/c046..c054, sozler/26/mebhas-02/c046/h1/c001]}
+  - {id: v6-icat, ust: v6, tur: hakikat,
+     etiket: "Kul fiillerini kendi yaratsa, icada gücü yetse ihtiyarı kalkardı: ilmî kaideye göre bir şey vâcip olmadıkça vücuda gelmez; tam illet bulununca netice zorunlu olur, ihtiyar kalmaz",
+     metin_id: sozler/26/mebhas-02/c055..c059}
+  - {id: v6-soru1, ust: v6, tur: soru,
+     etiket: "Tercih ettirici sebep olmadan tercih muhal; insan kesbi ise bazen yapıyor, bazen yapmıyor. Zorunlu kılan bir sebep yoksa kelâmın en mühim esaslarından biri yıkılmaz mı?",
+     metin_id: sozler/26/mebhas-02/c060..c062}
+  - {id: v6-cevap1, ust: v6-soru1, tur: hakikat, baslik: "Cevap",
+     etiket: "Muhal olan tereccuh, yani bir şeyin sebepsiz üstünlük kazanması; sebepsiz tercih ise câiz ve vâki: irade bir sıfattır, işi budur (hâşiye: tereccuh ayrı, tercih ayrı)",
+     metin_id: [sozler/26/mebhas-02/c063..c066, sozler/26/mebhas-02/c063/h1/c001]}
+  - {id: v6-soru2, ust: v6, tur: soru,
+     etiket: "Katli yaratan Hak'tır; niçin bana kàtil denilir?",
+     metin_id: sozler/26/mebhas-02/c067..c068}
+  - {id: v6-cevap2, ust: v6-soru2, tur: hakikat, baslik: "Cevap",
+     etiket: "Sarf ilminde ism-i fâil, nisbî bir iş olan masdardan türer; sabit bir iş olan hâsıl-ı bilmasdardan değil. Masdar bizim kesbimiz, kàtil unvanını biz alırız; hâsıl-ı bilmasdar Hakk'ın mahlûku, sorumluluğu sezdiren bir şey ondan türetilmez",
+     metin_id: sozler/26/mebhas-02/c069..c073}
+  - {id: v7, ust: m2, tur: hakikat, esma: [Hakîm-i Mutlak],
+     etiket: "Yedincisi: insanın cüz'î iradesi zayıf ve itibarî; ama Cenâb-ı Hak, o Hakîm-i Mutlak, onu kendi küllî iradesinin taallukuna âdi bir şart yapmış: kulum, ihtiyarınla hangi yolu istersen seni o yolda götürürüm, sorumluluk sana ait",
+     metin_id: sozler/26/mebhas-02/c074..c077}
+  - {id: v7-temsil, ust: v7, tur: temsil,
+     etiket: "İktidarsız bir çocuğu omzuna alıp 'nereyi istersen oraya götüreceğim' desen, yüksek bir dağ istese, götürsen, üşüse ya da düşse: 'sen istedin' deyip azarlar, bir tokat vurursun",
+     metin_id: sozler/26/mebhas-02/c078..c082}
+  - {id: v7-cozum, ust: v7-temsil, tur: cozum, esma: [Ahkemü'l-Hâkimîn],
+     etiket: "Ahkemü'l-Hâkimîn de son derece zayıf kulun iradesini âdi bir şart yapar; küllî iradesi ona bakar",
+     metin_id: sozler/26/mebhas-02/c083}
+  - {id: m2-el, ust: m2, tur: vazife, duzen: sutunlar,
+     etiket: "Ey insan, elinde gayet zayıf bir irade var: kötülükte ve tahripte eli çok uzun, iyilikte çok kısa. İki eline ne vermeli?",
+     metin_id: sozler/26/mebhas-02/c084..c085}
+  - {id: m2-dua, ust: m2-el, tur: vazife, etiket: "Bir eline dua",
+     alt: "Eli iyilikler silsilesinin meyvesi olan Cennet'e yetişsin, çiçeği olan ebedî saadete uzansın",
+     metin_id: sozler/26/mebhas-02/c086}
+  - {id: m2-istigfar, ust: m2-el, tur: vazife, etiket: "Öbür eline istiğfar",
+     alt: "Eli kötülüklerden kısalsın, o lânetli ağacın meyvesi olan Cehennem zakkumuna yetişmesin",
+     metin_id: sozler/26/mebhas-02/c087}
+  - {id: m2-netice, ust: m2, tur: netice,
+     etiket: "Dua ve tevekkül hayra meyle büyük bir kuvvet verir; istiğfar ve tevbe şerre meyli keser, taşkınlığını kırar",
+     metin_id: sozler/26/mebhas-02/c088}
+
+  # Üçüncü Mebhas
+  - {id: m3, ust: kok, tur: hakikat, kisa: "Her şey yazılı", etiket: "Üçüncü Mebhas: kadere îmân îmânın rükünlerinden; her şey Cenâb-ı Hakk'ın takdiriyle",
+     metin_id: [sozler/26/mebhas-03/c001..c004, sozler/26/mebhas-03/mukaddime/c001..c026, sozler/26/mebhas-03/netice-i-meram/c001..c036]}
+  - {id: m3-yazi, ust: m3, tur: hakikat, ayet: "En'âm 59", duzen: sutunlar,
+     etiket: "Kaderin delilleri hesaba gelmez; burada basit ve açık bir tarzda gösterilir. Her şeyin varlığından önce ve sonra yazıldığını Kur'an'ın pek çok âyeti açıkça söyler; kudretin büyük Kur'an'ı olan kâinatın âyetleri de nizam, mîzan, intizam, tasvir, süs ve imtiyazla tasdik eder",
+     metin_id: [sozler/26/mebhas-03/c001..c004, sozler/26/mebhas-03/mukaddime/c001..c003]}
+  - {id: once, ust: m3-yazi, tur: hakikat,
+     etiket: "Varlığından önce: başlangıçlar, çekirdekler, miktarlar ve suretler birer şahit",
+     metin_id: sozler/26/mebhas-03/mukaddime/c004}
+  - {id: o-tohum, ust: once, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "maddece basit ve birbirinin aynı tohumların, ağacın başına geleceklerin programını taşıması",
+     etiket: "Her tohum kâf-nûn tezgâhından çıkan latif bir sandukça: içine kaderle çizilmiş küçük bir fihrist konmuş; kudret zerreleri o hendeseye göre çalıştırıp koca ağacı onun üstünde kurar. Ağacın başına gelecek her şey çekirdeğinde yazılı hükmünde; tohumlar maddece basit, birbirinin aynı",
+     metin_id: sozler/26/mebhas-03/mukaddime/c005..c007}
+  - {id: o-mikdar, ust: once, tur: olgu, olgu: buyumede-bicimlenme, ozellik: "her canlının sanatlı bir kalıptan çıkmış gibi belli bir ölçü ve şekil alması",
+     etiket: "Her canlının hikmetli bir kalıptan çıkmış gibi bir miktarı ve şekli var: ya son derece eğri büğrü, harika bir maddi kalıp bulunmalı ya da kudret o şekli kaderden gelen ölçülü, ilmî, manevi bir kalıpla biçip giydiriyor",
+     metin_id: sozler/26/mebhas-03/mukaddime/c008..c009}
+  - {id: o-zerre, ust: once, tur: olgu, olgu: [buyumede-bicimlenme, zerrelerin-dolasimi], ozellik: "büyüyen ağaçta ve hayvanda zerrelerin eğri büğrü hudutlarda durup yön değiştirmesi",
+     etiket: "Şu ağaca, şu hayvana bak: cansız, sağır, kör, şuursuz, birbirinin misli zerreler büyümesinde hareket eder; eğri büğrü hudutlarda meyvenin ve faydanın yerini tanır gibi durur, sonra büyük bir gayeyi takip eder gibi yolunu değiştirir: kaderden gelen manevi miktarın emriyle",
+     metin_id: sozler/26/mebhas-03/mukaddime/c010..c013}
+  - {id: iki-kader, ust: once, tur: hakikat, duzen: ic,
+     etiket: "Görünen eşyada kader böyle tecelli ederse eşyanın zamanla giydiği suretler ve hareketlerinden doğan vaziyetler de kaderin intizamına tâbi. Bir çekirdekte iki tecelli var: bedîhî olanı irade ve tekvînî emirlerin unvanı Kitab-ı Mübîn'den, nazarî olanı İlâhî emir ve ilmin bir unvanı İmam-ı Mübîn'den haber verir",
+     metin_id: sozler/26/mebhas-03/mukaddime/c014..c015}
+  - {id: k-bedihi, ust: iki-kader, tur: hakikat,
+     etiket: "Bedîhî kader: çekirdeğin içerdiği ağacın sonra gözle görülecek maddi keyfiyetleri, vaziyetleri, hey'etleri",
+     metin_id: sozler/26/mebhas-03/mukaddime/c016}
+  - {id: k-nazari, ust: iki-kader, tur: hakikat,
+     etiket: "Nazarî kader: ağacın ömrü boyunca geçireceği tavırlar, şekiller, hareketler, tesbihler; dalları ve yaprakları gibi ölçülü tarihçe-i hayatı",
+     metin_id: sozler/26/mebhas-03/mukaddime/c017}
+  - {id: once-netice, ust: once, tur: netice,
+     etiket: "En basit eşyada kader böyle tecelli ederse her şeyin varlığından önce yazılı olduğu az bir dikkatle anlaşılır",
+     metin_id: sozler/26/mebhas-03/mukaddime/c018}
+  - {id: sonra, ust: m3-yazi, tur: hakikat,
+     etiket: "Varlığından sonra: bütün meyveler Kitab-ı Mübîn ve İmam-ı Mübîn'den, insandaki bütün hâfızalar Levh-i Mahfûz'dan haber veren birer şahit",
+     metin_id: sozler/26/mebhas-03/mukaddime/c019}
+  - {id: s-meyve, ust: sonra, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "ağacın bütün hayatının, meyvesinin içindeki çekirdekte yazılması",
+     etiket: "Ağacın bütün hayatının mukadderatı meyvenin kalbi hükmündeki çekirdeğinde yazılır",
+     metin_id: sozler/26/mebhas-03/mukaddime/c020}
+  - {id: s-hafiza, ust: sonra, tur: olgu, olgu: hafiza, ozellik: "bir ömrün hâdiselerinin hardal kadar küçük bir yerde yazılması",
+     etiket: "İnsanın hayat sergüzeşti, âlemin geçmiş hâdiselerinin bir kısmıyla beraber hardal küçüklüğündeki hâfızasında yazılı: kudret eli kader kalemiyle amel sayfasından küçük bir senet çıkarıp dimağının cebine koymuş ki muhasebe vaktinde onunla hatırlatsın",
+     metin_id: sozler/26/mebhas-03/mukaddime/c021}
+  - {id: sonra-netice, ust: sonra, tur: netice, esma: [Kadîr-i Hakîm, Hafîz-i Alîm],
+     etiket: "İnsan bilsin ki bu fena ve zeval karmaşasında beka için pek çok ayna ve levha var: Kadîr-i Hakîm gidenlerin hüviyetlerini onlarda çizip bâkileştirir, Hafîz-i Alîm fânilerin manalarını onlarda yazar",
+     metin_id: sozler/26/mebhas-03/mukaddime/c022..c023}
+  - {id: m3-insan, ust: m3, tur: netice,
+     etiket: "En basit hayat olan bitki hayatı kaderin nizamına bu derece tâbi ise, en yüksek hayat olan insan hayatı bütün ayrıntısıyla kaderin ölçüsüyle çizilmiş, kalemiyle yazılıyor",
+     metin_id: sozler/26/mebhas-03/mukaddime/c024}
+  - {id: m3-katre, ust: m3-insan, tur: temsil, olgu: [bulut-ve-yagmur, pinar], ozellik: "damlaların buluttan, sızıntıların su kaynağından haber vermesi",
+     etiket: "Katreler buluttan haber verir, sızıntılar su kaynağını gösterir, senetler ve cüzdanlar büyük bir defterin varlığına işaret eder",
+     metin_id: sozler/26/mebhas-03/mukaddime/c025}
+  - {id: m3-katre-cozum, ust: m3-katre, tur: cozum,
+     etiket: "Canlılardaki maddi intizam (bedîhî kader) ile manevi ve hayatî intizamın (nazarî kader) katreleri, sızıntıları ve senetleri hükmündeki meyveler, nutfeler, tohumlar, çekirdekler, suretler ve şekiller, irade ve tekvînî emirlerin defteri Kitab-ı Mübîn'i ve İlâhî ilmin bir divanı olan Levh-i Mahfûz'u gösterir",
+     metin_id: sozler/26/mebhas-03/mukaddime/c026}
+  - {id: m3-meram, ust: m3, tur: olgu, olgu: buyumede-bicimlenme, ozellik: "zerrelerin durup yön değiştirdiği hudutların sonunda bir fayda ve meyve bulunması",
+     etiket: "Netice-i merâm: her canlının büyürken zerreleri eğri büğrü hudutlara gidip durur, yolunu değiştirir; o hudutların sonunda bir hikmet, bir fayda meyve verir: görünen miktarı bir kader kalemiyle çizilmiş. Görünen bu kader, manevi hâllerinin de çizilmiş, meyveli hudutları olduğunu gösterir. Kudret masdar, kader mistardır: kudret o mana kitabını o satır çizgileri üstünde yazar",
+     metin_id: sozler/26/mebhas-03/netice-i-meram/c001..c007}
+  - {id: m3-meram-netice, ust: m3-meram, tur: netice,
+     etiket: "Her canlının ömrünce geçireceği hâller ve tavırlar da o kalemle çizilmiş: hayatı bir intizam ve mîzanla akıyor, suret ve şekil değiştiriyor. Âlemin en mükemmel meyvesi, yerin halifesi, büyük emanetin hâmili insanın hayat sergüzeşti ise her şeyden çok kaderin kanununa tâbi",
+     metin_id: sozler/26/mebhas-03/netice-i-meram/c008..c011}
+  - {id: m3-soru, ust: m3, tur: soru,
+     etiket: "Kader bizi böyle bağlayıp hürriyetimizi almış; açılmaya ve dolaşmaya müştak kalp ve ruha kadere îmân bir ağırlık, bir sıkıntı vermiyor mu?",
+     metin_id: sozler/26/mebhas-03/netice-i-meram/c012..c013}
+  - {id: m3-cevap, ust: m3-soru, tur: hakikat, baslik: "Cevap",
+     etiket: "Asla: nihayetsiz bir hafiflik ve rahatlık, emniyet veren bir sevinç, bir nur veriyor. Bütün kâinatla alâkadar, maksatları nihayetsiz insanın kudreti, iradesi ve hürriyeti milyonda birine yetmez; kadere îmân etmezse küçük bir dairede geçici bir hürriyet içinde dünya kadar ağır bir yükü bîçare ruhunun omzunda taşır. Kadere îmân o ağırlığı kaderin gemisine atar, ruha ve kalbe kemalatında serbest dolaşma verir; yalnız nefs-i emmârenin cüz'î hürriyetini alır, firavunluğunu ve başıboş hareketini kırar",
+     metin_id: sozler/26/mebhas-03/netice-i-meram/c014..c021}
+  - {id: m3-temsil, ust: m3, tur: temsil, duzen: sutunlar,
+     etiket: "Kadere îmânın tarif edilmez lezzet ve saadetine bir işaret: iki adam bir padişahın payitahtına gider, garip şeylerle dolu has sarayına girer",
+     metin_id: sozler/26/mebhas-03/netice-i-meram/c022..c026}
+  - {id: t-bir, ust: m3-temsil, tur: temsil, baslik: "Biri padişahı bilmez",
+     etiket: "Orada gasıp ve hırsız gibi yerleşmek ister. Bahçenin ve sarayın idaresi, geliri, makineleri, garip hayvanların erzakı gibi zahmetli külfetleri görüp durmadan ıstırap çeker; o Cennet gibi bahçe başına Cehennem olur. Her şeye acır, idare edemez, vaktini teessüfle geçirir; sonunda hapse atılır",
+     metin_id: sozler/26/mebhas-03/netice-i-meram/c027..c032}
+  - {id: t-iki, ust: m3-temsil, tur: temsil, baslik: "Öteki padişahı tanır",
+     etiket: "Kendini misafir bilir; her işin bir kanun nizamıyla, bir programla, kolayca işlediğine inanır. Zahmeti padişahın kanununa bırakır, bahçenin bütün lezzetlerinden istifade eder; padişahın merhametine ve idaresinin güzelliğine dayanıp her şeyi hoş görür, hayatını lezzet ve saadetle geçirir",
+     metin_id: sozler/26/mebhas-03/netice-i-meram/c033..c035}
+  - {id: m3-hadis, ust: m3, tur: sahit,
+     etiket: "Hadisin sırrı: kadere îmân eden kederden emin olur",
+     metin_id: sozler/26/mebhas-03/netice-i-meram/c036}
+
+  # Dördüncü Mebhas
+  - {id: m4, ust: kok, tur: hakikat, kisa: "Musibetler", etiket: "Dördüncü Mebhas: hayatın başına gelen her şey güzeldir",
+     metin_id: sozler/26/mebhas-04/c001..c020}
+  - {id: m4-soru, ust: m4, tur: soru,
+     etiket: "Birinci Mebhas'ta kaderin her şeyinin güzel, ondan gelen şerrin de hayır, çirkinliğin de güzel olduğunu ispat ettin; bu dünyadaki musibetler ve belalar o hükmü çürütmüyor mu?",
+     metin_id: sozler/26/mebhas-04/c001..c003}
+  - {id: m4-vucut, ust: m4, tur: hakikat, baslik: "Cevap", esma: [Vâhib-i Hayat],
+     etiket: "Şefkatinin şiddetinden elem çeken nefsim ve arkadaşım: varlık sırf hayır, yokluk sırf şer; bütün güzellikler ve kemalat varlığa, bütün günahlar, musibetler ve noksanlar yokluğa döner; yokluğa varan ya da onu andıran hâller de şer taşır. Onun için varlığın en parlak nuru olan hayat çeşitli hâllerde yuvarlanıp kuvvet bulur, saflaşır, istenen meyveleri verir, Vâhib-i Hayat'ın isimlerinin nakışlarını güzelce gösterir",
+     metin_id: sozler/26/mebhas-04/c004..c008}
+  - {id: m4-elem, ust: m4, tur: hakikat,
+     etiket: "Canlılara elem, musibet, meşakkat ve bela suretinde gelen hâllerle hayatlarında varlık nurları yenilenir, yokluk karanlıkları uzaklaşır. Durgunluk, sükûnet, sükût, atalet, istirahat ve yeknesaklık hâllerde birer ademdir; en büyük lezzet bile yeknesaklık içinde hiçe iner",
+     metin_id: sozler/26/mebhas-04/c009..c011}
+  - {id: m4-netice, ust: m4, tur: netice,
+     etiket: "Hayat Esmâ-i Hüsnâ'nın nakışlarını gösterir; öyleyse başına gelen her şey güzeldir",
+     metin_id: sozler/26/mebhas-04/c012}
+  - {id: m4-temsil, ust: m4, tur: temsil,
+     etiket: "Gayet zengin, pek çok sanatta mahir bir zat, sanat eserlerini ve servetini göstermek için miskin bir adamı ücretle bir saat model yapar; diktiği murassa gömleği ona giydirir, üstünde işler, keser, değiştirir, uzatır, kısaltır. Adamın 'bana zahmet veriyorsun, güzelliğimi bozuyorsun, merhametsizlik ettin' demeye hakkı var mı?",
+     metin_id: sozler/26/mebhas-04/c013..c018}
+  - {id: m4-cozum, ust: m4-temsil, tur: cozum, esma: [Sâni'-i Zülcelâl, Fâtır-ı Bî-misâl],
+     etiket: "Sâni'-i Zülcelâl de canlıya göz, kulak, akıl, kalp gibi duygu ve latifelerle süsleyip giydirdiği vücut gömleğini, isimlerinin nakışlarını göstermek için çok hâl ve vaziyette çevirir, değiştirir. Elem ve musibet türünden hâller bazı isimlerinin hükümlerini gösterir; hikmet parıltıları içinde rahmet ışınları, onların içinde latif güzellikler var",
+     metin_id: sozler/26/mebhas-04/c019..c020}
+
+  # Hâtime
+  - {id: h, ust: kok, tur: hakikat, kisa: "Beş fıkra", etiket: "Hâtime: Eski Said'in serkeş, övüngen, mağrur, ucublu, riyakâr nefsini susturup teslime mecbur eden beş fıkra",
+     metin_id: [sozler/26/hatime/fikra-01/c001..c005, sozler/26/hatime/fikra-02/c001..c004, sozler/26/hatime/fikra-03/c001..c004, sozler/26/hatime/fikra-04/c001..c016, sozler/26/hatime/fikra-05/c001..c006]}
+  - {id: h1, ust: h, tur: hakikat,
+     etiket: "Birinci Fıkra: eşya var ve sanatlı, öyleyse bir ustası var. Her şey birinin olmazsa bir tek şey bütün eşya kadar ağır, birinin olursa bütün eşya bir şey kadar kolay olur (Yirmiikinci Söz'de ispat edildi). Yeri ve göğü yaratan o hikmetli, sanatkâr Zât, onların meyvesi, neticesi ve gayesi olan canlıları başkalarına bırakıp işini bozmaz, şükür ve ibadetlerini başkasına vermez",
+     metin_id: sozler/26/hatime/fikra-01/c001..c005}
+  - {id: h2, ust: h, tur: temsil, olgu: asmanin-salkimlari, ozellik: "asmanın üstündeki salkımların asmanın kendi işi olmaması",
+     etiket: "İkinci Fıkra: ey mağrur nefsim, üzüm ağacına benzersin; övünme, salkımları o ağaç kendi takmamış, başkası ona takmış",
+     metin_id: sozler/26/hatime/fikra-02/c001..c004}
+  - {id: h3, ust: h, tur: vazife,
+     etiket: "Üçüncü Fıkra: ey riyakâr nefsim, 'dine hizmet ettim' diye gururlanma; bu dinin fâcir bir adamla da kuvvetlendirildiğini bildiren hadisin sırrınca, temize çıkmadığın için kendini belki o adam bil. Hizmetini ve ubudiyetini geçmiş nimetlerin şükrü, fıtratın vazifesi, yaratılışın farizası ve sanatın neticesi bil; ucb ve riyadan kurtul",
+     metin_id: sozler/26/hatime/fikra-03/c001..c004}
+  - {id: h4, ust: h, tur: hakikat, esma: [Hak],
+     etiket: "Dördüncü Fıkra: hakikat ilmini, hakiki hikmeti istersen Cenâb-ı Hakk'ın marifetini kazan. Bütün varlıkların hakikatleri Hak isminin ışınları, isimlerinin tezahürleri, sıfatlarının tecellileri; maddi manevi her şeyin, her insanın hakikati bir ismin nuruna dayanır, yoksa hakikatsiz bir suret (Yirminci Söz'ün sonuna gönderir)",
+     metin_id: sozler/26/hatime/fikra-04/c001..c005}
+  - {id: h4-dakika, ust: h, tur: hakikat,
+     etiket: "Dünya hayatına müştak, ölümden kaçan nefis: hayat sandığın yalnız bulunduğun dakika. Önceki bütün zamanın ve içindekiler o dakikada ölü, sonrakiler o dakikada yok; güvendiğin maddi hayat bir dakika, bazı tetkik ehline göre bir âşire, belki akıp giden bir an. Bazı velîler bu sırla dünyanın dünya cihetiyle yokluğuna hükmetmiş",
+     metin_id: sozler/26/hatime/fikra-04/c006..c012}
+  - {id: h4-kalp, ust: h4-dakika, tur: vazife, esma: [Rahmân, Bâkî],
+     etiket: "Nefsin maddi hayatını bırak, kalp, ruh ve sırrın geniş hayat derecelerine çık: sana ölü olan geçmiş ve gelecek onlara diri ve mevcut. Kalbim gibi ağlayıp fâni ve âciz olandan yüz çevir, ruhunu Rahmân'a teslim et, bâki bir dost ve sönmez bir güneş iste; hiçliğinle beraber bütün mevcudatı birden iste",
+     metin_id: sozler/26/hatime/fikra-04/c013..c016}
+  - {id: h5, ust: h, tur: not,
+     etiket: "Beşinci Fıkra: 'Allâhu Ekber' zikrinin otuz üç tefekkür mertebesinden birine işaret eden Arapça bir fıkra; salavatla biter",
+     metin_id: sozler/26/hatime/fikra-05/c001..c006}
+
+  # Zeyl
+  - {id: z, ust: kok, tur: hakikat, kisa: "Dört hatve", etiket: "Zeyl: acz, fakr, şefkat ve tefekkür yolu (küçücük, ama ehemmiyeti büyük, herkese faydalı)",
+     metin_id: [sozler/26/zeyl/c002..c017, sozler/26/zeyl/hatve-01/c001, sozler/26/zeyl/hatve-02/c001, sozler/26/zeyl/hatve-03/c001, sozler/26/zeyl/hatve-04/c001..c002, sozler/26/zeyl/hatve-01-2/c001..c010, sozler/26/zeyl/hatve-02-2/c001..c007, sozler/26/zeyl/hatve-03-2/c001..c003, sozler/26/zeyl/hatve-04-2/c001..c012, sozler/26/zeyl/hatime/c001..c015]}
+  - {id: z-yol, ust: z, tur: hakikat, duzen: sutunlar,
+     etiket: "Cenâb-ı Hakk'a giden yollar pek çok; bütün hak yollar Kur'an'dan alınmış, bazısı bazısından daha kısa, daha selametli, daha umumi. Kur'an'dan istifade edilen yol dört esaslı:",
+     metin_id: sozler/26/zeyl/c004..c007}
+  - {id: y-acz, ust: z-yol, tur: hakikat, etiket: "Acz",
+     alt: "Aşk gibi, belki daha selametli; ubudiyet yoluyla mahbubiyete kadar gider",
+     metin_id: sozler/26/zeyl/c008}
+  - {id: y-fakr, ust: z-yol, tur: hakikat, esma: [Rahmân], etiket: "Fakr",
+     alt: "Rahmân ismine ulaştırır",
+     metin_id: sozler/26/zeyl/c009}
+  - {id: y-sefkat, ust: z-yol, tur: hakikat, esma: [Rahîm], etiket: "Şefkat",
+     alt: "Aşk gibi, belki daha keskin ve daha geniş; Rahîm ismine ulaştırır",
+     metin_id: sozler/26/zeyl/c010}
+  - {id: y-tefekkur, ust: z-yol, tur: hakikat, esma: [Hakîm], etiket: "Tefekkür",
+     alt: "Aşk gibi, belki daha zengin, daha parlak, daha geniş; Hakîm ismine ulaştırır",
+     metin_id: sozler/26/zeyl/c011}
+  - {id: z-nedir, ust: z, tur: hakikat,
+     etiket: "Hafî yolların on latifesi ya da cehrî yolun yedi nefis mertebesi gibi değil, dört hatve; tarikattan ziyade hakikat ve şeriat. Acz, fakr ve kusur Cenâb-ı Hakk'a karşı görülür; onları yapmak ya da halka göstermek demek değil",
+     metin_id: sozler/26/zeyl/c012..c015}
+  - {id: z-evrad, ust: z, tur: vazife,
+     etiket: "Evradı: sünnete uymak, farzları işlemek, büyük günahları terk etmek; bilhassa namazı ta'dil-i erkân ile kılıp ardındaki tesbihatı yapmak",
+     metin_id: sozler/26/zeyl/c016..c017}
+  - {id: z-tablo, ust: z, tur: hakikat, duzen: karsilastirma, kisa: "Hatve", etiket: "Dört hatve: her birine bir âyet işaret eder",
+     metin_id: [sozler/26/zeyl/hatve-01/c001, sozler/26/zeyl/hatve-02/c001, sozler/26/zeyl/hatve-03/c001, sozler/26/zeyl/hatve-04/c001..c002, sozler/26/zeyl/hatve-01-2/c001..c010, sozler/26/zeyl/hatve-02-2/c001..c007, sozler/26/zeyl/hatve-03-2/c001..c003, sozler/26/zeyl/hatve-04-2/c001..c012]}
+  - {id: r1, ust: z-tablo, tur: hakikat, ayet: "Necm 32, Furkân 43",
+     etiket: "1. Nefsini temize çıkarma (Necm 32)",
+     metin_id: [sozler/26/zeyl/hatve-01/c001, sozler/26/zeyl/hatve-01-2/c001..c010],
+     okunuslar: [{nazar: nefis, metin_id: sozler/26/zeyl/hatve-01-2/c002..c009,
+                  etiket: "İnsan yaratılışı gereği nefsini, önce ve bizzat yalnız onu sever, başka her şeyi ona feda eder. Mabud'a lâyık tarzda över, ayıplardan tenzih eder, kusuru ona yakıştırmaz, tapar gibi savunur; Mabud-u Hakiki'nin hamd ve tesbihi için verilen cihaz ve istidadı kendine harcar (Furkân 43): kendini görür, kendine güvenir, kendini beğenir"},
+                 {nazar: tezkiye, metin_id: sozler/26/zeyl/hatve-01-2/c010,
+                  etiket: "Onu temize çıkarmamak"}]}
+  - {id: r2, ust: z-tablo, tur: hakikat, ayet: "Haşr 19",
+     etiket: "2. Allah'ı unutup kendini unutanlar gibi olma (Haşr 19)",
+     metin_id: [sozler/26/zeyl/hatve-02/c001, sozler/26/zeyl/hatve-02-2/c001..c007],
+     okunuslar: [{nazar: nefis, metin_id: sozler/26/zeyl/hatve-02-2/c001..c004,
+                  etiket: "Kendini unutmuş, kendinden habersiz: ölümü düşünse başkasına verir, fena ve zevali görse kendine almaz; külfet ve hizmette nefsini unutur, ücret ve lezzette düşünüp şiddetle sahiplenir"},
+                 {nazar: tezkiye, metin_id: sozler/26/zeyl/hatve-02-2/c005..c007,
+                  etiket: "Bu hâlin tersi: lezzette ve hırsta unutmak, ölümde ve hizmette düşünmek"}]}
+  - {id: r3, ust: z-tablo, tur: hakikat, ayet: "Nisâ 79, Şems 9",
+     etiket: "3. İyilik Allah'tan, kötülük nefisten (Nisâ 79)",
+     metin_id: [sozler/26/zeyl/hatve-03/c001, sozler/26/zeyl/hatve-03-2/c001..c003],
+     okunuslar: [{nazar: nefis, metin_id: sozler/26/zeyl/hatve-03-2/c001,
+                  etiket: "Daima iyiliği kendinden bilip övünür, ucba girer"},
+                 {nazar: tezkiye, metin_id: sozler/26/zeyl/hatve-03-2/c002..c003, esma: [Fâtır-ı Zülcelâl],
+                  etiket: "Nefsinde yalnız kusur, noksan, acz ve fakr görmek; bütün güzellik ve kemalatını Fâtır-ı Zülcelâl'in ihsan ettiği nimetler bilip övünmek yerine şükretmek, kendini övmek yerine hamdetmek. Kemalini kemalsizlikte, kudretini aczde, zenginliğini fakrda bilmek (Şems 9)"}]}
+  - {id: r4, ust: z-tablo, tur: hakikat, ayet: "Kasas 88", olgu: atesbocegi-isigi, ozellik: "yıldız böceğinin küçük şahsi ışığının nihayetsiz karanlık içinde boğulması",
+     etiket: "4. O'na bakan yüzden başka her şey yok olur (Kasas 88)",
+     metin_id: [sozler/26/zeyl/hatve-04/c001..c002, sozler/26/zeyl/hatve-04-2/c001..c012],
+     okunuslar: [{nazar: nefis, metin_id: sozler/26/zeyl/hatve-04-2/c001..c003,
+                  etiket: "Kendini serbest, müstakil ve bizzat mevcut bilir; bir çeşit rubûbiyet dava eder, Mabud'una karşı düşmanca bir isyan taşır"},
+                 {nazar: tezkiye, metin_id: sozler/26/zeyl/hatve-04-2/c004..c012, esma: [Sâni'-i Zülcelâl, Mûcid-i Hakîki, Vâcibü'l-Vücûd],
+                  etiket: "Şu hakikati anlamakla ondan kurtulur: her şey kendi nefsinde mana-yı ismiyle fâni, hâdis ve yok; mana-yı harfiyle, Sâni'-i Zülcelâl'in isimlerine ayna ve vazifedar olmakla şahit ve mevcut. Varlığında yokluk, yokluğunda varlık var: kendine varlık verip Mûcid-i Hakîki'den gaflet ederse, yıldız böceği gibi şahsi ışığıyla nihayetsiz yokluk karanlıkları ve ayrılıklar içinde boğulur; enâniyeti bırakıp kendinin hiç, O'nun tecellisine bir ayna olduğunu görünce bütün mevcudatı kazanır: Vâcibü'l-Vücûd'u bulan her şeyi bulur"}]}
+  - {id: z-hatime, ust: z, tur: hakikat, duzen: sutunlar,
+     etiket: "Hâtime: dört hatvenin izahı yirmi altı Söz'de geçmiş; burada kısa bir işaret: bu yol niçin daha kısa, daha selametli, daha umumi?",
+     metin_id: sozler/26/zeyl/hatime/c001..c003}
+  - {id: zh-kisa, ust: z-hatime, tur: hakikat, esma: [Kadîr-i Zülcelâl], etiket: "Daha kısa",
+     alt: "Dört hatve. Acz elini nefisten çekince doğrudan Kadîr-i Zülcelâl'e verir; en keskin yol olan aşk ise nefisten çekilince mecazî bir maşuka yapışır, onun zevalini bulduktan sonra hakiki Mahbub'a gider",
+     metin_id: sozler/26/zeyl/hatime/c004..c008}
+  - {id: zh-eslem, ust: z-hatime, tur: hakikat, etiket: "Daha selametli",
+     alt: "Nefsin şatahatı ve yüksekten davaları bulunmaz; insan nefsinde acz, fakr ve kusurdan başka bir şey bulmaz ki haddini aşsın",
+     metin_id: sozler/26/zeyl/hatime/c009..c011}
+  - {id: zh-umumi, ust: z-hatime, tur: hakikat, esma: [Fâtır-ı Zülcelâl], etiket: "Daha umumi, büyük cadde",
+     alt: "Daimî huzur için kâinatı vahdetü'l-vücûd ehli gibi idama ya da vahdetü'ş-şühûd ehli gibi mutlak unutma hapsine mahkûm etmeye mecbur olmaz. Kur'an kâinatı idamdan ve hapisten açıkça affettiğinden, mevcudatı kendi hesaplarına hizmetten azledip Fâtır-ı Zülcelâl hesabına istihdam eder; isimlerine ayna olma vazifesinde mana-yı harfî nazarıyla bakıp gafletten kurtulur, daimî huzura girer, her şeyde Cenâb-ı Hakk'a bir yol bulur",
+     metin_id: sozler/26/zeyl/hatime/c012..c014}
+  - {id: z-netice, ust: z, tur: netice,
+     etiket: "Elhâsıl: mevcudatı kendi hesaplarına hizmetten azletmek, onlara mana-yı ismiyle bakmamak",
+     metin_id: sozler/26/zeyl/hatime/c015}
+dogrulama_notlari: []

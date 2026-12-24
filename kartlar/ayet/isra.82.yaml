@@ -1,0 +1,56 @@
+id: ayet.isra.82
+tur: ayet
+
+ad:
+  tr: Kur'ân'dan şifa ve rahmet
+  en: A healing and a mercy from the Qur'an
+
+oz:
+  tr: >-
+    Kur'ân'dan mü'minlere şifa ve rahmet olan şeyler indirildiği bildirilir.
+  en: >-
+    It is declared that what is sent down of the Qur'an is a healing and a mercy for the believers.
+
+sure:
+  numara: 17
+  ad: İsrâ
+
+ayetler:
+  baslangic: 82
+  bitis: 82
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Onüçüncü Söz'ün Birinci Makamının başında anılan söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Kuran'dan inananlara rahmet ve şifa olan şeyler indiriyoruz"
+    arapca: ['17:82:1-8']
+
+konu: [kitap ve yazı, rahmet]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onüçüncü Söz'ün Birinci Makamı bu ayetle açılır ve Kur'ân'ın hikmetini felsefeninkiyle muvâzene eder: Kur'ân, mu'cize-i kudret olan mevcûdât üstündeki âdet ve ülfet perdesini yırtıp akıllara tükenmez bir ilim hazinesi açar.
+    metin_id: sozler/13/makam-01/c002..c005
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Birinci Makam bu ayetle açılır). Birinci Şuâ'nın Yirminci Âyeti de bu ayeti anlatır; tarama oraya gelince not eklenecek.

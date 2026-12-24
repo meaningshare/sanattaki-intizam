@@ -1,0 +1,82 @@
+id: yasa.boltzmann-dagilimi
+tur: yasa
+
+ad:
+  tr: Boltzmann dağılımı
+  en: Boltzmann distribution
+
+denklem:
+  latex: '\frac{N_2}{N_1} = e^{-(E_2 - E_1)/k_B T}'
+  aciklama: >-
+    N₁, N₂: iki enerji düzeyindeki parçacık sayıları; E₁, E₂: düzeylerin enerjileri;
+    k_B: Boltzmann sabiti; T: mutlak sıcaklık. MR'da proton spininin iki düzeyi arasındaki fark
+    ΔE = ħγB₀ = ħω₀'dır ve ΔE ≪ k_BT olduğundan alt düzeydeki fazlalık oranı yaklaşık
+    ħγB₀ / 2k_BT'dir. Vücut sıcaklığında (310 K) bu oran 1,5 T'da ≈ 4,9 × 10⁻⁶, 3 T'da
+    ≈ 9,9 × 10⁻⁶ (milyonda yaklaşık 10) olur.
+
+oz:
+  tr: >-
+    Isıl dengedeki bir sistemde bir enerji düzeyinin dolu olma olasılığı, o düzeyin enerjisinin
+    sıcaklığa oranıyla üstel olarak azalır.
+  en: >-
+    In thermal equilibrium, the probability that an energy level is occupied falls off
+    exponentially with its energy divided by the temperature.
+
+etiketler:
+  alan: [istatistiksel_fizik, termodinamik]
+  statu: turetilmis_yasa
+  olcek: [atom, molekul]
+  kalip: [istatistiksel]
+
+calisma_prensibi: >-
+  Isıl dengedeki parçacıklar çevreleriyle sürekli enerji alışverişi yapar. Daha yüksek bir enerji
+  düzeyine çıkmak için ısıl çevreden enerji almak gerekir; bunun olasılığı, gereken enerjinin k_BT'ye
+  oranıyla üstel olarak düşer. MR'da B₀ alanı proton spinlerini iki düzeye ayırır (Zeeman yarılması)
+  ve alana paralel olan alt düzeyde biraz daha fazla proton bulunur. Fark çok küçüktür: 3 T'da ve
+  vücut sıcaklığında milyonda yaklaşık 10. Ama 1 mm³ suda yaklaşık 7 × 10¹⁹ proton olduğu için bu
+  küçük fazlalık bile yaklaşık 7 × 10¹⁴ protonluk ölçülebilir bir net mıknatıslanma (M₀) oluşturur.
+  Fazlalık B₀ ile doğru, T ile ters orantılıdır (Curie yasası); güçlü mıknatısın daha güçlü sinyal
+  vermesinin temel nedenlerinden biri budur.
+
+gecerlilik: >-
+  Yalnızca ısıl dengedeki sistemler için geçerlidir; RF darbesinden hemen sonra spin düzeyleri
+  dengeden çıkar ve dağılım ancak T1 relaksasyonuyla yeniden kurulur. Dağılım, kuantum istatistiğinin
+  klasik sınırıdır: düşük sıcaklıkta ve yüksek yoğunlukta özdeş parçacıklar için Fermi-Dirac veya
+  Bose-Einstein dağılımı kullanılmalıdır. MR'da fazlalığın B₀ ile doğrusal yazılabilmesi ΔE ≪ k_BT
+  yaklaşımına dayanır. Hiperpolarizasyon yöntemleri (ör. dinamik nükleer polarizasyon) spinleri
+  dengenin çok üzerinde bir polarizasyona getirerek bu sınırı bilerek aşar.
+
+kesif:
+  kim: [Ludwig Boltzmann]
+  yil: 1868
+  nasil: >-
+    Boltzmann, Maxwell'in gaz molekülleri için bulduğu hız dağılımını dış kuvvet alanındaki
+    moleküllere genelleştirirken, bir durumun olasılığının enerjisiyle üstel olarak azaldığını gösterdi.
+    Gibbs 1902'de bu sonucu kanonik topluluk kavramıyla istatistiksel mekaniğin genel çerçevesine
+    oturttu.
+
+kullanim:
+  - MR ve NMR'da net mıknatıslanmanın ve sinyal şiddetinin hesabı
+  - Atmosfer yoğunluğunun yükseklikle azalması (barometrik formül)
+  - Kimyasal tepkime hızlarının sıcaklığa bağlılığı (Arrhenius bağıntısı)
+  - Yarıiletkenlerde taşıyıcı yoğunluğu (yüksek sıcaklık yaklaşımı)
+
+kaynaklar: [boltzmann1868, gibbs1902, reif1965, levitt2008, codata]
+
+tefekkur_notu:
+  metin: >-
+    Milyonda on gibi bir fazlalık tek bir zerrede fark edilmez; ama sayısız zerrede şaşmadan
+    tekrarlandığı için görüntü verecek bir sinyale dönüşür.
+  yazan: ekip
+  durum: taslak
+
+durum: taslak
+sorumlu: doktora-ogrencisi
+son_guncelleme: '2026-12-04'
+
+dogrulama_notlari:
+  - >-
+    Polarizasyon değerleri (1,5 T ve 3 T, 310 K) ile 1 mm³ sudaki proton sayısı ekipçe CODATA
+    sabitlerinden hesaplandı; bir MR ders kitabındaki değerlerle karşılaştırılacak.
+  - boltzmann1868 kaynakça girdisinin cilt ve sayfa bilgisi orijinalinden doldurulacak.
+  - Keşif yılı olarak 1868 mi (Boltzmann faktörünün ilk türetilişi) yoksa 1877 mi verilmeli, karar verilecek.

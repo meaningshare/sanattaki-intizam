@@ -1,0 +1,56 @@
+id: ayet.taha.5
+tur: ayet
+
+ad:
+  tr: "Rahmân arşa istivâ etti"
+  en: "The Most Merciful established on the Throne"
+
+oz:
+  tr: >-
+    Rahmân arşa hükmetmektedir.
+  en: >-
+    The Most Merciful governs from the Throne.
+
+sure:
+  numara: 20
+  ad: Tâhâ
+
+ayetler:
+  baslangic: 5
+  bitis: 5
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Beşinci Nokta'nın temsil olarak açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Rahman arşa hükmetmektedir"
+    arapca: ['20:5:1-4']
+
+konu: [tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Beşinci Nokta: Kur'an muhatabın derecesine inerek en derin İlâhî hakikatleri teşbih ve temsillerle en ümmî kimseye anlatır; bu ayet bir temsil ile âlemin tedbirindeki rubûbiyet mertebesini, bir sultanın saltanat tahtında durup hükümet icra etmesi misalinde gösterir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/misal-02/c092..c093
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

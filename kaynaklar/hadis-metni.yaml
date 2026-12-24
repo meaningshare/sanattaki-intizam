@@ -1,0 +1,13 @@
+# Kartların andığı hadisler (K-024)
+#
+# Metin sunnah.com API'sinden araclar/hadis_al.py ile OLDUĞU GİBİ aktarılır; elle yazılmaz ve
+# düzeltilmez. Yalnız kartların andığı hadisler (seçki); koleksiyonların tamamı depoya konmaz.
+# Kimlik sunnah.com'un 'koleksiyon:numara' biçimidir (ör. bukhari:3583); bağlantısı
+# https://sunnah.com/<kimlik>. Dereceler derecelendirenin adıyla birlikte tutulur.
+#
+# Almak için (API anahtarı gerekir; anahtar depoya yazılmaz):
+#   SUNNAH_API_KEY=... python araclar/hadis_al.py
+
+kaynak: sunnah.com
+api: https://api.sunnah.com/v1/
+hadisler: {}

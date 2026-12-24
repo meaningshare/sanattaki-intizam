@@ -1,0 +1,62 @@
+id: ayet.sebe.3
+tur: ayet
+
+ad:
+  tr: "Zerre ağırlığınca bir şey O'ndan gizli kalmaz"
+  en: "Not an atom's weight escapes Him"
+
+oz:
+  tr: >-
+    Âyet, kıyameti inkâr edenlere onun mutlaka geleceğini ve göklerde ve yerde zerre kadar şeyin bile Allah'ın ilminin dışında olmayıp apaçık bir kitapta bulunduğunu bildirir.
+  en: >-
+    The verse tells those who deny the Hour that it will surely come, and that not even an atom's weight in the heavens or the earth is outside God's knowledge, but is in a clear book.
+
+sure:
+  numara: 34
+  ad: Sebe'
+
+ayetler:
+  baslangic: 3
+  bitis: 3
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin zerrelerin hareketi ve Kitâb-ı Mübîn (kudret defteri) diye açıkladığı yerler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Göklerde ve yerde zerre kadar olanlar bile O'nun ilminin dışında değildir"
+    arapca: ['34:3:13-22']
+  - meal: "apaçık Kitap'tadır"
+    arapca: ['34:3:30-32']
+
+konu: [zerre, kader, haşir]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzuncu Söz'ün İkinci Maksadı bu âyetle açılır: âyetin büyük hazinesinden zerre ağırlığındaki bir cevher gösterilir ve zerrenin hareket ve vazifesinden bahsedilir. Zerrelerin değişimi, Ezelî Nakkaş'ın kudret kalemiyle kâinat kitabında yazdığı tekvînî âyetlerin yazılışındaki titreşim ve dolaşmadır; tesadüf oyuncağı değildir.
+    metin_id: sozler/30/maksad-02/c003..c004
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Âyetteki 'kitâb-ı mübîn': İmâm-ı Mübîn kader defteri ise Kitâb-ı Mübîn kudret defteridir; geçmiş ve gelecekten çok şimdiye, âlem-i gayptan çok âlem-i şehâdete bakar. Her şey vücudunda kemal-i san'at ve intizam gösterdiği için bir kudret-i kâmilenin düsturları ve bir irade-i nâfizenin kanunlarıyla vücut giydirilir, belirli bir miktar ve şekil verilir.
+    metin_id: sozler/30/maksad-02/mukaddime/c007/h1/c016..c021
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin bir bölümünü onunla açtığı ayet için açıldı (K-069, K-070: Otuzuncu Söz, İkinci Maksad).

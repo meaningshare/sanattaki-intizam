@@ -1,0 +1,95 @@
+id: ayet.kaf.6
+tur: ayet
+
+ad:
+  tr: Üstlerindeki göğe bakmazlar mı?
+  en: Do they not look at the sky above them?
+
+oz:
+  tr: >-
+    Göğün nasıl bina edilip süslendiğine ve onda hiçbir yarık bulunmadığına bakmaya davet
+    edilir.
+  en: >-
+    They are invited to look at how the sky above them was built and adorned, with no rifts in
+    it.
+
+sure:
+  numara: 50
+  ad: Kâf
+
+ayetler:
+  baslangic: 6
+  bitis: 6
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [efela_daveti]
+
+vurgu:
+  - meal: 'üstlerindeki göğü'
+    arapca: ['50:6:4-5']
+
+anahtar_kelimeler:
+  - kelime: beneynâhâ
+    anlam: onu bina ettik
+  - kelime: zeyyennâhâ
+    anlam: onu süsledik
+  - kelime: furûc
+    anlam: yarıklar, çatlaklar
+
+konu: [nazar, gök, nizam]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz Birinci Mevkıf'ın Zeyli bu ayetle açılır: ayet nazarı semânın zînetli yüzüne çevirir; semâ fevkalâde sükûnet içindeki sükûtuyla bir Kadîr-i Mutlak'ın emir ve teshiriyle o vaziyeti alır.
+    metin_id: sozler/32/mevkif-01/zeyl/c005..c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz: Kur'an bu ve benzeri ayetlerle dünyaya şeffafiyet verir.
+    metin_id: sozler/25/sule-03/ziya-02/c030
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmibeşinci Söz, Birinci Şuâ, Beşinci Nokta: Kâf Sûresi haşri baharın gelmesi gibi kat'î bir surette isbat
+      eder; çürümüş kemiklerin dirilmesini 'acîbdir' diye inkâr edenlere cevaben göğün nasıl bina edilip
+      süslendiğine bakmaya davet eder ve 'Kezâlike'l-hurûc'a kadar fermân eder.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c029..c032
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, sûrenin bu ayetlerdeki tasvirleri ve fiilleri belâgatin intizamı içinde birçok tabaka delille
+      anıp netice olarak haşri 'işte çıkış da böyledir' tabiriyle ispat ettiğini ve sûrenin başında haşri inkâr
+      edenleri susturduğunu söyler.
+    metin_id: sozler/25/sule-02/nur-03/c040..c045
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Risale ayetleri şöyle açar: üstünüzdeki göğün ne kadar muntazam ve muhteşem bina edildiğine, yıldızlarla, Ay
+      ve Güneş ile kusursuz süslendiğine, zeminin hikmetle serildiğine, dağların sabit kılınıp yerin denizin
+      istilâsından korunduğuna, her cinsten çift ve rengârenk bitkilerin yaratıldığına, gökten bereketli suyun
+      gönderildiğine bakmıyor musunuz?
+    metin_id: sozler/25/sule-02/nur-03/c046..c053
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      O su ile bağlar, bostanlar, taneler ve hurma ağaçları yaratılıp rızık gönderilir; ölmüş memleket diriltilip
+      binlerce dünyevî haşir yapılır; bitkilerin ölü yerden çıkarılması gibi kıyamette insanların çıkışı da
+      böyledir.
+    metin_id: sozler/25/sule-02/nur-03/c054..c057
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gok, arapca: ['50:6:4-5'], ozellik: "Göğün zînetli yüzünde fevkalâde sükûnet içinde bir sükût vardır; o vaziyeti Kadîr-i Mutlak'ın emir ve teshiriyle alır.", rol: dayanak, esma: [{isimler: [kadir], ifade: "bir Kadîr-i Mutlak’ın emir ve teshìriyle", metin_id: sozler/32/mevkif-01/zeyl/c006}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Yapı 'e-ve-lem / e-fe-lem' (hiç ... mediler mi) sorusudur; 'efelâ' davetleri ailesi altında
+    toplandı (bkz. notlar/ayet-derlemesi.md).

@@ -1,0 +1,58 @@
+id: ayet.rahman.13
+tur: ayet
+
+ad:
+  tr: "Rabbinizin nimetlerinden hangisini yalanlarsınız?"
+  en: "Which of your Lord's favours do you deny?"
+
+oz:
+  tr: >-
+    Âyet, insanlara ve cinlere Rablerinin nimetlerinden hangisini yalanladıklarını sorar; Rahmân Sûresi'nde tekrar edilir.
+  en: >-
+    The verse asks humans and jinn which of their Lord's favours they deny; it is repeated throughout Surat al-Rahman.
+
+sure:
+  numara: 55
+  ad: Rahmân
+
+ayetler:
+  baslangic: 13
+  bitis: 13
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin küfür ve küfrana karşı tehdit diye açıkladığı soru (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Rabbinizin nimetlerinden"
+    arapca: ['55:13:2-3']
+  - meal: "yalanlarsınız"
+    arapca: ['55:13:4']
+
+konu: [nimet, tehdit]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Mes'ele: Rahmân Sûresi'nde tekrar edilen bu âyet, Mürselât'taki 'vay haline' âyetiyle birlikte, cin ve insanın kâinatı kızdıran, yaratılışın neticelerini bozan küfür, küfran ve zulümlerini ve bütün mahlûkatın haklarına tecavüzlerini asırlara ve göklerle yere tehditkârane haykırır; binlerce hakikatle alakalı bu umumî derste binlerce defa tekrar edilse yine lüzum vardır.
+    metin_id: sozler/25/mesele-10/c027
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz, Onuncu Mes'ele).

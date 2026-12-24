@@ -1,0 +1,69 @@
+id: yasa.coulomb-yasasi
+tur: yasa
+
+ad:
+  tr: "Coulomb yasası"
+  en: "Coulomb's law"
+
+denklem:
+  latex: 'F = k\,\frac{|q_1 q_2|}{r^2}, \qquad k = \frac{1}{4\pi\varepsilon_0}'
+  aciklama: >-
+    F: iki nokta yük arasındaki kuvvet; q₁, q₂: yükler (C); r: aralarındaki uzaklık; k ≈ 8,99 × 10⁹
+    N·m²/C² (ε₀: boşluğun elektriksel geçirgenliği, CODATA). Aynı işaretli yükler iter, zıt
+    işaretli yükler çeker.
+
+oz:
+  tr: >-
+    İki nokta yük arasındaki elektrik kuvveti, yüklerin çarpımıyla doğru, aralarındaki uzaklığın
+    karesiyle ters orantılıdır; aynı yükler iter, zıt yükler çeker.
+  en: >-
+    The electric force between two point charges is proportional to the product of the charges and
+    inversely proportional to the square of their separation; like charges repel, unlike charges
+    attract.
+
+etiketler:
+  alan: [elektromanyetizma]
+  statu: temel_ilke
+  olcek: [atom, molekul, organizma]
+  kalip: [ters_kare]
+
+calisma_prensibi: >-
+  Kütle çekimiyle aynı ters kare kalıbını taşır, ama iki farkı vardır: yük iki türlüdür, bu
+  yüzden kuvvet itici de olabilir; ve çok daha güçlüdür: iki elektron arasındaki elektrik itmesi,
+  aralarındaki kütle çekiminden yaklaşık 10⁴² kat büyüktür. Atomu bir arada tutan, kimyasal
+  bağları kuran ve maddeye sertlik veren bu kuvvettir. Gauss yasasıyla aynı içeriği taşır ve
+  Maxwell denklemlerinden türetilir.
+
+gecerlilik: >-
+  Durgun ya da yavaş hareket eden nokta yükler için geçerlidir; hızla hareket eden yüklerde
+  manyetik etkiler ve alanın sonlu yayılma hızı devreye girer, Maxwell denklemleri gerekir. Çok
+  kısa mesafelerde kuantum elektrodinamiği, madde içinde dielektrik perdeleme kuvveti değiştirir.
+
+kesif:
+  kim: ["Charles-Augustin de Coulomb"]
+  yil: 1785
+  nasil: >-
+    Coulomb 1785'te kendi tasarladığı burulma terazisiyle yüklü küreler arasındaki itmeyi ölçtü ve
+    kuvvetin uzaklığın karesiyle azaldığını gösterdi.
+
+kullanim:
+  - "Atom ve molekül yapısının, kimyasal bağların açıklanması"
+  - "Fotokopi makineleri ve lazer yazıcılar, elektrostatik boya"
+  - "Elektrostatik filtreler (baca gazı temizleme)"
+
+kavramlar: []
+
+kaynaklar: [coulomb1785, jackson1999, codata, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Elektrik ve kütle çekimi kuvvetlerinin oranı (~10⁴²) iki elektron içindir; kaynağı
+    (feynman1963, Cilt I) bölüm numarasıyla eklenecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

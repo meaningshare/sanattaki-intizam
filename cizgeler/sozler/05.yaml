@@ -1,0 +1,65 @@
+# Çizge (K-072): Beşinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-20). Etiketler ekip sözüdür, alıntı değildir.
+id: cizge.sozler.05
+bolum: sozler/5
+ad: {tr: "Beşinci Söz", en: "The Fifth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: namaz, ifade: "Namaz kılmak ve büyük günahları işlememek", metin_id: sozler/5/c003, dugum: kok}
+  - {maksad: adalet-ibadet, ifade: "insan ibâdet için halk olunduğunu", metin_id: sozler/5/c052, dugum: fitrat}
+dugumler:
+  - {id: kok, tur: hakikat, etiket: "Namaz kılmak ve büyük günahları işlememek hakiki bir insanlık vazifesi ve yaratılışın fıtrî neticesi",
+     alt: "Açılış: Allah takvâ ve ihsan ehliyle beraberdir", ayet: "Nahl 128", metin_id: sozler/5/c002..c003}
+
+  # Temsil
+  - {id: t, ust: kok, tur: temsil, etiket: "Seferberlikte bir taburda iki asker", duzen: sutunlar, metin_id: sozler/5/c004}
+  - {id: t-vazife, ust: t, tur: temsil, etiket: "Muallem, vazifeperver nefer",
+     alt: "Ta'lim ve cihada bakar, erzakını düşünmez: beslemek, donatmak, tedavi etmek devletin vazifesi. Erzak işinde çalışsa 'devletin angaryasını çekiyorum' der, 'nafakam için' demez",
+     metin_id: sozler/5/c005..c012}
+  - {id: t-nefis, ust: t, tur: temsil, etiket: "Acemî, nefisperver nefer",
+     alt: "Ta'lim ve harbe bakmaz, 'devlet işi, bana ne' der; dâima nafaka peşinde, taburu bırakıp çarşıya gider",
+     metin_id: sozler/5/c013..c016}
+  - {id: nasihat, ust: kok, tur: temsil, etiket: "Muallem arkadaşın nasihati: iki vazife", duzen: ic,
+     alt: "Asıl vazifen ta'lim ve muharebe; pâdişaha güven, seni aç bırakmaz; sen âciz ve fakirsin, seferberlik zamanı, sana âsî derler",
+     metin_id: sozler/5/c017..c026}
+  - {id: nasihat-padisah, ust: nasihat, tur: temsil, etiket: "Pâdişahın vazifesi: bizi beslemek; bazen onun angaryasını çekeriz", metin_id: sozler/5/c027..c028}
+  - {id: nasihat-biz, ust: nasihat, tur: temsil, etiket: "Bizim vazifemiz: ta'lim ve harp; pâdişah kolaylıklarla yardım eder", metin_id: sozler/5/c029..c030}
+  - {id: nasihat-soru, ust: nasihat, tur: soru, etiket: "Serseri nefer kulak vermezse ne büyük tehlikede kalır", metin_id: sozler/5/c031}
+  - {id: cozum, ust: kok, tur: cozum, etiket: "Ey tembel nefsim", duzen: ic, metin_id: sozler/5/c032}
+  - {id: cozum-meydan, ust: cozum, tur: cozum, etiket: "Dalgalı harp meydanı: çalkantılı dünya hayatı", metin_id: sozler/5/c033}
+  - {id: cozum-ordu, ust: cozum, tur: cozum, etiket: "Taburlara ayrılan ordu: insanlık; tabur: bu asrın İslâm cemaati", metin_id: sozler/5/c034..c035}
+  - {id: cozum-nefer, ust: cozum, tur: cozum,
+     etiket: "İki nefer: farzları işleyen, büyük günahlardan kaçınıp nefis ve şeytanla mücâhede eden müttaki Müslüman ile Rezzâk'ı itham edercesine maişet derdine dalıp farzları terk eden fâsık",
+     esma: [Rezzâk], metin_id: sozler/5/c036..c037}
+  - {id: cozum-talim, ust: cozum, tur: cozum, etiket: "Ta'lim: başta namaz, ibâdet", metin_id: sozler/5/c038}
+  - {id: cozum-harp, ust: cozum, tur: cozum, etiket: "Harp: nefis, hevâ, cin ve insan şeytanlarına karşı mücâhede; kalbi ve rûhu günahtan, kötü ahlaktan, ebedî helâketten kurtarmak",
+     metin_id: sozler/5/c039}
+  - {id: cozum-vazife, ust: cozum, tur: cozum, etiket: "İki vazife: hayatı vermek ve beslemek; hayatı verene ve besleyene ibâdet edip yalvarmak, O'na tevekkül edip güvenmek",
+     metin_id: sozler/5/c040..c042}
+
+  - {id: rizik, ust: kok, tur: hakikat, etiket: "Hayatı kim verdiyse rızıkla besleyen ve devam ettiren de O'dur; başkası olamaz",
+     alt: "Hayat san'atın en parlak mucizesi, hikmetin hârikası", esma: [Samed, Rab], metin_id: sozler/5/c043..c044}
+  - {id: o-zayif, ust: rizik, tur: olgu, olgu: zayif-canlilarin-beslenmesi,
+     etiket: "En zayıf, en aptal hayvan en iyi beslenir (meyve kurtları, balıklar); en âciz, en nazik mahlûk en iyi rızkı yer (çocuklar, yavrular)",
+     ozellik: "en zayıf ve en âciz en iyi beslenir", metin_id: sozler/5/c045..c048}
+  - {id: o-muvazene, ust: rizik, tur: olgu, olgu: zayif-canlilarin-beslenmesi,
+     etiket: "Balıkla tilki, yavruyla canavar, ağaçla hayvan karşılaştırılınca helâl rızkın güçle değil acz ile geldiği görülür",
+     ozellik: "rızık iktidar ve ihtiyarla değil, acz ve za'fla gelir", metin_id: sozler/5/c049}
+  - {id: rizik-netice, ust: kok, tur: netice, etiket: "Maişet derdiyle namazı terk eden, ta'limi ve siperini bırakıp çarşıda dilenen nefere benzer",
+     metin_id: sozler/5/c050}
+  - {id: rizik-mertlik, ust: rizik-netice, tur: netice,
+     etiket: "Namazdan sonra rızkını Rezzâk-ı Kerîm'in rahmet mutfağından aramak, kimseye yük olmamak için bizzat gitmek güzel, mertlik ve o da ibâdettir",
+     esma: [Rezzâk, Kerîm], metin_id: sozler/5/c051}
+  - {id: fitrat, ust: kok, tur: hakikat, etiket: "İnsanın ibâdet için yaratıldığını fıtratı ve manevî cihazları gösterir", duzen: sutunlar,
+     metin_id: sozler/5/c052}
+  - {id: o-serce, ust: fitrat, tur: olgu, olgu: hayvan-davranisi, etiket: "Dünya hayatına lâzım iş ve güçte insan en küçük serçe kuşuna yetişmez",
+     ozellik: "dünya hayatına lâzım işte en küçük kuş insandan ileri", metin_id: sozler/5/c053}
+  - {id: sultan, ust: fitrat, tur: hakikat, etiket: "Manevî ve uhrevî hayata lâzım ilim, iftikar, tazarru ve ibâdette hayvanların sultanı ve kumandanı gibidir",
+     metin_id: sozler/5/c054}
+  - {id: iki-gaye, ust: kok, tur: netice,
+     etiket: "Dünya hayatını gaye yaparsan en küçük serçe kuşunun neferi olursun; âhireti gaye yapıp dünyayı ona tarla edersen hayvanların kumandanı, Cenâb-ı Hakk'ın nazlı kulu ve aziz misafiri olursun",
+     esma: [Hak], metin_id: sozler/5/c055..c057}
+  - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen", alt: "İşte iki yol; dilediğini seç. Hidâyet ve tevfiki Erhamürrâhimîn'den iste",
+     esma: [Erhamürrâhimîn], metin_id: sozler/5/c058..c060}

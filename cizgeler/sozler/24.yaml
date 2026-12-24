@@ -1,0 +1,261 @@
+# Çizge (K-072): Yirmidördüncü Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-23). Etiketler ekip sözüdür, alıntı değildir; Arapça âyet, hadis,
+# dua ve salavat ile Fârisî mısra tercüme edilmedi.
+# Kolları metin kendisi ilan eder: "Şu Söz Beş Dal'dır": Tâhâ 8'in nurani ağacından bir hakikatin beş dalı.
+# Birinci Dal'da kâinatın her parçasının andığı isimler bir liste (metnin "Yâ ..." diye andığı isimler esmâ olarak,
+# andıkları şey olgu olarak); Dördüncü Dal'da temsildeki dört nev' amele ile kâinat sarayının dört kısım amelesi
+# metnin numarasıyla iki sütunda yan yana; Beşinci Dal'ın beş meyvesi alt alta (dallara ayırış metnin, gruplama ekibin).
+id: cizge.sozler.24
+bolum: sozler/24
+ad: {tr: "Yirmidördüncü Söz", en: "The Twenty-Fourth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: tevhid, ifade: "kesretten vahdete", metin_id: sozler/24/dal-05/meyve-05/c003, dugum: m5}
+  - {maksad: nubuvvet, ifade: "Hazret‑i Peygamber", metin_id: sozler/24/dal-05/meyve-04/c017, dugum: m4-cozum}
+  - {maksad: hasir, ifade: "Haşir ve Kıyâmet’i en a'zam mertebede", metin_id: sozler/24/dal-02/sir-02/c146, dugum: d2-netice}
+  - {maksad: adalet-ibadet, ifade: "secde ve ibâdet", metin_id: sozler/24/dal-04/c004, dugum: d4-giris}
+nazarlar:
+  - {id: saray, ad: "Saraydaki ameleler", metin_id: sozler/24/dal-04/c007}
+  - {id: kainat, ad: "Kâinat sarayındaki ameleler", metin_id: sozler/24/dal-04/kisim-04/c004}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Tâhâ 8",
+     etiket: "Beş daldır: Tâhâ 8'in nurani ağacından bir hakikatin dalları; isimlerin tecellisi, keşif ve kemalin farkını açan iki sır, hadisleri anlamanın on iki aslı, her şeyin ibadeti ve nefse beş meyve. Dördüncü Dal'a dikkat et, Beşinci Dal'a yapışıp meyvelerini kopar",
+     metin_id: [sozler/24/c001..c003, sozler/24/c005..c006, sozler/24/dal-01/c001..c061, sozler/24/dal-01/c037/h1/c001..c019, sozler/24/dal-01/c062..c073, sozler/24/dal-02/c001, sozler/24/dal-02/sir-01/c001..c004, sozler/24/dal-02/sir-02/c001..c024, sozler/24/dal-02/sir-02/c024/h1/c001..c002, sozler/24/dal-02/sir-02/c025..c153, sozler/24/dal-03/c001..c004, sozler/24/dal-03/asil-01/c001..c010, sozler/24/dal-03/asil-02/c001..c005, sozler/24/dal-03/asil-03/c001..c003, sozler/24/dal-03/asil-04/c001..c002, sozler/24/dal-03/asil-05/c001..c003, sozler/24/dal-03/asil-06/c001..c005, sozler/24/dal-03/asil-07/c001..c009, sozler/24/dal-03/asil-08/c001..c068, sozler/24/dal-03/asil-09/c001..c039, sozler/24/dal-03/asil-10/c001..c058, sozler/24/dal-03/asil-11/c001..c013, sozler/24/dal-03/asil-12/c001..c020, sozler/24/dal-04/c001..c007, sozler/24/dal-04/nevi-01/c001..c007, sozler/24/dal-04/kisim-02/c001..c007, sozler/24/dal-04/kisim-03/c001..c006, sozler/24/dal-04/kisim-04/c001..c005, sozler/24/dal-04/kisim-01/c001..c040, sozler/24/dal-04/kisim-01/c039/h1/c001..c002, sozler/24/dal-04/kisim-01/c041..c075, sozler/24/dal-04/kisim-03-2/c001..c024, sozler/24/dal-04/kisim-04-2/c001..c012, sozler/24/dal-05/c001, sozler/24/dal-05/meyve-01/c001..c071, sozler/24/dal-05/meyve-02/c001..c050, sozler/24/dal-05/meyve-03/c001..c013, sozler/24/dal-05/meyve-04/c001..c033, sozler/24/dal-05/meyve-05/c001..c013]}
+
+  # Birinci Dal
+  - {id: d1, ust: kok, tur: hakikat, kisa: "İsimler", etiket: "Birinci Dal: Esmâ-i Hüsnâ'nın tecellileri",
+     metin_id: [sozler/24/dal-01/c001..c073, sozler/24/dal-01/c037/h1/c001..c019]}
+  - {id: d1-temsil, ust: d1, tur: temsil,
+     etiket: "Bir sultanın hükûmet dairelerinde ayrı ayrı unvanları var: adliyede âdil hâkim, mülkiyede sultan, askeriyede başkumandan, ilmiyede halife. Her dairede şahsiyet-i maneviyesiyle ve telefonuyla hazır, kanunuyla ve temsilcisiyle görünür, perde arkasında hükmüyle, ilmiyle ve kuvvetiyle tasarruf eder",
+     metin_id: sozler/24/dal-01/c001..c006}
+  - {id: d1-cozum, ust: d1-temsil, tur: cozum, esma: [Rabbü'l-Âlemîn],
+     etiket: "Öyle de Ezel ve Ebed Sultanı Rabbü'l-Âlemîn'in Rubûbiyet mertebelerinde ayrı ama birbirine bakan şe'nleri, Ulûhiyet dairelerinde birbiri içinde görünen isimleri, sıfat ve fiillerinin birbirini tamamlayan tecellileri var. Kâinatın her âleminde, her taifesinde bir isim hâkimdir, öbürleri ona tâbi; her tabakaya, azına ve çoğuna has bir tecelli ve Rubûbiyet var: isim her şeyi kuşattığı hâlde sanki yalnız o şeye hastır",
+     metin_id: sozler/24/dal-01/c007..c015}
+  - {id: d1-perde, ust: d1, tur: hakikat, esma: [Hàlık-ı Zülcelâl],
+     etiket: "Hàlık-ı Zülcelâl her şeye yakınken yetmiş bine yakın nurani perdesi var: sana tecelli eden Hàlık isminin senin yaratılışındaki cüz'î mertebesinden bütün kâinatın Hàlık'ı olan en büyük unvanına kadar perdeler; ancak bütün kâinatı arkada bırakarak Hàlık isminin sonuna, sıfatlar dairesine yaklaşırsın",
+     metin_id: sozler/24/dal-01/c016..c018}
+  - {id: d1-netice, ust: d1, tur: netice, ayet: "İhlâs 1, Tâhâ 8", esma: [Kadîr, Hàlık, Alîm],
+     etiket: "Perdeler birbirine pencere, isimler birbiri içinde, tasarruflar birbirini tamamlar; o hâlde Cenâb-ı Hakk'ı bir isimle tanıyan öteki isim ve unvanlarını inkâr etmemeli, her ismin cilvesinden öbürlerine geçmeli: Kadîr ve Hàlık isminin eserini görüp Alîm'i görmeyen gaflete ve tabiat dalaletine düşebilir. Nazarı daima O'nu görmeli, kulağı her şeyden İhlâs'ı işitmeli, dili kelime-i tevhidi ilan etmeli; Kur'an bu hakikatlere Tâhâ 8'le işaret eder",
+     metin_id: sozler/24/dal-01/c019..c025}
+  - {id: d1-zikir, ust: d1, tur: sahit, duzen: ic,
+     etiket: "Bu hakikatleri yakından seyretmek istersen kâinattan sor: kâinat büyük bir zikir musikisi, en küçük nağme en gürlerine karışıp haşmetli bir letafet verir",
+     metin_id: [sozler/24/dal-01/c026..c061, sozler/24/dal-01/c037/h1/c001..c019]}
+  - {id: z-deniz, ust: d1-zikir, tur: olgu, olgu: [deniz, sarsinti], esma: [Celîl, Azîz, Cebbâr], ozellik: "fırtınalı denizin ve sarsılan yerin heybeti",
+     etiket: "Fırtınalı deniz ve zelzeleli zemin: Yâ Celîl, Yâ Azîz, Yâ Cebbâr",
+     metin_id: sozler/24/dal-01/c026..c031}
+  - {id: z-yavru, ust: d1-zikir, tur: olgu, olgu: [annelerin-sefkati, yavrularin-gelisimi], esma: [Cemîl, Rahîm], ozellik: "denizde ve karada küçük hayvanların ve yavruların merhamet ve şefkatle terbiye edilmesi",
+     etiket: "Denizde ve yeryüzünde merhamet ve şefkatle terbiye edilen küçük hayvanlar ve yavrular: Yâ Cemîl, Yâ Rahîm",
+     metin_id: sozler/24/dal-01/c032..c037}
+  - {id: z-kedi, ust: z-yavru, tur: olgu, olgu: hayvan-davranisi, esma: [Rahîm], ozellik: "okşanınca hırıltılarıyla esbabı bırakıp rahmeti ilan eden kediler",
+     etiket: "hâşiye: kediler hırıltılarıyla Yâ Rahîm der; çocuk gibi nazlı, şefkate muhtaç, okşanınca bu nimete hamd olarak esbabı bırakıp Hàlık-ı Rahîm'lerinin rahmetini ilan eder, gafilleri uyarırlar",
+     metin_id: sozler/24/dal-01/c037/h1/c001..c019}
+  - {id: z-sema, ust: d1-zikir, tur: olgu, olgu: gok, esma: [Celîl-i Zülcemâl], ozellik: "göğün heybeti içinde güzelliği",
+     etiket: "Gök: Yâ Celîl-i Zülcemâl",
+     metin_id: sozler/24/dal-01/c038..c039}
+  - {id: z-arz, ust: d1-zikir, tur: olgu, olgu: yer, esma: [Cemîl-i Zülcelâl], ozellik: "yerin güzelliği içinde heybeti",
+     etiket: "Yer: Yâ Cemîl-i Zülcelâl",
+     metin_id: sozler/24/dal-01/c040..c041}
+  - {id: z-hayvan, ust: d1-zikir, tur: olgu, olgu: [canli-turleri, gunluk-ihtiyaclar], esma: [Rahmân, Rezzâk], ozellik: "hayvanların her birine her gün rızkının verilmesi",
+     etiket: "Hayvanlar: Yâ Rahmân, Yâ Rezzâk",
+     metin_id: sozler/24/dal-01/c042..c044}
+  - {id: z-bahar, ust: d1-zikir, tur: olgu, olgu: baharda-canlanma, esma: [Hannân, Rahmân, Rahîm, Kerîm, Latîf, Atûf, Musavvir, Münevvir, Muhsin, Müzeyyin], ozellik: "baharın süslü, nurlu, merhametli dirilişi",
+     etiket: "Bahar: Yâ Hannân, Yâ Rahmân, Yâ Rahîm, Yâ Kerîm, Yâ Latîf, Yâ Atûf, Yâ Musavvir, Yâ Münevvir, Yâ Muhsin, Yâ Müzeyyin",
+     metin_id: sozler/24/dal-01/c045..c055}
+  - {id: z-insan, ust: d1-zikir, tur: sahit,
+     etiket: "İnsan olan insan: bütün Esmâ-i Hüsnâ'yı okur, alnında yazılı",
+     metin_id: sozler/24/dal-01/c056..c058}
+  - {id: d1-tenevvu, ust: d1, tur: hakikat, esma: [Kadîr, Vedûd, Hakîm],
+     etiket: "İnsan bütün isimlere mazhar olsa da isimlerin çeşitliliği insanları da çeşitlendirmiş: peygamberlerin ayrı şeriatları, evliyanın tarikatları, asfiyanın meşrepleri bundan; Hz. İsâ'da Kadîr, aşk ehlinde Vedûd, tefekkür ehlinde Hakîm ismi daha galip",
+     metin_id: sozler/24/dal-01/c062..c065}
+  - {id: d1-t-temsil, ust: d1-tenevvu, tur: temsil,
+     etiket: "Hem hoca, hem zabit, hem adliye kâtibi, hem mülkiye müfettişi olan bir adamın her dairede ayrı vazifesi, maaşı, sorumluluğu ve düşmanları var; padişaha çok unvanla görünür, çok dille ondan yardım ister",
+     metin_id: sozler/24/dal-01/c066..c070}
+  - {id: d1-t-cozum, ust: d1-t-temsil, tur: cozum, ayet: "Nâs 1-4, Fâtiha 1",
+     etiket: "Öyle de çok isme mazhar, çok vazifeli ve çok düşmana müptela insan münâcât ve istiâzesinde çok isim anar: insan-ı kâmil Muhammed-i Arabî Cevşenü'l-Kebîr'de bin bir ismiyle dua edip ateşten sığınır; Nâs sûresi üç unvanla istiâzeyi, Besmele üç isimle istiâneyi gösterir",
+     metin_id: sozler/24/dal-01/c071..c073}
+
+  # İkinci Dal
+  - {id: d2, ust: kok, tur: hakikat, kisa: "İki sır", etiket: "İkinci Dal: pek çok sırrın anahtarı iki sır",
+     metin_id: [sozler/24/dal-02/c001, sozler/24/dal-02/sir-01/c001..c004, sozler/24/dal-02/sir-02/c001..c153, sozler/24/dal-02/sir-02/c024/h1/c001..c002]}
+  - {id: d2-soru, ust: d2, tur: soru,
+     etiket: "Birinci Sır: îmân esaslarında birleşen evliya keşiflerinde niçin ayrılıyor, şuhud derecesindeki keşifleri bazen gerçeğe aykırı çıkıyor; fikir ehli kesin delillerle niçin birbirine zıt sonuçlara varıyor; bir hakikat niçin çok renge giriyor? İkinci Sır: eski peygamberler haşr-i cismânî gibi bazı îmân rükünlerini niçin kısa bırakmış, ümmetlerinin bir kısmı inkâra gitmiş; hakiki ârif evliyanın bir kısmı yalnız tevhidde ilerleyip öbür rükünleri az göstermiş; oysa bütün isimlerin en büyük mertebesine mazhar Resûl-i Ekrem ve Kur'an bütün rükünleri açıkça tafsil etmiş, hakiki kemal de budur",
+     metin_id: [sozler/24/dal-02/c001, sozler/24/dal-02/sir-01/c001..c004, sozler/24/dal-02/sir-02/c001..c008]}
+  - {id: d2-hikmet, ust: d2, tur: hakikat,
+     etiket: "Hikmeti: insan bütün isimlere mazhar, bütün kemalata müstaitken iktidarı ve iradesi cüz'î, istidatları ve arzuları farklı; binlerce perde ve berzah içinde hakikati arar. Bazıları berzahtan geçemez; bazısının kabiliyeti bazı rükünlerin açılmasına yetmez; isimlerin cilvesinin rengi mazhara göre değişir, külliyet ve cüz'iyet, gölge ve asıl itibariyle başka suret alır; bazı istidat cüz'iyetten ve gölgeden çıkamaz, onda bir isim galip gelip yalnız kendi hükmünü yürütür",
+     metin_id: sozler/24/dal-02/sir-02/c009..c021}
+  - {id: d2-temsil, ust: d2, tur: temsil,
+     etiket: "Hakikate karışık bir temsil: Zühre adında nakışlı bir çiçek, Kamer'e âşık bir katre ve Güneş'e bakan saf bir reşha, her birinin şuuru ve kemale iştiyakı var. Nefis, akıl ve kalbin yollarına ve üç tabaka hakikat ehline işaret eder: fikir, velayet ve nübüvvet ehli; cismanî cihazlarla, nefsin tezkiyesi ve aklın kullanılmasıyla, kalbin tasfiyesi ve teslimiyetle gidenler; enaniyeti bırakmadan eserlere dalıp yalnız istidlalle, ilim ve hikmetle, îmân, Kur'an, fakr ve ubudiyetle çabuk gidenler (hâşiye: her tabakada üç taife)",
+     metin_id: [sozler/24/dal-02/sir-02/c022..c032, sozler/24/dal-02/sir-02/c024/h1/c001..c002]}
+  - {id: d2-gunes, ust: d2-temsil, tur: olgu, olgu: [gunesin-aksi, isigin-renkleri, ay], ozellik: "Güneş ışığının çiçeklerde yedi renge ayrılıp yansıması, Ay'ın gölge nuru, deniz yüzünde, damlada ve kar kristalinde küçük aksler",
+     etiket: "Güneş'in Hàlık'ının izniyle üç tecellisi: çiçeklere (hepsine birden, her türe, her çiçeğe; bir görüşe göre çiçeklerin renkleri ışığın yedi renginin in'ikâsı, çiçekler de Güneş'in bir çeşit aynası), Kamer'e ve gezegenlere (Kamer'in gölge nuru, oradan denizlere, havaya, kabarcıklara), havaya ve deniz yüzüne (oradan kabarcıklara, katrelere, kar kristallerine küçük aksler). Her birine iki yolla teveccühü var: berzahsız ve perdesiz olan nübüvvet yolu; berzahların araya girdiği, aynaların kabiliyetinin Güneş'in cilvesine renk taktığı velayet yolu",
+     metin_id: sozler/24/dal-02/sir-02/c033..c049}
+  - {id: d2-kayit, ust: d2-gunes, tur: hakikat, olgu: [gunes, yorungeler], ozellik: "Güneş'in yeryüzünü ısıtması, bitki ve hayvanların hayatını harekete getirmesi, gezegenleri etrafında döndürmesi",
+     etiket: "Birinci yolda her biri 'bütün âlemin Güneş'inin aynasıyım' der; ikinci yolda 'kendi güneşimin ya da türüme tecelli eden güneşin aynasıyım' der: dar berzahta sınırlı gördüğü güneşe yeryüzünü ısıtmak, bütün bitki ve hayvanların hayatını harekete getirmek, gezegenleri etrafında döndürmek gibi haşmetli eserleri kalbî şuhudla veremez, ancak aklî ve îmânî bir teslimle verir; bazen îmânî hükmü kevnî şuhuduyla çatışır, güçlükle inanır",
+     metin_id: sozler/24/dal-02/sir-02/c050..c061}
+  - {id: d2-uc, ust: d2, tur: hakikat, duzen: sutunlar,
+     etiket: "Bu temsile üçümüz de girmeli, onlarda farz edilen şuura aklımızı da katmalıyız: maddi güneşlerinden nasıl feyz alıyorlarsa biz de manevi güneşimizden öyle alıyoruz. Bir Zât-ı Kerîm ihsanıyla bizi süslüyor, aydınlatıyor, terbiye ediyor; insan ihsan edene perestiş eder, yakınlık ve görmek ister; her birimiz istidadımıza göre o muhabbet cazibesiyle yol alacağız",
+     metin_id: [sozler/24/dal-02/sir-02/c062..c066, sozler/24/dal-02/sir-02/c081..c087]}
+  - {id: u-zuhre, ust: d2-uc, tur: hakikat, esma: [Nûr],
+     etiket: "Zühre: dünyayı unutmayan, maddiyata dalan nefis",
+     alt: "Çiçek, güneşin ışığından ayrışmış bir renk alıp güneşin timsalini kendi rengine karıştırır. Çiçek olarak yol alıp bütün çiçeklerin mertebesine çıkarsın; ama kesif bir ayna olduğundan yedi renk ayrışır, güneşin aksi gizlenir, firaktan kurtulamazsın. Şartı: nefsine dalmış başını kaldırıp rızık için toprağa bakan yüzünü yukarıdaki Güneş'e çevirmek; vazifen aynadarlık, rızkın toprak tarafından nasılsa gelir. Bir çiçek Güneş'in, Güneş de Şems-i Ezelî'nin Nûr isminden bir lem'anın aynası: ey insan kalbi, kimin aynası olduğunu bil. Kemalini bulursun, ama Güneş'i sıfatlarının rengi ve kabiliyetinin kaydı altında görürsün",
+     metin_id: [sozler/24/dal-02/sir-02/c067..c070, sozler/24/dal-02/sir-02/c088..c111]}
+  - {id: u-katre, ust: d2-uc, tur: hakikat, olgu: ay, ozellik: "Ay'ın kendi zatında karanlık olup Güneş'ten aldığı gölge nuru vermesi",
+     etiket: "Katre: esbaba dalmış mektepli filozof (Eski Said)",
+     alt: "Kamer'e âşık katre, Kamer'in Güneş'ten alıp verdiği gölge nurla parlar; yalnız Kamer'i görür, Güneş'i ancak îmânıyla görebilir. Fikir dürbünü ve felsefe merdiveniyle Kamer'e çıkarsın: Kamer kendi zatında kesif ve karanlık, ne ışığı ne hayatı var; çaban boşa, ilmin faydasız. Ye'sin karanlığından, kimsesizliğin vahşetinden kurtuluşun şartı tabiat gecesini bırakıp hakikat Güneşi'ne yönelmek, gece nurlarının gündüz Güneşi'nin ışıklarının gölgeleri olduğuna yakînen inanmak. Kemalini bulursun, ama Güneş'i akıl ve felsefenin alıştığı perdeler ardında görürsün",
+     metin_id: [sozler/24/dal-02/sir-02/c071..c074, sozler/24/dal-02/sir-02/c112..c121]}
+  - {id: u-resha, ust: d2-uc, tur: hakikat,
+     etiket: "Reşha: her şeyi doğrudan Cenâb-ı Hak'tan bilen, esbabı perde sayan fakir",
+     alt: "Kendi zatında fakir, rengi yok, kendine güvenecek bir şeyi yok; halis safvetiyle Güneş'in timsalini doğrudan göz bebeğinde saklar. Güneş'in sıcaklığıyla çabucak buhar olup enaniyetini bırakır, havaya çıkar; içindeki kesif madde aşk ateşiyle nura döner. Hangi mertebede olursa olsun Güneş'in kendisine aynelyakîn bir pencere bulur; eserlerini ve vasıflarını tereddütsüz ona verir; berzahların darlığı, kabiliyetlerin kaydı, aynaların küçüklüğü onu şaşırtmaz: aynalarda görünenin Güneş değil, onun renkli aksleri olduğunu anlar",
+     metin_id: [sozler/24/dal-02/sir-02/c075..c080, sozler/24/dal-02/sir-02/c122..c134]}
+  - {id: d2-netice, ust: d2, tur: netice, esma: [Kadîr, Muhyî], olgu: [gece-gunduz, mevsimler], ozellik: "haşrin gece-gündüz, kış ve bahar kadar kolay görülmesi",
+     etiket: "Üç ayrı yolla kemale gidilir; kemalatın meziyetlerinde ve şuhudun ayrıntısında ayrılır, neticede ve hakikati tasdikte birleşirler. Güneş'i hiç görmemiş, yalnız Kamer'de gölgesini gören gece adamı gibi, Veraset-i Ahmediye ile Kadîr ve Muhyî isimlerinin en büyük mertebesine yetişmeyen Haşr-i A'zam'ı taklidî kabul eder; çünkü Haşir ve Kıyamet İsm-i A'zam'ın mazharı; oraya çıkan haşri gece-gündüz, kış ve bahar kadar kolay görür. Bu sırdan Kur'an Haşir'i en büyük mertebede ve en tam tafsilatla anlatır, İsm-i A'zam'ın mazharı Peygamberimiz ders verir; eski peygamberler basit ümmetlerine en geniş tafsilatı vermemiş; bir kısım velî bazı rükünleri en büyük mertebesinde görmemiş; marifetullahta âriflerin dereceleri farklı",
+     metin_id: sozler/24/dal-02/sir-02/c135..c153}
+
+  # Üçüncü Dal
+  - {id: d3, ust: kok, tur: hakikat, kisa: "On iki asıl", etiket: "Üçüncü Dal: hadisleri anlamanın on iki aslı",
+     metin_id: [sozler/24/dal-03/c001..c004, sozler/24/dal-03/asil-01/c001..c010, sozler/24/dal-03/asil-02/c001..c005, sozler/24/dal-03/asil-03/c001..c003, sozler/24/dal-03/asil-04/c001..c002, sozler/24/dal-03/asil-05/c001..c003, sozler/24/dal-03/asil-06/c001..c005, sozler/24/dal-03/asil-07/c001..c009, sozler/24/dal-03/asil-08/c001..c068, sozler/24/dal-03/asil-09/c001..c039, sozler/24/dal-03/asil-10/c001..c058, sozler/24/dal-03/asil-11/c001..c013, sozler/24/dal-03/asil-12/c001..c020]}
+  - {id: d3-giris, ust: d3, tur: hakikat,
+     etiket: "Kıyamet alametleri, âhirzaman olayları ve bazı amellerin fazileti hakkındaki hadisler iyi anlaşılmadığından aklına güvenen bazı âlimler onlara zayıf ya da uydurma demiş, îmânı zayıf enaniyeti kuvvetli bazıları inkâra gitmiş; tafsile girmeden on iki asıl",
+     metin_id: sozler/24/dal-03/c001..c004}
+  - {id: d3-asillar, ust: d3, tur: hakikat, duzen: ic, etiket: "On iki asıl",
+     metin_id: [sozler/24/dal-03/asil-01/c001..c010, sozler/24/dal-03/asil-02/c001..c005, sozler/24/dal-03/asil-03/c001..c003, sozler/24/dal-03/asil-04/c001..c002, sozler/24/dal-03/asil-05/c001..c003, sozler/24/dal-03/asil-06/c001..c005, sozler/24/dal-03/asil-07/c001..c009, sozler/24/dal-03/asil-08/c001..c068, sozler/24/dal-03/asil-09/c001..c039, sozler/24/dal-03/asil-10/c001..c058, sozler/24/dal-03/asil-11/c001..c013, sozler/24/dal-03/asil-12/c001..c020]}
+  - {id: a1, ust: d3-asillar, tur: hakikat,
+     etiket: "Birinci Asıl: din bir imtihan, yüksek ruhları aşağılarından ayırır; gelecek olaylar ne bütün bütün gizli ne apaçık anlatılır, akla kapı açılır, irade elinden alınmaz; apaçık bir kıyamet alameti herkesi tasdike mecbur etseydi kömür gibi bir istidat elmas gibisiyle bir kalırdı. Mehdi ve Süfyan meselelerinde ihtilaf ve rivayetlerin farkı bundan (Yirminci Söz'ün sonuna gönderir)",
+     metin_id: sozler/24/dal-03/asil-01/c001..c010}
+  - {id: a2, ust: d3-asillar, tur: hakikat,
+     etiket: "İkinci Asıl: İslâmî meselelerin tabakaları var: biri kesin delil, biri kuvvetli zan, biri yalnız teslim ve reddetmemek ister; îmân esasından olmayan fer'î meselelerde ve zamanın olaylarında kesin delil istenmez",
+     metin_id: sozler/24/dal-03/asil-02/c001..c005}
+  - {id: a3, ust: d3-asillar, tur: hakikat,
+     etiket: "Üçüncü Asıl: sahabe zamanında Müslüman olan Yahudi ve Hristiyan âlimlerinin gerçeğe aykırı bazı eski bilgileri İslâm'ın malı sanıldı",
+     metin_id: sozler/24/dal-03/asil-03/c001..c003}
+  - {id: a4, ust: d3-asillar, tur: hakikat,
+     etiket: "Dördüncü Asıl: ravilerin bazı sözleri ya da çıkardıkları manalar hadis metninden sanıldı; insan hatasız olmadığından bunların yanlışı hadisin zayıflığına yorulmuş",
+     metin_id: sozler/24/dal-03/asil-04/c001..c002}
+  - {id: a5, ust: d3-asillar, tur: hakikat,
+     etiket: "Beşinci Asıl: ümmette ilhama mazhar kişiler bulunduğu sırrınca keşif ve velayet ehli muhaddislerin ilhamla gelen bazı manaları hadis sanılmış; evliyanın ilhamı bazı arızalarla yanılabilir",
+     metin_id: sozler/24/dal-03/asil-05/c001..c003}
+  - {id: a6, ust: d3-asillar, tur: hakikat,
+     etiket: "Altıncı Asıl: halk arasında meşhur bazı hikâyeler darb-ı mesel gibidir, gerçek manasına değil maksadına bakılır; Resûl-i Ekrem bunları irşad için temsil ve kinaye yoluyla anmış, kusur varsa halkın örfüne aittir",
+     metin_id: sozler/24/dal-03/asil-06/c001..c005}
+  - {id: a7, ust: d3-asillar, tur: hakikat,
+     etiket: "Yedinci Asıl: pek çok teşbih ve temsil zamanla ya da ilmin cehle geçmesiyle maddi hakikat sanılır: kara ve deniz hayvanlarının nâzırı Sevr ve Hût adlı iki melek koca bir öküz ve balık sanılmış. Huzur-u Nebevî'de işitilen derin sese yetmiş yıldır yuvarlanıp Cehennem'in dibine düşen bir taşın sesi denmesi, yetmiş yaşında o an ölen meşhur münafığın bütün ömrünü küfre düşüşle geçirdiğini beliğ bir dille anlatır",
+     metin_id: sozler/24/dal-03/asil-07/c001..c009}
+  - {id: a8, ust: d3-asillar, tur: hakikat, ayet: "Kamer 1", olgu: olum, ozellik: "ecelin ömür içinde gizli olması",
+     etiket: "Sekizinci Asıl: Hakîm-i Mutlak imtihan dünyasında mühim şeyleri çokluk içinde saklar: Kadir Gecesi'ni Ramazan'da, icabet saatini Cuma'da, makbul velisini insanlar içinde, eceli ömür içinde, kıyameti dünyanın ömründe. Ecel belli olsa yarı ömür gaflet, yarısı darağacına yürümek olurdu; kıyamet de dünyanın eceli: yakındır (Kamer 1), dünyanın ömrüne nispetle bin yıl birkaç dakika. Sahabe kıyameti beklemekle âhirete ciddi çalıştı; Mehdi ve Süfyan gibi şahısların vakti de belirsiz: her asır ye'sten kurtaracak bir Mehdi manasına muhtaç, nifakın başına geçeceklerden çekinmeli. Rivayetleri tefsir edenler kendi istinbatlarına uydurmuş; dünya imtihan yeri, Deccal bile başta kendini bilmez, îmân nuruyla tanınır",
+     metin_id: [sozler/24/dal-03/asil-08/c001..c038]}
+  - {id: a8-deccal, ust: a8, tur: olgu, ayet: "Mülk 26", olgu: [gece-gunduz, uzaktan-haberlesme, havada-yolculuk], ozellik: "kutba yakın yerlerde güneşin aylarca, haftalarca batmaması; telgraf ve radyoyla dünyanın işitmesi, tren ve uçakla kırk günde dolaşmak",
+     etiket: "İlim Allah katındadır (Mülk 26); Deccal'ın ilk günü bir yıl, ikincisi bir ay, üçüncüsü bir hafta rivayeti: kuzey kutbuna yakın yerde yıl bir gece bir gündüz, güneye geldikçe bir ay, bir hafta güneş batmaz, batışla doğuş arasında üç saat kalır (Rusya'da esirken böyle bir yer gördü); bütün dünyanın işitmesini telgraf ve radyo, kırk günde gezmesini tren ve uçak açıkladı",
+     metin_id: sozler/24/dal-03/asil-08/c039..c058}
+  - {id: a8-yecuc, ust: a8, tur: olgu, olgu: cekirge-surusu, ozellik: "çekirgelerin bir mevsimde pek çoğalıp sonra birkaç fertte saklanması",
+     etiket: "Ye'cüc ve Me'cüc: eskiden Mançur ve Moğol adıyla insanlığı altüst eden taifeler kıyamete yakın anarşistlik gibi bir fikirle medeniyeti altüst edecek; çekirge gibi bir afet bir mevsimde çoğalır, mevsim geçince hakikati birkaç fertte saklanır, vakti gelince yine çoğalır; gaybı Allah bilir",
+     metin_id: sozler/24/dal-03/asil-08/c059..c068}
+  - {id: a9, ust: d3-asillar, tur: hakikat,
+     etiket: "Dokuzuncu Asıl: bazı îmân meselelerinin neticeleri bu dar âleme, bazıları geniş âhirete bakar; amellerin faziletine dair hadisler teşvik ve sakındırma için beliğ üslupla geldiğinden mübalağa sanılmış, hâlbuki hepsi hakikat. Sinek kanadı hadisinde 'Allah katında' bekâ âlemi demek: oradan sinek kanadı kadar bâki bir nur yeryüzünü dolduran geçici nurdan çoktur; dünyanın üç yüzünden (isimlerin aynası, âhiret tarlası, fenâya bakan) ancak dünyaperestlerin dünyası kastedilir. Fâtiha'nın, İhlâs'ın, Yâsîn'in faziletine dair rivayetler: Kur'an'ın her harfinin bir sevabı var, fazlla on, yetmiş, yedi yüz, bin beş yüz, on bin, otuz bin olur; asıl sevaplarıyla karşılaştırılırlar",
+     metin_id: sozler/24/dal-03/asil-09/c001..c025}
+  - {id: a9-tarla, ust: a9, tur: olgu, olgu: tohumun-curuyup-filizlenmesi, ozellik: "bir tanenin yedi başak, her başakta yüz tane vermesi",
+     etiket: "Bin tane ekilmiş bir tarlada yedi başak, her başakta yüz tane veren bir tane tarlanın üçte ikisine denk; Kur'an nurani bir semavi tarla, her harfi asıl sevabıyla bir tane: İhlâs'ın her harfine bin beş yüze, Yâsîn'in her harfine beş yüze yakın sevap düşer",
+     metin_id: sozler/24/dal-03/asil-09/c026..c039}
+  - {id: a10, ust: d3-asillar, tur: hakikat, esma: [Rahîm-i Mutlak],
+     etiket: "Onuncu Asıl: insan amellerinde de harika fertler bulunur, gizlidir, her fert o olmaya çalışır; bu imkânla küllî hükmedilir: iki rekât namazın bir Hac, gıybetin katl gibi olması. Bu âlemin ölçüsüyle ebedî âlem tartılmaz: bir virde Mûsâ ve Hârun'un sevabı rivayeti, bizim bildiğimiz kadarıyla onların sevabına denk olabilir; padişahı köy ağası kadar sanan bedeviye 'bildiğin padişah haşmeti kadar rütbe' vaadi bir yüzbaşılıktır. Netice: bu on asıl ortadayken gerçeğe aykırı gördüğün bir rivayeti bahane edip hadislere ve Resûl-i Ekrem'in ismetine itiraz etme; 'bir tefsiri, te'vili ya da tabiri vardır' de",
+     metin_id: [sozler/24/dal-03/asil-10/c001..c037, sozler/24/dal-03/asil-10/c050..c058]}
+  - {id: a10-katre, ust: a10, tur: olgu, olgu: [gunesin-aksi, aynalarda-aks], ozellik: "deniz yüzünün ve bir damlanın güneşin aksini tam tutması; küçük bir camda yıldızlı göğün görünmesi",
+     etiket: "Deniz yüzü ile katrenin göz bebeği Güneş'in aksini tutmakta eşit, fark keyfiyette: Mûsâ ve Hârun'un deniz gibi ruhlarına yansıyan sevabın mahiyeti, bir müminin katre gibi bir âyetten aldığıyla aynı. Bazen bir tek kelime altmış yıllık hizmetin açmadığı bir saadet hazinesini açar; sevap nur âleminden, bir zerrecik camda yıldızlarıyla gökler göründüğü gibi halis niyetli bir zikre semavat kadar sevap sığar",
+     metin_id: sozler/24/dal-03/asil-10/c038..c049}
+  - {id: a11, ust: d3-asillar, tur: hakikat, ayet: "Necm 17", olgu: ruya, ozellik: "uykuda sinek ısırmasını savaşta yaralanmak sanmak",
+     etiket: "Onbirinci Asıl: Kur'an'ın müteşabihleri gibi hadislerin de müşkülleri var, dikkatli bir tefsire ve tabire muhtaç. Uyanık adam uyuyanın rüyasını tabir eder, uyuyan yanındakilerin sözlerini rüyasına göre anlar: gözü kaymayan, gözü uyuyup kalbi uyumayan hakiki uyanık Zât'ın gördüğünü kendi rüyanda inkâr etme, tabir et. Uykuda sinek ısıran savaşta yaralandığını sanır; gaflet ve felsefe uykusundaki nazar nübüvvet hakikatlerine mihenk olamaz",
+     metin_id: sozler/24/dal-03/asil-11/c001..c013}
+  - {id: a12, ust: d3-asillar, tur: hakikat, ayet: "Ra'd 16", olgu: yerkurenin-hareketi, ozellik: "yerin Güneş etrafında dönen, yıldızlara nispeten küçük bir gezegen olması",
+     etiket: "Onikinci Asıl: nübüvvet, tevhid ve îmân nazarı vahdete, âhirete, Ulûhiyet'e; felsefe nazarı kesrete, esbaba, tabiata bakar; felsefenin en büyük maksadı kelâm âlimlerinin maksatları içinde görünmeyecek kadar küçük. Bir şey iki nazarla iki hakikat gösterebilir; fennin kesin hiçbir hakikati Kur'an'ın kudsi hakikatlerine ilişemez: yer felsefe nazarında Güneş etrafında dönen orta bir gezegen, yıldızlara nispeten küçük; Kur'an nazarında (Onbeşinci Söz) kâinatın kalbi ve merkezi, sanat mucizelerinin sergisi, isimlerin odak noktası, ebedî bahçelerin tohumlarını başaklandıran tarla: bu yüzden Kur'an yeri bir kefeye, bütün gökleri bir kefeye koyup göklerin ve yerin Rabbi der",
+     metin_id: sozler/24/dal-03/asil-12/c001..c020}
+
+  # Dördüncü Dal
+  - {id: d4, ust: kok, tur: hakikat, kisa: "İbadet", etiket: "Dördüncü Dal: her şeyin secdesi ve dört nev' amele",
+     metin_id: [sozler/24/dal-04/c001..c007, sozler/24/dal-04/nevi-01/c001..c007, sozler/24/dal-04/kisim-02/c001..c007, sozler/24/dal-04/kisim-03/c001..c006, sozler/24/dal-04/kisim-04/c001..c005, sozler/24/dal-04/kisim-01/c001..c040, sozler/24/dal-04/kisim-01/c039/h1/c001..c002, sozler/24/dal-04/kisim-01/c041..c075, sozler/24/dal-04/kisim-03-2/c001..c022, sozler/24/dal-04/kisim-04-2/c001..c012, sozler/24/dal-04/kisim-03-2/c023..c024]}
+  - {id: d4-giris, ust: d4, tur: hakikat, ayet: "Hac 18, Nahl 60",
+     etiket: "Hac 18'in geniş hazinesinden bir cevher: Arş'tan ferşe, yıldızlardan sineklere, meleklerden balıklara, gezegenlerden zerrelere her şey Cenâb-ı Hakk'a secde, ibadet, hamd ve tesbih eder; ibadetleri mazhar oldukları isimlere ve kabiliyetlerine göre çeşit çeşit. Temsil: büyük bir Mâlikü'l-Mülk bir şehir ya da saray yaparken dört nev' amele çalıştırır",
+     metin_id: sozler/24/dal-04/c001..c007}
+  - {id: d4-tablo, ust: d4, tur: hakikat, duzen: karsilastirma, kisa: "Kısım", esma: [Mâlik-i Zülcelâl, Bânî-i Zülcemâl, Rabbü'l-Âlemîn],
+     etiket: "Aynen öyle de semavat ve arzın Mâlik-i Zülcelâl'i, dünya ve âhiretin Bânî-i Zülcemâl'i Rabbü'l-Âlemîn, ihtiyaçtan değil izzet, azamet ve Rubûbiyet'in şuunatı için kâinat sarayında melekleri, hayvanları, bitki ve cansızları ve insanları çalıştırıp her birine ayrı ubudiyet vazifesi verir",
+     metin_id: [sozler/24/dal-04/nevi-01/c001..c007, sozler/24/dal-04/kisim-02/c001..c007, sozler/24/dal-04/kisim-03/c001..c006, sozler/24/dal-04/kisim-04/c001..c005, sozler/24/dal-04/kisim-01/c001..c040, sozler/24/dal-04/kisim-01/c039/h1/c001..c002, sozler/24/dal-04/kisim-01/c041..c075, sozler/24/dal-04/kisim-03-2/c001..c022, sozler/24/dal-04/kisim-04-2/c001..c012]}
+  - {id: r1, ust: d4-tablo, tur: hakikat, etiket: "1. Memlûkler ve melekler: ücretleri hizmetin içinde",
+     olgu: gunluk-ihtiyaclar, ozellik: "insanın su, hava, ışık ve gıdayla beslenip lezzet alması",
+     metin_id: [sozler/24/dal-04/nevi-01/c001..c007, sozler/24/dal-04/kisim-01/c001..c034],
+     okunuslar: [{nazar: saray, metin_id: sozler/24/dal-04/nevi-01/c001..c007,
+                  etiket: "Mâlik'in memlûkleri ve köleleri: ne maaşları ne ücretleri var; seyyidlerinin emriyle işledikleri her işte latif bir zevk ve şevk bulur, onu övdükçe şevkleri artar; O'na nispetlerini büyük şeref bilir, O'nun namıyla ve nazarıyla işe bakmaktan manevi lezzet alır, ücrete ve rütbeye muhtaç olmazlar"},
+                 {nazar: kainat, metin_id: sozler/24/dal-04/kisim-01/c001..c034, esma: [Hàlık-ı Zülcelâl],
+                  etiket: "Melekler: mücahedeyle terakkileri yok, her birinin sabit makamı var; mükâfatları hizmetlerinin içinde: insan su, hava, ışık ve gıdayla beslendiği gibi onlar zikir, tesbih, hamd, ibadet, marifet ve muhabbet nurlarıyla beslenir; nurdan yaratıldıkları için gıdaları nur, güzel koku da bir nevi gıdaları. Bir kısmı âbid, bir kısmının ubudiyeti amelde: yeryüzü bir mezraa; her hayvan taifesine ve bütün bitkilere Hàlık-ı Zülcelâl'in emriyle nezaret eden, türe mahsus çobanlık ve çiftçilik eden melekler var, en büyük nâzırları Hz. Mîkâil. Nezaretleri Rubûbiyet'in tecellilerini seyretmek, bitkilerin manevi tesbihlerini melek diliyle ilan etmek; hakiki tasarrufları yok, bu işleri ibadetleridir"}]}
+  - {id: r2, ust: d4-tablo, tur: hakikat, etiket: "2. Âmî hizmetkârlar ve hayvanlar: cüz'î bir maaş",
+     olgu: [hayvan-davranisi, bal-arisi], ozellik: "bülbülün güle ilgisi ve ötüşü; arı, örümcek ve karıncanın işleri; böceklerin gece ve gündüz sesleri",
+     metin_id: [sozler/24/dal-04/kisim-02/c001..c007, sozler/24/dal-04/kisim-01/c035..c075, sozler/24/dal-04/kisim-01/c039/h1/c001..c002],
+     okunuslar: [{nazar: saray, metin_id: sozler/24/dal-04/kisim-02/c001..c007,
+                  etiket: "Bazı âmî hizmetkârlar: niçin işlediklerini bilmez; Mâlik onları kendi fikri ve ilmiyle çalıştırır, lâyık bir cüz'î ücret verir; amellerine bağlı küllî gayeleri bilmez, bazısı işinin ücretten başka gayesi olmadığını sanır"},
+                 {nazar: kainat, metin_id: [sozler/24/dal-04/kisim-01/c035..c075, sozler/24/dal-04/kisim-01/c039/h1/c001..c002], esma: [Fâtır-ı Hakîm, Rezzâk-ı Kerîm, Vâhib-i Hayat],
+                  etiket: "Hayvanlar: iştahlı bir nefisleri ve cüz'î iradeleri olduğundan amelleri halisen livechillâh olmaz, nefislerine de hisse çıkarır; Kerîm olan Mâlik onlara amellerinin içinde bir maaş verir. Bülbülü Fâtır-ı Hakîm beş gaye için çalıştırır: hayvanlar namına bitkilere olan şiddetli alakayı ilan, Rezzâk-ı Kerîm'in hediyelerini alkışlamak, bitkileri karşılamak, hayvanların bitkilere aşk derecesindeki ihtiyacını söylemek, rahmet dergâhına en latif tesbihi sunmak; maaşı gülü seyredip konuşmanın zevki, nağmeleri şikâyet değil şükür (hâşiye: bülbül şairane konuştuğu için bahis şairane, ama hakikat). Arının, örümceğin, karıncanın, böceklerin de birer bülbülü, gece ve gündüz tesbihhânları var; bütün bülbüllerin en efdali Muhammed-i Arabî. Hayvanlar tekvînî emirlere itaatle vazifelerini Cenâb-ı Hakk'ın namıyla işleyip Vâhib-i Hayat'ın dergâhına hediye sunar"}]}
+  - {id: r3, ust: d4-tablo, tur: hakikat, etiket: "3. Hayvanlar ve bitkiler ile cansızlar: maaşsız, lezzetli",
+     olgu: tohumlarin-yayilmasi, ozellik: "tohumların kanatçık, et, çengel ya da fırlatmayla her yere yayılması",
+     metin_id: [sozler/24/dal-04/kisim-03/c001..c006, sozler/24/dal-04/kisim-03-2/c001..c022],
+     okunuslar: [{nazar: saray, metin_id: sozler/24/dal-04/kisim-03/c001..c006,
+                  etiket: "Mâlik'in hayvanları: binada bazı işlerde kullanılır, yalnız yem alır; istidatlarına uygun işte çalışmak lezzet verir, çünkü kuvve hâlindeki bir kabiliyet fiile çıkınca genişleyip nefes alır; bütün faaliyetlerdeki lezzet bu sırdan"},
+                 {nazar: kainat, metin_id: sozler/24/dal-04/kisim-03-2/c001..c022, esma: [Fâtır-ı Hakîm, Kàdir-i Alîm],
+                  etiket: "Bitkiler ve cansızlar: cüz'î iradeleri olmadığından maaşları yok, amelleri halisen livechillâh, Cenâb-ı Hakk'ın iradesi, ismi ve kuvvetiyle; bitkilerin aşılanma, doğurma ve meyve terbiyesinde bir lezzeti var, elemi yok. İradesiz oldukları için eserleri iradeli hayvanlarınkinden mükemmel; iradelilerden de vahiy ve ilhamla aydınlanan arı gibilerin ameli daha mükemmel. Bitkiler istidat diliyle taifelerinin bayrağını her yere dikmek için yayılma gücü ister; Fâtır-ı Hakîm duayı kabul edip kimi tohuma kıldan kanatçık, kimine insanın hoşuna gidecek et, kimine sert kemik üstünde hayvanların yutacağı et, kimine çengel, acı düğelek gibi kimine saçmalı tüfek gibi fırlatma gücü verir. Fâtır-ı Hakîm ve Kàdir-i Alîm her şeyi güzel yaratmış, güzel tesbih ettirir"}]}
+  - {id: r4, ust: d4-tablo, tur: hakikat, etiket: "4. Bilen ameleler ve insan: iki maaş",
+     metin_id: [sozler/24/dal-04/kisim-04/c001..c003, sozler/24/dal-04/kisim-04-2/c001..c012],
+     okunuslar: [{nazar: saray, metin_id: sozler/24/dal-04/kisim-04/c001..c003,
+                  etiket: "Ne işlediğini, niçin ve kimin için işlediğini, öteki amelelerin ne için çalıştığını ve Mâlik'in maksadını bilen ameleler: öbürlerine riyaset ve nezaretleri, dereceye göre maaşları var"},
+                 {nazar: kainat, metin_id: sozler/24/dal-04/kisim-04-2/c001..c012, esma: [Erhamürrâhimîn],
+                  etiket: "İnsan: hem meleğe hem hayvana benzer; külli ubudiyette, nezaretin genişliğinde, marifetin kuşatıcılığında, Rubûbiyet'in dellâllığında meleğe, belki daha câmi'; şerre meyilli iştahlı nefsi yüzünden pek büyük terakki ve tedenniye açık; amelinde nefsine haz aradığından hayvana benzer. İki maaşı var: cüz'î, hayvanî, peşin olan ve melekî, küllî, sonra verilecek olan. Vazifesi, maaşı, terakki ve tedennisi önceki Sözler'de, bilhassa Onbirinci ve Yirmiüçüncü'de anlatıldı; Erhamürrâhimîn'den rahmet kapılarını açmasını niyazla kapı kapanır"}]}
+  - {id: d4-vazife, ust: d4, tur: vazife,
+     etiket: "Ey insan, insansan bu güzel işlere tabiatı, tesadüfü, abesi, dalaleti karıştırma; çirkin etme, çirkin olma",
+     metin_id: sozler/24/dal-04/kisim-03-2/c023..c024}
+
+  # Beşinci Dal
+  - {id: d5, ust: kok, tur: hakikat, kisa: "Beş meyve", etiket: "Beşinci Dal: nefse beş meyve",
+     metin_id: [sozler/24/dal-05/c001, sozler/24/dal-05/meyve-01/c001..c071, sozler/24/dal-05/meyve-02/c001..c050, sozler/24/dal-05/meyve-03/c001..c013, sozler/24/dal-05/meyve-04/c001..c033, sozler/24/dal-05/meyve-05/c001..c013]}
+  - {id: m1, ust: d5, tur: hakikat,
+     etiket: "Birinci Meyve: muhabbet kâinatın varlık sebebi, bağı, nuru ve hayatı; kâinatın en câmi' meyvesi insanın kalbine kâinatı kaplayacak bir muhabbet konmuş, buna ancak sonsuz kemal sahibi lâyık. Fıtratta havf ve muhabbet için iki cihaz var: halka yönelirse havf elemli bir bela, muhabbet belalı bir musibet; sevdiğin seni tanımaz, veda etmeden gider (gençlik ve mal gibi) ya da muhabbetin için seni hakir görür, mecazi âşıkların yüzde doksan dokuzu maşukundan şikâyetçi",
+     metin_id: [sozler/24/dal-05/c001, sozler/24/dal-05/meyve-01/c001..c019]}
+  - {id: m1-havf, ust: m1, tur: olgu, olgu: annelerin-sefkati, esma: [Hàlık-ı Zülcelâl], ozellik: "annenin yavrusunu korkutup şefkatle bağrına çekmesi",
+     etiket: "Havfı ve muhabbeti Hàlık-ı Zülcelâl'e çevir: O'ndan korkmak rahmetinin şefkatine sığınmak; havf bir kamçı olup rahmetin kucağına atar. Bir anne yavrusunu korkutup bağrına çeker, o korku yavruya lezzetli; bütün annelerin şefkati İlâhî rahmetin bir parıltısı. Havfullahta bu lezzet varsa muhabbetullahta sonsuz lezzet var; Allah'tan korkan başkalarının korkusundan kurtulur, O'nun hesabına mahlukata muhabbet firaklı ve elemli olmaz",
+     metin_id: sozler/24/dal-05/meyve-01/c020..c031}
+  - {id: m1-daire, ust: m1, tur: hakikat, olgu: degisip-gecme, ozellik: "hiçbir şeyin kararında kalmayıp tutulan şeylerin gidip gitmesi",
+     etiket: "İnsan önce nefsini, sonra yakınlarını, milletini, canlıları, kâinatı sever, hepsinin lezzet ve elemiyle alakadar; hiçbir şey kararında kalmayan bu dünyada kalbi her vakit yaralanır, tuttuğu şeyler gidip elini parçalar. Bu muhabbetleri toplayıp hakiki sahibine ver; o zaman her şeyi O'nun namıyla ve aynası olarak ıstırapsız seversin; yoksa en lezzetli nimet en elemli azap olur",
+     metin_id: sozler/24/dal-05/meyve-01/c032..c044}
+  - {id: m1-nefs, ust: m1, tur: hakikat, ayet: "Âl-i İmrân 31", olgu: atesbocegi-isigi, ozellik: "yıldız böceğinin kendi küçük ışığıyla yetinip etrafı karanlıkta bırakması",
+     esma: [Fâtır-ı Zülcelâl, Rahmânürrahîm, Mahbûb-u Ezelî],
+     etiket: "En mühimi: nefsini kendine mabud ve mahbub yapıp her şeyi ona feda ediyorsun. Muhabbetin sebebi kemal, menfaat, lezzet ya da hayriyet; mahiyetin kusur, noksan, fakr ve aczden yoğrulmuş, zıddıyla Fâtır-ı Zülcelâl'in kemaline ayna: nefsine adavet ya da acıma, mutmainne olunca şefkat etmeli. Zerre kadar nefsî lezzeti sonsuz lezzetlere tercih edip yıldız böceği gibi olma: o bütün sevdiklerini karanlıkta bırakıp kendindeki küçük parıltıyla yetinir. Nefsine olan şiddetli muhabbetin O'nun Zât'ına karşı muhabbet, kâinata dağınık muhabbetlerin O'nun isim ve sıfatlarına verilmiş muhabbet: 'Ene'yi yırt, 'Hüve'yi göster. Rahmânürrahîm ismiyle Cennet'i hazırlayan Mahbûb-u Ezelî'nin bir zerre muhabbeti kâinata bedel; O'nun Habîb'ine söylettirdiği fermanı dinle, ona uy",
+     metin_id: sozler/24/dal-05/meyve-01/c045..c071}
+  - {id: m2, ust: d5, tur: hakikat, ayet: "Yûnus 58", esma: [Hàlık-ı Zülcelâl, Rezzâk],
+     etiket: "İkinci Meyve: ubudiyet sonraki mükâfatın mukaddimesi değil, önceki nimetin neticesi; ücretimizi almışız. Vücudu giydiren Hàlık-ı Zülcelâl iştahlı mideye Rezzâk ismiyle sofra kurdu; hassas hayata yeryüzü kadar, insaniyete mülk ve melekût kadar, İslâmiyet ve îmâna isimler ve sıfatlar dairesine uzanan, muhabbete sonsuz bir sofra açtı: cüz'î bir cüzden küllî ve nurani bir küll hükmüne geçtin. Bu hafif ve lezzetli ubudiyete tembellik edip, yarım yamalak yapıp büyük şeyler istiyor, 'duam niçin kabul olmadı' diye nazlanıyorsun; hakkın naz değil niyaz; Cennet'i fazlıyla verir, O'nun rahmetine sığın",
+     metin_id: sozler/24/dal-05/meyve-02/c001..c024}
+  - {id: m2-temsil, ust: m2, tur: temsil,
+     etiket: "Sınırlı şükrümle bu hadsiz nimetlere nasıl karşılık veririm? Küllî bir niyetle. Beş kuruşluk hediyesiyle padişahın huzuruna giren adam milyonluk hediyeleri görüp 'bunların hepsini kendi namıma sana sunuyorum, gücüm olsa mislini verirdim' der; padişah bu niyeti en büyük hediye gibi kabul eder",
+     metin_id: sozler/24/dal-05/meyve-02/c025..c033}
+  - {id: m2-cozum, ust: m2-temsil, tur: cozum, ayet: "Fâtiha 5", olgu: [tohumun-agaci-tasimasi, tohumlarin-yayilmasi], ozellik: "kavunun kalbindeki çekirdeklerde ağaçlarını taşıyıp yeryüzünün birçok yerine yayılmaya hazırlanması",
+     etiket: "Âciz kul namazda 'Ettehiyyâtü lillâh' der: bütün mahlukatın hayatlarıyla sunduğu ubudiyet hediyelerini kendi namıma sunuyorum; bu niyet geniş bir küllî şükür. Bitkilerin tohum ve çekirdekleri niyetleridir: kavun kalbindeki çekirdeklerle isimlerin nakışlarını yeryüzünde ilan etmeye bin niyet eder, Cenâb-ı Hak onları bilfiil ibadet gibi kabul eder; müminin niyetinin amelinden hayırlı oluşu buna işaret. Bütün askerlerin hizmetini padişaha sunan subay gibi insan da Fâtiha 5'i okuyup bütün halkın ibadetini kendi namına sunar; hadsiz adetli tesbih ve salavatın hikmeti bu",
+     metin_id: sozler/24/dal-05/meyve-02/c034..c050}
+  - {id: m3, ust: d5, tur: hakikat, ayet: "A'râf 158",
+     etiket: "Üçüncü Meyve: az ömürde hadsiz uhrevî amel, âdeti ibadete, gafleti huzura çevirmek istersen Sünnet-i Seniyye'ye uy: alışverişte şer'î icap ve kabulü uyguladığın an âdi iş ibadet olur; şer'î hükmü hatırlamak vahyi, o da Şâri'i, o da huzuru verir; fâni ömür bâki meyveler verir. A'râf 158'deki fermanı dinle; şeriat ve sünnetin hükümlerinde yayılan isimlerin her birine câmi' bir mazhar olmaya çalış",
+     metin_id: sozler/24/dal-05/meyve-03/c001..c013}
+  - {id: m4, ust: d5, tur: hakikat, ayet: "A'râf 179",
+     etiket: "Dördüncü Meyve: dünya ehlinin, sefahat ve küfür ehlinin sûrî ziynetine ve gayrimeşru lezzetlerine aldanıp onları taklit etme; onlar gibi olamaz, pek çok düşersin, hayvan da olamazsın: başındaki akıl uğursuz bir alet olup seni döver. 'Ecnebi değil hayvan olmak isterim' dersen: akıl geçmiş elemleri ve gelecek korkuları yüzüne çarpar, bir lezzete bin elem katar, hayvan ise elemsiz lezzet alır; önce aklını at, sonra hayvan ol; A'râf 179'daki te'dip sillesini gör",
+     metin_id: [sozler/24/dal-05/meyve-04/c001..c007, sozler/24/dal-05/meyve-04/c026..c033]}
+  - {id: m4-temsil, ust: m4, tur: temsil, olgu: elektrik-lambalari, ozellik: "bir merkeze bağlı lambaların merkez kapanınca hep birden sönmesi",
+     etiket: "Bir sarayın büyük dairesinde büyük bir elektrik lambası, ona bağlı küçük lambalar her odada; düğmeyi çevirince bütün odalar karanlığa düşer. Başka bir sarayda küçük lambalar büyüğe bağlı değil; büyüğü kapansa da odalarda ışık kalır, hırsızlar faydalanamaz",
+     metin_id: sozler/24/dal-05/meyve-04/c008..c014}
+  - {id: m4-cozum, ust: m4-temsil, tur: cozum,
+     etiket: "Birinci saray bir Müslüman: kalbindeki büyük lamba Hazret-i Peygamber; O'nu kalbinden çıkarsa hiçbir peygamberi kabul edemez, hiçbir kemalin yeri kalmaz, Rabbini de tanımaz; bütün latifeleri karanlığa düşer, bu tahribatı hiçbir menfaat tamir edemez. Ecnebiler ikinci saray: Peygamber'in nurunu çıkarsalar da Hz. Mûsâ ve İsâ'ya bir nevi îmânları, Hàlık'larına bir çeşit itikadları kalabilir",
+     metin_id: sozler/24/dal-05/meyve-04/c015..c025}
+  - {id: m5, ust: d5, tur: hakikat,
+     etiket: "Beşinci Meyve: insan yaratılış ağacının meyvesi; meyve gibi en uzak, en câmi', bütünün vahdet cihetini içinde saklayan bir kalp çekirdeği taşır, yüzü kesrete, fenâya, dünyaya bakar. Ubudiyet onun yüzünü fenâdan bekâya, halktan Hakk'a, kesretten vahdete, sondan başa çeviren bir vuslat ipi, başla son arasında bir bağlantı noktası",
+     metin_id: sozler/24/dal-05/meyve-05/c001..c003}
+  - {id: m5-temsil, ust: m5, tur: temsil, olgu: tohumun-agaci-tasimasi, ozellik: "meyvenin çekirdeğinin bütün ağacı taşıyıp ağacın bekasına vesile olması",
+     etiket: "Tohum olacak şuurlu kıymetli bir meyve ağacın altındaki canlılara bakıp güzelliğine güvenir, kendini onların eline atarsa parçalanıp sıradan bir meyve gibi kaybolur; dayanak noktasını bulup çekirdeğinin bütün ağacın vahdet cihetini tutarak ağacın bekasına vesile olacağını düşünürse bir tek çekirdek bâki ve küllî bir hakikate mazhar olur",
+     metin_id: sozler/24/dal-05/meyve-05/c004..c005}
+  - {id: m5-cozum, ust: m5-temsil, tur: cozum,
+     etiket: "Öyle de insan kesrete dalıp dünya muhabbetiyle fânilerin tebessümüne aldanır, kucaklarına atılırsa sonsuz hasarete düşer, manen kendini idam eder; Kur'an'ın îmân derslerini kalp kulağıyla dinleyip başını kaldırır, vahdete yönelirse ubudiyet miracıyla kemalat arşına çıkar, bâki bir insan olur",
+     metin_id: sozler/24/dal-05/meyve-05/c006..c010}
+  - {id: m5-vazife, ust: m5, tur: vazife, ayet: "En'âm 76", esma: [Mahbûb-u Bâkî],
+     etiket: "Ey nefsim, mâdem İbrahim milletindensin, İbrahim gibi 'lâ uhibbü'l-âfilîn' de, yüzünü Mahbûb-u Bâkî'ye çevir ve ağla; Fârisî beyitler Onyedinci Söz'ün İkinci Makamı'nda",
+     metin_id: sozler/24/dal-05/meyve-05/c011..c013}

@@ -1,0 +1,68 @@
+id: yasa.kepler-yasalari
+tur: yasa
+
+ad:
+  tr: "Kepler'in gezegen hareketi yasaları"
+  en: "Kepler's laws of planetary motion"
+
+denklem:
+  latex: 'T^2 \propto a^3'
+  aciklama: >-
+    1) Gezegenler, Güneş'in bir odakta bulunduğu elipsler çizer. 2) Güneş'i gezegene birleştiren
+    doğru eşit sürelerde eşit alanlar tarar. 3) Yörünge periyodunun karesi (T²), yarı büyük eksenin
+    küpüyle (a³) orantılıdır.
+
+oz:
+  tr: >-
+    Gezegenler, Güneş'in bir odağında olduğu elipsler üzerinde, Güneş'e yaklaştıkça hızlanarak ve
+    eşit sürelerde eşit alanlar tarayarak döner; periyotlarının karesi yörüngelerinin büyüklüğünün
+    küpüyle orantılıdır.
+  en: >-
+    Planets move on ellipses with the Sun at one focus, speeding up near the Sun and sweeping out
+    equal areas in equal times; the square of the period is proportional to the cube of the orbit's
+    size.
+
+etiketler:
+  alan: [yer_uzay, mekanik]
+  statu: ampirik_baginti
+  olcek: [gezegen, yildiz]
+  kalip: [guc_yasasi, simetri_korunum]
+
+calisma_prensibi: >-
+  Gezegen Güneş'e yaklaştıkça çekim onu hızlandırır, uzaklaştıkça yavaşlatır; bu yüzden eşit
+  sürelerde taranan alanlar eşittir: yakında kısa ama geniş, uzakta uzun ama dar dilimler. Eşit
+  alanlar yasası açısal momentumun korunumunun geometrik ifadesidir. Newton, üç yasanın da ters
+  kare çekimden ve hareket yasalarından türediğini gösterdi.
+
+gecerlilik: >-
+  İki cisim yaklaşımıdır: gezegenlerin birbirini çekmesi yörüngelerde küçük sapmalar
+  (pertürbasyonlar) doğurur. Üçüncü yasanın kesin biçimi iki cismin kütle toplamını içerir. Güçlü
+  çekim alanlarında genel görelilik yörüngenin yavaşça dönmesine yol açar (Merkür'ün günberi
+  kayması).
+
+kesif:
+  kim: ["Johannes Kepler"]
+  yil: 1609
+  nasil: >-
+    Kepler, Tycho Brahe'nin çıplak gözle yapılmış hassas Mars gözlemlerine uyan bir yörünge ararken
+    birinci ve ikinci yasaları buldu ve 1609'da Astronomia Nova'da yayımladı; üçüncü yasayı 1619'da
+    Harmonices Mundi'de verdi.
+
+kullanim:
+  - "Uydu yörüngelerinin planlanması"
+  - "Ötegezegenlerin ve yıldız kütlelerinin belirlenmesi"
+  - "Kuyruklu yıldızların dönüş zamanlarının hesaplanması"
+
+kavramlar: []
+
+kaynaklar: [kepler1609, kepler1619, newton1687]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

@@ -1,0 +1,48 @@
+# Yeni bilimsel yasa kartı şablonu
+# Kopyalayın: kartlar/yasa/<ad>.yaml  (dosya adı = id'nin 'yasa.' sonrası, yalnızca a-z 0-9 ve '-')
+id: yasa.ornek-ad
+tur: yasa
+
+ad:
+  tr: ''
+  en: ''
+
+denklem:            # denklemi olmayan ilkelerde bu bloğu silin
+  latex: ''
+  aciklama: ''
+
+oz:                 # TEK cümle
+  tr: ''
+  en: ''
+
+etiketler:
+  alan: []          # mekanik, termodinamik, istatistiksel_fizik, elektromanyetizma, optik_dalgalar,
+                    # kuantum, gorelilik, kimya, biyoloji, yer_uzay, matematik, bilgi_sinyal, muhendislik
+  statu: ''         # temel_ilke, kuram, turetilmis_yasa, ampirik_baginti, teorem, temel_sabit
+  olcek: []         # atomalti, atom, molekul, hucre, organizma, ekosistem, gezegen, yildiz, galaksi, evren, olcekten_bagimsiz
+  kalip: []         # aki_gradyan, ters_kare, degisime_direnc, ustel_bozunma, rezonans, simetri_korunum,
+                    # ekstremum, dalga, difuzyon, guc_yasasi, denge_geri_besleme, kuantumlanma, istatistiksel
+
+calisma_prensibi: ''    # sezgisel açıklama; slaytta konuşmacı notuna gider
+gecerlilik: ''          # nerede bozulur?
+
+kesif:
+  kim: []
+  yil: 0
+  nasil: ''
+
+kullanim: []
+
+kavramlar: []          # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
+
+kaynaklar: []           # kaynaklar/kaynakca.bib anahtarları
+
+# tefekkur_notu:        # isteğe bağlı mana katmanı
+#   metin: ''
+#   yazan: ''
+#   durum: taslak
+
+durum: taslak
+sorumlu: ''
+son_guncelleme: 'YYYY-AA-GG'
+dogrulama_notlari: []

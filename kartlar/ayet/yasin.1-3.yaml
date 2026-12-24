@@ -1,0 +1,58 @@
+id: ayet.yasin.1-3
+tur: ayet
+
+ad:
+  tr: "Hikmetli Kur'an'a yemin"
+  en: "The oath by the wise Qur'an"
+
+oz:
+  tr: >-
+    Hikmetli Kur'an'a and olsun ki sen gönderilmiş peygamberlerdensin.
+  en: >-
+    By the wise Qur'an, you are among those sent.
+
+sure:
+  numara: 36
+  ad: Yâsîn
+
+ayetler:
+  baslangic: 1
+  bitis: 3
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Beşinci Nokta'nın açıkladığı yemin (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Kuran'ı Hakim'e and olsun ki"
+    arapca: ['36:2:1-2']
+  - meal: "sen doğru yol üzere gönderilmiş peygamberlerdensin"
+    arapca: ['36:3:1-3']
+
+konu: [peygamberler, kitap ve yazı]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Beşinci Nokta: isbat makamının en latif misalidir; yemin, risaletin delilinin o derece kesin ve hak olduğuna işaret eder ki hakkâniyette tazim makamına çıkmış, onunla yemin edilmiştir: 'Sen resulsün, çünkü elinde Kur'an var; Kur'an haktır ve Hakk'ın kelâmıdır, çünkü içinde hakiki hikmet, üstünde i'câz sikkesi var.'
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-05/c033..c040
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

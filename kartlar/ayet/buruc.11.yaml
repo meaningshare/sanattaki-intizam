@@ -1,0 +1,58 @@
+id: ayet.buruc.11
+tur: ayet
+
+ad:
+  tr: "İnanıp yararlı işler işleyenlere cennetler"
+  en: "Gardens for those who believe and do good"
+
+oz:
+  tr: >-
+    Âyet, inanıp yararlı işler işleyenlere içlerinden ırmaklar akan cennetler bulunduğunu ve bunun büyük kurtuluş olduğunu bildirir.
+  en: >-
+    The verse declares that those who believe and do good deeds will have gardens with rivers flowing beneath them, and that this is the great triumph.
+
+sure:
+  numara: 85
+  ad: Burûc
+
+ayetler:
+  baslangic: 11
+  bitis: 11
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin ebedî saadet müjdesi diye açıkladığı cennetler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "içlerinden ırmaklar akan cennetler"
+    arapca: ['85:11:7-11']
+  - meal: "büyük kurtuluştur"
+    arapca: ['85:11:13-14']
+
+konu: [cennet, âhiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onuncu Mes'ele: Âyetin gösterdiği ebedî saadet müjdesi, her dakika kendini gösteren ölüm hakikati karşısında insanı, dünyasını ve bütün sevdiklerini ebedî idamdan kurtarıp ebedî bir saltanat kazandırdığını söylediğinden, milyarlarca defa tekrar edilse ve kâinat kadar ehemmiyet verilse yine israf olmaz, kıymetten düşmez.
+    metin_id: sozler/25/mesele-10/c049
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz, Onuncu Mes'ele).

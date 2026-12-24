@@ -1,0 +1,56 @@
+id: ayet.mumin.36-37
+tur: ayet
+
+ad:
+  tr: "Fir'avun'un kulesi"
+  en: "Pharaoh's tower"
+
+oz:
+  tr: >-
+    Fir'avun, göklerin yollarına erişip Mûsa'nın İlâhına bakmak için Hâmân'a bir kule yapmasını emreder.
+  en: >-
+    Pharaoh orders Haman to build him a tower so that he may reach the ways of the heavens and look upon the God of Moses.
+
+sure:
+  numara: 40
+  ad: Mü'min
+
+ayetler:
+  baslangic: 36
+  bitis: 37
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin firavunların düsturuna ucu olarak gösterdiği kule (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Bana bir kule yap"
+    arapca: ['40:36:4-6']
+
+konu: [peygamberler]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Risale, Fir'avun'un vezirine kule yaptırma emrinin cüz'î bir hâdise olarak, dağsız çölde dağları arzulayan, tabiatperest ve şöhretperest olup dağ gibi ehramlar yapan ve cenazelerini mumyalayıp dağ gibi mezarlarda saklayan Mısır firavunlarının geleneğindeki bir düsturu ifade ettiğini söyler.
+    metin_id: sozler/25/sule-01/sua-02/lema-05/isik-04/misal-02/c002..c004
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Dördüncü Işık, cüz'î hâdise ve küllî düstur). Diyanet meali 36 ile 37'yi tek cümlede çevirdiği için kart iki ayeti kapsar; Risale 36'yı anar.

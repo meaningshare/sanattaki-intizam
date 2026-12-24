@@ -1,0 +1,61 @@
+# Yeni ayet kartı şablonu
+# Kopyalayın: kartlar/ayet/<sure>.<ilk>-<son>.yaml   ör. gasiye.17-20.yaml
+# Arapça metin karta yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+id: ayet.sure-adi.1-2
+tur: ayet
+
+ad:
+  tr: ''
+  en: ''
+oz:
+  tr: ''
+  en: ''
+
+sure:
+  numara: 0
+  ad: ''
+ayetler:
+  baslangic: 0
+  bitis: 0
+
+# Meal: Diyanet İşleri Başkanlığı (K-025, K-027). Metin karta yazılmaz; kaynaklar/meal-diyanet.yaml'dan gelir
+# (yoksa dogrula.py fetch_translation ile alınacak ayetleri listeler).
+meal:
+  kaynak: tr-diyanet
+
+yapi: []            # kasem, efela_daveti, e_lem_yerav, nazar_emri, seyru_fil_ard, diger
+
+vurgu: []           # yemin edilen / bakılması istenen şeyler; her biri Türkçe ve Arapçada aynı renk alır:
+                    #   - meal: İncir         # Diyanet mealinde aynen geçen ifade
+                    #     arapca: ['95:1:1']  # sure:ayet:kelime (veya ilk-son); durak işaretleri sayılmaz
+
+anahtar_kelimeler:
+  - kelime: ''
+    anlam: ''
+
+konu: []
+
+tefsir_notlari:     # tefsir yalnız Risale-i Nur (K-044): find_ayah → bağlamında oku → cite; değinmiyorsa notta söyle
+  - kaynak: Risale-i Nur (e-Risale)
+    not: null
+    metin_id: null        # ayetin anlatıldığı cümle(ler)
+
+risale_yorumu:
+  yer: null
+  ozet: null
+
+olgular: []     # ayetin vurguladığı maddi olgular (K-049): - {olgu: gunes, arapca: ['91:1:1'], ozellik: '...', rol: dayanak}
+                # Hafif kart (K-070): Risale'nin ayeti anlattığı yerin çizgesi varsa olgular oradadır, burada boş kalır.
+                # (sözlük: olgular/olgular.yaml; ozellik: ayetin olguda dikkat çektiği özellik; rol: dayanak | ornek, K-051)
+                # Zorunlu (K-057): ozellik, rol ve Esmâ (isim ya da not, yalnız biri). Esmâ (K-053): ayetin andığı isim: esma: [{isimler: [rabb], meal: 'Rabbin', arapca: ['93:3:3']}]
+                #   (meal sözü Diyanet mealinde aynen); Risale tefsirinde anılıyorsa {isimler, ifade, metin_id};
+                #   anılmıyorsa esma_notu: isim bağlamda anılmıyor
+
+kavramlar: []   # isteğe bağlı: kavramlar/*.yaml kimlikleri (ör. rezonans, nizam); K-023
+
+kaynaklar: [quran_ai]
+
+durum: taslak
+sorumlu: ''
+son_guncelleme: 'YYYY-AA-GG'
+dogrulama_notlari: []

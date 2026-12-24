@@ -1,0 +1,62 @@
+id: ayet.insikak.1-5
+tur: ayet
+
+ad:
+  tr: "Gök ve yer Rabbine boyun eğer"
+  en: "Heaven and earth submit to their Lord"
+
+oz:
+  tr: >-
+    Gök yarılıp Rabbine boyun eğdiği, yer düzeltilip içindekileri atıp boşaldığı zaman ki ikisi de boyun eğecektir.
+  en: >-
+    When the sky is split and submits to its Lord, and the earth is spread out, casts forth what is in it and submits.
+
+sure:
+  numara: 84
+  ad: İnşikâk
+
+ayetler:
+  baslangic: 1
+  bitis: 5
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Üçüncü Nokta'nın temsille açıkladığı itaat (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Gök yarılıp"
+    arapca: ['84:1:2-3']
+  - meal: "Yer düzeltilip"
+    arapca: ['84:3:2-3']
+
+konu: [ahiret, gök, yer]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Üçüncü Nokta: ayetler gök ve yerin Cenâb-ı Hakk'ın emrine itaatini yüksek bir üslupla beyan eder: bir kumandan mücahede için açtığı iki daireyi iş bitince başka işte kullanmak için yöneldiğinde daireler 'Bir mühlet ver, eski işlerin artıklarını atayım; emrine hazırız' der.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c029..c036
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Öyle de semâvât ve arz teklif ve imtihan için açılmış iki dairedir; müddet bitince teklif dairesine ait eşyayı emr-i İlâhî ile bertaraf eder ve 'Yâ Rabbenâ, buyurun; hakkımız sana itaattir, her yaptığın haktır' der.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c038..c043
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

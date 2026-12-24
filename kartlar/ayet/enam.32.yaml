@@ -1,0 +1,60 @@
+id: ayet.enam.32
+tur: ayet
+
+ad:
+  tr: "Dünya hayatı oyun ve oyalanmadır"
+  en: "The life of this world is but play and amusement"
+
+oz:
+  tr: >-
+    Dünya hayatının oyun ve oyalanma olduğu, sakınanlar için ahiret yurdunun daha iyi olduğu bildirilir.
+  en: >-
+    It is declared that the life of this world is but play and amusement, and that the abode of the Hereafter is better for those who are mindful.
+
+sure:
+  numara: 6
+  ad: En'âm
+
+ayetler:
+  baslangic: 32
+  bitis: 32
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Onyedinci Söz'ün açılışında Kehf 7-8 ile anılan söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Dünya hayatı sadece oyun ve oyalanmadır"
+    arapca: ['6:32:1-6']
+
+konu: [insan ve nefs, ahiret]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onyedinci Söz Kehf 7-8 ile bu ayetin baş tarafıyla açılır.
+    metin_id: sozler/17/c002..c003
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Makam'ın Beşinci Vechi: Kur'ân, dünyanın mâhiyetini bildirerek ona aşk ve alâkanın mânâsız olduğunu anlatır; dünya bir kitab-ı samedânîdir, harfleri başkasının esmâsına delâlet eder, mânâsı alınıp nakşı bırakılır; hem bir mezraadır, mahsulü alınıp muhafaza edilir.
+    metin_id: sozler/17/makam-01/c024..c030
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Onyedinci Söz bu ayetin baş tarafıyla açılır). Risale ayetin yalnız ilk cümlesini anar.

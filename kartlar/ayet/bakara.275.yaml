@@ -1,0 +1,56 @@
+id: ayet.bakara.275
+tur: ayet
+
+ad:
+  tr: "Allah alışverişi helâl, ribâyı haram kıldı"
+  en: "God has permitted trade and forbidden usury"
+
+oz:
+  tr: >-
+    Ribâ yiyenlerin alışverişi ribâ gibi saymasına karşı Allah alışverişi helâl, ribâyı haram kılmıştır.
+  en: >-
+    Against those who consume usury and count trade as usury, God has permitted trade and forbidden usury.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 275
+  bitis: 275
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin içtimaî yarayı tedavi ettiğini söylediği hüküm (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Allah alışverişi helal, faizi haram kıldı"
+    arapca: ['2:275:21-25']
+
+konu: [insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Üçüncü Şuâ, Kur'an'ın 'Sen çalış, ben yiyeyim' kelimesinin kökünü ribâyı haram kılmakla kesip tedavi ettiğini söyler; ayet âlemin kapısında durup ribâya yasak der ve kavga kapısını kapamak için ribâ kapısının kapanmasını emreder.
+    metin_id: sozler/25/sule-01/sua-03/cilve-02/kelime-02/c008..c011
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Cilve, Üçüncü Derece).

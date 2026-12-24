@@ -1,0 +1,64 @@
+id: ayet.kaf.18-24
+tur: ayet
+
+ad:
+  tr: "Ölüm sarhoşluğundan cehenneme"
+  en: "From the stupor of death to Hell"
+
+oz:
+  tr: >-
+    Söylenen her sözün kaydedildiği, ölüm sarhoşluğunun, sura üfürülmenin, şahitle gelişin ve inatçı inkârcının cehenneme atılışının birkaç ayette anlatıldığı bildirilir.
+  en: >-
+    In a few verses the recording of every word, the stupor of death, the blowing of the trumpet, coming with a witness and the casting of the stubborn denier into Hell are told.
+
+sure:
+  numara: 50
+  ad: Kâf
+
+ayetler:
+  baslangic: 18
+  bitis: 24
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin îcâz örneği olarak açıkladığı geçişler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Ölüm sarhoşluğu gerçekten gelir"
+    arapca: ['50:19:1-4']
+  - meal: "Sura üfürülür"
+    arapca: ['50:20:1-3']
+  - meal: "cehenneme atın"
+    arapca: ['50:24:1-3']
+
+konu: [ahiret, insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onbeşinci Söz'ün Zeyli bu ayetleri okurken gelen şeytanî itirazı anlatır: ayetler sekerâttan kıyamete, nefh-i sûrdan muhasebenin sonuna ve cehenneme atlıyor, bu atlamalarda selâset nerede kalır?
+    metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c001..c008
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Cevap: i'câzın en mühim esaslarından biri îcâzdır; bu ayetler kâfirin bir günü elli bin sene olan uzun istikbalindeki hadiselere birer birer parmak basar, fikri şimşek gibi üzerlerinde gezdirir, uzun zamanı hazır bir sahife gibi gösterir, zikredilmeyenleri hayale havale eder.
+    metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c026..c030
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayetler için açıldı (K-069, K-070: Zeylin ikinci kısmı bu ayetlerin îcâzını açıkça anlatır). Kâf 6 kartı ayrıdır.

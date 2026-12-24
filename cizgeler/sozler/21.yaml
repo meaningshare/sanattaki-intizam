@@ -1,0 +1,130 @@
+# Çizge (K-072): Yirmibirinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-22). Etiketler ekip sözüdür, alıntı değildir; Arapça âyet, hadis ve
+# salavat tercüme edilmedi.
+# Kolları metin kendisi ilan eder: "İki Makamdır". Birinci Makam namazı çok bulan nefse "Beş Îkaz"; İkinci Makam
+# vesvesenin "Beş Vechi", her biri bir yara ve merhemi. Beş vecih yara ve merhem iki sütununda (sütunlara ayırış ekibin).
+id: cizge.sozler.21
+bolum: sozler/21
+ad: {tr: "Yirmibirinci Söz", en: "The Twenty-First Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: namaz, ifade: "namazın penceresiyle nefes alabilir", metin_id: sozler/21/makam-01/ikaz-02/c008, dugum: i2-cozum}
+  - {maksad: adalet-ibadet, ifade: "ibâdeti lâyıkı vechile edâ edemediğimden", metin_id: sozler/21/makam-02/vecih-04/merhem-02/c011, dugum: v4}
+  - {maksad: hasir, ifade: "zâd-ı âhiretine", metin_id: sozler/21/makam-01/ikaz-05/c018, dugum: i5-cozum}
+nazarlar:
+  - {id: yara, ad: "Yara", metin_id: sozler/21/makam-02/c003}
+  - {id: merhem, ad: "Merhem", metin_id: sozler/21/makam-02/c011}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli,
+     etiket: "İki makamdır: Birinci Makam'da namazı her gün beş defa çok bulup usanan nefse beş îkaz; İkinci Makam'da vesvese hastasının kalbindeki beş yaraya beş merhem",
+     metin_id: [sozler/21/makam-01/c001..c014, sozler/21/makam-01/ikaz-01/c001..c007, sozler/21/makam-01/ikaz-02/c001..c008, sozler/21/makam-01/ikaz-03/c001..c022, sozler/21/makam-01/ikaz-04/c001..c010, sozler/21/makam-01/ikaz-05/c001..c018, sozler/21/makam-01/ikaz-05/maden-01/c001, sozler/21/makam-01/ikaz-05/maden-02/c001..c041, sozler/21/makam-02/c001..c013, sozler/21/makam-02/vecih-01/c001..c023, sozler/21/makam-02/vecih-02/c001..c017, sozler/21/makam-02/vecih-03/c001..c027, sozler/21/makam-02/vecih-04/c001..c007, sozler/21/makam-02/vecih-04/merhem-01/c001..c019, sozler/21/makam-02/vecih-04/merhem-02/c001..c011, sozler/21/makam-02/vecih-05/c001..c041]}
+
+  # Birinci Makam
+  - {id: p1, ust: kok, tur: hakikat, kisa: "Beş îkaz", etiket: "Birinci Makam: namazdan usanan nefse beş îkaz",
+     metin_id: [sozler/21/makam-01/c001..c014, sozler/21/makam-01/ikaz-01/c001..c007, sozler/21/makam-01/ikaz-02/c001..c008, sozler/21/makam-01/ikaz-03/c001..c022, sozler/21/makam-01/ikaz-04/c001..c010, sozler/21/makam-01/ikaz-05/c001..c018, sozler/21/makam-01/ikaz-05/maden-01/c001, sozler/21/makam-01/ikaz-05/maden-01/c001/h1/c001, sozler/21/makam-01/ikaz-05/maden-02/c001..c041]}
+  - {id: m1-giris, ust: p1, tur: soru, ayet: "Nisâ 103",
+     etiket: "Şüphesiz namaz mü'minlere vakitleri belli bir farzdır. Yaşça, bedence ve rütbece büyük bir adam dedi: Namaz iyi, ama her gün beş defa kılmak çok, bitmediği için usanç veriyor. Zaman geçince nefsimi dinledim, aynı sözü söylüyor, tembellik kulağıyla şeytandan aynı dersi alıyordu: o zât o sözü bütün emmâre nefisler namına söylemiş. Nefsini ıslah etmeyen başkasını ıslah edemez; nefsimden başlarım: cehl-i mürekkep, tembellik döşeği ve gaflet uykusundaki bu söze karşı beş îkaz",
+     metin_id: sozler/21/makam-01/c002..c014}
+  - {id: i1, ust: p1, tur: hakikat,
+     etiket: "Birinci Îkaz: ömrün ebedî mi, yarına kalacağına senedin var mı? Sana usanç veren ebediyet vehmidir, ebedî dünyada kalacak gibi nazlanıyorsun. Ömrünün az ve faydasız gittiğini anlasan, onun yirmi dörtte birini hakiki ebedî hayatın saadetine vesile güzel, hoş ve rahat bir hizmete harcamak usanç değil, ciddi bir iştiyak ve hoş bir zevk verir",
+     metin_id: sozler/21/makam-01/ikaz-01/c001..c007}
+  - {id: i2, ust: p1, tur: olgu, olgu: gunluk-ihtiyaclar, ozellik: "her gün tekrarlanan ekmek, su ve hava ihtiyacı usanç değil lezzet verir",
+     etiket: "İkinci Îkaz: her gün ekmek yer, su içer, hava teneffüs edersin; usanç vermez, çünkü ihtiyaç tekrar ettiğinden lezzet alırsın",
+     metin_id: sozler/21/makam-01/ikaz-02/c001..c003}
+  - {id: i2-cozum, ust: i2, tur: cozum, esma: [Kadîr, Rahîm, Kerîm, Bâkî],
+     etiket: "Öyle de kalbimin gıdası, ruhumun hayat suyu ve latife-i Rabbâniye'min havası olan namaz da usandırmamalı: nihayetsiz elemlere maruz kalbin kuvveti her şeye Kadîr bir Rahîm-i Kerîm'in kapısını niyazla çalmakla; hızla giden mevcudatla alakalı ruhun hayat suyu bir Ma'bûd-u Bâkî'nin rahmet çeşmesine namazla yönelmekle içilir; ebediyet isteyen latife-i Rabbâniye boğucu dünya hâlleri içinde ancak namaz penceresiyle nefes alır",
+     metin_id: sozler/21/makam-01/ikaz-02/c004..c008}
+  - {id: i3, ust: p1, tur: soru,
+     etiket: "Üçüncü Îkaz: geçmiş günlerin ibadet külfetini ve musibet zahmetini bugün düşünüp muzdarip olmak, gelecek günlerin vazifesini bugün tasavvur edip sabırsızlanmak akıl kârı mı?",
+     metin_id: sozler/21/makam-01/ikaz-03/c001..c002}
+  - {id: i3-kumandan, ust: i3, tur: temsil,
+     etiket: "Sersem bir kumandan: düşmanın sağ cenahı kendi sağına katılıp ona taze kuvvet olmuşken mühim bir kuvvetini sağa gönderir; sol cenahta düşman yokken büyük bir kuvvet gönderip ateş emri verir; merkezi kuvvetten düşürür, düşman merkeze hücum edip perişan eder",
+     metin_id: sozler/21/makam-01/ikaz-03/c003..c005}
+  - {id: i3-cozum, ust: i3-kumandan, tur: cozum,
+     etiket: "Buna benzersin: geçmiş günlerin zahmeti rahmete dönmüş, elemi gitmiş lezzeti kalmış, külfeti kerametle, meşakkati sevapla değişmiş; ondan usanç değil yeni şevk almalı. Gelecek günler gelmemiş; şimdiden düşünüp usanmak o günlerin açlığını bugün düşünüp bağırmak gibi divaneliktir. İbadette yalnız bugünü düşün: onun bir saatini ücreti büyük, külfeti az, güzel ve ulvi bir hizmete harcıyorum de; acı fütur tatlı bir gayrete döner",
+     metin_id: sozler/21/makam-01/ikaz-03/c006..c014}
+  - {id: i3-sabir, ust: p1, tur: vazife, esma: [Sabûr],
+     etiket: "Üç sabırla mükellefsin: taat üstünde sabır, masiyetten sabır, musibete karşı sabır. Temsildeki hakikati rehber tut, merdane 'Yâ Sabûr' de, üç sabrı omzuna al: Cenab-ı Hakk'ın verdiği sabır kuvvetini yanlış yolda dağıtmazsan her meşakkate ve musibete yeter",
+     metin_id: sozler/21/makam-01/ikaz-03/c015..c022}
+  - {id: i4, ust: p1, tur: hakikat,
+     etiket: "Dördüncü Îkaz: ubudiyet vazifesi neticesiz, ücreti az mı ki usanç veriyor? Birkaç para veren ya da korkutan bir adam için akşama kadar fütursuz çalışırsın. Dünya misafirhanesinde âciz kalbine gıda ve zenginlik, kabirde gıda ve ziya, Mahşer'de sened ve berat, Sırat'ta nur ve burak olacak namaz neticesiz mi?",
+     metin_id: sozler/21/makam-01/ikaz-04/c001..c006}
+  - {id: i4-vaad, ust: i4, tur: temsil,
+     etiket: "Sana yüz liralık hediye vaat eden, sözünden dönebilecek bir adama güvenip yüz gün fütursuz çalışırsın",
+     metin_id: sozler/21/makam-01/ikaz-04/c007..c008}
+  - {id: i4-cozum, ust: i4-vaad, tur: cozum,
+     etiket: "Sözünden dönmesi muhal olan Zât Cennet gibi bir ücret, ebedî saadet gibi bir hediye vaat edip az bir zamanda güzel bir vazife isterken hizmet etmemek ya da isteksiz, yarım yamalak hizmet etmek O'nu vaadinde itham, hediyesini hafife almaktır. Dünyada hapis korkusuyla en ağır işlerde çalışırken Cehennem gibi ebedî bir hapsin korkusu en hafif hizmete gayret vermiyor mu?",
+     metin_id: sozler/21/makam-01/ikaz-04/c009..c010}
+  - {id: i5, ust: p1, tur: soru, olgu: zayif-canlilarin-beslenmesi, ozellik: "dünya hayatının levazımatını tedarikte insan bir serçeye yetişemez",
+     etiket: "Beşinci Îkaz: ibadetteki fütur dünya meşgalelerinin çokluğundan, geçim derdinden mi? Sırf dünya için mi yaratıldın? İstidatça bütün hayvanların üstündesin, dünya hayatının levazımatını tedarikte iktidarca bir serçeye yetişemezsin: asıl vazifen hayvan gibi çabalamak değil, hakiki bir insan gibi daimî bir hayat için çalışmak. Dünya meşgalesi dediğin çoğu sana ait olmayan malayani meşgalelerdir: binlerce sene ömrün varmış gibi Zühal'in halkaları, Amerika tavukları gibi lüzumsuz malumatla vakit geçirirsin",
+     metin_id: sozler/21/makam-01/ikaz-05/c001..c011}
+  - {id: i5-temsil, ust: i5, tur: temsil,
+     etiket: "Geçim derdinin zaruri işleri dersen: yüz kuruş gündelikle çalışırken biri gelip on dakika kazarsan yüz lira değerinde bir pırlanta ve zümrüt bulacaksın dese, 'on kuruş gündeliğimden kesilir' deyip gitmemek divanece bir bahanedir",
+     metin_id: sozler/21/makam-01/ikaz-05/c012..c015}
+  - {id: i5-cozum, ust: i5-temsil, tur: cozum,
+     etiket: "Aynen öyle de bağında nafakan için çalışıyorsun: farz namazı terk edersen bütün emeğinin meyvesi dünyevi, ehemmiyetsiz ve bereketsiz bir nafakaya münhasır kalır; dinlenme vaktini ruhun rahatı, kalbin nefesi olan namaza harcarsan bereketli dünya nafakasıyla beraber âhiret azığına iki manevi maden bulursun",
+     metin_id: sozler/21/makam-01/ikaz-05/c016..c018}
+  - {id: i5-maden, ust: p1, tur: hakikat, duzen: sutunlar, etiket: "İki manevi maden",
+     metin_id: [sozler/21/makam-01/ikaz-05/maden-01/c001, sozler/21/makam-01/ikaz-05/maden-01/c001/h1/c001, sozler/21/makam-01/ikaz-05/maden-02/c001..c002]}
+  - {id: maden-1, ust: i5-maden, tur: hakikat, etiket: "Birinci Maden",
+     alt: "Bağında yetiştirdiğin çiçekli ve meyveli her bitkinin, her ağacın tesbihinden güzel bir niyetle bir hisse alırsın (hâşiye: bu makam bir bağda bir zâta verilmiş derstir)",
+     metin_id: [sozler/21/makam-01/ikaz-05/maden-01/c001, sozler/21/makam-01/ikaz-05/maden-01/c001/h1/c001]}
+  - {id: maden-2, ust: i5-maden, tur: hakikat, etiket: "İkinci Maden", esma: [Rezzâk],
+     alt: "Bağın mahsulünden kim yese, hayvan ya da insan, inek ya da sinek, müşteri ya da hırsız, sana sadaka olur; şartı Rezzâk-ı Hakîki namına ve izni dairesinde tasarruf edip kendine O'nun malını O'nun mahlukatına dağıtan bir memur nazarıyla bakmak",
+     metin_id: sozler/21/makam-01/ikaz-05/maden-02/c001..c002}
+  - {id: i5-iflas, ust: p1, tur: hakikat,
+     etiket: "Namazı terk eden büyük zarar eder, emeğe şevk ve amele manevi kuvvet veren iki madenden mahrum kalıp iflas eder: ihtiyarladıkça bahçecilikten usanır, 'neme lazım, zaten gidiyorum' deyip tembelliğe düşer. Evvelki adam ise 'daha ziyade ibadetle helal çalışırım, kabrime daha çok ışık, âhiretime daha çok azık gönderirim' der",
+     metin_id: sozler/21/makam-01/ikaz-05/maden-02/c003..c012}
+  - {id: i5-gun, ust: p1, tur: vazife,
+     etiket: "Elhasıl: dünkü gün elinden çıktı, yarına senedin yok; hakiki ömrünü bulunduğun gün bil. Hiç değilse günün bir saatini ihtiyat akçesi gibi hakiki istikbal için kurulmuş bir âhiret sandukçası olan bir mescide ya da seccadeye at",
+     metin_id: sozler/21/makam-01/ikaz-05/maden-02/c013..c017}
+  - {id: i5-alem, ust: p1, tur: hakikat,
+     etiket: "Her yeni gün herkese yeni bir âlemin kapısıdır: namaz kılmazsan o günkü âlemin karanlık ve perişan gider, Âlem-i Misal'de aleyhine şahitlik eder; çünkü herkesin her gün bu âlemden hususi bir âlemi var, keyfiyeti onun kalbine ve ameline tabidir",
+     metin_id: sozler/21/makam-01/ikaz-05/maden-02/c018..c022}
+  - {id: i5-ayna, ust: i5-alem, tur: olgu, olgu: [aynanin-rengi, aynalarda-aks], ozellik: "ayna gösterdiğini kendi rengine ve düzgünlüğüne göre gösterir",
+     etiket: "Aynada görünen muhteşem saray aynanın rengine bakar: siyahsa siyah, kırmızıysa kırmızı görünür; şişesi düzgünse güzel, değilse çirkin gösterir, en nazik şeyleri kaba gösterir",
+     metin_id: sozler/21/makam-01/ikaz-05/maden-02/c023..c026}
+  - {id: i5-ayna-cozum, ust: i5-ayna, tur: cozum,
+     etiket: "Öyle de sen kalbinle, aklınla, amelinle, gönlünle kendi âleminin şeklini değiştirirsin; onu ya aleyhinde ya lehinde şahitlik ettirebilirsin",
+     metin_id: sozler/21/makam-01/ikaz-05/maden-02/c027..c028}
+  - {id: i5-nur, ust: p1, tur: hakikat, ayet: "Nûr 35", olgu: elektrik-lambalari, ozellik: "düğmeye dokununca karanlığı dağıtan lamba", esma: [Sâni', Celîl],
+     etiket: "Namaz kılıp o âlemin Sâni'-i Zülcelâl'ine yönelirsen sana bakan âlemin birden aydınlanır: namaz bir elektrik lambası, niyet onun düğmesine dokunmak gibi o âlemin karanlığını dağıtır; dünyanın karmakarışık değişme ve hareketlerinin hikmetli bir intizam, manidar bir kudret yazısı olduğunu gösterir; 'Allah göklerin ve yerin nurudur' âyetinden bir nuru kalbine serpip o günkü âlemini ışıklandırır, lehinde nuraniyetle şahitlik ettirir",
+     metin_id: sozler/21/makam-01/ikaz-05/maden-02/c029..c034}
+  - {id: i5-hurma, ust: p1, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "hurma çekirdeği ağacını icmalen taşır; çekirdekten ağaca nice mertebe",
+     etiket: "'Benim namazım nerede, o hakikat nerede' deme: hurma çekirdeği bir hurma ağacı gibi kendi ağacını tavsif eder, fark yalnız icmal ve tafsildedir; çekirdekten mükemmel ağaca kadar nice mertebe vardır",
+     metin_id: [sozler/21/makam-01/ikaz-05/maden-02/c035..c036, sozler/21/makam-01/ikaz-05/maden-02/c038]}
+  - {id: i5-hurma-cozum, ust: i5-hurma, tur: cozum,
+     etiket: "Öyle de senin ve benim gibi bir âminin namazı, hissetmese de, büyük bir velinin namazı gibi o nurdan bir hisse, o hakikatten bir sır taşır; namazın derecelerinde daha çok mertebe bulunur, ama hepsinde o nurani hakikatin esası vardır. Arapça bir salavatla biter",
+     metin_id: [sozler/21/makam-01/ikaz-05/maden-02/c037, sozler/21/makam-01/ikaz-05/maden-02/c039..c041]}
+
+  # İkinci Makam
+  - {id: p2, ust: kok, tur: hakikat, kisa: "Beş yara", etiket: "İkinci Makam: kalbin beş yarasına beş merhem",
+     metin_id: [sozler/21/makam-02/c001..c013, sozler/21/makam-02/vecih-01/c001..c023, sozler/21/makam-02/vecih-02/c001..c017, sozler/21/makam-02/vecih-03/c001..c027, sozler/21/makam-02/vecih-04/c001..c007, sozler/21/makam-02/vecih-04/merhem-01/c001..c019, sozler/21/makam-02/vecih-04/merhem-02/c001..c011, sozler/21/makam-02/vecih-05/c001..c041]}
+  - {id: m2-giris, ust: p2, tur: hakikat, ayet: "Mü'minûn 97-98",
+     etiket: "Ey vesvese hastası: vesvesen musibete benzer: ehemmiyet verdikçe şişer, vermezsen söner; büyük görürsen büyür, küçük görürsen küçülür; korkarsan ağırlaşır, korkmazsan hafifler; mahiyetini bilmezsen yerleşir, bilirsen gider. Cehil onu çağırır, ilim kovar: pek çok kısmından en sık görülen beş vechi anlatılır, belki şifa olur",
+     metin_id: sozler/21/makam-02/c002..c013}
+  - {id: m2-tablo, ust: p2, tur: hakikat, duzen: karsilastirma, kisa: "Vecih", etiket: "Beş vecih",
+     metin_id: [sozler/21/makam-02/vecih-01/c001..c023, sozler/21/makam-02/vecih-02/c001..c017, sozler/21/makam-02/vecih-03/c001..c027, sozler/21/makam-02/vecih-04/c001..c007, sozler/21/makam-02/vecih-04/merhem-01/c001..c019, sozler/21/makam-02/vecih-04/merhem-02/c001..c011, sozler/21/makam-02/vecih-05/c001..c036]}
+  - {id: v1, ust: m2-tablo, tur: hakikat, etiket: "Şetm hayali", metin_id: sozler/21/makam-02/vecih-01/c001..c023,
+     okunuslar: [{nazar: yara, etiket: "Şeytan önce şüphe atar, kalp kabul etmezse şetme döner, hayale çirkin hâtıralar tasvir eder; kalbe eyvah dedirtip ye'se düşürür. Vesveseli kalbinin Rabbine edepsizlik ettiğini sanır, dehşetli bir heyecanla huzurdan kaçıp gaflete dalmak ister", metin_id: sozler/21/makam-02/vecih-01/c001..c007},
+                 {nazar: merhem, etiket: "Telaş etme: gelen şetm değil tahayyüldür; küfrü tahayyül küfür olmadığı gibi şetmi tahayyül de şetm değildir, çünkü tahayyül hüküm değil, şetm hükümdür. O çirkin sözler kalbinin değil, kalbin ondan müteessir; kalbe yakın şeytani bir dokunuştan gelir. Vesvesenin zararı zarar vehmidir: şeytanın işini kendi kalbine mal edip zarara düşer, şeytanın istediği de odur", metin_id: sozler/21/makam-02/vecih-01/c008..c023}]}
+  - {id: v2, ust: m2-tablo, tur: hakikat, etiket: "Mana ve suret", metin_id: sozler/21/makam-02/vecih-02/c001..c017,
+     okunuslar: [{nazar: yara, etiket: "Manalar kalpten çıplak çıkar, hayalde suret giyer; hayal ehemmiyet verdiği şeylerin suretlerini yol üstüne bırakır, geçen manaya giydirir ya da bulaştırır. Temiz manalar pis suretlere temas eder ama onları giymez; vesveseli teması giymekle karıştırıp kalbim bozuldu der", metin_id: sozler/21/makam-02/vecih-02/c001..c009},
+                 {nazar: merhem, etiket: "Namazın zahirî tahareti batındaki necasetten bozulmadığı gibi mukaddes manaların pis suretlere komşuluğu zarar etmez: âyetleri tefekkür ederken bir hastalık ya da ihtiyaç duyguna dokunursa hayal ona uygun süfli suretler örer, manalar ortalarından geçer; zararı yalnız nazarı oraya hasretmek ve zarar sanmaktır", metin_id: sozler/21/makam-02/vecih-02/c010..c017}]}
+  - {id: v3, ust: m2-tablo, tur: hakikat, etiket: "Tedâi-yi efkâr", metin_id: sozler/21/makam-02/vecih-03/c001..c027,
+     okunuslar: [{nazar: yara, etiket: "Eşya arasında gizli münasebet ipleri bulunur ya da hayal onları bağlar: mukaddes bir şeyi görmek pis bir şeyi hatırlatır, zıtlık hayalde yakınlık sebebidir. Namazda, Kâbe karşısında âyetleri tefekkür ederken bu çağrışım seni en uzak rezil şeylere sevk eder; uyanınca telaş etmeden dön, ehemmiyet verirsen hayali bir hastalık olur, kalbî değil; şeytan bu madeni çok işletir", metin_id: sozler/21/makam-02/vecih-03/c001..c017},
+                 {nazar: merhem, etiket: "Fikirlerin çağrışımı ekseriya ihtiyarsızdır, mesuliyeti yoktur; komşuluk var, temas ve karışma yok, düşüncelerin keyfiyeti birbirine geçmez: şeytanla ilham meleğinin kalbin yanlarında komşuluğu, facirlerle iyilerin bir meskende durması zarar vermediği gibi; kasten olmazsa ya da zarar sanıp ziyade meşgul olunmazsa zarar vermez. Bazen kalp yorulur, fikir eğlenmek için rastgele bir şeyle meşgul olur, şeytan fırsat bulur", metin_id: sozler/21/makam-02/vecih-03/c018..c027}]}
+  - {id: v4, ust: m2-tablo, tur: hakikat, etiket: "Amelin en iyisini aramak",
+     metin_id: [sozler/21/makam-02/vecih-04/c001..c007, sozler/21/makam-02/vecih-04/merhem-01/c001..c019, sozler/21/makam-02/vecih-04/merhem-02/c001..c011],
+     okunuslar: [{nazar: yara, etiket: "Takva sanıp amelin en iyi suretini aradıkça vesvese şiddetlenir: evlayı ararken harama düşer, bir sünneti ararken bir vacibi terk eder; 'amelim sahih oldu mu' deyip iade eder, ye'se düşer", metin_id: sozler/21/makam-02/vecih-04/c001..c007},
+                 {nazar: merhem, etiket: "Birinci merhem: bu vesvese, iyilik ve kötülüğü eşyada zatî sayan Mutezile'ye layıktır; Ehl-i Sünnet'e göre emirle güzellik, nehiyle çirkinlik olur, mükellefin bilgisine bakar, âhirete bakan yüzdedir: şeriatın zahirine uyan amelde 'sahih oldu mu' deme, 'kabul oldu mu' de, gururlanma. İkinci merhem: dinde zorluk yok, dört mezhep haktır; kusurunu görüp istiğfar etmek ameli güzel görüp gurura düşmekten evladır. Şeytana de: bu hâl dindeki kolaylığa aykırı bir zorluktur, amelim bir hak mezhebe uyar, bana yeter; aczimi itiraf edip istiğfarla rahmete sığınmama vesiledir", metin_id: [sozler/21/makam-02/vecih-04/merhem-01/c001..c019, sozler/21/makam-02/vecih-04/merhem-02/c001..c011]}]}
+  - {id: v5, ust: m2-tablo, tur: hakikat, etiket: "Îmânî meselelerde şüphe", olgu: [deniz, gunes], ozellik: "denizin yerinde durduğu ve güneşin batıp doğacağı, zatında aksi mümkünken, yakinen bilinir",
+     metin_id: sozler/21/makam-02/vecih-05/c001..c036,
+     okunuslar: [{nazar: yara, etiket: "Vesveseli bazen hayal ettiği şüpheyi aklına girmiş, vehmettiği şüpheyi îmâna zarar veren bir şek, tasavvurunu aklî tasdik, küfre dair bir şeyi tefekkürünü küfür sanır; şeytani telkinlerden ürkerek 'kalbim bozuldu' der; bu hâller ihtiyarsız olduğundan ıslah edemeyip ye'se düşer", metin_id: sozler/21/makam-02/vecih-05/c001..c010},
+                 {nazar: merhem, etiket: "Küfrü hayal ve vehmetmek küfür, dalaleti tasavvur ve tefekkür etmek dalalet değildir: bunlar aklın tasdikinden ve kalbin iz'anından ayrıdır, bir derece serbesttir, teklif altına girmez; ama lüzumsuz tekrarla yerleşirse ya da tarafsızlık adına muhalif tarafı iltizam ede ede hakiki bir şüphe doğabilir. En mühimi zatî imkânla zihnî imkânı karıştırmaktır: Karadeniz'in şu dakika yere batması, güneşin yarın doğmaması zatında mümkündür, yakinimizi bozmaz; dünya hayatının batışına ve âhiret hayatının doğuşuna zatî imkân cihetinden gelen vehimler de îmânî yakîne zarar vermez; delilden doğmayan ihtimalin ehemmiyeti yoktur", metin_id: sozler/21/makam-02/vecih-05/c011..c036}]}
+  - {id: m2-soru, ust: p2, tur: soru, etiket: "Mü'minlere bu kadar zararlı ve sıkıntılı vesvese hangi hikmete binaen bela olmuş?", metin_id: sozler/21/makam-02/vecih-05/c037}
+  - {id: m2-hikmet, ust: m2-soru, tur: hakikat, esma: [Hakîm, Rahîm],
+     etiket: "İfrata varmamak ve galebe çalmamak şartıyla vesvesenin aslı uyanıklığa sebep, araştırmaya davetçi, ciddiyete vesiledir; lakaytlığı atar, gevşekliği def eder. Bu yüzden Hakîm-i Mutlak bu imtihan yurdunda, bu yarış meydanında vesveseyi şeytanın eline bir teşvik kamçısı olarak vermiş; ziyade incitirse Hakîm-i Rahîm'e şikâyet edip Allah'a sığınmalı",
+     metin_id: sozler/21/makam-02/vecih-05/c038..c041}

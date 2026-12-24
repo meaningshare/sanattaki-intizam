@@ -1,0 +1,58 @@
+id: ayet.fatir.1
+tur: ayet
+
+ad:
+  tr: "Melekleri kanatlı elçiler kılan"
+  en: "Who made the angels messengers with wings"
+
+oz:
+  tr: >-
+    Hamd, gökleri ve yeri yaratan, melekleri ikişer, üçer, dörder kanatlı elçiler kılan Allah'adır; O her şeye kadirdir.
+  en: >-
+    Praise be to God, Originator of the heavens and earth, who made the angels messengers with wings in twos, threes and fours; He has power over all things.
+
+sure:
+  numara: 35
+  ad: Fâtır
+
+ayetler:
+  baslangic: 1
+  bitis: 1
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin cüz'î hâdiseden küllî kudrete götürdüğünü söylediği söz ve fezleke (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "melekleri ikişer, üçer, dörder kanatlı elçiler kılan"
+    arapca: ['35:1:6-13']
+  - meal: "Doğrusu Allah, her şeye Kadir olandır"
+    arapca: ['35:1:19-24']
+
+konu: [gök, tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, gökleri ve yeri süsleyip nimetlerle donatan Fâtır'ın, yerdeki insan, hayvan ve kuşlara uçma cihazları verdiği gibi göklerin sakinleri olan meleklere de yıldızlarda gezmek için kanat verdiğini söyler: sineğe meyveden meyveye, serçeye ağaçtan ağaca uçma kanadı veren, Zühre'den Müşteri'ye uçacak kanatları da verir; bu cüz'î hâdise küllî bir kudreti gösterir ve 'Allah her şeye kadirdir' fezlekesiyle tespit edilir.
+    metin_id: sozler/25/sule-02/nur-02/nukte-09/c020..c025
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Dokuzuncu Nükte).

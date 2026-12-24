@@ -1,0 +1,83 @@
+id: hadis.agaclar
+tur: hadis
+
+ad:
+  tr: Ağaçlar
+  en: Trees
+
+oz:
+  tr: Ağaçlar Resûl-i Ekrem'in emrini insanlar gibi dinledi; yerinden çıkıp geldi, konuştu, ayrılığına ağladı.
+  en: Trees heeded the Noble Messenger's command as people do; they came, spoke and wept at his absence.
+
+risale_yeri:
+  eser: Mektubat
+  bolum: Ondokuzuncu Mektûb › Mu'cizât-ı Ahmediye › Dokuzuncu ve Onuncu İşâret
+  metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/c001..c007
+
+vecheler:
+  - id: emre-uyup-hareket-etmesi
+    ad: Emre uyup hareket etmesi
+    oz:
+      tr: Yerinden çıkıp geldi, birleşip perde oldu, ikiye ayrılıp yol verdi.
+      en: It left its place and came, joined to form a screen, and split to make way.
+    yerler:
+      - {bolum: Birinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-01/c001..c007, sunnah: [ibnmajah:4028]}
+      - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021}
+      - {bolum: Üçüncü Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-03/c001..c015}
+      - {bolum: Dördüncü Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c001..c010, sunnah: [ibnmajah:339]}
+      - {bolum: Beşinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-05/c001..c005}
+      - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
+      - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005, sunnah: [bukhari:3859]}
+      - {bolum: Sekizinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-08/c001..c011, sunnah: [tirmidhi:3628]}
+    olgular: [{olgu: agaclarin-hareketi, ozellik: "Ağaç kökleriyle yerinde durur; burada yerinden çıkıp geldi, Hak'tan izin isteyip selâm verdi, ikiye ayrılıp yol verdi.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan istedi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c003}, {isimler: [celil], ifade: "Zât-ı Zülcelâl’e kasem ederim", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-04/c009}]}]
+  - id: konusmasi
+    ad: Konuşması
+    oz:
+      tr: Şehâdet etti, selâm verdi, cinlerin gelişini haber verdi.
+      en: It bore witness, gave greeting, and announced the coming of the jinn.
+    yerler:
+      - {bolum: İkinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-02/c001..c021}
+      - {bolum: Altıncı Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c001..c003}
+      - {bolum: Yedinci Misâl, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-07/c001..c005, sunnah: [bukhari:3859]}
+    olgular: [{olgu: ses, ozellik: "Ağaçtan konuşma sesi çıkmaz; burada şehâdet etti, selâm verdi.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak’tan istedi", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-09/misal-06/c003}]}]
+
+  - id: diregin-aglamasi
+    ad: Kuru direğin ağlaması
+    oz:
+      tr: Minbere geçince dayandığı kuru hurma direği inleyerek ağladı; eli değince sustu.
+      en: When he moved to the pulpit, the dry palm trunk he leaned on wept aloud until he touched it.
+    yerler:
+      - {bolum: Onuncu İşâret, metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c001..c020, sunnah: [bukhari:3583, bukhari:3585, ibnmajah:1415, ibnmajah:1414]}
+    olgular: [{olgu: ses, ozellik: "Kuru direk ses çıkarmaz; burada zikr-i İlâhî'den ayrıldığı için inleyerek ağladı, eli değince sustu.", rol: dayanak, esma: [{isimler: [allah], ifade: "zikr‑i İlâhî’nin", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c021}]}]
+
+kavramlar: [canlilar]
+
+kaynaklar: [nursi_kulliyat, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-09'
+
+dogrulama_notlari:
+  - >-
+    Veçhelere bölüş ekip okumasıdır: İşâret bu hâdiseleri "ağaçların insanlar gibi emrini dinlemeleri ve
+    yerinden kalkıp yanına geldikleridir" diye tanımlar (isaret-09/c001); misaller çeşitlerine göre
+    toplandı (K-038).
+  - >-
+    sunnah.com kimlikleri (K-062) sunnah.com sayfalarında ravi ve hâdise misâlle karşılaştırılarak
+    yazıldı; metin ve dereceler API anahtarı gelince hadis_al.py ile alınacak.
+  - >-
+    İkinci Misâl (İbn Ömer, Büreyde) ve Altıncı Misâl (Ya'lâ) için kimlik yazılmadı: İbn Ömer'in ve
+    Ya'lâ'nın rivayetleri sunnah.com'da yalnız Mişkâtü'l-Mesâbîh'te bulundu; sonraki bir derleme olduğu
+    için danışmanın kararıyla çıkarıldı (2026-12-09).
+  - >-
+    Dördüncü Misâl: Üsâme'nin rivayeti bulunamadı; metnin aynı hâdiseyi haber verdiğini söylediği Ya'lâ
+    İbn Mürre'nin rivayeti yazıldı (ibnmajah:339, iki küçük hurma ağacının birleşmesi).
+  - >-
+    Üçüncü Misâl: Hz. Câbir'in rivayeti sunnah.com'da birleşik "Sahih Muslim 3006-3014" kaydında
+    (https://sunnah.com/muslim/55/94); API kimliği bilinmediği için yazılmadı. Beşinci Misâl'de metin
+    bir hadis kitabı değil İbn Fûrek'in haberini anıyor; sunnah.com'da aranmadı.
+  - >-
+    Onuncu İşâret: İbn Ömer (bukhari:3583), Câbir, hâmile deve gibi inleme (bukhari:3585), Enes
+    (ibnmajah:1415), Übeyy İbn Kâ'b, direğin yarılması (ibnmajah:1414). Sehl İbn Sa'd'ın rivayeti için
+    kimlik yazılmadı.

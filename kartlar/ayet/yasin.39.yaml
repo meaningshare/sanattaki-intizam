@@ -1,0 +1,58 @@
+id: ayet.yasin.39
+tur: ayet
+
+ad:
+  tr: "Kuru hurma dalı gibi ay"
+  en: "The moon like an old date stalk"
+
+oz:
+  tr: >-
+    Ay için sonunda kuru bir hurma dalına döneceği konaklar tayin edilmiştir.
+  en: >-
+    Stations have been ordained for the moon until it returns like an old date stalk.
+
+sure:
+  numara: 36
+  ad: Yâsîn
+
+ayetler:
+  baslangic: 39
+  bitis: 39
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Üçüncü Nokta'nın açıkladığı teşbih (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "kuru bir hurma dalına"
+    arapca: ['36:39:6-7']
+  - meal: "konaklar"
+    arapca: ['36:39:3']
+
+konu: [gök, nizam]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Üçüncü Nokta: 'kel-urcûni'l-kadîm' kelimesi latif bir üslup gösterir; Ay'ın bir menzili Süreyyâ yıldızlarının dairesidir; hilâl vaktindeki Ay eskimiş beyaz hurma dalına benzetilir; gök perdesinin ardında bir ağaç varmış da beyaz, sivri, nurani bir dalı perdeyi yırtıp başını çıkarmış, Süreyyâ onun salkımı, yıldızlar meyveleri olmuş gibi hurmayla geçinen çöl ehline gösterilir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-03/c068..c072
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

@@ -1,0 +1,132 @@
+# Korpus kaydı (K-022)
+#
+# Projenin okuduğu dış kaynakların listesi: nereden, hangi sürüm, hangi lisansla geldiği.
+# Ham dosyalar depoya girmez; `python araclar/korpus_indir.py` onları veri/korpus/<ad>/ altına
+# (sunucuda NIZAM_VERI altına) indirir ve sha256 ile doğrular. Veritabanı (araclar/vt_derle.py)
+# yalnız buradaki kaynakları okur.
+#
+# Alanlar
+#   edinim : otomatik (betik indirir) | elle (lisans formu vb.; dosya elle konur)
+#            | depoda (dosya zaten depodadır) | api (anahtarla API'den; anahtar yoksa atlanır)
+#   sha256 : sabitlenmiş özet. İndirilen dosya farklıysa indirici durur: kaynak değişmiş demektir,
+#            elle incelenir ve özet bilerek güncellenir (--guncelle). null: ilk indirmede yazılacak.
+#   yayin  : evet → yayınlanan veritabanına (GitHub Pages) girebilir; hayir → yalnız yerelde.
+#
+# Yeni korpus eklemek bir karar günlüğü kaydı gerektirir.
+
+korpuslar:
+
+  tanzil-uthmani:
+    baslik: Tanzil Kur'an metni (Osmanlı imlası, Hafs)
+    tur: kuran_metni
+    edinim: otomatik
+    url: https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&agree=true
+    yedek_url: http://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&agree=true
+    dosya: quran-uthmani.txt
+    bicim: tanzil_txt2
+    sha256: bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8
+    lisans: CC BY 3.0; yalnız birebir kopya, metin değiştirilemez
+    lisans_url: https://tanzil.net/docs/text_license
+    atif: Tanzil Project (https://tanzil.net)
+    yayin: evet
+    not: >-
+      Kur'an'ın tam metni: arama, keşif yöntemleri ve quran.ai önbelleğinin çapraz denetimi için.
+      Slaytlarda görünen metin şimdilik quran.ai önbelleğidir (K-017). Tanzil, 1. ayetin başına
+      besmeleyi ekler (Fâtiha ve Tevbe dışında); veritabanında metne dokunulmaz, besmele ayrı
+      bir alanla işaretlenir.
+
+  quran-ai-onbellek:
+    baslik: quran.ai Kur'an metni önbelleği (ar-uthmani-hafs)
+    tur: kuran_metni
+    edinim: depoda
+    dosya: kaynaklar/kuran-metni.yaml
+    bicim: kuran_metni_yaml
+    lisans: quran.ai / quran.com; ayet kartlarının ayetleri, Claude oturumunda fetch_quran ile alınır
+    lisans_url: https://quran.ai
+    atif: quran.ai (quran.com verisi)
+    yayin: evet
+    not: Yalnız kartlardaki ayetler. Slaytların Arapça metni buradan gelir (K-017).
+
+  quran-ai-diyanet:
+    baslik: Diyanet İşleri Başkanlığı meali, kart ayetleri (quran.ai, tr-diyanet)
+    tur: meal
+    edinim: depoda
+    dosya: kaynaklar/meal-diyanet.yaml
+    bicim: meal_yaml
+    lisans: Diyanet İşleri Başkanlığı, Kur'an-ı Kerim Meâli; quran.ai (quran.com, çeviri 77) üzerinden, ayet seçkisi
+    lisans_url: https://quran.com
+    atif: Diyanet İşleri Başkanlığı, Kur'an-ı Kerim Meâli (quran.ai, tr-diyanet)
+    yayin: evet
+    not: >-
+      Projenin Türkçe meali (K-025). Yalnız kartlardaki ayetler; Claude oturumunda fetch_translation
+      ile alınır. Bu baskı birbirine bağlı ayetleri tek cümleyle çevirir ve cümleyi her ayete yazar.
+
+  tanzil-tr-diyanet:
+    baslik: Diyanet İşleri meali, tam metin (Tanzil, tr.diyanet)
+    tur: meal
+    edinim: otomatik
+    url: https://tanzil.net/trans/?transID=tr.diyanet&type=txt-2
+    yedek_url: http://tanzil.net/trans/?transID=tr.diyanet&type=txt-2
+    dosya: tr.diyanet.txt
+    bicim: tanzil_txt2
+    sha256: a9be7b4f291d8cf6f72dbd22dbc4b58f4716c137e56dbdc562aee3fc8c4bc4af
+    lisans: Tanzil çevirileri yalnız ticari olmayan kullanım içindir; herkese açık yeniden yayım izne bağlı
+    lisans_url: https://tanzil.net/trans/
+    atif: Diyanet İşleri; Tanzil Project (https://tanzil.net)
+    yayin: hayir
+    not: >-
+      Mealin tamamı: Türkçe tam metin arama ve keşif yöntemleri için, yalnız yerelde ve sunucuda.
+      Yayınlanan veritabanına girmez. quran.ai seçkisiyle karşılaştırılır (aynı baskı mı?).
+
+  sunnah-com:
+    baslik: sunnah.com hadis koleksiyonları (Arapça ve İngilizce, dereceleriyle)
+    tur: hadis
+    edinim: api
+    url: https://api.sunnah.com/v1/
+    anahtar_degiskeni: SUNNAH_API_KEY
+    koleksiyonlar: [bukhari, muslim, abudawud, tirmidhi, nasai, ibnmajah, malik, ahmad, darimi]
+    koleksiyon_adlari: [bukhari, muslim, nasai, abudawud, tirmidhi, ibnmajah, malik, ahmad, darimi,
+                        ibnkhuzayma, ibnhibban, hakim, abdurrazzaq, ibnabishayba, daraqutni, bayhaqi,
+                        nasaikubra, adab, shamail, nawawi40, riyadussalihin, mishkat, bulugh, forty,
+                        hisn, virtues]
+    dosya: koleksiyonlar
+    bicim: sunnah_jsonl
+    lisans: >-
+      sunnah.com: toplu kopyalama ve bütün kitapların başka sitelerde yayımı yasak; veri anlık görüntüsü
+      için API; tek tek hadisler öğretim ve sunum amacıyla alıntılanabilir
+    lisans_url: https://sunnah.com/about
+    atif: sunnah.com
+    yayin: hayir
+    not: >-
+      Hadis kaynağı sunnah.com (K-024). API anahtarı github.com/sunnah-com/api üzerinden istenir;
+      SUNNAH_API_KEY ortam değişkeninde durur, depoya yazılmaz. Anahtar yoksa atlanır. Kimlik
+      sunnah.com'un 'koleksiyon:numara' biçimidir (ör. bukhari:3583). Türkçe çeviri yoktur.
+
+  sunnah-com-secki:
+    baslik: sunnah.com, kartların andığı hadisler
+    tur: hadis
+    edinim: depoda
+    dosya: kaynaklar/hadis-metni.yaml
+    bicim: hadis_yaml
+    lisans: sunnah.com; tek tek hadisler, öğretim ve sunum amacıyla, kaynağıyla
+    lisans_url: https://sunnah.com/about
+    atif: sunnah.com
+    yayin: evet
+    not: araclar/hadis_al.py ile alınır (SUNNAH_API_KEY gerekir); elle yazılmaz.
+
+  qac-morfoloji:
+    baslik: Quranic Arabic Corpus, morfoloji (v0.4)
+    tur: kuran_morfoloji
+    edinim: elle
+    url: https://corpus.quran.com/download/
+    dosya: quranic-corpus-morphology-0.4.txt
+    bicim: qac_04
+    sha256: null
+    lisans: GNU GPL; yalnız birebir kopya, atıf ve corpus.quran.com bağlantısı zorunlu
+    lisans_url: https://corpus.quran.com/license.jsp
+    atif: Kais Dukes, The Quranic Arabic Corpus (https://corpus.quran.com)
+    yayin: hayir
+    not: >-
+      İndirme e-posta formuyla yapıldığı için otomatik değildir. Dosya bir kez indirilip
+      veri/korpus/qac-morfoloji/ (sunucuda D:\nizam\veri\korpus\qac-morfoloji\) altına konur.
+      Kelime, kök ve lemma tablosu; yemin ve davet kalıplarının biçimbilimsel denetimi bunu kullanır.

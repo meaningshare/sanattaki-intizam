@@ -1,0 +1,62 @@
+id: yasa.newton-ucuncu-yasasi
+tur: yasa
+
+ad:
+  tr: "Newton'un üçüncü yasası (etki-tepki)"
+  en: "Newton's third law (action and reaction)"
+
+denklem:
+  latex: '\vec F_{12} = -\vec F_{21}'
+  aciklama: >-
+    F₁₂: 1. cismin 2. cisme uyguladığı kuvvet; F₂₁: 2. cismin 1. cisme uyguladığı kuvvet. İkisi
+    eşit büyüklükte, zıt yönde ve farklı cisimlere etki eder.
+
+oz:
+  tr: >-
+    İki cisim birbirine her zaman eşit büyüklükte ve zıt yönde kuvvet uygular.
+  en: >-
+    Two bodies always exert forces on each other that are equal in magnitude and opposite in
+    direction.
+
+etiketler:
+  alan: [mekanik]
+  statu: temel_ilke
+  olcek: [organizma, gezegen]
+  kalip: [simetri_korunum]
+
+calisma_prensibi: >-
+  Buz üstünde birbirini iten iki patenci eşit büyüklükte kuvvetle itilir; hafif olan daha hızlı
+  geri kayar. Kuvvetler eşittir, ivmeler kütleyle ters orantılıdır. Etki ve tepki ayrı cisimlere
+  etki ettiği için birbirini götürmez. Yasanın sonucu momentumun korunumudur: dışarıdan kuvvet
+  almayan bir sistemin toplam momentumu değişmez.
+
+gecerlilik: >-
+  Temas kuvvetlerinde ve durgun cisimler arasında tam geçerlidir. Uzaktan etkileşen ve hızla
+  hareket eden yüklerde etkileşim sonlu hızla yayıldığından iki kuvvet anlık olarak eşit
+  olmayabilir; momentumun korunumu ancak alanın taşıdığı momentum da hesaba katılınca sağlanır.
+
+kesif:
+  kim: ["Isaac Newton"]
+  yil: 1687
+  nasil: >-
+    Newton, Principia'da (1687) üçüncü kanunu her etkiye eşit ve zıt bir tepki karşılık gelir diye
+    yazdı ve çarpışma deneyleriyle destekledi.
+
+kullanim:
+  - "Roket ve jet motorları (dışarı atılan gazın tepkisi)"
+  - "Yürüme ve yüzme (zemine ve suya uygulanan kuvvetin tepkisi)"
+  - "Silahların geri tepmesi ve çarpışma analizleri"
+
+kavramlar: []
+
+kaynaklar: [newton1687, feynman1963]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-08'
+
+dogrulama_notlari:
+  - >-
+    Danışman açtı (K-011, K-036); öğrenci gözden geçirecek.
+  - >-
+    Kaynakçadaki ilgili girdilerin cilt/sayfa bilgileri orijinallerinden eklenecek.

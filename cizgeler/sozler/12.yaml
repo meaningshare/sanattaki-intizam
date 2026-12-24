@@ -1,0 +1,136 @@
+# Çizge (K-072): Onikinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-21). Etiketler ekip sözüdür, alıntı değildir.
+# Kolları metin kendisi ilan eder: "Dört Esâs". İlk üç esas hikmet-i felsefe ile Hikmet-i Kur'âniye'nin muvâzenesidir;
+# iki sütuna ayırış ve satırların adları ekibin tertibidir.
+id: cizge.sozler.12
+bolum: sozler/12
+ad: {tr: "Onikinci Söz", en: "The Twelfth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: adalet-ibadet, ifade: "a'zam‑ı mahlûkata da ibâdete tenezzül etmez", metin_id: sozler/12/esas-02/c011, dugum: e2-ibadet}
+  - {maksad: nubuvvet, ifade: "bir mu'cize-i risaletidir; nübüvvetini cin ve inse gösterdi", metin_id: sozler/12/esas-04/temsil-02/c051, dugum: e4-mucize}
+nazarlar:
+  - {id: felsefe, ad: "Hikmet-i felsefe", metin_id: sozler/12/c003}
+  - {id: kuran, ad: "Hikmet-i Kur'âniye", metin_id: sozler/12/c003}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Bakara 269",
+     etiket: "Kur'an'ın kudsî hikmeti ile felsefe hikmetinin muvâzenesi, Kur'an'ın şahsî ve içtimaî hayata verdiği terbiye ve bütün kelâmlar üstündeki yüceliği: dört esas",
+     metin_id: sozler/12/c002..c004}
+
+  # Birinci Esâs: kâinata bakış
+  - {id: esas-1, ust: kok, tur: hakikat, kisa: "Kâinata bakış", etiket: "Hikmet-i Kur'âniye ile hikmet-i fenniyenin farkı",
+     metin_id: sozler/12/esas-01/c001..c048}
+  - {id: e1-temsil, ust: esas-1, tur: temsil, duzen: karsilastirma, kisa: "Temsilde",
+     etiket: "Dindar ve san'atkâr bir hâkim Kur'an'ı her hakikatine işaret eden cevherlerle yazdırdı; bir ecnebi feylesofa ve bir müslüman âlime gösterip hikmetine dair birer eser istedi",
+     metin_id: sozler/12/esas-01/c001..c011}
+  - {id: e1-bakis, ust: e1-temsil, tur: temsil, etiket: "Neyle uğraştı", metin_id: sozler/12/esas-01/c012..c024,
+     okunuslar: [{nazar: felsefe, etiket: "Arapça bilmez, kitap olduğunu bilmez; mühendis, ressam, kimyager, cevherci olarak harflerin nakışlarını ve cevherlerin hassalarını yazdı, manaya hiç ilişmedi", metin_id: sozler/12/esas-01/c012..c020},
+                 {nazar: kuran, etiket: "Kitab-ı Mübîn olduğunu anladı; süslerle uğraşmadı, nakışların perdesi altındaki kudsî hakikatleri anlatan güzel bir tefsir yazdı", metin_id: sozler/12/esas-01/c021..c024}]}
+  - {id: e1-hukum, ust: e1-temsil, tur: temsil, etiket: "Hâkim'in hükmü", metin_id: sozler/12/esas-01/c025..c034,
+     okunuslar: [{nazar: felsefe, etiket: "Hakiki hikmetini yazmamış, manasız nakış sanıp tahkir etmiş: eseri başına vuruldu, huzurdan çıkarıldı", metin_id: sozler/12/esas-01/c026..c030},
+                 {nazar: kuran, etiket: "'İşte hikmet budur' dendi; her harfine karşılık on altın verildi", metin_id: sozler/12/esas-01/c031..c034}]}
+  - {id: e1-cozum, ust: esas-1, tur: cozum, duzen: karsilastirma, kisa: "Hakikatte",
+     etiket: "Süslü Kur'an bu san'atlı kâinat, hâkim Hakîm-i Ezelî; ecnebi felsefe ve hükemâsı, öteki Kur'an ve şâkirdleri",
+     esma: [Hakîm], metin_id: sozler/12/esas-01/c035..c039}
+  - {id: e1-nazar, ust: e1-cozum, tur: cozum, etiket: "Bakışı", metin_id: [sozler/12/esas-01/c040..c042, sozler/12/esas-01/c044..c046],
+     okunuslar: [{nazar: felsefe, etiket: "Mevcudata 'mânâ-yı ismî' ile, kendi hesabına bakar: 'Ne güzel yapılmış' yerine 'Ne güzeldir' der", metin_id: sozler/12/esas-01/c044..c046},
+                 {nazar: kuran, etiket: "Kâinat Kur'an'ının müfessiri; mevcudata 'mânâ-yı harfî' ile, Sâni' hesabına bakar: 'Ne güzel yapılmış, Sâni'inin cemâline ne güzel delalet ediyor'", esma: [Sâni'], metin_id: sozler/12/esas-01/c040..c042}]}
+  - {id: e1-netice, ust: e1-cozum, tur: netice, etiket: "Neticesi", metin_id: [sozler/12/esas-01/c043, sozler/12/esas-01/c047..c048],
+     okunuslar: [{nazar: felsefe, etiket: "Kâinatı tahkir edip kendinden şikâyetçi eder; dinsiz felsefe hakikatsiz bir safsatadır", metin_id: sozler/12/esas-01/c047..c048},
+                 {nazar: kuran, etiket: "Kâinatın hakiki güzelliğini gösterir", metin_id: sozler/12/esas-01/c043}]}
+
+  # İkinci Esâs: şahsî hayat
+  - {id: esas-2, ust: kok, tur: hakikat, kisa: "Şahsî hayat", etiket: "Şahsî hayata verdiği ahlâk terbiyesi", metin_id: sozler/12/esas-02/c001..c016}
+  - {id: e2, ust: esas-2, tur: hakikat, duzen: karsilastirma, kisa: "Tilmiz", etiket: "İki hikmetin terbiyesi iki tilmizin muvâzenesiyle anlaşılır",
+     metin_id: sozler/12/esas-02/c002..c016}
+  - {id: e2-ibadet, ust: e2, tur: hakikat, etiket: "İbadeti", metin_id: [sozler/12/esas-02/c002..c004, sozler/12/esas-02/c011..c012],
+     okunuslar: [{nazar: felsefe, etiket: "Menfaati için en hasis şeye ibadet eden zelil bir firavun; her menfaatli şeyi kendine Rab tanır", metin_id: sozler/12/esas-02/c002..c004},
+                 {nazar: kuran, etiket: "Aziz bir abd: en büyük mahlûka bile ibadete tenezzül etmez, Cennet'i bile ibadetin gayesi yapmaz", metin_id: sozler/12/esas-02/c011..c012}]}
+  - {id: e2-tavir, ust: e2, tur: hakikat, etiket: "Tavrı", metin_id: [sozler/12/esas-02/c005..c007, sozler/12/esas-02/c013],
+     okunuslar: [{nazar: felsefe, etiket: "İnatçı ve dik başlı; ama bir lezzet için her zilleti kabul eder, şeytan gibi şahısların ayağını öper", metin_id: sozler/12/esas-02/c005..c007},
+                 {nazar: kuran, etiket: "Mütevazi, selim, halim; ama Fâtır'ından başkasına O'nun izni dışında boyun eğmez", esma: [Fâtır], metin_id: sozler/12/esas-02/c013}]}
+  - {id: e2-kuvvet, ust: e2, tur: hakikat, etiket: "Gücü", metin_id: [sozler/12/esas-02/c008..c009, sozler/12/esas-02/c014],
+     okunuslar: [{nazar: felsefe, etiket: "Zorba ve mağrur; ama kalbinde dayanak noktası bulamadığından özünde âciz", metin_id: sozler/12/esas-02/c008..c009},
+                 {nazar: kuran, etiket: "Fakir ve zayıf olduğunu bilir; ama Mâlik-i Kerîm'in sakladığı âhiret serveti ile müstağni, Seyyidinin sonsuz kudretine dayandığı için güçlü", esma: [Mâlik, Kerîm], metin_id: sozler/12/esas-02/c014}]}
+  - {id: e2-gaye, ust: e2, tur: hakikat, etiket: "Gayesi", metin_id: [sozler/12/esas-02/c010, sozler/12/esas-02/c015],
+     okunuslar: [{nazar: felsefe, etiket: "Nefsin ve midenin hevesini doyurmak; şahsî menfaatini kavmî menfaat içinde arayan dessas bir bencil", metin_id: sozler/12/esas-02/c010},
+                 {nazar: kuran, etiket: "Yalnız Allah rızası ve fazilet için çalışır", metin_id: sozler/12/esas-02/c015}]}
+
+  # Üçüncü Esâs: içtimaî hayat
+  - {id: esas-3, ust: kok, tur: hakikat, kisa: "İçtimaî hayat", etiket: "İnsanın içtimaî hayatına verdiği terbiye", metin_id: sozler/12/esas-03/c001..c021}
+  - {id: e3, ust: esas-3, tur: hakikat, duzen: karsilastirma, kisa: "Esas", etiket: "Her esasın kendi şe'ni, yani kendi tabiatından doğan bir neticesi var",
+     metin_id: sozler/12/esas-03/c002..c021}
+  - {id: e3-istinad, ust: e3, tur: hakikat, etiket: "Dayanak", metin_id: [sozler/12/esas-03/c002, sozler/12/esas-03/c007, sozler/12/esas-03/c012, sozler/12/esas-03/c017],
+     okunuslar: [{nazar: felsefe, etiket: "Kuvvet; şe'ni saldırı", metin_id: [sozler/12/esas-03/c002, sozler/12/esas-03/c007]},
+                 {nazar: kuran, etiket: "Hak; şe'ni ittifak", metin_id: [sozler/12/esas-03/c012, sozler/12/esas-03/c017]}]}
+  - {id: e3-hedef, ust: e3, tur: hakikat, etiket: "Hedef", metin_id: [sozler/12/esas-03/c003, sozler/12/esas-03/c008, sozler/12/esas-03/c013, sozler/12/esas-03/c018],
+     okunuslar: [{nazar: felsefe, etiket: "Menfaat; her arzuya yetmediği için şe'ni boğuşmak", metin_id: [sozler/12/esas-03/c003, sozler/12/esas-03/c008]},
+                 {nazar: kuran, etiket: "Fazilet ve Allah rızası; şe'ni dayanışma", metin_id: [sozler/12/esas-03/c013, sozler/12/esas-03/c018]}]}
+  - {id: e3-dustur, ust: e3, tur: hakikat, etiket: "Hayat düsturu", metin_id: [sozler/12/esas-03/c004, sozler/12/esas-03/c009, sozler/12/esas-03/c014, sozler/12/esas-03/c019],
+     okunuslar: [{nazar: felsefe, etiket: "Mücadele; şe'ni çarpışmak", metin_id: [sozler/12/esas-03/c004, sozler/12/esas-03/c009]},
+                 {nazar: kuran, etiket: "Yardımlaşma; şe'ni birbirinin imdadına yetişmek", metin_id: [sozler/12/esas-03/c014, sozler/12/esas-03/c019]}]}
+  - {id: e3-rabita, ust: e3, tur: hakikat, etiket: "Cemaatlerin bağı", metin_id: [sozler/12/esas-03/c005, sozler/12/esas-03/c010, sozler/12/esas-03/c015, sozler/12/esas-03/c020],
+     okunuslar: [{nazar: felsefe, etiket: "Irkçılık, menfi milliyet; başkasını yutarak beslendiği için şe'ni saldırı", metin_id: [sozler/12/esas-03/c005, sozler/12/esas-03/c010]},
+                 {nazar: kuran, etiket: "Din, meslek ve vatan bağı; dinin şe'ni kardeşlik ve birbirini çekmek", metin_id: [sozler/12/esas-03/c015, sozler/12/esas-03/c020]}]}
+  - {id: e3-semere, ust: e3, tur: hakikat, etiket: "Meyvesi", metin_id: [sozler/12/esas-03/c006, sozler/12/esas-03/c016],
+     okunuslar: [{nazar: felsefe, etiket: "Nefsin heveslerini doyurmak, insan ihtiyaçlarını çoğaltmak", metin_id: sozler/12/esas-03/c006},
+                 {nazar: kuran, etiket: "Heveslerin saldırısına set çekip ruhu yücelere teşvik eder; insanı kemâlâta sevkedip insan eder", metin_id: sozler/12/esas-03/c016}]}
+  - {id: e3-netice, ust: e3, tur: netice, etiket: "Netice", metin_id: [sozler/12/esas-03/c011, sozler/12/esas-03/c021],
+     okunuslar: [{nazar: felsefe, etiket: "Beşerin saadeti elinden alınmıştır", metin_id: sozler/12/esas-03/c011},
+                 {nazar: kuran, etiket: "Nefsi gemleyip ruhu kemâlâta serbest bırakmak: iki dünya saadeti", metin_id: sozler/12/esas-03/c021}]}
+
+  # Dördüncü Esâs: Kur'an'ın bütün kelâmlar üstündeki yüceliği
+  - {id: esas-4, ust: kok, tur: hakikat, kisa: "Kur'an'ın yüceliği", etiket: "Kur'an'ın bütün ilahî kelimeler içinde yüceliği ve bütün sözler üstündeki üstünlüğü: iki temsil",
+     metin_id: [sozler/12/esas-04/c001..c004, sozler/12/esas-04/temsil-02/c001..c053]}
+  - {id: e4-t1, ust: esas-4, tur: temsil, baslik: "Birinci temsil", etiket: "Bir sultanın iki türlü konuşması", duzen: sutunlar, metin_id: sozler/12/esas-04/c002}
+  - {id: e4-t1-a, ust: e4-t1, tur: temsil, etiket: "Hususî telefon", alt: "Sıradan bir tebaasıyla cüz'î bir iş için, hususi bir ihtiyaca dair", metin_id: sozler/12/esas-04/c003}
+  - {id: e4-t1-b, ust: e4-t1, tur: temsil, etiket: "Yüce ferman", alt: "Büyük saltanat ve umumî hâkimiyet unvanıyla, emirlerini her yana yaymak için elçisi eliyle; haşmetini gösterir",
+     metin_id: sozler/12/esas-04/c004}
+  - {id: e4-t2, ust: esas-4, tur: temsil, baslik: "İkinci temsil", etiket: "Güneşten iki türlü istifade", duzen: sutunlar,
+     metin_id: [sozler/12/esas-04/temsil-02/c001..c011]}
+  - {id: e4-ayna, ust: e4-t2, tur: olgu, olgu: [gunesin-aksi, isigin-renkleri], etiket: "Güneşe tutulan ayna", ozellik: "aynanın kabiliyeti kadar ışık ve yedi rengi toplayan ziya alır",
+     alt: "Ayna kadar bir ışık ve yedi rengi toplayan bir ziya alır; karanlık evine çevirse aynanın kabiliyeti kadar istifade eder; kayıt altındaki aksin eserleri sınırlıdır",
+     metin_id: [sozler/12/esas-04/temsil-02/c001..c003, sozler/12/esas-04/temsil-02/c009..c011]}
+  - {id: e4-pencere, ust: e4-t2, tur: olgu, olgu: gunes, etiket: "Güneşe açılan pencere", ozellik: "yeryüzünü ışığıyla yaldızlar, çiçeklerin yüzünü güldürür",
+     alt: "Evinden geniş pencereler açar, gökteki güneşin daimî ziyasıyla konuşur: yeryüzünü yaldızlayan, çiçekleri güldüren güneş, benim evimi ve bahçemi de ısıttın, aydınlattın",
+     metin_id: sozler/12/esas-04/temsil-02/c004..c008}
+  - {id: e4-bak, ust: esas-4, tur: cozum, etiket: "Bu iki temsilin dürbünüyle Kur'an'a bak: ağaçlar kalem, denizler mürekkep olsa Allah'ın kelimeleri bitmez; bu sonsuz kelimeler içinde en büyük makam Kur'an'ındır",
+     ayet: "Lokmân 27", metin_id: sozler/12/esas-04/temsil-02/c012..c015}
+  - {id: e4-kuran, ust: esas-4, tur: hakikat, duzen: ic, etiket: "Kur'an İsm-i A'zam'dan ve her ismin a'zamlık mertebesinden gelmiştir", metin_id: sozler/12/esas-04/temsil-02/c016}
+  - {id: k-1, ust: e4-kuran, tur: hakikat, etiket: "Bütün âlemlerin Rabbi itibarıyla Allah'ın kelâmı", esma: [Rab, Allah], metin_id: sozler/12/esas-04/temsil-02/c017}
+  - {id: k-2, ust: e4-kuran, tur: hakikat, etiket: "Bütün mevcudatın İlâhı unvanıyla Allah'ın fermanı", esma: [Allah], metin_id: sozler/12/esas-04/temsil-02/c018}
+  - {id: k-3, ust: e4-kuran, tur: hakikat, etiket: "Göklerin ve yerin Hâlık'ı haysiyetiyle bir hitap", esma: [Hâlık], metin_id: sozler/12/esas-04/temsil-02/c019}
+  - {id: k-4, ust: e4-kuran, tur: hakikat, etiket: "Mutlak Rubûbiyet cihetinde bir konuşma", esma: [Rab], metin_id: sozler/12/esas-04/temsil-02/c020}
+  - {id: k-5, ust: e4-kuran, tur: hakikat, etiket: "Umumî saltanat hesabına ezelî bir hutbe", metin_id: sozler/12/esas-04/temsil-02/c021}
+  - {id: k-6, ust: e4-kuran, tur: hakikat, etiket: "Her şeyi kuşatan geniş rahmet noktasında Rahmânî iltifatlar defteri", esma: [Rahmân], metin_id: sozler/12/esas-04/temsil-02/c022}
+  - {id: k-7, ust: e4-kuran, tur: hakikat, etiket: "Ulûhiyet'in azameti haysiyetiyle, başlarında bazen şifre bulunan bir yazışma mecmuası", esma: [Allah], metin_id: sozler/12/esas-04/temsil-02/c023}
+  - {id: k-8, ust: e4-kuran, tur: hakikat, etiket: "İsm-i A'zam'ın muhitinden inip Arş-ı A'zam'ın bütün kuşattığına bakan hikmetli bir Kitab-ı Mukaddes", metin_id: sozler/12/esas-04/temsil-02/c024}
+  - {id: k-9, ust: e4-kuran, tur: netice, etiket: "Bu sırdandır ki 'Kelâmullah' unvanı tam bir liyakatle Kur'an'a verilmiş", metin_id: sozler/12/esas-04/temsil-02/c025}
+  - {id: e4-sair, ust: esas-4, tur: hakikat, duzen: akis,
+     etiket: "Öteki ilahî kelimeler has bir itibar, bir ismin cüz'î tecellisi, has bir rubûbiyet, saltanat ve rahmetle zâhir olur; çoğu ilhamdır, dereceleri çok farklıdır",
+     metin_id: sozler/12/esas-04/temsil-02/c026..c029}
+  - {id: i-hayvan, ust: e4-sair, tur: olgu, olgu: hayvan-davranisi, ozellik: "ilhamın en cüz'î ve basit derecesi", etiket: "Hayvanların ilhamı", metin_id: sozler/12/esas-04/temsil-02/c030}
+  - {id: i-avam, ust: e4-sair, tur: hakikat, etiket: "İnsanların ilhamı", metin_id: sozler/12/esas-04/temsil-02/c031}
+  - {id: i-avam-melek, ust: e4-sair, tur: hakikat, etiket: "Meleklerin umumunun ilhamı", metin_id: sozler/12/esas-04/temsil-02/c032}
+  - {id: i-veli, ust: e4-sair, tur: hakikat, etiket: "Velîlerin ilhamı", metin_id: sozler/12/esas-04/temsil-02/c033}
+  - {id: i-melek, ust: e4-sair, tur: hakikat, etiket: "Büyük meleklerin ilhamı", metin_id: sozler/12/esas-04/temsil-02/c034}
+  - {id: e4-veli, ust: esas-4, tur: hakikat,
+     etiket: "Kalbin telefonuyla vasıtasız münâcat eden velî 'Kalbim Rabbimden haber veriyor' der, 'Rabbü'l-Âlemîn'den' demez: kabiliyeti ve perdelerin kalkması derecesinde hitaba mazhar olur",
+     esma: [Rab], metin_id: sozler/12/esas-04/temsil-02/c035..c039}
+  - {id: e4-netice, ust: esas-4, tur: netice,
+     etiket: "Pâdişahın umumî fermanı cüz'î konuşmasından, güneşin feyzi aynadaki aksinden ne kadar üstünse Kur'an da bütün sözlerin ve kitapların o kadar üstündedir; ondan sonra kutsal kitaplar gelir; Kur'an'dan sızmayan bütün güzel sözler toplansa onun mertebesine yetişemez",
+     metin_id: sozler/12/esas-04/temsil-02/c040..c043}
+  - {id: e4-ayetler, ust: esas-4, tur: sahit,
+     etiket: "İsm-i A'zam'dan geldiğini anlamak istersen Âyetü'l-Kürsî gibi âyetlerin küllî ve yüce ifadelerine, hamd ve tesbihle ve mukattaa harfleriyle başlayan surelerin başlarına bak",
+     ayet: "Bakara 255, En'âm 59, Âl-i İmrân 26, A'râf 54, Hûd 44, İsrâ 44, Lokmân 28, Ahzâb 72, Enbiyâ 104, Zümer 67, Haşr 21",
+     metin_id: sozler/12/esas-04/temsil-02/c044..c046}
+  - {id: e4-sir, ust: esas-4, tur: netice, duzen: ic, etiket: "Bu esasın sırrını anlarsan anlarsın ki", metin_id: sozler/12/esas-04/temsil-02/c047}
+  - {id: s-vahiy, ust: e4-sir, tur: netice, etiket: "Peygamberlere gelen vahyin çoğu melek vasıtasıyla, ilhamın çoğu vasıtasızdır", metin_id: sozler/12/esas-04/temsil-02/c047}
+  - {id: s-veli, ust: e4-sir, tur: netice, etiket: "En büyük velî hiçbir nebînin derecesine yetişemez", metin_id: sozler/12/esas-04/temsil-02/c048}
+  - {id: s-icaz, ust: e4-sir, tur: netice, etiket: "Kur'an'ın azameti, kudsî izzeti ve i'câzının yüceliği", metin_id: sozler/12/esas-04/temsil-02/c049}
+  - {id: s-mirac, ust: e4-sir, tur: netice, etiket: "Mi'rac'ın lüzumu: şahdamarından yakın Zât-ı Zülcelâl ile münâcat için Kâb-ı Kavseyn'e gidip göz açıp kapayıncaya kadar dönmek",
+     ayet: "Kâf 16", esma: [Celîl], metin_id: sozler/12/esas-04/temsil-02/c050}
+  - {id: e4-mucize, ust: esas-4, tur: hakikat, etiket: "Şakk-ı Kamer risaletin mucizesidir: nübüvvetini cin ve inse gösterdi; Mi'rac ubûdiyetin mucizesidir: habibliğini ruhlara ve meleklere gösterdi",
+     metin_id: sozler/12/esas-04/temsil-02/c051..c053}

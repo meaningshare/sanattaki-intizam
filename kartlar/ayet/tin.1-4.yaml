@@ -1,0 +1,91 @@
+id: ayet.tin.1-4
+tur: ayet
+
+ad:
+  tr: İncire, zeytine, Sînâ dağına ve güvenli beldeye yemin
+  en: By the fig, the olive, Mount Sinai and this secure city
+
+oz:
+  tr: >-
+    İncir, zeytin, Sînâ dağı ve güvenli belde üzerine yeminle insanın en güzel biçimde
+    yaratıldığı bildirilir.
+  en: >-
+    It is sworn by the fig, the olive, Mount Sinai and this secure city that man was created in
+    the finest form.
+
+sure:
+  numara: 95
+  ad: Tîn
+
+ayetler:
+  baslangic: 1
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [kasem]
+
+vurgu:
+  - meal: 'İncir'
+    arapca: ['95:1:1']
+  - meal: 'zeytine'
+    arapca: ['95:1:2']
+  - meal: 'Sina dağına'
+    arapca: ['95:2:1-2']
+  - meal: 'bu güvenli Mekke şehrine'
+    arapca: ['95:3:1-3']
+
+anahtar_kelimeler:
+  - kelime: et-tîn
+    anlam: incir
+  - kelime: ez-zeytûn
+    anlam: zeytin
+  - kelime: Tûr-i Sînîn
+    anlam: Sînâ dağı
+  - kelime: el-beledü'l-emîn
+    anlam: güvenli belde (Mekke)
+
+konu: [kasem, bitki ve canlılar, yer ve mekân, insan ve nefs]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmidokuzuncu Mektûb: incir ve zeytin kasemiyle azamet-i kudret, kemâl-i rahmet ve büyük nimetler hatırlatılır; incirin zerre gibi çekirdeğinde koca ağacın cihazatı saklıdır, zeytin hayat-ı içtimaiye, ticariye, tenviriye ve gıda için büyük bir esastır.
+    metin_id: mektubat/29/kisim-01/nukte-02/c012..c014
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Nur'un İlk Kapısı Dokuzuncu Ders bu ayetlerle açılır: insanın önünde esfel-i sâfilîne ya da a'lâ-yı illiyyîne giden iki yol vardır.
+    metin_id: nurun-ilk-kapisi/ders-09/c002..c006
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzikinci Söz, Üçüncü Mevkıf, İkinci Mebhas: ehl-i dalâlet ile ehl-i îmânın hayat ve vazife cihetindeki
+      mâhiyetlerinin muvazenesine bu âyetler (4-6) işaret eder; insanın en güzel biçimde yaratılıp en aşağıya
+      indirilmesi ve iman edip salih amel işleyenlerin istisnası Onbirinci Söz'de tafsilen beyan edildiği için
+      Risale oraya havale eder.
+    metin_id: sozler/32/mevkif-03/mebhas-02/c132..c134
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzüçüncü Söz, Otuzbirinci Pencere bu âyetle ve Zâriyât 20-21 ile açılır: bu pencere insan penceresidir ve
+      enfüsîdir; insan öyle bir nüsha-i câmiadır ki Cenâb-ı Hak bütün isimlerini insana kendi nefsiyle hissettirir.
+    metin_id: sozler/33/pencere-31/c001..c007
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: incir-ve-zeytin, arapca: ['95:1:1-2'], ozellik: "İncirin zerre gibi çekirdeğinde koca ağacın cihazatı saklıdır; zeytin hayat ve gıda için büyük bir esastır.", rol: dayanak, esma: [{isimler: [hak], ifade: "Cenâb‑ı Hak", metin_id: mektubat/29/kisim-01/nukte-02/c012}, {isimler: [allah], ifade: "ni'met-i İlâhiye’yi", metin_id: mektubat/29/kisim-01/nukte-02/c014}]}
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-17'
+
+dogrulama_notlari:
+  - Yemin edilenlerin anlamları (anahtar kelimeler) Risale'de anılıyorsa onunla karşılaştırılacak (K-044).
+  - >-
+    İncir ve zeytinin bitkiler mi yoksa yetiştikleri yerler mi olduğu yorumları Risale'de anılıyorsa
+    ondan kontrol edilecek (K-044).

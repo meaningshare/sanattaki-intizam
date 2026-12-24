@@ -1,0 +1,92 @@
+name: Site
+
+# Veritabanını ve web sitesini derler, GitHub Pages'te yayınlar (K-020, K-021, K-028, K-030).
+#   * main'e her birleştirmede ve elle ("Run workflow"): derlenir ve yayınlanır.
+#     Ana sayfa: https://meaningshare.github.io/sanattaki-intizam/  (manevi.html, maddi/, harita.html,
+#     adaylar.html, veritabani.html, nizam.db)
+#   * Birleştirme isteklerinde: yalnız derlenir (yayınlanmaz); sonuç "site" dosyası olarak indirilebilir.
+# Slaytlar siteye konmaz (K-030); gerekince yerelde slayt_uret.py ve Quarto ile üretilir.
+# Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017); Tanzil'in tam metni korpus
+# kaydından indirilir (K-022) ve önbellek onunla karşılaştırılır.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Aynı anda tek yayın; yarım kalan yayın iptal edilmez.
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python paketleri
+        run: pip install -r requirements.txt
+
+      - name: Kartları denetle
+        run: python araclar/dogrula.py
+
+      # Korpuslar (kaynaklar/korpuslar.yaml) kayıt değişmedikçe önbellekten gelir;
+      # tanzil.net her derlemede yeniden yorulmaz.
+      - name: Korpus önbelleği
+        uses: actions/cache@v4
+        with:
+          path: veri/korpus
+          key: korpus-${{ hashFiles('kaynaklar/korpuslar.yaml') }}
+
+      - name: Korpusları indir ve doğrula
+        run: python araclar/korpus_indir.py --yayin
+
+      - name: Veritabanını derle
+        run: python araclar/vt_derle.py --tam --yayin
+
+      - name: Web sitesini üret (ana sayfa, katalog, bilim, harita, adaylar, veritabanı)
+        run: python araclar/site_uret.py
+
+      # Birleştirme isteği: indirilebilir önizleme
+      - if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: ciktilar/
+          retention-days: 14
+
+      # main: Pages'e gidecek paket
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ciktilar/
+
+  yayinla:
+    needs: derle
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - id: yayin
+        uses: actions/deploy-pages@v4
+
+      - name: Özet
+        run: |
+          {
+            echo "## Slaytlar yayında"
+            echo
+            echo "${{ steps.yayin.outputs.page_url }}"
+          } >> "$GITHUB_STEP_SUMMARY"

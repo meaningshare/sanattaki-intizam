@@ -1,0 +1,62 @@
+id: ayet.bakara.257
+tur: ayet
+
+ad:
+  tr: "Karanlıklardan aydınlığa"
+  en: "From darkness into light"
+
+oz:
+  tr: >-
+    Allah inananların dostudur, onları karanlıklardan aydınlığa çıkarır; inkâr edenlerin dostları ise onları aydınlıktan karanlıklara sürükler.
+  en: >-
+    God is the ally of the believers and brings them out of darkness into light, while the allies of the disbelievers drive them out of light into darkness.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 257
+  bitis: 257
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Yirmiüçüncü Söz'ün İkinci Noktası'nın temsille açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Allah inananların dostudur, onları karanlıklardan aydınlığa çıkarır"
+    arapca: ['2:257:1-9']
+  - meal: "Onları aydınlıktan karanlıklara sürüklerler"
+    arapca: ['2:257:14-18']
+
+konu: [insan ve nefs, zaman]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmiüçüncü Söz, Birinci Mebhas, İkinci Nokta: îmân bir nurdur; insanı ışıklandırıp üstündeki bütün mektûbât-ı Samedâniyeyi okuttuğu gibi kâinatı da ışıklandırır, geçmiş ve gelecek zamanı zulmetten kurtarır. Söz bu sırrı ayete dair gördüğü bir temsille (köprü, cep feneri ve büyük lamba) anlatır.
+    metin_id: sozler/23/mebhas-01/nokta-02/c001..c004
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Enâniyetine güvenen, cep feneri gibi eksik bilgisiyle geçmişi bir mezar-ı ekber, geleceği fırtınalı bir vahşetgâh, Hakîm-i Rahîm'in memurları olan hâdiseleri canavar görür ve 'onları aydınlıktan karanlıklara sürüklerler' hükmüne girer; hidayet yetişip îmân kalbine girse kâinat bir gündüz rengini alır, nur-u İlâhî ile dolar.
+    metin_id: sozler/23/mebhas-01/nokta-02/c036..c041
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nokta ayetin bir sırrını temsille açıklar).

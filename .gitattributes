@@ -1,0 +1,14 @@
+# Depoda satır sonları LF; Windows betikleri CRLF
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# İkili dosyalar
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.pdf  binary
+*.pptx binary
+*.docx binary
+*.mp4  binary

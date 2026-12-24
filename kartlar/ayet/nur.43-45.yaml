@@ -1,0 +1,58 @@
+id: ayet.nur.43-45
+tur: ayet
+
+ad:
+  tr: "Bulutların sürülmesi, sudan canlılar"
+  en: "Clouds driven, creatures from water"
+
+oz:
+  tr: >-
+    Allah bulutları sürüp birleştirir ve yığar, aralarından yağmur çıkarır, dolu indirir; geceyi ve gündüzü çevirir ve bütün canlıları sudan yaratır.
+  en: >-
+    God drives the clouds, joins and piles them, brings rain out of them and sends down hail; He alternates night and day and creates every living creature from water.
+
+sure:
+  numara: 24
+  ad: Nûr
+
+ayetler:
+  baslangic: 43
+  bitis: 45
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin isimlerin doğuş yerlerini gösterdiğini söylediği fezlekeler (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "görebilenler için bunda ibretler vardır"
+    arapca: ['24:44:5-10']
+  - meal: "Allah şüphesiz herşeye Kadir'dir"
+    arapca: ['24:45:26-31']
+
+konu: [gök, hayat]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, ayetin bulutların teşkilinde ve yağmur yağdırmaktaki acîb tasarrufu anlattığını söyler: havada dağılıp saklanan bulut parçaları istirahatteki askerlerin boru sesiyle toplanması gibi emirle toplanıp bir ordu gibi bulut olur; yağmur ihtiyaca göre geldiğinden gönderilir; bu manevi mesafede Kadîr, Alîm, Müdebbir, Mürebbî ve Muhyî gibi isimlerin doğuş yerleri görünür.
+    metin_id: sozler/25/sule-02/nur-02/nukte-06/sir-07/c020..c025
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Yedinci Sır).

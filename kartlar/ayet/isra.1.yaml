@@ -1,0 +1,73 @@
+id: ayet.isra.1
+tur: ayet
+
+ad:
+  tr: "İsrâ: Mescid-i Haram'dan Mescid-i Aksâ'ya"
+  en: "The Night Journey"
+
+oz:
+  tr: >-
+    Kulunu bir gece Mescid-i Haram'dan Mescid-i Aksâ'ya götüren Allah'ın şanı yücedir; O işiten ve görendir.
+  en: >-
+    Glory be to God who took His servant by night from the Sacred Mosque to the Farthest Mosque; He is the All-Hearing, the All-Seeing.
+
+sure:
+  numara: 17
+  ad: İsrâ
+
+ayetler:
+  baslangic: 1
+  bitis: 1
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin cüz'î seyahati küllî bir urûcun anahtarı yaptığını söylediği fezleke (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Doğrusu O, işitir ve görür"
+    arapca: ['17:1:18-21']
+
+konu: [peygamberler]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, Mescid-i Haram'dan Mescid-i Aksâ'ya olan seyahatin anılmasından sonra 'O işitendir, görendir' denmesinde zamir Peygamber'e dönerse, bu cüz'î seyahatte Sidretü'l-Müntehâ'ya kadar âyât-ı Rabbâniye'yi işitip gördüğü küllî bir urûc bulunduğunu söyler.
+    metin_id: sozler/25/sule-02/nur-02/nukte-09/c010..c014
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Zamir Cenâb-ı Hakk'a dönerse, bütün kâinata taalluk eden bir emanet, kâinatın rengini değiştirecek bir nur ve saadet-i ebediyenin kapısını açacak bir anahtar taşıyan bir abdi huzuruna davet ettiği için kendini 'her şeyi işiten ve gören' sıfatıyla anar.
+    metin_id: sozler/25/sule-02/nur-02/nukte-09/c015..c019
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Otuzbirinci Söz bu âyetle açılır. 'İnnehû hüve's-semîu'l-basîr'deki zamir Peygamber'e râci' ise: bu cüz'î
+      seyahatte Sidretü'l-Müntehâ'ya, Kâb-ı Kavseyn'e kadar esmâ mertebelerinde rastladığı Rabbânî âyetleri ve İlâhî
+      san'atın acaiplerini işitmiş ve görmüştür; küçük seyahat küllî bir seyahatin anahtarıdır.
+    metin_id: sozler/31/c013..c016
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Zamir Cenâb-ı Hakk'a râci' ise: bir abdini huzuruna davet edip Mescid-i Aksâ'da enbiyâ ile görüştürmüş, bütün
+      enbiyânın dinlerine vâris olduğunu gösterdikten sonra mülk ve melekûtunda gezdirmiştir; o abdin beraberinde
+      kâinata dair bir emanet, bir nur ve saadet-i ebediyenin anahtarı bulunduğu için Cenâb-ı Hak kendini 'her şeyi
+      işitir ve görür' sıfatıyla tavsif eder.
+    metin_id: sozler/31/c017..c023
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Dokuzuncu Nükte).

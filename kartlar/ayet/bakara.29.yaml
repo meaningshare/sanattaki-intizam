@@ -1,0 +1,56 @@
+id: ayet.bakara.29
+tur: ayet
+
+ad:
+  tr: "Yerdekileri sizin için yaratan"
+  en: "He created for you all that is on earth"
+
+oz:
+  tr: >-
+    Yerdeki her şeyi insan için yaratan, sonra göğe yönelip onu yedi gök olarak düzenleyen O'dur ve O her şeyi bilir.
+  en: >-
+    It is He who created for you all that is on earth, then turned to the sky and fashioned it into seven heavens, and He knows all things.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 29
+  bitis: 29
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Risale'nin fiil ve eserlerden çıkarıldığını söylediği fezleke (Alîm) (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "O her şeyi bilir"
+    arapca: ['2:29:16-19']
+
+konu: [gök, yer, tevhid]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      İkinci Şu'le, Kur'an'ın önce Sâni'in fiil ve eserlerini serip sonra onlardan Esmâ'yı çıkardığını ya da haşir ve tevhid gibi asıl maksatları ispat ettiğini söyler: bu ayet ilim ve kudrete gayeleri ve nizamlarıyla şahitlik eden en büyük eserleri sayar ve fezlekede Alîm ismini çıkarır.
+    metin_id: sozler/25/sule-02/nur-02/c015..c021
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: İkinci Nur, Birinci Meziyet).

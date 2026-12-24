@@ -1,0 +1,72 @@
+id: ayet.mulk.3-4
+tur: ayet
+
+ad:
+  tr: Uyumsuzluk göremezsin
+  en: You will see no discordance
+
+oz:
+  tr: >-
+    Rahmân'ın yaratmasında uyumsuzluk yoktur; okuyucu tekrar tekrar bakmaya ve bir kusur
+    aramaya davet edilir.
+  en: >-
+    There is no discordance in the creation of the Most Merciful; the reader is invited to
+    look again and again for a flaw.
+
+sure:
+  numara: 67
+  ad: Mülk
+
+ayetler:
+  baslangic: 3
+  bitis: 4
+
+# Arapça metin buraya elle yazılmaz; slayt üretiminde kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [nazar_emri]
+
+vurgu:
+  - meal: 'Gökleri yedi kat'
+    arapca: ['67:3:3-5']
+  - meal: 'Rahman''ın bu yaratmasında'
+    arapca: ['67:3:8-10']
+
+anahtar_kelimeler:
+  - kelime: tefâvüt
+    anlam: uyumsuzluk, orantısızlık, aykırılık
+  - kelime: fütûr
+    anlam: çatlak, yarık, kusur
+  - kelime: kerrateyn
+    anlam: iki kez; tekrar tekrar
+  - kelime: hâsi' / hasîr
+    anlam: (bakış) aradığını bulamayıp yorgun düşmüş
+
+konu: [nizam, kâinatın yapısı, nazar]
+
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Yirmiikinci Söz'ün Onuncu Lem'ası: 'hel terâ min futûr' sırrına mazhar kusursuz âsâr ve kâinattaki san'at kemâl-i ef'âle, o da Fâil-i Zülcelâl'in kemâl-i esmâsına delâlet eder.
+    metin_id: sozler/22/makam-02/lema-10/c013..c014
+
+risale_yorumu:
+  yer: null
+  ozet: null
+
+# Maddi olgular (K-049): olgu sözlüğündeki kimlikler (olgular/olgular.yaml); olgu, hakikat ile yasa arasında köprüdür.
+olgular:
+  - {olgu: gok, arapca: ['67:3:3-5'], ozellik: "Göklerde kusur görünmez; kusursuz san'at kemâl-i ef'âle, o da Fâil-i Zülcelâl'in kemâl-i esmâsına delâlet eder.", rol: dayanak, esma: [{isimler: [celil], ifade: "O Fâil-i Zülcelâl’in", metin_id: sozler/22/makam-02/lema-10/c014}]}
+
+kaynaklar: [quran_ai, qac, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-10'
+
+dogrulama_notlari:
+  - Risale'de bu ayetlere atıf olup olmadığı metin taramasıyla kontrol edilecek.

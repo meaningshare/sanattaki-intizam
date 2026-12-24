@@ -1,0 +1,4 @@
+# Otomatik denetim (GitHub Actions) için asgari bağımlılıklar
+pyyaml>=6.0
+jsonschema>=4.18
+referencing>=0.30

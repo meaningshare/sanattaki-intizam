@@ -1,0 +1,11 @@
+<!-- Sanattaki İntizam: slaytlardan sitenin ana sayfasına dönüş bağlantısı (sağ üst köşe).
+     slayt_uret.py bu dosyayı ciktilar/ altına kopyalar; Quarto 'include-after-body' ile eklenir.
+     Ana sayfa (index.html) araclar/site_uret.py ile üretilir. -->
+<a class="ana-sayfa-baglanti" href="index.html" title="Sanattaki İntizam ana sayfası">⌂ Ana sayfa</a>
+<style>
+  .ana-sayfa-baglanti { position: fixed; top: 10px; right: 14px; z-index: 40; font: 600 14px/1.2 system-ui, sans-serif;
+    color: #6b5d3f; background: rgba(255, 253, 247, .92); border: 1px solid #d9cfb8; border-radius: 6px;
+    padding: 5px 10px; text-decoration: none; }
+  .ana-sayfa-baglanti:hover { background: #f4eddc; }
+  @media print { .ana-sayfa-baglanti { display: none; } }
+</style>

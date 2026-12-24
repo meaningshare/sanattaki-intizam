@@ -1,0 +1,128 @@
+/* Sanattaki İntizam slayt stili (Quarto revealjs).
+   Renk bantları katmanları ayırır:
+     mavi   = bilim (kullanım, sınır)
+     yeşil  = mana / hakikat (tefekkür katmanı)
+     gri    = kaynak bilgisi
+*/
+
+:root {
+  --bilim: #2563c9;
+  --bilim-zemin: #eef3fc;
+  --mana: #24804f;
+  --mana-zemin: #edf7f1;
+  --soluk: #6b7280;
+}
+
+.reveal { font-size: 30px; }
+.reveal h2 { font-size: 1.45em; margin-bottom: 0.35em; }
+
+.reveal .oz {
+  font-size: 1.05em;
+  line-height: 1.35;
+  margin: 0.2em 0 0.5em 0;
+}
+
+.reveal .denklem { font-size: 1.5em; margin: 0.2em 0 0.4em 0; }
+
+.reveal .bant {
+  border-left: 6px solid;
+  padding: 0.35em 0.7em;
+  margin: 0.35em 0;
+  font-size: 0.68em;
+  line-height: 1.4;
+  border-radius: 0 6px 6px 0;
+}
+.reveal .bant p { margin: 0; }
+.reveal .bant.bilim   { border-color: var(--bilim);  background: var(--bilim-zemin); }
+.reveal .bant.sinir   { border-color: var(--bilim);  background: #fff; }
+.reveal .bant.mana,
+.reveal .bant.hakikat { border-color: var(--mana);   background: var(--mana-zemin); }
+.reveal .bant.kaynak  { border-color: var(--soluk);  background: #f6f7f8; }
+
+.reveal .arapca {
+  font-family: "Amiri", "Scheherazade New", "Traditional Arabic", serif;
+  font-size: 1.15em;
+  line-height: 1.9;
+  direction: rtl;
+  text-align: right;
+  margin: 0.2em 0;
+}
+
+.reveal .meal { font-size: 0.75em; line-height: 1.45; }
+
+/* Sözlük (anahtar kelimeler) ve bilimsel yasa bağlantıları: okunur büyüklükte */
+.reveal .kelimeler,
+.reveal .baglantilar { font-size: 0.8em; line-height: 1.45; margin-top: 0.45em; }
+.reveal .baglantilar p { margin: 0.2em 0; }
+
+/* Ayet kartı: yalnız Arapça ve meal (sonunda sure ve ayet no); başlık yok.
+   Uzun kartlarda .govde yazısı slayta sığana kadar küçültülür (sablonlar/sigdir.html). */
+.reveal .kart-ayet > h2:empty { display: none; }  /* başlıksız slayt; ad yalnız menüde */
+/* Mealde yemin edilen / bakılması istenen şeyler (kartın 'vurgu' alanı, K-013): sırayla ayrı renk */
+.reveal .kart-ayet .vurgu { font-weight: 600; }
+.reveal .kart-ayet .vurgu.v1 { color: #c0392b; }
+.reveal .kart-ayet .vurgu.v2 { color: #1f6fd1; }
+.reveal .kart-ayet .vurgu.v3 { color: #1e8449; }
+.reveal .kart-ayet .vurgu.v4 { color: #b9770e; }
+.reveal .kart-ayet .vurgu.v5 { color: #7d3c98; }
+.reveal .kart-ayet .vurgu.v6 { color: #117a8b; }
+.reveal .kart-ayet .vurgu.v7 { color: #c2185b; }
+.reveal .kart-ayet .vurgu.v8 { color: #8a8a00; }
+.reveal .kart-ayet .arapca { font-size: 1.45em; line-height: 1.85; margin: 0 0 0.25em 0; }
+.reveal .kart-ayet .meal { font-size: 1.05em; line-height: 1.4; margin: 0 0 0.45em 0; }
+
+.reveal .kunye {
+  position: absolute;
+  bottom: -1.2em;
+  left: 0;
+  right: 0;
+  font-size: 0.5em;
+  color: var(--soluk);
+}
+
+.reveal .rozet {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 0.45em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.2em 0.6em;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+}
+.reveal .rozet.taslak     { color: #b45309; }
+.reveal .rozet.incelemede { color: #1d4ed8; }
+
+.reveal .soluk { color: var(--soluk); font-style: italic; }
+
+/* Bölüm slaytları (Kur'an, Hadisler...) boş görünür; başlık yalnız menüde ad olarak kullanılır */
+.reveal .slides section.bolum-bos > h1 { visibility: hidden; }
+
+.reveal table { font-size: 0.55em; }
+
+/* Slayt menüsü: ☰ ile açılıp kapanan kenar çubuğu (davranışı sablonlar/menu.html'de).
+   Menü açıkken sunum karartılmaz; slayt, panelin sağına kayıp küçülür. */
+.slide-menu-wrapper .slide-menu-overlay { display: none; }
+body.slide-menu-active .reveal { margin-left: 300px; width: calc(100% - 300px); }
+body.slide-menu-active .reveal .slide-menu-button { left: 308px; z-index: 300; }
+.slide-menu-wrapper .slide-menu-items li.menu-disi { display: none; }
+/* Kapalı bölümün satırları display:none yerine sıfır yükseklikle gizlenir: menü eklentisi etkin
+   satırın konumunu ölçer, display:none olan satırda hata verip menüyü yarım bırakıyordu. */
+.slide-menu-wrapper .slide-menu-items li.menu-kapali {
+  height: 0; min-height: 0; padding-top: 0; padding-bottom: 0; margin: 0; border: 0; overflow: hidden;
+}
+.slide-menu-wrapper .slide-menu-items li.menu-bolum { font-weight: 700; }
+.slide-menu-wrapper .menu-ac-kapa {
+  display: inline-block;
+  width: 1.15em;
+  margin-right: 0.45em;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  text-align: center;
+  line-height: 1.1em;
+  cursor: pointer;
+  user-select: none;
+}
+.slide-menu-wrapper .menu-ac-kapa:hover { background: rgba(255, 255, 255, 0.2); }
+.slide-menu-wrapper .menu-ac-kapa.bos { visibility: hidden; cursor: default; }

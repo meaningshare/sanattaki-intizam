@@ -1,0 +1,56 @@
+id: ayet.ali-imran.188
+tur: ayet
+
+ad:
+  tr: "Yapmadıklarıyla övülmekten hoşlananlar"
+  en: "Those who love to be praised for what they have not done"
+
+oz:
+  tr: >-
+    Ettiklerine sevinen ve yapmadıklarıyla övülmekten hoşlananların azaptan kurtulacaklarının sanılmaması ve onlar için elem verici bir azap olduğu bildirilir.
+  en: >-
+    It is declared that those who rejoice in what they have done and love to be praised for what they have not done should not be thought safe from punishment, and that a painful punishment awaits them.
+
+sure:
+  numara: 3
+  ad: Âl-i İmrân
+
+ayetler:
+  baslangic: 188
+  bitis: 188
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Onsekizinci Söz'ün Birinci Noktası'nın nefse sille-i te'dib olarak açıkladığı söz (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "Ettiklerine sevinen ve yapmadıklarıyla övülmekten hoşlananların"
+    arapca: ['3:188:3-12']
+
+konu: [insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Onsekizinci Söz'ün Birinci Noktası bu ayetle açılır ve nefs-i emmâreye bir sille-i te'dibdir: binler meyveli incirin çekirdeği ve yüz salkımlı üzümün çubuğu o meyveleri kendi hüneri sayamaz; nefis ise cüz'-i ihtiyarıyla kendine yüklenen nimetlerin kıymetini fahirle eksiltir, gururla bozar. Onun vazifesi fahir değil şükür, şöhret değil tevazu, medih değil istiğfardır; kemâli hodbinlik değil hudâbinliktir.
+    metin_id: sozler/18/makam-01/nokta-01/c005..c012
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Birinci Nokta bu ayetle açılır).

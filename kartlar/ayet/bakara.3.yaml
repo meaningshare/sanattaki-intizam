@@ -1,0 +1,60 @@
+id: ayet.bakara.3
+tur: ayet
+
+ad:
+  tr: "Rızıktan infak"
+  en: "Spending from provision"
+
+oz:
+  tr: >-
+    Müttakiler gaybe inanır, namazı kılar ve kendilerine verilen rızıktan yerli yerince harcarlar.
+  en: >-
+    The God-fearing believe in the unseen, perform the prayer and spend rightly from what they are provided.
+
+sure:
+  numara: 2
+  ad: Bakara
+
+ayetler:
+  baslangic: 3
+  bitis: 3
+
+# Arapça metin buraya elle yazılmaz; kaynaklar/kuran-metni.yaml önbelleğinden (quran.ai) çekilir.
+
+# Meal: Diyanet İşleri Başkanlığı (quran.ai, tr-diyanet). Metin karta yazılmaz;
+# kaynaklar/meal-diyanet.yaml önbelleğinden gelir (K-025, K-027).
+meal:
+  kaynak: tr-diyanet
+
+yapi: [diger]
+
+# Vurgu: Birinci Nokta'nın açıkladığı sadaka cümlesi (K-027); mealde ve Arapçada aynı renk.
+vurgu:
+  - meal: "kendilerine verdiğimiz rızıktan yerli yerince sarfederler"
+    arapca: ['2:3:6-8']
+
+konu: [insan ve nefs]
+
+# Tefsir yalnız Risale-i Nur (K-044): Risale'nin bu ayeti anlattığı yer; not ekip özetidir.
+tefsir_notlari:
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      Birinci Şuâ, Birinci Nokta, İkinci Misâl: cümlenin heyetleri sadakanın kabulünün beş şartına işaret eder: teb'iz 'min'i ile muhtaç kalmayacak kadar vermek, 'razaknâhum' ile kendi malından vermek, 'nâ' ile minnet etmemek.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/misal-02/c001..c007
+  - kaynak: Risale-i Nur (e-Risale)
+    not: >-
+      'Yunfikûn' ile nafakasına harcayacak kimseye vermek, 'razaknâhum' ile Allah namına vermek; ayrıca 'mâ'nın umumu sadakanın malla olduğu gibi ilimle, sözle, fiille ve nasihatle de olabileceğini gösterir.
+    metin_id: sozler/25/sule-01/sua-01/suret-02/nokta-01/misal-02/c010..c017
+
+# Maddi olgular (K-049, K-070): Risale'nin bu ayeti anlattığı yerin çizgesinde; burada tekrar edilmez.
+olgular: []
+
+kaynaklar: [quran_ai, diyanet_meali, erisale]
+
+durum: taslak
+sorumlu: danisman
+son_guncelleme: '2026-12-11'
+
+dogrulama_notlari:
+  - >-
+    Kart Risale'nin açıkladığı ayet için açıldı (K-069, K-070: Yirmibeşinci Söz'ün Birinci Şuâ'ı ayeti açıklar).

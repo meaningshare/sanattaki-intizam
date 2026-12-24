@@ -1,0 +1,86 @@
+# Kavram sözlüğü: ayet kartlarının konu etiketleri (K-023)
+#
+# Ayet kartının 'konu' etiketleri aşağıdaki 'eslesme' satırlarıyla kendiliğinden kavramlara bağlanır.
+# Yazımı farklı ama aynı şeyi anlatan etiketler tek kavramda birleşir (ör. "gök" ile
+# "gök ve gök cisimleri"). Grup etiketleri (kasem, nazar, akıl, tefekkür) kavram değil, davetin
+# biçimidir; 'yapi' alanında zaten tutulur ve burada eşlenmez.
+#
+# Bu dosya yalnız etiketleri toplar; bir ayet konusunu bir bilimsel kalıba bağlamak gibi alanlar
+# arası eşlemeler ekip yorumudur ve kartların 'kavramlar' alanıyla, inceleme sürecinden geçerek kurulur.
+
+kavramlar:
+
+  - id: gok
+    ad: {tr: Gök ve gök cisimleri, en: Heavens and celestial bodies}
+    eslesme: {ayet.konu: [gök, gök ve gök cisimleri]}
+    durum: taslak
+
+  - id: zaman
+    ad: {tr: Zaman, en: Time}
+    eslesme: {ayet.konu: [zaman]}
+    durum: taslak
+
+  - id: yer-ve-mekan
+    ad: {tr: Yer ve mekân, en: Earth and places}
+    eslesme: {ayet.konu: [yer, yer ve mekân]}
+    durum: taslak
+
+  - id: canlilar
+    ad: {tr: Bitki ve canlılar, en: Plants and living beings}
+    eslesme: {ayet.konu: [bitki, canlılar, bitki ve canlılar]}
+    durum: taslak
+
+  - id: su
+    ad: {tr: Su, en: Water}
+    eslesme: {ayet.konu: [su]}
+    durum: taslak
+
+  - id: insan-ve-nefs
+    ad: {tr: İnsan ve nefs, en: Human being and the self}
+    eslesme: {ayet.konu: [insan ve nefs]}
+    durum: taslak
+
+  - id: kitap-ve-yazi
+    ad: {tr: Kitap ve yazı, en: Book and writing}
+    eslesme: {ayet.konu: [kitap ve yazı]}
+    durum: taslak
+
+  - id: bilgi
+    ad: {tr: Bilgi, en: Knowledge}
+    eslesme: {ayet.konu: [bilgi]}
+    durum: taslak
+
+  - id: melekler-ve-ruzgarlar
+    ad: {tr: Melekler ve rüzgârlar, en: Angels and winds}
+    eslesme: {ayet.konu: [melekler ve rüzgârlar]}
+    durum: taslak
+
+  - id: ahiret
+    ad: {tr: Ahiret, en: The hereafter}
+    eslesme: {ayet.konu: [ahiret]}
+    durum: taslak
+
+  - id: vahiy
+    ad: {tr: Vahiy, en: Revelation}
+    eslesme: {ayet.konu: [vahiy]}
+    durum: taslak
+
+  - id: tevhid
+    ad: {tr: Tevhid, en: Divine unity}
+    eslesme: {ayet.konu: [tevhid]}
+    durum: taslak
+
+  - id: kainat
+    ad: {tr: Kâinat ve yapısı, en: The cosmos and its structure}
+    eslesme: {ayet.konu: [kâinat, kâinatın yapısı]}
+    durum: taslak
+
+  - id: melekut
+    ad: {tr: Melekût, en: Malakut (inner dimension of things)}
+    eslesme: {ayet.konu: [melekût]}
+    durum: taslak
+
+  - id: nizam
+    ad: {tr: Nizam, en: Order}
+    eslesme: {ayet.konu: [nizam]}
+    durum: taslak

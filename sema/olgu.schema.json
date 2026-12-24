@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Olgu sözlüğü",
+  "description": "olgular/*.yaml dosyaları. Olgular Kur'an, hadis ve Risale-i Nur'un vurguladığı maddi olgulardır; dayandıkları manevi hakikatle bilimsel yasa arasında köprü düğümüdür (K-049). Ayet ve hadis kartları 'olgular' alanıyla, çizgeler olgu düğümleriyle olguya atıf yapar; Faz 2'de olgudan yasaya bağ kurulur. 'alan' bilim kanadının alanlarıdır (yasa kartının etiketler.alan değerleri).",
+  "type": "object",
+  "properties": {
+    "olgular": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "ad": {
+            "$ref": "ortak.schema.json#/$defs/iki_dil"
+          },
+          "tanim": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Tek cümlelik, olgunun kendisini anlatan tarafsız betimleme (ekip yazımı)."
+          },
+          "alan": {
+            "$ref": "yasa.schema.json#/properties/etiketler/properties/alan"
+          },
+          "durum": {
+            "$ref": "ortak.schema.json#/$defs/durum"
+          },
+          "not": {
+            "type": "string"
+          },
+          "cevsen": {
+            "type": "array",
+            "minItems": 1,
+            "description": "Cevşenü'l-Kebîr'in olguyu ya da olguda görünen işi (fiili) andığı ifadeler ve o ifadenin çağırdığı isim (K-054, K-055). İsim, ifadede manayı taşıyan kelimeden okunur ve ifade o ismin manasını çağrıştırmalıdır; 'ceale' (kılmak) gibi genel fiilden isim türetilmez (K-058). Eşleme ekip okumasıdır.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "isimler": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  }
+                },
+                "bab": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                },
+                "metin_id": {
+                  "$ref": "ortak.schema.json#/$defs/cevsen_metin_id"
+                },
+                "ifade": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "isimler",
+                "bab",
+                "metin_id",
+                "ifade"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "ad",
+          "tanim",
+          "alan",
+          "durum"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "olgular"
+  ],
+  "additionalProperties": false
+}

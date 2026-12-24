@@ -1,0 +1,108 @@
+# Çizge (K-072): Onsekizinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-22). Etiketler ekip sözüdür, alıntı değildir; Fârisî beyitler
+# tercüme edilmedi.
+# Kolları metin kendisi ilan eder: "Bu Söz'ün iki makamı var; İkinci Makamı daha yazılmamıştır; Birinci Makamı üç
+# noktadır" (başlık altı not, cümle kimliği yok). Her nokta kendi âyetiyle açılır; sonda bir seher münâcâtı.
+# Birinci Nokta'da nefsin iki itirazı ve cevabı iki sütunda (ayırış ekibin).
+id: cizge.sozler.18
+bolum: sozler/18
+ad: {tr: "Onsekizinci Söz", en: "The Eighteenth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: nubuvvet, ifade: "Risalet-i Ahmediye", metin_id: sozler/18/makam-01/nokta-03/c002, dugum: n3-ayet}
+  - {maksad: adalet-ibadet, ifade: "dâire‑i ubûdiyet", metin_id: sozler/18/makam-01/nokta-03/c010, dugum: n3-ubudiyet}
+nazarlar:
+  - {id: nefis, ad: "Nefis der ki", metin_id: sozler/18/makam-01/nokta-01/c022}
+  - {id: cevap, ad: "Cevap", metin_id: sozler/18/makam-01/nokta-01/c024}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli,
+     etiket: "Bu Söz'ün iki makamı var; İkinci Makamı henüz yazılmadı. Birinci Makam üç noktadır; sonunda gurbetli bir esarette seher vakti ağlayan bir kalbin münâcâtı",
+     metin_id: [sozler/18/makam-01/nokta-01/c001..c029, sozler/18/makam-01/nokta-01/c029/h1/c001, sozler/18/makam-01/nokta-02/c001..c027, sozler/18/makam-01/nokta-03/c001..c015, sozler/18/firkatli-ve-gurbetli-bir-esarette/c001..c009]}
+
+  # Birinci Nokta
+  - {id: n1, ust: kok, tur: hakikat, kisa: "Nefse sille", etiket: "Birinci Nokta: nefs-i emmâreye bir edep sillesi", metin_id: [sozler/18/makam-01/nokta-01/c001..c029, sozler/18/makam-01/nokta-01/c029/h1/c001]}
+  - {id: n1-ayet, ust: n1, tur: hakikat, ayet: "Âl-i İmrân 188",
+     etiket: "Yaptıklarıyla sevinen, yapmadıklarıyla övülmeyi sevenler azaptan kurtulmuş sanılmasın: bu âyetle övünmeye meftun, şöhrete mübtela, methe düşkün, benlikte eşsiz sersem nefse bir edep sillesi",
+     metin_id: sozler/18/makam-01/nokta-01/c002..c004}
+  - {id: n1-cekirdek, ust: n1, tur: olgu, olgu: [tohumun-agaci-tasimasi, asmanin-salkimlari, incir-ve-zeytin],
+     ozellik: "binlerce meyvenin menşei küçücük çekirdek; yüz salkımı taşıyan kuru çubuk",
+     etiket: "Binlerce meyve veren incirin menşei küçücük çekirdek ve yüz salkım takılan üzümün kupkuru siyah çubuğu: o meyveler ve salkımlar onların hüneri olsaydı, faydalananlar da onlara medih ve hürmet etselerdi, senin de yüklenen nimetler için övünmeye hakkın olurdu",
+     metin_id: sozler/18/makam-01/nokta-01/c005}
+  - {id: n1-cozum, ust: n1-cekirdek, tur: cozum,
+     etiket: "Halbuki sen daima zemme müstahaksın, o çekirdek ve çubuk gibi değilsin: cüz'-i ihtiyarın bulunduğu için nimetlerin kıymetini övünmekle eksiltir, gururla bozar, nankörlükle iptal eder, sahiplenmekle gasbedersin",
+     metin_id: sozler/18/makam-01/nokta-01/c006..c008}
+  - {id: n1-vazife, ust: n1, tur: vazife,
+     etiket: "Vazifen övünmek değil şükürdür; sana yakışan şöhret değil tevazu ve utançtır; hakkın medih değil istiğfar ve pişmanlıktır; kemalin benlikte değil Hudâbînliktedir",
+     metin_id: sozler/18/makam-01/nokta-01/c009..c012}
+  - {id: n1-tabiat, ust: n1, tur: hakikat, esma: [Hâlık],
+     etiket: "Sen cismimde âlemdeki tabiata benzersin: ikiniz hayrı kabul etmek, şerre merci olmak için yaratıldınız; fâil ve kaynak değil, edilgen ve mahalsiniz; tek tesiriniz mutlak hayırdan gelen hayrı güzelce kabul etmeyip şerre sebep olmanız. Birer perde yaratıldınız ki güzelliği görülmeyen zahirî çirkinlikler size isnat edilsin, Zât-ı Akdes'in tenzihine vesile olasınız. Halbuki fıtrî vazifenize zıt bir suret giydiniz: kabiliyetsizliğinizle hayrı şerre çevirip güya Hâlık'ınıza ortak olursunuz. Demek nefisperest ve tabiatperest gayet ahmak, gayet zalimdir",
+     metin_id: sozler/18/makam-01/nokta-01/c013..c021}
+  - {id: n1-itiraz, ust: n1, tur: hakikat, duzen: karsilastirma, kisa: "İtiraz", etiket: "Nefsin iki itirazı", metin_id: [sozler/18/makam-01/nokta-01/c022..c029]}
+  - {id: i-mazhar, ust: n1-itiraz, tur: hakikat, etiket: "Mazhariyet", metin_id: sozler/18/makam-01/nokta-01/c022..c024,
+     okunuslar: [{nazar: nefis, etiket: "Ben mazharım; güzele mazhar olan güzelleşir", metin_id: sozler/18/makam-01/nokta-01/c022..c023},
+                 {nazar: cevap, etiket: "Güzellik sende temessül etmediği için mazhar değil, yalnız geçitsin", metin_id: sozler/18/makam-01/nokta-01/c024}]}
+  - {id: i-secilme, ust: n1-itiraz, tur: hakikat, etiket: "Seçilmişlik", metin_id: sozler/18/makam-01/nokta-01/c025..c029,
+     okunuslar: [{nazar: nefis, etiket: "Halk içinde ben seçildim, bu meyveler benimle gösteriliyor: demek bir meziyetim var", metin_id: sozler/18/makam-01/nokta-01/c025..c027},
+                 {nazar: cevap, etiket: "Hâşâ: herkesten müflis, muhtaç ve elemli olduğun için en önce senin eline verildi", metin_id: sozler/18/makam-01/nokta-01/c028..c029}]}
+  - {id: n1-hasiye, ust: n1, tur: not, etiket: "Hâşiye: müellif bu münazarada Yeni Said'in nefsini bu derece ilzam edip susturmasını çok beğenip takdir eder",
+     metin_id: sozler/18/makam-01/nokta-01/c029/h1/c001}
+
+  # İkinci Nokta
+  - {id: n2, ust: kok, tur: hakikat, kisa: "Her şeyde hüsün", etiket: "İkinci Nokta: 'her şeyi güzel yarattı' âyetinin bir sırrı", metin_id: sozler/18/makam-01/nokta-02/c001..c027}
+  - {id: n2-ayet, ust: n2, tur: hakikat, ayet: "Secde 7",
+     etiket: "Her şeyde, en çirkin görüneninde bile hakiki bir güzellik ciheti var: kâinattaki her şey, her hâdise ya bizzat güzeldir (hüsn-ü bizzat) ya neticeleriyle güzeldir (hüsn-ü bilgayr)",
+     metin_id: sozler/18/makam-01/nokta-02/c001..c005}
+  - {id: n2-perde, ust: n2, tur: hakikat, etiket: "Bir kısım hâdiseler zahiren çirkin ve karışıktır; ama o zahirî perde altında gayet parlak güzellikler ve intizamlar var",
+     metin_id: sozler/18/makam-01/nokta-02/c006..c008}
+  - {id: n2-bahar, ust: n2-perde, tur: olgu, olgu: [bulut-ve-yagmur, baharda-canlanma, mevsimler],
+     ozellik: "fırtınalı yağmur ve çamur altında çiçekler; güzün tahribi ve kış perdesi altında yeni bahar",
+     etiket: "Baharda fırtınalı yağmur ve çamurlu toprak perdesi altında sayısız güzel çiçeğin, muntazam bitkilerin tebessümleri saklı; güzün sert tahribatı ve hazin ayrılık perdeleri, çiçeklerin dostu nazenin hayvancıkları kışın Celâlî tecellilerinin sıkıntısından korumak için hayat vazifesinden terhis eder, kış perdesi altında taze, güzel bir bahara yer hazırlar",
+     metin_id: sozler/18/makam-01/nokta-02/c009}
+  - {id: n2-firtina, ust: n2-perde, tur: olgu, olgu: [ruzgar, sarsinti], ozellik: "fırtına ve zelzele perdesi altında açılan manevi çiçekler",
+     etiket: "Fırtına, zelzele, veba gibi hâdiselerin perdesi altında birçok manevi çiçek açılır; tohum gibi gelişmeden kalan istidat çekirdekleri zahiren çirkin hâdiselerle sünbüllenir: umumi inkılaplar ve küllî değişmeler birer manevi yağmurdur",
+     metin_id: sozler/18/makam-01/nokta-02/c010..c012}
+  - {id: n2-insan, ust: n2, tur: hakikat, duzen: sutunlar, esma: [Sâni'],
+     etiket: "İnsan zahirperest ve hodgâm olduğundan zahire bakıp çirkin der, yalnız kendine bakan neticeyle şer der; halbuki eşyanın insana ait gayesi bir ise Sâni'inin isimlerine ait gayeleri binlerdir",
+     metin_id: sozler/18/makam-01/nokta-02/c013..c021}
+  - {id: n2-diken, ust: n2-insan, tur: olgu, olgu: dikenler, ozellik: "dikenler otların ve ağaçların silahlı kahramanları", esma: [Fâtır], etiket: "Diken",
+     alt: "Kudret-i Fâtıra'nın büyük mucizelerinden dikenli otlar ve ağaçlar zararlı ve manasız sanılır; halbuki onlar otların ve ağaçların donanmış kahramanlarıdır", metin_id: sozler/18/makam-01/nokta-02/c016..c017}
+  - {id: n2-atmaca, ust: n2-insan, tur: olgu, olgu: avci-ve-av, ozellik: "atmacanın musallat olmasıyla serçenin istidadı gelişir", etiket: "Atmaca",
+     alt: "Atmacanın serçeye musallat edilmesi zahiren rahmete uymaz; halbuki serçenin istidadı onunla inkişaf eder", metin_id: sozler/18/makam-01/nokta-02/c018..c019}
+  - {id: n2-kar, ust: n2-insan, tur: olgu, olgu: kar, ozellik: "soğuk, tatsız perdesi altında sıcak gayeler ve tatlı neticeler", etiket: "Kar",
+     alt: "Soğuk ve tatsız sanılır; halbuki o perde altında tarif edilmez derecede hararetli gayeler ve şeker gibi tatlı neticeler var", metin_id: sozler/18/makam-01/nokta-02/c020..c021}
+  - {id: n2-edeb, ust: n2, tur: hakikat, olgu: dogum-ve-nesil, ozellik: "üremenin hilkate ve fıtratın gayelerine bakan yüzü",
+     etiket: "Her şeyi kendine bakan yüzüyle muhakeme eden insan, tam edebe uygun olanı edebe aykırı sanır: tenasül uzvundan bahsetmek insan nazarında utanç vericidir; ama utanç perdesi insana bakan yüzdedir, hilkate, san'ata ve fıtratın gayelerine bakan yüzleri hikmet nazarıyla edebin ta kendisidir. Edebin kaynağı Kur'an'ın bazı tabirleri bu yüzlere ve perdelere göredir",
+     metin_id: sozler/18/makam-01/nokta-02/c022..c026}
+  - {id: n2-netice, ust: n2, tur: netice, esma: [Sâni'],
+     etiket: "Çirkin görünen mahlukların ve hâdiselerin zahirî yüzleri altında Sâni'e bakan güzel yüzler, hikmetleri saklayan güzel perdeler var; zahirî intizamsızlıklar ve karışıklıklar pek muntazam kudsî bir yazıdır",
+     metin_id: sozler/18/makam-01/nokta-02/c027}
+
+  # Üçüncü Nokta
+  - {id: n3, ust: kok, tur: hakikat, kisa: "Risalet", etiket: "Üçüncü Nokta: san'atın güzelliği risaleti gösterir", metin_id: sozler/18/makam-01/nokta-03/c001..c015}
+  - {id: n3-ayet, ust: n3, tur: hakikat, ayet: "Âl-i İmrân 31",
+     etiket: "Allah'ı seviyorsanız bana uyun ki Allah da sizi sevsin: kâinatta san'at güzelliği gözle görülür ve kat'îdir; öyleyse Risalet-i Ahmediye (asm) de görmek derecesinde bir kat'iyetle sabittir",
+     metin_id: sozler/18/makam-01/nokta-03/c001..c002}
+  - {id: n3-muhabbet, ust: n3, tur: hakikat, esma: [Sâni'], olgu: canlilarin-guzelligi, ozellik: "masnuattaki san'at güzelliği ve süslü suret",
+     etiket: "Güzel masnuattaki san'at güzelliği ve süslü suret, san'atkârında güzelleştirme iradesi ve süsleme talebi olduğunu; bu irade ve talep, O Sâni'de ulvi bir muhabbet ve san'atının kemalatına kudsî bir rağbet bulunduğunu gösterir. Bu muhabbet ve rağbet masnuatın en nurlu ve mükemmel ferdi olan insana yönelip toplanmak ister",
+     metin_id: sozler/18/makam-01/nokta-03/c003..c004}
+  - {id: n3-meyve, ust: n3, tur: olgu, olgu: agacin-meyveye-yonelmesi, ozellik: "meyve ağacın en cemiyetli, en uzak, nazarı en umumi cüzü", esma: [Cemîl, Sâni'],
+     etiket: "İnsan hilkat ağacının şuurlu meyvesidir: meyve en cemiyetli, en uzak, nazarı en umumi, şuuru küllî bir cüz'îdir; böyle bir zat San'atkâr-ı Zülcemâl'e muhatap olup görüşen, küllî şuurunu ve umumi nazarını tamamen Sâni'ine perestişe, san'atını beğenmeye ve nimetine şükre harcayan en yüksek, en parlak fert olabilir",
+     metin_id: sozler/18/makam-01/nokta-03/c005..c007}
+  - {id: n3-iki, ust: n3, tur: hakikat, duzen: sutunlar, etiket: "İki levha, iki daire görünüyor", metin_id: sozler/18/makam-01/nokta-03/c008..c010}
+  - {id: n3-rububiyet, ust: n3-iki, tur: hakikat, etiket: "Rubûbiyet dairesi", esma: [Rab],
+     alt: "Gayet muhteşem ve muntazam bir Rubûbiyet dairesi; gayet sanatlı, süslü bir san'at levhası", metin_id: sozler/18/makam-01/nokta-03/c009}
+  - {id: n3-ubudiyet, ust: n3-iki, tur: hakikat, etiket: "Ubûdiyet dairesi",
+     alt: "Gayet nurlu, çiçekli bir ubûdiyet dairesi; geniş ve cami bir tefekkür, beğeni, şükür ve îmân levhası: bütün kuvvetiyle birinci dairenin namına hareket eder", metin_id: sozler/18/makam-01/nokta-03/c010}
+  - {id: n3-netice, ust: n3, tur: netice, ayet: "Âl-i İmrân 19, Fetih 29", olgu: tat-alma, ozellik: "ağzın her çeşit tadı gözetilmiş",
+     etiket: "Sâni'in san'atperverane bütün maksatlarına hizmet eden o daire reisinin O'nunla münasebeti ve nazarındaki mahbubiyeti apaçıktır. Ağzın her çeşit tadını gözeten bu derece san'atperver, in'amperver San'atkâr; arşı ve ferşi çınlatan bir beğeni ve takdir velvelesi, karayı ve denizi cezbeye getiren bir şükür ve tekbir zemzemesiyle kendisine yönelen en güzel masnuuna kayıtsız kalıp O'nunla konuşmaz, O'nu resul yapıp güzel hâlinin başkalarına geçmesini istemez mi? Asla: konuşmamak ve resul yapmamak mümkün değil",
+     esma: [Sâni'], metin_id: sozler/18/makam-01/nokta-03/c011..c015}
+
+  # Münâcât
+  - {id: mn, ust: kok, tur: hakikat, kisa: "Seher münâcâtı", etiket: "Firkatli ve gurbetli bir esarette fecir vaktinde ağlayan bir kalbin ağlamaları", metin_id: sozler/18/firkatli-ve-gurbetli-bir-esarette/c001..c009}
+  - {id: mn-seher, ust: mn, tur: vazife,
+     etiket: "Seherlerde tecelli rüzgârı eser: uyan gözlerim, seher vaktidir; seher günahkârların tövbe kapısıdır: uyan kalbim, fecir vaktidir",
+     metin_id: sozler/18/firkatli-ve-gurbetli-bir-esarette/c001}
+  - {id: mn-farisi, ust: mn, tur: not, etiket: "Münâcât Fârisî beyitlerle sürer; metinde Türkçe karşılıkları verilmemiştir",
+     metin_id: sozler/18/firkatli-ve-gurbetli-bir-esarette/c002..c009}

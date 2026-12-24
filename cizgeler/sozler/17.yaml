@@ -1,0 +1,292 @@
+# Çizge (K-072): Onyedinci Söz
+# İçerik metne bağlıdır: her düğüm dayandığı cümlelerin kimliğini taşır (Risale-i Nur eklentisi, e-Risale;
+# bütün kimlikler eklentiyle denetlendi, 2026-12-22). Etiketler ekip sözüdür, alıntı değildir; Fârisî ve Arapça
+# fıkralar tercüme edilmedi, etiketler metnin kendi Türkçe açıklamasından okundu.
+# Kolları metin kendisi ilan eder: "iki âlî makam ve bir parlak zeyl"; zeylin altı parçası ayrı kapı yapıldı (tertip
+# ekibin). Fârisî münâcâtta gaflet nazarı metinde, îmân nazarı hâşiyelerde; iki levha aynı iki nazarla yan yana
+# (satırların eşleştirilmesi ekibin). İbrahim (as)'ın na'yindeki dört kelime Câmî'nin "yalnız O'dur" neticesiyle kapanır.
+id: cizge.sozler.17
+bolum: sozler/17
+ad: {tr: "Onyedinci Söz", en: "The Seventeenth Word"}
+durum: taslak
+sorumlu: danisman
+maksad:
+  - {maksad: hasir, ifade: "Âhiret’e nisbeten bir zindân", metin_id: sozler/17/makam-01/c022, dugum: v4}
+  - {maksad: tevhid, ifade: "vahdâniyete şehâdet eder", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c089, dugum: z2-netice}
+  - {maksad: adalet-ibadet, ifade: "muhteşem bir ibâdet vaziyetini", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c030, dugum: z5-ibadet}
+nazarlar:
+  - {id: gaflet, ad: "Gaflet nazarında", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c002}
+  - {id: iman, ad: "Îmân ve huzur nazarında", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c001}
+dugumler:
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Kehf 7-8, En'âm 32",
+     etiket: "Yeryüzündekini, kim daha güzel amel edecek diye imtihan için ona süs kıldık; üzerindekini kupkuru toprak yapacağız; dünya hayatı oyun ve eğlenceden ibaret: bu Söz iki yüksek makam ve parlak bir zeyldir",
+     metin_id: sozler/17/c002..c003}
+
+  # Birinci Makam
+  - {id: m1, ust: kok, tur: hakikat, kisa: "Rahmet ve firak", etiket: "Birinci Makam: bu bayramda firak ve ölüm rahmete nasıl uyar", metin_id: sozler/17/makam-01/c001..c046}
+  - {id: m1-bayram, ust: m1, tur: hakikat, esma: [Hâlık, Rahîm, Rezzâk, Kerîm, Sâni', Hakîm],
+     etiket: "Hâlık-ı Rahîm, Rezzâk-ı Kerîm, Sâni'-i Hakîm dünyayı ruhlar için bütün isimlerinin nakışlarıyla süslü bir bayram yapmış; her ruha bu bayramdan istifadeye uygun duyularla donanmış bir ceset giydirip onu bir defa bu seyirgâha gönderir",
+     metin_id: sozler/17/makam-01/c001}
+  - {id: m1-resmigecit, ust: m1-bayram, tur: olgu, olgu: [mevsimler, baharda-canlanma, canli-turleri],
+     ozellik: "asır, sene, mevsim ve gün birer tâifenin resm-i geçidi; bahar ve yazda küçük canlıların birbiri ardınca bayramları",
+     etiket: "Zaman ve mekânca geniş bu bayram asırlara, senelere, mevsimlere, günlere ve kıtalara bölünüp her biri canlı ve bitki tâifelerine bir resm-i geçit yapılmış; bilhassa bahar ve yazda küçük masnuatın tâifelerine birbiri ardınca şaşaalı bayramlar: gök sakinlerini seyre çeker, tefekkür ehline tarifsiz bir mütalaagâh olur",
+     metin_id: sozler/17/makam-01/c002..c003}
+  - {id: m1-soru, ust: m1, tur: soru, ayet: "A'râf 156", olgu: olum, ozellik: "bayramın içinde firak ve ölüm", esma: [Rahmân, Muhyî, Kahhâr, Mümît],
+     etiket: "Bu İlâhî ziyafette Rahmân ve Muhyî isimlerinin tecellilerine karşı Kahhâr ve Mümît isimleri firak ve ölümle çıkıyor: bu, 'rahmetim her şeyi kuşatmıştır' genişliğine zahiren uymuyor",
+     metin_id: sozler/17/makam-01/c004..c005}
+  - {id: m1-cevap, ust: m1, tur: hakikat, etiket: "Hakikatte uyumun birkaç ciheti var", metin_id: sozler/17/makam-01/c006..c007}
+  - {id: m1-terhis, ust: m1-cevap, tur: hakikat, esma: [Sâni', Kerîm, Fâtır, Rahîm],
+     etiket: "Sâni'-i Kerîm, Fâtır-ı Rahîm her tâifenin resm-i geçit nöbeti bitip neticeleri alındıktan sonra ekseriyetle onları merhametle dünyadan usandırır, istirahate meyil ve başka âleme göçe şevk verir; hayat vazifesinden terhis edildiklerinde ruhlarında asıl vatanlarına bir şevk uyandırır",
+     metin_id: sozler/17/makam-01/c008}
+  - {id: m1-sehit, ust: m1-cevap, tur: temsil, esma: [Rahmân],
+     etiket: "Rahmân'ın sonsuz rahmeti, vazife uğrunda telef olan nefere şehadet rütbesi verir; kurban edilen koyuna âhirette bâki bir cismânî vücut verip onu Sırat üstünde sahibine Burak gibi binek yapar",
+     metin_id: sozler/17/makam-01/c009}
+  - {id: m1-sehit-cozum, ust: m1-sehit, tur: cozum, olgu: olum, ozellik: "fıtrî vazifesinde telef olan canlılar",
+     etiket: "Öyle de fıtrî vazifelerinde ve Sübhânî emirlere itaatte telef olan, şiddetli meşakkat çeken canlılara istidatlarına göre ruhani bir mükâfat ve manevi bir ücret, tükenmez rahmet hazinesinden uzak değildir: dünyadan gidişleri onları incitmesin, belki memnun etsin",
+     metin_id: sozler/17/makam-01/c010..c012}
+  - {id: m1-insan, ust: m1-cevap, tur: hakikat, duzen: ic,
+     etiket: "Canlıların en şereflisi ve bu bayramlardan en çok istifade eden insan dünyaya pek meftunken, rahmet eseri olarak ona dünyadan nefret ve beka âlemine iştiyak hâli verilir: insaniyeti dalalette boğulmayan bundan istifade edip rahat kalple gider. O hâli doğuran veçhelerden beşi",
+     metin_id: sozler/17/makam-01/c013..c044}
+  - {id: v1, ust: m1-insan, tur: hakikat, olgu: yaslanma, ozellik: "ihtiyarlıkta güzel şeylerin üstünde fena ve zeval damgası",
+     etiket: "İhtiyarlık: dünyanın güzel ve çekici şeyleri üstünde fena ve zeval damgasını gösterip insanı dünyadan ürkütür, fâniye bedel bâki bir matlub arattırır", metin_id: sozler/17/makam-01/c017}
+  - {id: v2, ust: m1-insan, tur: hakikat, olgu: olum, ozellik: "sevilenlerin yüzde doksan dokuzu dünyadan gitmiş",
+     etiket: "Dostlar: alaka bağlanan dostların yüzde doksan dokuzu öteki âleme gitmiş; ciddi muhabbet onların gittiği yere iştiyak verir, ölüm ve ecel sevinçle karşılanır", metin_id: sozler/17/makam-01/c018}
+  - {id: v3, ust: m1-insan, tur: hakikat,
+     etiket: "Acz: insandaki sonsuz zaaf ve acz hissettirilir, hayat yükünün ağırlığı anlatılır; istirahate ciddi bir arzu, öteki diyara samimi bir şevk verilir", metin_id: sozler/17/makam-01/c019}
+  - {id: v4, ust: m1-insan, tur: hakikat,
+     etiket: "Îmân: mü'mine îmân nuruyla gösterilir ki ölüm idam değil yer değiştirmedir, kabir karanlık bir kuyu ağzı değil nurlu âlemlerin kapısıdır, dünya bütün şaşaasıyla Âhiret'e nisbeten bir zindandır: zindandan Cennet bostanına, cismânî hayatın gürültüsünden huzur-u Rahmân'a gitmek bin canla arzu edilen bir seyahat, belki bir saadettir",
+     esma: [Rahmân], metin_id: sozler/17/makam-01/c020..c023}
+  - {id: v5, ust: m1-insan, tur: hakikat, olgu: goruntunun-yenilenmesi, ozellik: "birbiri ardınca gelip geçen aynalar",
+     etiket: "Kur'an: dinleyene dünyanın mahiyetini bildirip ona aşkın manasızlığını anlatır: dünya Samedânî bir kitaptır, manasını al, nakşını bırak; bir tarladır, mahsulünü al, süprüntüsünü at; gelip geçen aynalardır, tecelli edeni bil, kırılacak camlardan alakanı kes; seyyar bir ticaretgâhtır, alışverişini yap, kaçan kafilelerin ardından koşma; geçici bir seyrangâhtır, Cemîl-i Bâkî'ye bakan gizli güzel yüzüne dikkat et; bir misafirhanedir, Mihmandâr-ı Kerîm'in izniyle ye, iç, şükret, kanunuyla iş gör, çık git. Böylece ayrılığı hafifletir, uyanıklara sevdirir, rahmetin her şeydeki izini gösterir",
+     esma: [Samed, Cemîl, Bâkî, Kerîm], metin_id: sozler/17/makam-01/c024..c044}
+  - {id: m1-netice, ust: m1, tur: netice,
+     etiket: "Kur'an bu beş veçheye işaret ettiği gibi başka hususi veçhelere de işaret eder; bu beşten hissesi olmayana yazık",
+     metin_id: sozler/17/makam-01/c045..c046}
+
+  # İkinci Makam
+  - {id: m2, ust: kok, tur: hakikat, kisa: "Şiire benzeyen", duzen: sutunlar,
+     etiket: "İkinci Makam: şiire benzer ama şiir değil, kasten nazmedilmedi; hakikatlerin kemal-i intizamından manzum bir suret almış iki parça",
+     metin_id: [sozler/17/makam-02/h1/c001..c003, sozler/17/makam-02/birak-bicare-feryadi/c001..c019, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c001..c027, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c022/h1/c001, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c024/h1/c001..c002]}
+  - {id: bf, ust: m2, tur: hakikat, etiket: "Bırak bîçâre feryadı", metin_id: sozler/17/makam-02/birak-bicare-feryadi/c001..c019}
+  - {id: bf-tevekkul, ust: bf, tur: vazife,
+     etiket: "Belâdan feryadı bırak, tevekkül et: feryat belayı ve hatayı artıran bir beladır. Belayı vereni bulduysan bela ihsan ve safa içinde; bulmazsan bütün dünya cefa ve fena içinde heba. Cihan dolusu bela başında varken küçük beladan bağırma: tevekkülle belanın yüzüne gül, o da gülsün; güldükçe küçülür, değişir",
+     metin_id: sozler/17/makam-02/birak-bicare-feryadi/c001..c008}
+  - {id: bf-terk, ust: bf, tur: hakikat,
+     etiket: "Saadet dünyayı terktedir: Hudâbîn isen O yeter, bütün eşya lehinedir; hodbîn isen helakettir, bütün eşya aleyhinedir; her iki hâlde terk gerek. Terk demek: dünyaya Hudâ'nın mülkü olarak, O'nun izniyle ve O'nun namıyla bakmak",
+     metin_id: sozler/17/makam-02/birak-bicare-feryadi/c009..c013}
+  - {id: bf-ticaret, ust: bf, tur: vazife,
+     etiket: "Fâni ömrü bâkîye çevirmek ticaretini istiyorsan: nefsine talip olursan çürük ve temelsiz, âfâkı istersen üstünde fena damgası; bu çarşının çürük malları alınmaya değmez, geç: iyi mallar arkasında dizilmiş",
+     metin_id: sozler/17/makam-02/birak-bicare-feryadi/c014..c019}
+  - {id: sd, ust: m2, tur: hakikat,
+     etiket: "Siyah dutun bir meyvesi: muhatap Avrupa meftunları, konuşan Kur'an talebesi namına kalp. Geçen sözler hakikattir, sınırını aşma; yabancıların fikrine sapma, dalalettir, seni pişman eder",
+     metin_id: [sozler/17/makam-02/siyah-dutun-bir-meyvesi/c001..c027, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c022/h1/c001, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c024/h1/c001..c002]}
+  - {id: sd-sekva, ust: sd, tur: hakikat, esma: [Hak],
+     etiket: "Zekâda sancaktar olan en parlak akıl bile hayretle eyvah deyip kimden kime şikâyet edeceğini bilemez, şaşırır. Kur'an dedirtir, ben de derim: O'ndan O'na şikâyet, Hak'tan Hakk'a feryat ederim; yerden göğe davamı ederim, Kur'an'da dava nurdan nuradır",
+     metin_id: sozler/17/makam-02/siyah-dutun-bir-meyvesi/c005..c011}
+  - {id: sd-hikmet, ust: sd, tur: hakikat, esma: [Hak],
+     etiket: "Kur'an'da hak hikmet var, onu isbat ederim, muhalif felsefeyi beş para saymam; Furkan'daki elmas hakikatleri satmam; halktan Hakk'a seyran eder, dikenli yolda uçar, ferşten arşa şükrederim",
+     metin_id: sozler/17/makam-02/siyah-dutun-bir-meyvesi/c012..c016}
+  - {id: sd-kabir, ust: sd, tur: hakikat, olgu: olum, ozellik: "ölüm ve kabre giriş",
+     etiket: "Ölüme ve ecele dost bakarım, kabre gülerek girerim: onu ejder ağzı, vahşet yatağı, hiçlik boğazı görmem; ahbaba kavuşturur; rahmet, nur ve hak kapısıdır, ondan geri çekilmem",
+     metin_id: sozler/17/makam-02/siyah-dutun-bir-meyvesi/c017..c021}
+  - {id: sd-uc, ust: sd, tur: hakikat, duzen: ic, etiket: "Üç söz, üç merhale", metin_id: [sozler/17/makam-02/siyah-dutun-bir-meyvesi/c022..c024, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c022/h1/c001, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c024/h1/c001..c002]}
+  - {id: sd-besmele, ust: sd-uc, tur: hakikat, etiket: "Bismillâh: kabrin kapısını çalarım; eyvah diye kaçmam, arkama bakmam, dehşet almam", metin_id: [sozler/17/makam-02/siyah-dutun-bir-meyvesi/c022, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c022/h1/c001]}
+  - {id: sd-hamd, ust: sd-uc, tur: hakikat, etiket: "Elhamdülillâh: rahat bulup yatarım; zahmet çekmem, vahşette kalmam", metin_id: sozler/17/makam-02/siyah-dutun-bir-meyvesi/c023}
+  - {id: sd-tekbir, ust: sd-uc, tur: hakikat, etiket: "Allâhu Ekber: haşrin fecrinde İsrafil'in ezanını işitip kalkarım; Mahşer-i Ekber'den çekinmem, büyük namazdan ve en büyük toplanıştan çekilmem", metin_id: [sozler/17/makam-02/siyah-dutun-bir-meyvesi/c024, sozler/17/makam-02/siyah-dutun-bir-meyvesi/c024/h1/c001..c002]}
+  - {id: sd-netice, ust: sd, tur: netice, esma: [Rahmân],
+     etiket: "Yezdân'ın lütfu, Kur'an'ın nuru, îmânın feyzi sayesinde hiç üzülmem; durmadan Arş-ı Rahmân'ın gölgesine koşar, uçarım, inşaallah",
+     metin_id: sozler/17/makam-02/siyah-dutun-bir-meyvesi/c025..c027}
+
+  # Zeyl: Fârisî münâcât
+  - {id: z1, ust: kok, tur: hakikat, kisa: "Altı cihet", etiket: "Zeyl: kalbe Fârisî olarak gelen bir münâcât (önce Hubâb Risalesi'nde basılmıştı)",
+     metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c001..c118, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c012/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c016/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c020/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c024/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c028/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c032/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c035/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c037/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c001..c002, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c043/h1/c001..c002]}
+  - {id: z1-cihet, ust: z1, tur: hakikat, duzen: karsilastirma, kisa: "Cihet",
+     etiket: "Yâ Rab: gafletle, tevekkülsüz, kendi gücüne dayanıp derdine derman aramak için altı cihette dolaşan nazar derman bulamadı; manen derdin kendisinin derman olarak yeteceği ihtar edildi. Hâşiyeler her cihette îmânın gösterdiğini söyler",
+     metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c001..c045, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c012/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c016/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c020/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c024/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c028/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c032/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c035/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c037/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c001..c002, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c043/h1/c001..c002]}
+  - {id: r1, ust: z1-cihet, tur: hakikat, etiket: "Sağ: geçmiş", metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c009..c012, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c012/h1/c001],
+     okunuslar: [{nazar: gaflet, etiket: "Teselli için geçmişe baktım: dünkü gün babamın kabri, geçmiş zaman ecdadımın büyük mezarı; teselli yerine vahşet verdi", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c009..c012},
+                 {nazar: iman, etiket: "O vahşetli büyük mezar ünsiyetli, nurlu bir meclis, dostların toplandığı yer", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c012/h1/c001}]}
+  - {id: r2, ust: z1-cihet, tur: hakikat, etiket: "Sol: gelecek", metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c013..c016, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c016/h1/c001],
+     okunuslar: [{nazar: gaflet, etiket: "Yarınki gün benim kabrim; gelecek, emsalimin ve gelecek nesillerin büyük kabri: ünsiyet değil vahşet", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c013..c016},
+                 {nazar: iman, etiket: "O dehşetli büyük kabir, saadet saraylarında Rahmânî bir davet", esma: [Rahmân], metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c016/h1/c001}]}
+  - {id: r3, ust: z1-cihet, tur: hakikat, etiket: "Bugün", metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c017..c020, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c020/h1/c001],
+     okunuslar: [{nazar: gaflet, etiket: "Bugün bir tabut gibi: boğazlanmış gibi çırpınan cismimin cenazesini taşıyor", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c017..c020},
+                 {nazar: iman, etiket: "O tabut bir ticaretgâh, şaşaalı bir misafirhane", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c020/h1/c001}]}
+  - {id: r4, ust: z1-cihet, tur: hakikat, etiket: "Baş üstü: ömür ağacı", metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c021..c024, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c024/h1/c001],
+     okunuslar: [{nazar: gaflet, etiket: "Ömür ağacının tek meyvesi benim cenazem, ağacın üstünde durmuş bana bakıyor", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c021..c024},
+                 {nazar: iman, etiket: "O meyve cenaze değil: ebedî hayata mazhar, ebedî saadete aday ruhun yıldızlarda gezmek için eskimiş yuvasından çıkışı", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c024/h1/c001}]}
+  - {id: r5, ust: z1-cihet, tur: hakikat, etiket: "Ayak altı: toprak", olgu: maddenin-dongusu, ozellik: "kemiklerin toprağı hilkatin toprağına karışır",
+     metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c025..c028, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c028/h1/c001],
+     okunuslar: [{nazar: gaflet, etiket: "Kemiklerimin toprağı ile yaratılışımın başlangıcının toprağı birbirine karışmış: derdime dert kattı", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c025..c028},
+                 {nazar: iman, etiket: "O toprak rahmet kapısı, Cennet salonunun perdesi", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c028/h1/c001}]}
+  - {id: r6, ust: z1-cihet, tur: hakikat, etiket: "Arka: dünya", olgu: degisip-gecme, ozellik: "temelsiz, fâni dünya yokluğa yuvarlanıp gider",
+     metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c029..c032, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c032/h1/c001],
+     okunuslar: [{nazar: gaflet, etiket: "Esassız, fâni bir dünya hiçlik derelerinde, yokluk karanlığında yuvarlanıp gidiyor: vahşet ve dehşet zehri", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c029..c032},
+                 {nazar: iman, etiket: "O dünya vazifesi bitmiş, manasını ifade etmiş, neticelerini yerine bırakmış Samedânî mektuplar, Sübhânî nakış sahifeleri", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c032/h1/c001}]}
+  - {id: r7, ust: z1-cihet, tur: hakikat, etiket: "Ön: kabir kapısı", metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c033..c035, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c035/h1/c001],
+     okunuslar: [{nazar: gaflet, etiket: "Yolumun başında kabir kapısı açık; arkasında ebede giden cadde uzaktan uzağa görünüyor", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c033..c035},
+                 {nazar: iman, etiket: "O kapı nur âleminin kapısı, o yol ebedî saadetin yolu: dertlere hem derman hem merhem", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c035/h1/c001}]}
+  - {id: r8, ust: z1-cihet, tur: hakikat, etiket: "Elde: cüz'-i ihtiyarî",
+     metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c036..c045, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c037/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c001..c002, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c043/h1/c001..c002],
+     okunuslar: [{nazar: gaflet, etiket: "Bu dehşetlere karşı elimde bir cüz'-i ihtiyarîden başka bir şey yok: âciz, kısa, ayarı noksan; icad edemez, yalnız kesbeder; ne geçmişe ne geleceğe girer, meydanı akıp giden şu an", metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c036..c045},
+                 {nazar: iman, etiket: "Bölünmez bir cüz gibi olan cüz'-i ihtiyarî yerine sonsuz bir kudrete dayanmak için bir vesika; onu Allah namına kullandırıp her şeye kâfi getirir, devlet hesabına kuvvetini kullanan asker gibi; dizginini kalbe ve ruha verdiği için geçmişe ve geleceğe girer, çünkü kalp ve ruhun hayat dairesi geniştir",
+                  esma: [Allah], metin_id: [sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c037/h1/c001, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c040/h1/c001..c002, sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c043/h1/c001..c002]}]}
+  - {id: z1-fitrat, ust: z1, tur: hakikat,
+     etiket: "Bütün ihtiyaç, zaaf, fakr ve aczimle altı cihetin dehşetleri içinde perişanken fıtratıma kudret kalemiyle ebede uzanan arzular, sermede yayılan emeller yazılmış; dünyada ne varsa numunesi fıtratımdadır, hepsine alakadarım. İhtiyaç dairesi nazar dairesi kadar geniş, hayal nereye giderse oraya gider; elde olmayan ihtiyaçta vardır ve hadsizdir. İktidar dairesi ise elim kadar kısa: fakrım dünya kadar, sermayem bölünmez bir cüz kadar; bu beş paralık cüz'-i ihtiyarîyle cihan kadar ihtiyaç satın alınmaz, başka bir çare gerek",
+     metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c046..c070}
+  - {id: z1-care, ust: z1, tur: vazife,
+     etiket: "Çare: cüz'-i ihtiyarîden de vazgeçip işi İrade-i İlâhiye'ye bırakmak, kendi havl ve kuvvetinden teberri edip Cenab-ı Hakk'ın havl ve kuvvetine sığınarak hakiki tevekküle yapışmak. Münâcât: Rabbinin yolunda cüz'-i ihtiyarîden vazgeçip enaniyetinden teberri eder ki inayeti aczine merhametle elini tutsun, rahmeti fakrına şefkatle dayanak olup kapısını açsın. Rahmetin sonsuz denizini bulan, serap katresi gibi cüz'-i ihtiyarîsine güvenmez",
+     metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c071..c080}
+  - {id: z1-zeval, ust: z1, tur: hakikat, olgu: degisip-gecme, ozellik: "kendini ebedî sanan insan zevale mahkûm; dünya yokluğa düşer",
+     etiket: "Eyvah aldandık: dünya hayatını sabit sandık, bütünüyle zayi ettik. Hayat bir uyku, rüya gibi geçti; temelsiz ömür rüzgâr gibi uçup gidiyor; kendine güvenip ebedî sanan mağrur insan zevale mahkûm, hızla gidiyor; insanın evi olan dünya yokluk karanlığına düşer; emeller bekasız, elemler ruhta kalır",
+     metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c081..c091}
+  - {id: z1-bocek, ust: z1, tur: olgu, olgu: [atesbocegi-isigi, bal-arisi, gunes],
+     ozellik: "kendi ışıkçığına güvenen böcek gecenin karanlığında kalır; kendine güvenmeyen arı gündüzün güneşini bulur, çiçekleri güneşle yaldızlı görür",
+     etiket: "Hayata, ömre, dünyaya düşkün bedbaht nefsim, uyan: yıldız böceği kendi ışıkçığına güvenir, gecenin hadsiz karanlığında kalır; bal arısı kendine güvenmediği için gündüzün güneşini bulur, dostu bütün çiçekleri güneşin ziyasıyla yaldızlanmış görür",
+     metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c092..c097}
+  - {id: z1-bocek-cozum, ust: z1-bocek, tur: cozum, esma: [Hâlık],
+     etiket: "Öyle de kendine, vücuduna ve enaniyetine dayanırsan yıldız böceği gibi olursun; fâni vücudunu onu sana veren Hâlık'ın yolunda feda edersen bal arısı gibi olur, hadsiz bir vücut nuru bulursun",
+     metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c098..c100}
+  - {id: z1-feda, ust: z1, tur: vazife, esma: [Hâlık, Kerîm],
+     etiket: "Feda et: vücut sende emanettir, O'nun mülküdür, O vermiştir; minnet etmeden, çekinmeden fena et, feda et ki beka bulsun: yokluğun yokluğu varlıktır. Hâlık-ı Kerîm kendi mülkünü senden Cennet gibi büyük bir fiyatla satın alıyor, senin için güzelce saklıyor, kıymetini yükseltip bâki ve mükemmel olarak geri verecek: iç içe beş kârlı bu ticareti yap, beş zarardan kurtulup beş kârı birden kazan",
+     metin_id: sozler/17/zeyl/kalbe-farisi-olarak-tahattur-eden/c101..c118}
+
+  # Zeyl: İbrahim (as)'ın na'yi
+  - {id: z2, ust: kok, tur: hakikat, kisa: "Batanları sevmem", etiket: "Zeyl: İbrahim (as)'ın kâinatın zevalini ilan eden 'Batanları sevmem' na'yi",
+     metin_id: [sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c001..c090, sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c076/h1/c001]}
+  - {id: z2-nay, ust: z2, tur: hakikat, ayet: "En'âm 76", olgu: degisip-gecme, ozellik: "kâinatın zeval ve ölümü",
+     etiket: "İbrahim (as)'dan gelen, kâinatın zeval ve ölümünü ilan eden 'Batanları sevmem' na'yi kalp gözünü ağlattı; döktüğü ağlayan damlalar gelecek Fârisî fıkralardır: bir peygamberin Kelâmullah'taki bir sözünün bir nevi tefsiri",
+     metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c001..c011}
+  - {id: z2-dort, ust: z2, tur: hakikat, duzen: sutunlar, etiket: "Zevale mahkûm olan dört şey olamaz", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c012..c028}
+  - {id: z2-mahbub, ust: z2-dort, tur: hakikat, etiket: "Mahbûb", esma: [Samed],
+     alt: "Batmakla kaybolan sevgili güzel değil: zevale mahkûm olan hakiki güzel olamaz; ebedî aşk için yaratılan, Samed'in aynası olan kalp onu sevmez, sevmemeli", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c012..c015}
+  - {id: z2-matlub, ust: z2-dort, tur: hakikat, etiket: "Matlûb",
+     alt: "Batışta kaybolmaya mahkûm bir matlub kalbin alakasına, fikrin merakına değmez, emellerin mercii olamaz; kalp ona nasıl bağlanıp kalsın?", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c016..c019}
+  - {id: z2-maksud, ust: z2-dort, tur: hakikat, etiket: "Maksûd",
+     alt: "Fenada mahvolan maksudu istemem: fâniyim, fâni olanı istemem", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c020..c022}
+  - {id: z2-mabud, ust: z2-dort, tur: hakikat, etiket: "Ma'bûd",
+     alt: "Zevalde defnolan ma'budu çağırmam, ona sığınmam: nihayetsiz muhtaç ve âcizim; âciz olan büyük derdime deva, ebedî yarama merhem olamaz; zevalden kendini kurtaramayan nasıl ma'bud olur?", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c023..c028}
+  - {id: z2-akil, ust: z2, tur: hakikat,
+     etiket: "Zahire mübtela akıl perestiş ettiği şeylerin zevalini görüp ümitsizce feryat eder; bâki bir sevgili arayan ruh 'Batanları sevmem' der. Ayrılığa tahammülüm yok: zevalle acılanan buluşmalar kedere ve iştiyaka değmez; lezzetin zevali elem olduğu gibi tasavvuru da elemdir, mecazi âşıkların divanları bu elemden birer feryattır. Bu dertten kalbim İbrahimvari ağlıyor",
+     metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c029..c040}
+  - {id: z2-beka, ust: z2, tur: vazife,
+     etiket: "Bu fâni dünyada beka istiyorsan beka fenadan çıkar: nefs-i emmare cihetiyle fena bul ki bâkî olasın; dünyaperestliğin esası olan kötü ahlaktan sıyrıl, mülkündeki eşyayı Mahbûb-u Hakîki yolunda feda et, mevcudatın yokluğu gösteren akıbetlerini gör: dünyadan bekaya giden yol fenadan geçer",
+     metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c041..c048}
+  - {id: z2-vicdan, ust: z2, tur: hakikat,
+     etiket: "Sebeplere dalan fikir dünyanın zeval sarsıntısından hayrete düşüp feryat eder; hakiki varlık isteyen vicdan İbrahimvari iniltiyle mecazi sevgililerden ve zail mevcudattan alakayı kesip Mevcûd-u Hakîki'ye, Mahbûb-u Sermedî'ye bağlanır",
+     metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c049..c051}
+  - {id: z2-iki, ust: z2, tur: hakikat, duzen: sutunlar,
+     etiket: "Ey nâdân nefsim: dünya ve mevcudat fânidir, ama her fânide bâkîye ulaştıran iki yol, Mahbûb-u Lâyezâl'in cemalinden iki lem'a var; şartı fâni suretten ve kendinden geçmek",
+     metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c052..c066}
+  - {id: z2-inam, ust: z2-iki, tur: hakikat, etiket: "Nimetten in'âma", esma: [Rahmân, Mün'im],
+     alt: "Nimet içinde in'âm görünür, Rahmân'ın iltifatı hissedilir: nimetten in'âma geçersen Mün'im'i bulursun", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c056..c058}
+  - {id: z2-nakis, ust: z2-iki, tur: hakikat, etiket: "Nakıştan manaya", esma: [Samed, Sâni', Celîl],
+     alt: "Her Samedânî eser bir mektup gibi Sâni'-i Zülcelâl'in isimlerini bildirir: nakıştan manaya geçersen isimler yoluyla Müsemmâ'yı bulursun. Masnuat kudretin kelimeleri, çok manalı mücessem lafızlardır: manalarını oku, kalbine koy; kabuğu ve manasız kalan lafzı çekinmeden zevale at, ardından bakma",
+     metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c059..c066}
+  - {id: z2-nefs, ust: z2, tur: vazife,
+     etiket: "Zahire tapan, sermayesi âfâkî bilgiler olan dünyevi akıl, düşünce zinciri hiçliğe ve yokluğa çıktığı için feryat edip hakikate doğru bir yol arar. Ruh batanlardan elini çekti, kalp mecazi sevgililerden vazgeçti, vicdan fânilerden yüz çevirdi: sen de bîçare nefsim, İbrahimvari 'Batanları sevmem' diye imdat iste, kurtul",
+     metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c067..c074}
+  - {id: z2-netice, ust: z2, tur: netice, ayet: "En'âm 76",
+     etiket: "Mevlânâ Câmî kesretten vahdete dönmek için der: yalnız Biri iste, Biri çağır, Biri ara, Biri gör, Biri bil, Biri söyle. Doğru: hakiki mahbub, matlub, maksud ve ma'bud yalnız O'dur. Bu âlem bütün mevcudatıyla, ayrı ayrı dil ve nağmeleriyle büyük zikir halkasında 'Lâ ilâhe illâ Hû' der, vahdaniyete şahitlik eder: 'Batanları sevmem'in açtığı yaraya merhem sürer, mecazi sevgililer yerine Mahbûb-u Lâyezâl'i gösterir",
+     metin_id: [sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c075..c090, sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c076/h1/c001]}
+
+  # Zeyl: İki levha
+  - {id: z3, ust: kok, tur: hakikat, kisa: "İki levha", etiket: "Zeyl: dünyayı terk istiharesinde kalbe gelen iki levha",
+     metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/c001..c008, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c001..c015, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c001..c016]}
+  - {id: z3-levha, ust: z3, tur: hakikat, duzen: karsilastirma, kisa: "Konu",
+     etiket: "Yirmi beş sene kadar önce Yûşâ Tepesi'nde dünyayı terke karar verdiği bir zamanda dostları onu eski hâline döndürmek isteyince istihare etti; sabah kalbe şiire benzeyen ama şiir olmayan iki levha geldi: biri ehl-i gaflet dünyasının hakikatini tasvir eder, öbürü ehl-i hidayet ve huzurun dünyasına işaret eder",
+     metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/c001..c008, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c001..c015, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c001..c016]}
+  - {id: l1, ust: z3-levha, tur: hakikat, etiket: "Perde", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c001..c003, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c001],
+     okunuslar: [{nazar: gaflet, etiket: "Beni dünyaya çağırma: geldim, fena gördüm; gaflet perde oldu, Nur-u Hak gizlendi; bütün eşya fâni ve zararlı", esma: [Hak], metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c001..c003},
+                 {nazar: iman, etiket: "Gaflet zeval buldu, Nur-u Hak apaçık göründü", esma: [Hak], metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c001}]}
+  - {id: l2, ust: z3-levha, tur: hakikat, etiket: "Vücud ve hayat", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c004..c006, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c002],
+     okunuslar: [{nazar: gaflet, etiket: "Vücudu giydim: yokluktu, çok bela; hayatı tattım: azap içinde azap", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c004..c006},
+                 {nazar: iman, etiket: "Vücud Zât'ın bürhanı, hayat Hakk'ın aynası", esma: [Hak], metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c002}]}
+  - {id: l3, ust: z3-levha, tur: hakikat, etiket: "Akıl ve beka", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c007, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c003],
+     okunuslar: [{nazar: gaflet, etiket: "Akıl azabın kendisi oldu, bekayı bir bela gördüm", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c007},
+                 {nazar: iman, etiket: "Akıl hazinenin anahtarı, fena bekanın kapısı", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c003}]}
+  - {id: l4, ust: z3-levha, tur: hakikat, etiket: "Ömür ve amel", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c008..c009, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c004, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c006],
+     okunuslar: [{nazar: gaflet, etiket: "Ömür hevanın, kemal hebanın kendisi; amel riyanın, emel elemin kendisi", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c008..c009},
+                 {nazar: iman, etiket: "Kemalin parıltısı söndü ama Cemal Güneşi var; ömür amelin kendisi, ebed ömrün ta kendisi", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c004, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c006]}]}
+  - {id: l5, ust: z3-levha, tur: hakikat, etiket: "Visal ve lezzet", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c010, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c013, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c005],
+     okunuslar: [{nazar: gaflet, etiket: "Visal zevalin kendisi, deva derdin kendisi; lezzet elemin kendisi, vücutta bin yokluk", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c010, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c013]},
+                 {nazar: iman, etiket: "Zeval visalin kendisi, elem lezzetin ta kendisi", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c005}]}
+  - {id: l6, ust: z3-levha, tur: hakikat, etiket: "Nurlar, sesler, canlılar", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c011..c012, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c007..c009],
+     okunuslar: [{nazar: gaflet, etiket: "Nurlar karanlık, dostlar yetim; sesler ölüm feryadı, diriler ölü; ilimler vehim, hikmetlerde bin hastalık", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c011..c012},
+                 {nazar: iman, etiket: "Karanlık ziyanın kabı, bu ölümde hakiki hayat var; bütün eşya dost, bütün sesler zikir; varlığın bütün zerreleri birer zâkir ve tesbih edici", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c007..c009}]}
+  - {id: l7, ust: z3-levha, tur: hakikat, etiket: "Bulunan", metin_id: [sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c014..c015, sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c010..c012],
+     okunuslar: [{nazar: gaflet, etiket: "Sevgiliyi buldum: ah, ayrılıkta çok elem gördüm", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c014..c015},
+                 {nazar: iman, etiket: "Fakrı zenginlik hazinesi buldum, acizde tam kuvvet var; Allah'ı bulduysan bütün eşya senindir; Mülk'ün Mâliki'ne kul isen O'nun mülkü senindir", esma: [Allah, Mâlikü'l-Mülk], metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c010..c012}]}
+  - {id: l8, ust: z3-levha, tur: hakikat, etiket: "Hodbîn ve Hudâbîn", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c013..c016,
+     okunuslar: [{nazar: gaflet, etiket: "Hodbîn ve kendi nefsine mâlik isen hesapsız bela, sınırsız azap, nihayetsiz ağırlık", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c013..c014},
+                 {nazar: iman, etiket: "Hakiki, Hudâbîn bir kul isen sınırsız safa, hesapsız sevap, nihayetsiz saadet", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c015..c016}]}
+
+  # Zeyl: Esmâ-i Hüsnâ ile münâcât
+  - {id: z4, ust: kok, tur: hakikat, kisa: "Esmâ münâcâtı", etiket: "Zeyl: Esmâ-i Hüsnâ ile bir münâcât", metin_id: sozler/17/zeyl/esma-i-husna-ile-bir-munacat/c001..c021}
+  - {id: z4-giris, ust: z4, tur: not,
+     etiket: "Yirmi beş sene önce Ramazan'da ikindiden sonra Şeyh Geylânî'nin Esmâ-i Hüsnâ manzumesini okuyunca o kudsî üstadın münâcâtına bir nazire yazma arzusu geldi; nazma istidat olmadığı için noksan kaldı. Pencereler Risalesi'ne eklenmişti, makam münasebetiyle buraya alındı",
+     metin_id: sozler/17/zeyl/esma-i-husna-ile-bir-munacat/c001..c009}
+  - {id: z4-munacat, ust: z4, tur: hakikat,
+     esma: [Bâkî, Hakîm, Hakem, Adl, Alîm, Kadîr, Kayyûm, Latîf, Fâtır, Vedûd, Celîl, Melik, Kuddûs, Bedî', Dâim, Kerîm, Rezzâk, Kâfî, Cemîl, Hâlık, Vâfî, Semî', Râhim, Şâfî, Gafûr, Gaffâr, Rahîm],
+     etiket: "Hüve'l-Bâkî başlığıyla dokuz beyitlik Arapça münâcât; her beyitte Esmâ-i Hüsnâ'dan isimler",
+     metin_id: sozler/17/zeyl/esma-i-husna-ile-bir-munacat/c010..c019}
+  - {id: z4-nefs, ust: z4, tur: vazife, esma: [Rahmân],
+     etiket: "Ey nefsim, kalbim gibi ağla: fâniyim, fâni olanı; âcizim, âciz olanı istemem; ruhumu Rahmân'a teslim ettim, başkasını istemem: bir Yâr-ı Bâkî, bir Şems-i Sermed isterim; hiç içinde hiçim, ama bütün mevcudatı isterim",
+     metin_id: sozler/17/zeyl/esma-i-husna-ile-bir-munacat/c020..c021}
+
+  # Zeyl: Barla Yaylası
+  - {id: z5, ust: kok, tur: hakikat, kisa: "Barla Yaylası", etiket: "Zeyl: Barla Yaylası'nda çam, katran, ardıç ve karakavağın bir meyvesi (Onbirinci Mektûb'un bir parçası)",
+     metin_id: [sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c001..c072, sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c017/h1/c001, sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c030/h1/c001, sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c031/h1/c001, sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c034/h1/c001]}
+  - {id: z5-ruzgar, ust: z5, tur: olgu, olgu: ruzgar, ozellik: "latif bir rüzgârla azametli ağaçlar raks eder gibi sallanır",
+     etiket: "Esarette dağ başında azametli çam, katran ve ardıç ağaçlarının heybetli suretlerini seyrederken latif bir rüzgâr esti: manzara muhteşem, velveleli bir raksa, cezbeli bir tesbihe döndü; eğlence seyri ibret nazarına ve hikmet kulağına döndü. Ahmed-i Cezerî'nin Kürtçe fıkrası hatıra geldi, kalp ibret manalarını Fârisî beyitlerle söyledi",
+     metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c001..c007}
+  - {id: z5-temasa, ust: z5, tur: hakikat,
+     etiket: "Cezerî'nin fıkrasınca herkes her yerden senin hüsnünü seyre koşmuş. Her canlı san'atın olan yeryüzünü seyre her yerden çıkıp bakıyor; ağaçlar aşağıdan yukarıdan dellallar gibi bağırıyor, nakşının cemalinden keyiflenip oynuyor, san'atının kemalinden neşelenip güzel sesler veriyor; seslerinin tatlılığı onları da naza getiriyor: raksa gelmiş, cezbe istiyorlar",
+     metin_id: [sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c008..c024, sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c017/h1/c001]}
+  - {id: z5-ibadet, ust: z5, tur: hakikat,
+     etiket: "Rahmet eserleriyle her canlı kendine has tesbih ve namaz dersini alıyor: ders alan her ağaç yüksek bir taş üstünde başını Arş'a kaldırıp durmuş, yüzlerce elini Şehbâz-ı Kalender gibi Dergâh-ı İlâhî'ye uzatıp muhteşem bir ibadet vaziyeti almış",
+     metin_id: [sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c025..c030, sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c030/h1/c001]}
+  - {id: z5-ses, ust: z5, tur: hakikat,
+     etiket: "Zülüf gibi küçük dallarını oynatıp seyredenlere latif şevkler ve ulvi zevkler ihtar ediyor; aşkın en hassas tellerine dokunur gibi ses veriyor. Fikre gelen mana: mecazi muhabbetlerin zeval eleminden gelen derin ve hazin bir inilti; sevgilisinden ayrılmış âşıkların başında hüzünlü nağmeler; dünyevi seslerden kesilmiş ölülere ezelî nağmeler işittiriyor gibi",
+     metin_id: [sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c031..c040, sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c031/h1/c001, sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c034/h1/c001]}
+  - {id: z5-latife, ust: z5, tur: hakikat, duzen: ic, etiket: "Her latife bu manzaradan ayrı bir mana okur", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c041..c060}
+  - {id: lt-ruh, ust: z5-latife, tur: hakikat, esma: [Sâni', Celîl],
+     etiket: "Ruh: eşya tesbihlerle Sâni'-i Zülcelâl'in isimlerinin tecellilerine mukabele ediyor; bu bir naz ve niyaz zemzemesi", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c041..c042}
+  - {id: lt-kalb, ust: z5-latife, tur: hakikat,
+     etiket: "Kalp: her biri mücessem bir âyet olan bu ağaçlardan sırr-ı tevhidi okur: hilkatlerinde öyle harika bir intizam, san'at ve hikmet var ki bütün sebepler birer fâil-i muhtar farzedilip toplansa taklit edemez", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c043..c045}
+  - {id: lt-nefs, ust: z5-latife, tur: hakikat,
+     etiket: "Nefis: bütün yeryüzünü bir ayrılık zelzelesinde yuvarlanıyor gördü, bâki bir zevk aradı; onu dünyaperestliği terkte bulacağı manasını aldı", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c046..c048}
+  - {id: lt-akil, ust: z5-latife, tur: hakikat, esma: [Sâni', Celîl],
+     etiket: "Akıl: hayvan ve ağaçların zemzemesinden, bitki ve havanın demdemesinden manidar bir hilkat intizamı, bir hikmet nakşı, bir sırlar hazinesi buldu; her şeyin Sâni'-i Zülcelâl'i çok cihetle tesbih ettiğini anladı", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c049..c051}
+  - {id: lt-heva, ust: z5-latife, tur: hakikat,
+     etiket: "Hevâ-yı nefs: havanın ve yaprakların sesinden öyle lezzet aldı ki bütün mecazi zevkleri unutup bu hakikat zevkinde ölmek istedi", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c052..c053}
+  - {id: lt-hayal, ust: z5-latife, tur: hakikat,
+     etiket: "Hayal: güya ağaçlara müekkel melekler, dallarına çok neyler takılı ağaçları ceset olarak giymiş; Sultan-ı Sermedî binlerce ney sesiyle muhteşem bir açılışta onlara giydirmiş: ağaçlar cansız değil, şuurkârane manidar vaziyetler gösteriyor", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c054..c056}
+  - {id: lt-fikir, ust: z5-latife, tur: hakikat, esma: [Hayy, Kayyûm],
+     etiket: "Fikir: semavi bir musikiden gelir gibi o neylerden âşıkların firak şikâyetini değil, Hayy-ı Kayyûm'a takdim edilen Rahmânî teşekkürleri, Rabbânî hamdleri işitiyor", metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c057..c060}
+  - {id: z5-zikir, ust: z5, tur: hakikat, olgu: [ses, ruzgar], ozellik: "havanın dokunmasıyla yaprakların ses vermesi", esma: [Hayy, Kayyûm, Hak],
+     etiket: "Ağaçlar ceset olunca yapraklar dil oldu: binlerce diliyle havanın dokunmasıyla 'Hû Hû' zikrini tekrarlıyor, hayat selamlarıyla Sâni'lerinin Hayy-ı Kayyûm olduğunu ilan ediyorlar; bütün eşya kâinatın büyük zikir halkasında 'Lâ ilâhe illâ Hû' der; istidat diliyle 'Yâ Hak' deyip hayat haklarını rahmet hazinesinden ister, hayata mazhariyet diliyle 'Yâ Hayy' der. Yâ Hayy, Yâ Kayyûm diye bir duayla biter",
+     metin_id: sozler/17/zeyl/barla-yaylasi-cam-katran-ardic/c061..c072}
+
+  # Zeyl: Yıldıznâme
+  - {id: z6, ust: kok, tur: hakikat, kisa: "Yıldıznâme", etiket: "Zeyl: yıldızları konuşturan bir yıldıznâme", metin_id: [sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c001..c018, sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c011/h1/c001..c003]}
+  - {id: z6-giris, ust: z6, tur: not,
+     etiket: "Barla'da Çam Dağı'nda gece semaya bakarken yıldızların lisan-ı hâlle konuşmaları hayalen işitilmiş gibi birden kalbe geldi; nazım bilinmediği için şiir kaidesine girmedi. Dördüncü Mektûb'dan ve Otuzikinci Söz'ün Birinci Mevkıf'ının sonundan alındı",
+     metin_id: sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c001..c006}
+  - {id: z6-burhan, ust: z6, tur: hakikat, olgu: yildizlar, ozellik: "nur saçan sayısız yıldız", esma: [Kadîr, Celîl, Sâni'],
+     etiket: "Yıldızların tatlı hutbesini dinle: hep birlikte hak diliyle derler: Kadîr-i Zülcelâl'in saltanatına nur saçan birer bürhanız; Sâni'in vücubuna, vahdetine ve kudretine şahidiz",
+     metin_id: sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c007..c009}
+  - {id: z6-ne, ust: z6, tur: hakikat, duzen: sutunlar, etiket: "Kendilerini anlatışları", metin_id: [sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c010..c013, sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c011/h1/c001..c003]}
+  - {id: z6-goz, ust: z6-ne, tur: olgu, olgu: yildizlar, ozellik: "gökten yere bakan sayısız göz", etiket: "Göz",
+     alt: "Yeryüzünü yaldızlayan nazenin mucizeleri melekler gibi seyreden, Arz'a bakan, Cennet'e dikkat eden binlerce gözüz: Cennet çiçeklerinin fidanlığı olan yeryüzünü gördükçe Cennet'e bakar, iki âleme nezaret ederiz",
+     metin_id: [sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c010..c011, sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c011/h1/c001..c003]}
+  - {id: z6-meyve, ust: z6-ne, tur: olgu, olgu: yildizlar, ozellik: "Kehkeşan'ın dallarına takılmış meyveler gibi", etiket: "Meyve", esma: [Cemîl, Celîl],
+     alt: "Hilkat ağacının semavat dalına, Kehkeşan dallarına Cemîl-i Zülcelâl'in hikmet eliyle takılmış güzel meyveleriz", metin_id: sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c012}
+  - {id: z6-binek, ust: z6-ne, tur: olgu, olgu: [yildizlar, yorungeler], ozellik: "gezen, dönen, nur veren gök cisimleri", etiket: "Mekân ve binek",
+     alt: "Gök ehline seyyar mescit, döner ev, yüce yuva, nurlu kandil, kudretli gemi ve tayyareyiz", metin_id: sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c013}
+  - {id: z6-ayet, ust: z6, tur: hakikat, esma: [Kadîr, Hakîm, Celîl],
+     etiket: "Kadîr-i Zülkemâl'in, Hakîm-i Zülcelâl'in kudret mucizesi, hâlıkane san'at harikası, hikmet nadiresi, hilkat dahiyesi, birer nur âlemiyiz; yüz bin dille yüz bin bürhanı insan olana işittiririz; dinsizin gözü yüzümüzü görmez, sözümüzü işitmez: hak söyleyen âyetleriz",
+     metin_id: sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c014..c016}
+  - {id: z6-zikir, ust: z6, tur: netice, olgu: yildizlar, ozellik: "hepsinde bir sikke, bir tuğra; emre musahhar", esma: [Rab],
+     etiket: "Sikkemiz bir, tuğramız bir; Rabbimize musahhar, ibadetkârane tesbih ederiz; Kehkeşan'ın zikir halkasına bağlı birer meczubuz: dediklerini hayalen dinledim",
+     metin_id: sozler/17/zeyl/yildizlari-konusturan-bir-yildizname/c017..c018}
