@@ -7,16 +7,15 @@ karar bekleyenleri toplar. Sayıların güncel hâli Durum sayfasındadır.
 
 - **Manevi kanat tek yapıda (K-076):** Sözler'in 35 çizgesi; her düğüm andığı ayet, isim ve olguyu kendinde taşır. Bir
   olgudan yasaya bağ kurulunca, o olguyu anan düğümlerin ayet ve isimleri bağın öbür ucunda hazırdır.
-- **Olgular:** sözlükteki 124 olgunun hepsi en az bir çizgede anılıyor (1090 atıf); 1061'inde metnin vurguladığı özellik
-  yazılı (K-051).
+- **Olgular:** sözlükteki 124 olgunun hepsi en az bir çizgede anılıyor (1090 atıf); hepsinde metnin vurguladığı
+  özellik yazılı (K-051).
 - **İlişki haritası:** ayet ve isim, Sözler, olgular ve yasalar sütunları hazır; bağ kurulunca son sütun kendiliğinden
   bağlanır.
 
 ## Manevi kanatta kalanlar
 
-**1. Olgu düğümleri.** 337 olgu düğümünün 336'sı sözlükteki bir olguya bağlı. Kalan biri Onuncu Söz'de âsi kavimlere gelen
-azaplar (`h2-o7`): metin orada tabiî bir hâdise anmıyor, türü (olgu mu, şahit mi) danışman kararı. Daha önce bağlanmış 26
-düğümde (29 atıf; 24'ü Onuncu, 2'si İkinci Söz) özellik boş; Faz 2'de yasaya bağı özellik taşıdığı için yazılmalı.
+**1. Olgu düğümleri tamam.** 336 olgu düğümünün hepsi sözlükteki bir olguya bağlı ve özelliği yazılı. Onuncu Söz'de âsi
+kavimlere gelen azaplar (`h2-o7`), metin tabiî bir hâdise anmadığı için danışman kararıyla `sahit` oldu.
 
 **2. Onuncu Söz'de isimler yalnız kapı düzeyinde.** Öteki çizgelerde metnin gövdesindeki isimler de düğümlerde yazılı;
 Onuncu Söz'de kapıların unvanındaki isimler var, gövdede anılanlar (ör. Dokuzuncu Hakikat'in başındaki Kadîr-i Rahîm,
@@ -70,7 +69,7 @@ Einstein difüzyon bağıntısı. Kudret sırlarının temsilleri için kaldıra
 
 ## Önerilen sıra
 
-1. Manevi kanatta kalan 1 ve 2: Onuncu Söz'ün özellikleri ve isimleri tamamlanır (öneri sohbette, danışman onayından sonra dosyaya).
+1. Manevi kanatta kalan 2: Onuncu Söz'ün gövdesindeki isimler tamamlanır (öneri sohbette, danışman onayından sonra dosyaya).
 2. Çizgelerin danışman okuması ve onayı.
 3. Bilim kanadı: yukarıdaki yedi yasa kartı (öğrenci).
 4. Kararlar 1–3, ardından şema ve araçlar.

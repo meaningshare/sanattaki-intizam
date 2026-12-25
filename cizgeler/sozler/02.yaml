@@ -37,6 +37,7 @@ dugumler:
     ust: iki-nazar
     tur: olgu
     olgu: olum
+    ozellik: "vazifesini bitirenin gidip yeni gelene yer açması"
     etiket: "Ölüm"
     okunuslar:
       - {nazar: kufur, etiket: "Hayvan ve insan ecel pençesiyle parçalanan kimsesiz başıbozuklar", metin_id: sozler/2/c038}
@@ -46,6 +47,7 @@ dugumler:
     ust: iki-nazar
     tur: olgu
     olgu: dogum-ve-nesil
+    ozellik: "yeni canlının vazife başına gelmesi"
     etiket: "Doğum"
     okunuslar:
       - {nazar: iman, etiket: "Askere alınma, vazife başına gelme", metin_id: sozler/2/c047}

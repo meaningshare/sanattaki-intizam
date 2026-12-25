@@ -37,7 +37,9 @@ dugumler:
   - {id: mukaddime, ust: kok, tur: hakikat, etiket: "Mukaddime: dört işâret", duzen: ic, metin_id: sozler/10/mukaddime/c001}
   - {id: m1, ust: mukaddime, tur: hakikat,
      etiket: "Kâinat nakkaşsız olmaz: kâinat kitap, ağaç kelime, çekirdek nokta; saray ustasız, güneşin cilvesi güneşsiz olmaz; hava ve toprak zerresi memur değilse her şeyi bilmeli",
-     olgu: [havanin-zerreleri, topraktan-bitkiler], metin_id: sozler/10/mukaddime/isaret-01/c005..c052}
+     olgu: [havanin-zerreleri, topraktan-bitkiler],
+     ozellik: "bir hava zerresinin her çiçeğe, meyveye ve yaprağa girip işleyebilmesi; bir toprak zerresinin bütün tohumlara menşe olabilmesi",
+     metin_id: sozler/10/mukaddime/isaret-01/c005..c052}
   - {id: m2, ust: mukaddime, tur: hakikat, etiket: "Yâver-i Ekrem Resûl-i Ekrem'dir: güneş ziyâsız, Ulûhiyet risaletsiz olmaz",
      metin_id: sozler/10/mukaddime/isaret-02/c001..c026}
   - {id: m3, ust: mukaddime, tur: hakikat, etiket: "Küçük insanın büyük ehemmiyeti; küfür bütün kâinata hakaret, nihayetsiz cinayet",
@@ -64,17 +66,21 @@ dugumler:
      karsilik: {ad: "Sûret 2", kaynak: ekip}, metin_id: sozler/10/on-iki-hakikat/hakikat-02/c001}
   - {id: h2-o1, ust: h2, tur: olgu, olgu: zayif-canlilarin-beslenmesi, ozellik: "en âcizden en güçlüye her canlıya rızık yetişmesi, en iyisinin en zayıfa gitmesi",
      etiket: "Her canlıya lâyık rızık, en zayıfa en iyisi", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002..c003}
-  - {id: h2-o2, ust: h2, tur: olgu, olgu: zayif-canlilarin-beslenmesi, etiket: "Rızık güçle değil ihtiyaçla gelir: âciz yavru bolluk, güçlü yırtıcı darlık içinde",
+  - {id: h2-o2, ust: h2, tur: olgu, olgu: zayif-canlilarin-beslenmesi, ozellik: "rızkın güç ve ihtiyarla ters orantılı gelmesi",
+     etiket: "Rızık güçle değil ihtiyaçla gelir: âciz yavru bolluk, güçlü yırtıcı darlık içinde",
      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002/h1/c001..c003}
-  - {id: h2-o3, ust: h2, tur: olgu, olgu: iyilesme, etiket: "Dertliye ummadığı yerden derman", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c004}
-  - {id: h2-o4, ust: h2, tur: olgu, olgu: bal-arisi, etiket: "Ağaç meyve, arı bal, böcek ipek sunar; çekirdekte rahmet hazinesi",
+  - {id: h2-o3, ust: h2, tur: olgu, olgu: iyilesme, ozellik: "dertliye ummadığı yerden derman yetişmesi",
+     etiket: "Dertliye ummadığı yerden derman", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c004}
+  - {id: h2-o4, ust: h2, tur: olgu, olgu: bal-arisi, ozellik: "zehirli bir sineğin şifalı ve tatlı bal vermesi",
+     etiket: "Ağaç meyve, arı bal, böcek ipek sunar; çekirdekte rahmet hazinesi",
      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c006}
-  - {id: h2-o5, ust: h2, tur: olgu, olgu: annelerin-sefkati, etiket: "Anaların şefkati, yavruya süt; aç arslan etini yavrusuna verir",
+  - {id: h2-o5, ust: h2, tur: olgu, olgu: annelerin-sefkati, ozellik: "aç arslanın eti yavrusuna vermesi, korkak tavuğun yavrusu için arslana saldırması",
+     etiket: "Anaların şefkati, yavruya süt; aç arslan etini yavrusuna verir",
      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c008..c008/h1/c001}
   - {id: h2-o6, ust: h2, tur: olgu, olgu: [gunes, ay, yerkurenin-hareketi, yorungeler], ozellik: "zerrece haddini aşmadan, umumi bir itaatle hareket etmeleri",
      etiket: "Güneş, Ay, Arz vazifesinden şaşmaz: celâl ve izzeti gösterir",
      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c007}
-  - {id: h2-o7, ust: h2, tur: olgu, etiket: "Âsi kavimlere gelen azaplar: insan başıboş değil", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c021..c023}
+  - {id: h2-o7, ust: h2, tur: sahit, etiket: "Âsi kavimlere gelen azaplar: insan başıboş değil", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c021..c023}
   - {id: h2-i, ust: h2, tur: ister, etiket: "Kerem ikram, rahmet ihsân, izzet edepsizin terbiyesini ister; tanıttırmaya îmân, sevdirmeye ibadet, nimete şükür karşılığı",
      metin_id: [sozler/10/on-iki-hakikat/hakikat-02/c009..c012, sozler/10/on-iki-hakikat/hakikat-02/c024..c029]}
   - {id: h2-b, ust: h2, tur: eksik, etiket: "Milyonda biri tecellî eder; zâlim izzetinde, mazlum zilletinde göçer",
@@ -108,7 +114,8 @@ dugumler:
      metin_id: sozler/10/on-iki-hakikat/hakikat-04/c002}
   - {id: h4-o2, ust: h4, tur: olgu, olgu: canlilarin-guzelligi, ozellik: "kemik gibi kuru dalın ucundaki incecik sapta nakışlı çiçek ve meyve",
      etiket: "Kuru dal ucunda süslü çiçek ve meyve", metin_id: sozler/10/on-iki-hakikat/hakikat-04/c015/h1/c001}
-  - {id: h4-o3, ust: h4, tur: olgu, olgu: canlilarin-guzelligi, etiket: "Gelip giden varlıklarda hep aynı güzellik: cemâl onların değil",
+  - {id: h4-o3, ust: h4, tur: olgu, olgu: canlilarin-guzelligi, ozellik: "giden varlıkların arkasından gelenlerde de aynı güzelliğin görünmesi",
+     etiket: "Gelip giden varlıklarda hep aynı güzellik: cemâl onların değil",
      metin_id: sozler/10/on-iki-hakikat/hakikat-04/c025/h1/c001..c002}
   - {id: h4-i, ust: h4, tur: ister, etiket: "Cûd dâimî ziyafet ve ebedî konuk ister, lezzetin zevâli elemdir; cemâl görmek ve görünmek, ebedî seyirci ister",
      metin_id: [sozler/10/on-iki-hakikat/hakikat-04/c003..c006, sozler/10/on-iki-hakikat/hakikat-04/c027..c032]}
@@ -121,9 +128,11 @@ dugumler:
      karsilik: {ad: "Sûret 5", kaynak: metin}, metin_id: [sozler/10/on-iki-hakikat/hakikat-05/c001..c002, sozler/10/on-iki-hakikat/hakikat-05/c007..c009]}
   - {id: h5-o1, ust: h5, tur: olgu, olgu: gunluk-ihtiyaclar, ozellik: "en küçük canlının en gizli ihtiyacının ummadığı yerden karşılanması",
      etiket: "En gizli hâcete, en gizli sese cevap", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c001}
-  - {id: h5-o2, ust: h5, tur: olgu, olgu: zayif-canlilarin-beslenmesi, etiket: "Zayıf hayvanlara, yavrulara rızık ve terbiye kolaylığı",
+  - {id: h5-o2, ust: h5, tur: olgu, olgu: zayif-canlilarin-beslenmesi, ozellik: "zayıf hayvanların ve yavruların rızık ve bakımındaki lütuf ve kolaylık",
+     etiket: "Zayıf hayvanlara, yavrulara rızık ve terbiye kolaylığı",
      metin_id: sozler/10/on-iki-hakikat/hakikat-05/c003}
-  - {id: h5-o3, ust: h5, tur: olgu, olgu: baharda-canlanma, etiket: "Baharda yüz bin haşir nümûnesi", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c040}
+  - {id: h5-o3, ust: h5, tur: olgu, olgu: baharda-canlanma, ozellik: "yeryüzünün baharda yüz bin haşir nümûnesiyle mahşere dönmesi",
+     etiket: "Baharda yüz bin haşir nümûnesi", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c040}
   - {id: h5-o4, ust: h5, tur: olgu, olgu: tohumun-curuyup-filizlenmesi, ozellik: "çekirdeğin ağaç olmaya doğru hareketi",
      etiket: "Çekirdeğin ağaç olma hareketi bir nevi duadır", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c028/h1/c010}
   - {id: h5-h, ust: h5, tur: hakikat, baslik: "Hakikat", etiket: "Resûl-i Ekrem bütün insanlık adına bekâ ve Cennet ister; bütün varlıklar âmin der",
@@ -136,10 +145,13 @@ dugumler:
 
   - {id: h6, ust: kapilar, tur: hakikat, kisa: "Haşmet, sermediyet", etiket: "Haşmet ve sermediyet", duzen: akis, esma: [Celîl, Bâkî],
      karsilik: {ad: "Sûret 6", kaynak: ekip}, metin_id: sozler/10/on-iki-hakikat/hakikat-06/c001}
-  - {id: h6-o1, ust: h6, tur: olgu, olgu: [mevsimler, gezegenler], etiket: "Mevsimlerin değişmesi, gezegenlerin hareketi; Arz beşik, Güneş lamba",
+  - {id: h6-o1, ust: h6, tur: olgu, olgu: [mevsimler, gezegenler], ozellik: "mevsimlerin haşmetle değişmesi, gezegenlerin tayyare gibi hareketi",
+     etiket: "Mevsimlerin değişmesi, gezegenlerin hareketi; Arz beşik, Güneş lamba",
      metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}
-  - {id: h6-o2, ust: h6, tur: olgu, olgu: baharda-canlanma, etiket: "Ölmüş arzın dirilip süslenmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}
-  - {id: h6-o3, ust: h6, tur: olgu, olgu: dikenler, etiket: "Dikenli bitkiler süngü takmış, çiçek açanlar nişan takmış ordu gibi",
+  - {id: h6-o2, ust: h6, tur: olgu, olgu: baharda-canlanma, ozellik: "ölmüş, kurumuş yerin diriltilip süslenmesi",
+     etiket: "Ölmüş arzın dirilip süslenmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}
+  - {id: h6-o3, ust: h6, tur: olgu, olgu: dikenler, ozellik: "dikenli bitkilerin hayatlarını korumak için dikenlerini süngü gibi takması",
+     etiket: "Dikenli bitkiler süngü takmış, çiçek açanlar nişan takmış ordu gibi",
      metin_id: sozler/10/on-iki-suret/suret-06/c002/h1/c002..c003}
   - {id: h6-o4, ust: h6, tur: olgu, olgu: [hafiza, tohumun-agaci-tasimasi], ozellik: "giden çiçeğin sûretinin hafızalarda, mâhiyetinin tohumunda kalması",
      etiket: "Giden çiçek sûretini hafızalarda, mâhiyetini tohumunda bırakır",
@@ -161,10 +173,13 @@ dugumler:
      karsilik: {ad: "Sûret 7", kaynak: hasiye}, metin_id: sozler/10/on-iki-hakikat/hakikat-07/c001..c005}
   - {id: h7-o1, ust: h7, tur: olgu, olgu: buyumede-bicimlenme, ozellik: "varlığın ölçülü yaratılması, ömrü boyunca değişen sûretlerinin de düzenli olması",
      etiket: "Her şey nizam ve mîzanla korunur", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c006..c009}
-  - {id: h7-o2, ust: h7, tur: olgu, olgu: hafiza, etiket: "Gidenin sûreti hafızalarda, tarihçesi çekirdekte", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c010..c012}
-  - {id: h7-o3, ust: h7, tur: olgu, olgu: baharda-canlanma, etiket: "Baharın bütün varlıkları tohumcuklarda yazılı, ertesi baharda açılır",
+  - {id: h7-o2, ust: h7, tur: olgu, olgu: hafiza, ozellik: "gidenin birçok sûretinin hafızalarda saklanması",
+     etiket: "Gidenin sûreti hafızalarda, tarihçesi çekirdekte", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c010..c012}
+  - {id: h7-o3, ust: h7, tur: olgu, olgu: baharda-canlanma, ozellik: "baharın bütün varlıklarının az sayıda tohumcukta yazılı kalıp ertesi baharda açılması",
+     etiket: "Baharın bütün varlıkları tohumcuklarda yazılı, ertesi baharda açılır",
      metin_id: sozler/10/on-iki-hakikat/hakikat-07/c013..c014}
-  - {id: h7-o4, ust: h7, tur: olgu, olgu: mevsimler, etiket: "Kış ve bahar, kıyamet ve haşre benzer", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c027}
+  - {id: h7-o4, ust: h7, tur: olgu, olgu: mevsimler, ozellik: "kış ile baharın kıyamet ve haşre çok benzemesi",
+     etiket: "Kış ve bahar, kıyamet ve haşre benzer", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c027}
   - {id: h7-i, ust: h7, tur: ister, etiket: "En ufak hizmeti yazan, insanın büyük amellerini boş bırakmaz", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c015..c022}
   - {id: h7-k, ust: h7, tur: hakikat, baslik: "Kaide", etiket: "Dünü yaratan yarını da, bir elmayı yaratan baharı da yaratır",
      metin_id: sozler/10/on-iki-hakikat/hakikat-07/c027/h1/c006..c012}
@@ -175,7 +190,8 @@ dugumler:
 
   - {id: h8, ust: kapilar, tur: hakikat, kisa: "Va'd ve vaîd", etiket: "Va'd ve vaîd", duzen: akis, esma: [Cemîl, Celîl],
      karsilik: {ad: "Sûret 8, 9", kaynak: "8 ekip, 9 hâşiye"}, metin_id: sozler/10/on-iki-hakikat/hakikat-08/c001}
-  - {id: h8-o1, ust: h8, tur: olgu, olgu: baharda-canlanma, etiket: "Geçen baharın varlıkları gelecek baharda döner: kökler aynen, yaprak ve meyve benzeriyle",
+  - {id: h8-o1, ust: h8, tur: olgu, olgu: baharda-canlanma, ozellik: "köklerin aynen, yaprak ve meyvelerin benzerleriyle geri gelmesi",
+     etiket: "Geçen baharın varlıkları gelecek baharda döner: kökler aynen, yaprak ve meyve benzeriyle",
      metin_id: sozler/10/on-iki-hakikat/hakikat-08/c003..c003/h2/c001}
   - {id: h8-s, ust: h8, tur: sahit, etiket: "Bütün enbiyâ tevâtürle haber verir, evliyâ icmâ ile şehadet eder", metin_id: sozler/10/on-iki-hakikat/hakikat-08/c001}
   - {id: h8-i, ust: h8, tur: ister, etiket: "Va'di yerine getirmek O'na kolay, herkese lâzım; sözden dönmek ya cehilden ya acizden olur",
@@ -187,16 +203,20 @@ dugumler:
 
   - {id: h9, ust: kapilar, tur: hakikat, kisa: "İhyâ ve imâte", etiket: "İhyâ ve imâte", duzen: akis, esma: [Hayy, Kayyûm, Muhyî, Mümît], ayet: ["Rûm 50"],
      karsilik: {ad: "Sûret 10", kaynak: hasiye}, metin_id: [sozler/10/on-iki-hakikat/hakikat-09/c001..c006, sozler/10/on-iki-hakikat/hakikat-09/c041]}
-  - {id: h9-o1, ust: h9, tur: olgu, olgu: baharda-canlanma, etiket: "Ölmüş arzın dirilmesi; baharda üç yüz binden fazla türün haşri",
+  - {id: h9-o1, ust: h9, tur: olgu, olgu: baharda-canlanma, ozellik: "beş altı günde üç yüz binden fazla hayvan ve bitki türünün diriltilmesi",
+     etiket: "Ölmüş arzın dirilmesi; baharda üç yüz binden fazla türün haşri",
      metin_id: sozler/10/on-iki-hakikat/hakikat-09/c007..c008}
   - {id: h9-o2, ust: h9, tur: olgu, olgu: [baharda-canlanma, tohumun-curuyup-filizlenmesi], ozellik: "farkı pek az, karışık tohumcukların birkaç günde şaşırmadan ayrı ayrı canlanması",
      etiket: "Kökler aynen, ötekiler benzeriyle döner; karışık tohumcuklar şaşırmadan ayrılır",
      metin_id: sozler/10/on-iki-hakikat/hakikat-09/c009..c011}
-  - {id: h9-o3, ust: h9, tur: olgu, olgu: tohumun-agaci-tasimasi, etiket: "Çekirdekte ağacın rûh programı", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}
-  - {id: h9-o4, ust: h9, tur: olgu, olgu: yerkurenin-hareketi, etiket: "Arzın sapan taşı gibi dönmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}
+  - {id: h9-o3, ust: h9, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "en büyük ağacın programının nokta gibi bir çekirdekte korunması",
+     etiket: "Çekirdekte ağacın rûh programı", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}
+  - {id: h9-o4, ust: h9, tur: olgu, olgu: yerkurenin-hareketi, ozellik: "yerkürenin sapan taşı gibi çevrilmesi",
+     etiket: "Arzın sapan taşı gibi dönmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}
   - {id: h9-o5, ust: h9, tur: olgu, olgu: zerrelerin-dolasimi, ozellik: "bedenin zerrelerinin tam bir intizamla yerli yerine yerleşmesi",
      etiket: "Bedenin zerreleri tabur gibi nizama girer", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c036}
-  - {id: h9-o6, ust: h9, tur: olgu, olgu: [gece-gunduz, bulut-ve-yagmur], etiket: "Gece-gündüz, bulutların gelip gitmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c037}
+  - {id: h9-o6, ust: h9, tur: olgu, olgu: [gece-gunduz, bulut-ve-yagmur], ozellik: "gece ile gündüzün değişmesi, havada bulutların ortaya çıkıp kaybolması",
+     etiket: "Gece-gündüz, bulutların gelip gitmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c037}
   - {id: h9-t3, ust: h9, tur: temsil, baslik: "Üç temsil", etiket: "Suya düşen kitabı yeniden yazan kâtip · yoldaki taşı kaldıran sultan · boru sesiyle taburları toplayan kumandan",
      metin_id: sozler/10/on-iki-hakikat/hakikat-09/c016..c026}
   - {id: h9-s, ust: h9, tur: sahit, etiket: "Nurlu ruhlar, kalpler, akıllar ittifakla haber verir: tevâtür ve icmâ; iki ispat eden binlerce inkâr edene üstün (Ramazan hilâli)",
@@ -253,12 +273,17 @@ dugumler:
   - {id: hatime, ust: kok, tur: hakikat, etiket: "Hâtime: on iki hakikat birbirini te'yid eder, on iki muhkem sur", metin_id: sozler/10/hatime/c001..c004}
   - {id: hat-sir, ust: hatime, tur: temsil, duzen: ic, etiket: "Beş sır: kudrete nisbeten büyük ile küçük eşit",
      alt: "Fiziksel temsiller, aynı zamanda olgu; tafsili Nokta risalesinde", metin_id: [sozler/10/hatime/c007..c010, sozler/10/hatime/c017..c019]}
-  - {id: sir-nur, ust: hat-sir, tur: olgu, olgu: gunes, etiket: "Nurâniyet: güneşin cilvesi bir zerreye de sayısız şeffafa da aynı kolaylıkla", metin_id: sozler/10/hatime/c010}
-  - {id: sir-seffaf, ust: hat-sir, tur: olgu, olgu: gunesin-aksi, etiket: "Şeffafiyet: şeffaf bir zerrenin küçük göz bebeği de denizin yüzü de güneşin aksini aynı alır", metin_id: sozler/10/hatime/c011}
-  - {id: sir-intizam, ust: hat-sir, tur: olgu, olgu: kucuk-kuvvetle-gemi, etiket: "İntizam: çocuk oyuncak gemiyi de dretnotu da çevirir", metin_id: sozler/10/hatime/c012}
+  - {id: sir-nur, ust: hat-sir, tur: olgu, olgu: gunes, ozellik: "Güneş'in cilvesini bir zerreye de sayısız şeffaf şeye de aynı kolaylıkla vermesi",
+     etiket: "Nurâniyet: güneşin cilvesi bir zerreye de sayısız şeffafa da aynı kolaylıkla", metin_id: sozler/10/hatime/c010}
+  - {id: sir-seffaf, ust: hat-sir, tur: olgu, olgu: gunesin-aksi, ozellik: "küçücük şeffaf bir zerrenin, güneşin aksini almakta denizin geniş yüzüne denk olması",
+     etiket: "Şeffafiyet: şeffaf bir zerrenin küçük göz bebeği de denizin yüzü de güneşin aksini aynı alır", metin_id: sozler/10/hatime/c011}
+  - {id: sir-intizam, ust: hat-sir, tur: olgu, olgu: kucuk-kuvvetle-gemi, ozellik: "bir çocuğun parmağıyla oyuncak gemi gibi koca bir savaş gemisini de çevirebilmesi",
+     etiket: "İntizam: çocuk oyuncak gemiyi de dretnotu da çevirir", metin_id: sozler/10/hatime/c012}
   - {id: sir-imtisal, ust: hat-sir, tur: temsil, etiket: "İmtisal: kumandan bir neferi de orduyu da tek emirle yürütür", metin_id: sozler/10/hatime/c013}
-  - {id: sir-muvazene, ust: hat-sir, tur: olgu, olgu: terazi-ve-denge, etiket: "Muvâzene: hassas terazi iki cevizi de iki güneşi de aynı kuvvetle tartar", metin_id: sozler/10/hatime/c014..c016}
-  - {id: hat-mertebe, ust: hatime, tur: olgu, olgu: sicaklik-dereceleri, etiket: "Harâretin dereceleri soğuğun karışmasıdır; zâtî olanda mertebe yok",
+  - {id: sir-muvazene, ust: hat-sir, tur: olgu, olgu: terazi-ve-denge, ozellik: "iki cevizi indirip kaldıran kuvvetin iki güneşi de indirip kaldırması",
+     etiket: "Muvâzene: hassas terazi iki cevizi de iki güneşi de aynı kuvvetle tartar", metin_id: sozler/10/hatime/c014..c016}
+  - {id: hat-mertebe, ust: hatime, tur: olgu, olgu: sicaklik-dereceleri, ozellik: "sıcaklığın derecelerinin soğuğun karışmasıyla olması",
+     etiket: "Harâretin dereceleri soğuğun karışmasıdır; zâtî olanda mertebe yok",
      metin_id: sozler/10/hatime/c020..c027}
   - {id: hat-zati, ust: hatime, tur: hakikat, etiket: "Kudret zâtî: bahar bir çiçek kadar, bütün insanlar bir nefis kadar kolay; esbâba verilse bir çiçek bir bahar kadar ağır",
      ayet: ["Lokmân 28"], metin_id: [sozler/10/hatime/c005..c006, sozler/10/hatime/c028..c033]}
