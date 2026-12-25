@@ -23,7 +23,7 @@ dugumler:
 
   # Birinci Nokta
   - {id: n1, ust: kok, tur: hakikat, kisa: "Nefse sille", etiket: "Birinci Nokta: nefs-i emmâreye bir edep sillesi", metin_id: [sozler/18/makam-01/nokta-01/c001..c029, sozler/18/makam-01/nokta-01/c029/h1/c001]}
-  - {id: n1-ayet, ust: n1, tur: hakikat, ayet: "Âl-i İmrân 188",
+  - {id: n1-ayet, ust: n1, tur: hakikat, ayet: ["Âl-i İmrân 188"],
      etiket: "Yaptıklarıyla sevinen, yapmadıklarıyla övülmeyi sevenler azaptan kurtulmuş sanılmasın: bu âyetle övünmeye meftun, şöhrete mübtela, methe düşkün, benlikte eşsiz sersem nefse bir edep sillesi",
      metin_id: sozler/18/makam-01/nokta-01/c002..c004}
   - {id: n1-cekirdek, ust: n1, tur: olgu, olgu: [tohumun-agaci-tasimasi, asmanin-salkimlari, incir-ve-zeytin],
@@ -51,7 +51,7 @@ dugumler:
 
   # İkinci Nokta
   - {id: n2, ust: kok, tur: hakikat, kisa: "Her şeyde hüsün", etiket: "İkinci Nokta: 'her şeyi güzel yarattı' âyetinin bir sırrı", metin_id: sozler/18/makam-01/nokta-02/c001..c027}
-  - {id: n2-ayet, ust: n2, tur: hakikat, ayet: "Secde 7",
+  - {id: n2-ayet, ust: n2, tur: hakikat, ayet: ["Secde 7"],
      etiket: "Her şeyde, en çirkin görüneninde bile hakiki bir güzellik ciheti var: kâinattaki her şey, her hâdise ya bizzat güzeldir (hüsn-ü bizzat) ya neticeleriyle güzeldir (hüsn-ü bilgayr)",
      metin_id: sozler/18/makam-01/nokta-02/c001..c005}
   - {id: n2-perde, ust: n2, tur: hakikat, etiket: "Bir kısım hâdiseler zahiren çirkin ve karışıktır; ama o zahirî perde altında gayet parlak güzellikler ve intizamlar var",
@@ -81,7 +81,7 @@ dugumler:
 
   # Üçüncü Nokta
   - {id: n3, ust: kok, tur: hakikat, kisa: "Risalet", etiket: "Üçüncü Nokta: san'atın güzelliği risaleti gösterir", metin_id: sozler/18/makam-01/nokta-03/c001..c015}
-  - {id: n3-ayet, ust: n3, tur: hakikat, ayet: "Âl-i İmrân 31",
+  - {id: n3-ayet, ust: n3, tur: hakikat, ayet: ["Âl-i İmrân 31"],
      etiket: "Allah'ı seviyorsanız bana uyun ki Allah da sizi sevsin: kâinatta san'at güzelliği gözle görülür ve kat'îdir; öyleyse Risalet-i Ahmediye (asm) de görmek derecesinde bir kat'iyetle sabittir",
      metin_id: sozler/18/makam-01/nokta-03/c001..c002}
   - {id: n3-muhabbet, ust: n3, tur: hakikat, esma: [Sâni'], olgu: canlilarin-guzelligi, ozellik: "masnuattaki san'at güzelliği ve süslü suret",
@@ -95,7 +95,7 @@ dugumler:
      alt: "Gayet muhteşem ve muntazam bir Rubûbiyet dairesi; gayet sanatlı, süslü bir san'at levhası", metin_id: sozler/18/makam-01/nokta-03/c009}
   - {id: n3-ubudiyet, ust: n3-iki, tur: hakikat, etiket: "Ubûdiyet dairesi",
      alt: "Gayet nurlu, çiçekli bir ubûdiyet dairesi; geniş ve cami bir tefekkür, beğeni, şükür ve îmân levhası: bütün kuvvetiyle birinci dairenin namına hareket eder", metin_id: sozler/18/makam-01/nokta-03/c010}
-  - {id: n3-netice, ust: n3, tur: netice, ayet: "Âl-i İmrân 19, Fetih 29", olgu: tat-alma, ozellik: "ağzın her çeşit tadı gözetilmiş",
+  - {id: n3-netice, ust: n3, tur: netice, ayet: ["Âl-i İmrân 19", "Fetih 29"], olgu: tat-alma, ozellik: "ağzın her çeşit tadı gözetilmiş",
      etiket: "Sâni'in san'atperverane bütün maksatlarına hizmet eden o daire reisinin O'nunla münasebeti ve nazarındaki mahbubiyeti apaçıktır. Ağzın her çeşit tadını gözeten bu derece san'atperver, in'amperver San'atkâr; arşı ve ferşi çınlatan bir beğeni ve takdir velvelesi, karayı ve denizi cezbeye getiren bir şükür ve tekbir zemzemesiyle kendisine yönelen en güzel masnuuna kayıtsız kalıp O'nunla konuşmaz, O'nu resul yapıp güzel hâlinin başkalarına geçmesini istemez mi? Asla: konuşmamak ve resul yapmamak mümkün değil",
      esma: [Sâni'], metin_id: sozler/18/makam-01/nokta-03/c011..c015}
 

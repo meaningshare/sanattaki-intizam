@@ -18,7 +18,7 @@ nazarlar:
   - {id: gaflet, ad: "Gaflet nazarında", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-01/c002}
   - {id: iman, ad: "Îmân ve huzur nazarında", metin_id: sozler/17/zeyl/kalbime-bu-iki-levha-hutur/levha-02/c001}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Kehf 7-8, En'âm 32",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Kehf 7-8", "En'âm 32"],
      etiket: "Yeryüzündekini, kim daha güzel amel edecek diye imtihan için ona süs kıldık; üzerindekini kupkuru toprak yapacağız; dünya hayatı oyun ve eğlenceden ibaret: bu Söz iki yüksek makam ve parlak bir zeyldir",
      metin_id: sozler/17/c002..c003}
 
@@ -31,7 +31,7 @@ dugumler:
      ozellik: "asır, sene, mevsim ve gün birer tâifenin resm-i geçidi; bahar ve yazda küçük canlıların birbiri ardınca bayramları",
      etiket: "Zaman ve mekânca geniş bu bayram asırlara, senelere, mevsimlere, günlere ve kıtalara bölünüp her biri canlı ve bitki tâifelerine bir resm-i geçit yapılmış; bilhassa bahar ve yazda küçük masnuatın tâifelerine birbiri ardınca şaşaalı bayramlar: gök sakinlerini seyre çeker, tefekkür ehline tarifsiz bir mütalaagâh olur",
      metin_id: sozler/17/makam-01/c002..c003}
-  - {id: m1-soru, ust: m1, tur: soru, ayet: "A'râf 156", olgu: olum, ozellik: "bayramın içinde firak ve ölüm", esma: [Rahmân, Muhyî, Kahhâr, Mümît],
+  - {id: m1-soru, ust: m1, tur: soru, ayet: ["A'râf 156"], olgu: olum, ozellik: "bayramın içinde firak ve ölüm", esma: [Rahmân, Muhyî, Kahhâr, Mümît],
      etiket: "Bu İlâhî ziyafette Rahmân ve Muhyî isimlerinin tecellilerine karşı Kahhâr ve Mümît isimleri firak ve ölümle çıkıyor: bu, 'rahmetim her şeyi kuşatmıştır' genişliğine zahiren uymuyor",
      metin_id: sozler/17/makam-01/c004..c005}
   - {id: m1-cevap, ust: m1, tur: hakikat, etiket: "Hakikatte uyumun birkaç ciheti var", metin_id: sozler/17/makam-01/c006..c007}
@@ -154,7 +154,7 @@ dugumler:
   # Zeyl: İbrahim (as)'ın na'yi
   - {id: z2, ust: kok, tur: hakikat, kisa: "Batanları sevmem", etiket: "Zeyl: İbrahim (as)'ın kâinatın zevalini ilan eden 'Batanları sevmem' na'yi",
      metin_id: [sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c001..c090, sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c076/h1/c001]}
-  - {id: z2-nay, ust: z2, tur: hakikat, ayet: "En'âm 76", olgu: degisip-gecme, ozellik: "kâinatın zeval ve ölümü",
+  - {id: z2-nay, ust: z2, tur: hakikat, ayet: ["En'âm 76"], olgu: degisip-gecme, ozellik: "kâinatın zeval ve ölümü",
      etiket: "İbrahim (as)'dan gelen, kâinatın zeval ve ölümünü ilan eden 'Batanları sevmem' na'yi kalp gözünü ağlattı; döktüğü ağlayan damlalar gelecek Fârisî fıkralardır: bir peygamberin Kelâmullah'taki bir sözünün bir nevi tefsiri",
      metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c001..c011}
   - {id: z2-dort, ust: z2, tur: hakikat, duzen: sutunlar, etiket: "Zevale mahkûm olan dört şey olamaz", metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c012..c028}
@@ -186,7 +186,7 @@ dugumler:
   - {id: z2-nefs, ust: z2, tur: vazife,
      etiket: "Zahire tapan, sermayesi âfâkî bilgiler olan dünyevi akıl, düşünce zinciri hiçliğe ve yokluğa çıktığı için feryat edip hakikate doğru bir yol arar. Ruh batanlardan elini çekti, kalp mecazi sevgililerden vazgeçti, vicdan fânilerden yüz çevirdi: sen de bîçare nefsim, İbrahimvari 'Batanları sevmem' diye imdat iste, kurtul",
      metin_id: sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c067..c074}
-  - {id: z2-netice, ust: z2, tur: netice, ayet: "En'âm 76",
+  - {id: z2-netice, ust: z2, tur: netice, ayet: ["En'âm 76"],
      etiket: "Mevlânâ Câmî kesretten vahdete dönmek için der: yalnız Biri iste, Biri çağır, Biri ara, Biri gör, Biri bil, Biri söyle. Doğru: hakiki mahbub, matlub, maksud ve ma'bud yalnız O'dur. Bu âlem bütün mevcudatıyla, ayrı ayrı dil ve nağmeleriyle büyük zikir halkasında 'Lâ ilâhe illâ Hû' der, vahdaniyete şahitlik eder: 'Batanları sevmem'in açtığı yaraya merhem sürer, mecazi sevgililer yerine Mahbûb-u Lâyezâl'i gösterir",
      metin_id: [sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c075..c090, sozler/17/zeyl/ibrahim-aleyhisselamin-kainatin-zeval-ve/c076/h1/c001]}
 

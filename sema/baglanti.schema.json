@@ -1,19 +1,19 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Bağlantı listesi",
-  "description": "baglantilar/*.yaml dosyaları bu şemaya uyan bir liste içerir. Bağlantı türleri ve izin verilen kart türleri sema/baglanti_turleri.yaml dosyasında tanımlıdır.",
+  "description": "baglantilar/*.yaml dosyaları bu şemaya uyan bir liste içerir. Bağlantı türleri sema/baglanti_turleri.yaml dosyasında tanımlıdır. Bugün uçlar yalnız yasa kartıdır; olgu ile yasa arasındaki bağ Faz 2'de eklenir (notlar/faz-2-hazirlik.md).",
   "type": "array",
   "items": {
     "type": "object",
     "properties": {
-      "kaynak": { "type": "string", "pattern": "^(yasa|ayet|hadis)\\." },
-      "hedef": { "type": "string", "pattern": "^(yasa|ayet|hadis)\\." },
+      "kaynak": { "type": "string", "pattern": "^yasa\\." },
+      "hedef": { "type": "string", "pattern": "^yasa\\." },
       "tur": { "type": "string" },
       "kuran": {
-        "enum": ["kaynak_metin", "klasik_tefsir", "ekip_yorumu"],
-        "description": "Bu bağlantıyı kim kuruyor? Metnin kendisi mi, klasik bir tefsir mi, yoksa ekip mi?"
+        "enum": ["kaynak_metin", "ekip_yorumu"],
+        "description": "Bu bağlantıyı kim kuruyor? Metnin kendisi mi, yoksa ekip mi?"
       },
-      "dayanak": { "type": ["string", "null"], "description": "kaynak_metin veya klasik_tefsir ise eser/yer bilgisi zorunludur." },
+      "dayanak": { "type": ["string", "null"], "description": "kaynak_metin ise eser/yer bilgisi zorunludur." },
       "guven": { "enum": ["yuksek", "orta", "dusuk"] },
       "onaylar": {
         "type": "array",
@@ -45,7 +45,7 @@
     "required": ["kaynak", "hedef", "tur", "kuran", "dayanak", "guven", "onaylar"],
     "allOf": [
       {
-        "if": { "properties": { "kuran": { "enum": ["kaynak_metin", "klasik_tefsir"] } } },
+        "if": { "properties": { "kuran": { "const": "kaynak_metin" } } },
         "then": { "properties": { "dayanak": { "type": "string", "minLength": 1 } } }
       }
     ],

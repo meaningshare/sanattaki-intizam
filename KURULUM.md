@@ -6,7 +6,7 @@
 |---|---|
 | **Kendi bilgisayarınız** | Günlük işin tamamı: kart yazma, doğrulama, slayt üretimi |
 | **GitHub** | Ortak depo, eşitleme, inceleme (pull request), otomatik doğrulama |
-| **Sunucu** (Windows Server 2022) | Yalnızca ağır işler: yerel dil modelleri, anlamsal arama, korpus işleme, animasyon. Ortak ham veri de burada durur |
+| **Sunucu** (Windows Server 2022) | Yalnızca ağır işler: yerel dil modelleri, anlamsal arama, animasyon. Ortak ham veri de burada durur |
 
 Kart yazmak ve slayt üretmek hafif işlerdir; sunucuya bağlanmadan kendi bilgisayarınızda yapılır. İkinizin bilgisayarı birbirine GitHub üzerinden bağlanır.
 
@@ -63,31 +63,27 @@ conda activate nizam
 python araclar\dogrula.py
 ```
 
-### 1.4 Kur'an metni
-
-Ayet kartlarının Arapça metni depodaki `kaynaklar\kuran-metni.yaml` dosyasındadır; ayrıca bir şey indirmeniz gerekmez. Metin, Claude'un Kur'an bağlayıcısından (quran.ai, `ar-uthmani-hafs`) alınıp bu dosyaya olduğu gibi aktarılır (K-017). Yeni bir ayet kartı açıldığında `python araclar\dogrula.py` eksik ayetleri listeler; Claude'dan bunları quran.ai'dan alıp dosyaya eklemesini isteyin.
-
-### 1.5 VS Code
+### 1.4 VS Code
 
 1. *File → Open Folder* → `C:\Calisma\sanattaki-intizam`
 2. Sağ altta önerilen eklentileri kurun (**YAML**, **Python**, **Quarto**).
 3. *Python: Select Interpreter* → `nizam` conda ortamı.
 
-Depodaki `.vscode/settings.json`, kart dosyalarını şemalara bağlar: kart yazarken alan adları otomatik tamamlanır, yanlış değerin altı çizilir.
+Depodaki `.vscode/settings.json`, çizge, sözlük ve kart dosyalarını şemalara bağlar: yazarken alan adları otomatik tamamlanır, yanlış değerin altı çizilir.
 
-### 1.6 Günlük akış
+### 1.5 Günlük akış
 
 ```powershell
 git switch main
 git pull                              # diğer kişinin değişikliklerini al
-git switch -c kart/gasiye-17-20       # her iş için yeni dal
+git switch -c kart/fick-yasasi       # her iş için yeni dal
 
 # ... kartı yaz (sablonlar\ altından kopyalayarak) ...
 
 python araclar\dogrula.py             # hata yoksa devam
 git add .
-git commit -m "Gâşiye 17-20 kartı"
-git push -u origin kart/gasiye-17-20
+git commit -m "Fick yasası kartı"
+git push -u origin kart/fick-yasasi
 ```
 
 Ardından GitHub'da *Compare & pull request* düğmesiyle birleştirme isteği açın. Diğer kişi web sayfasında satır satır yorum yapar; onaylanınca birleştirilir. Kart kuralları `CLAUDE.md` içindedir.
@@ -139,22 +135,12 @@ Her biriniz **kendi kullanıcı hesabınızla** uzak masaüstüyle bağlanırsı
 [Environment]::SetEnvironmentVariable("NIZAM_VERI", "D:\nizam\veri", "Machine")
 ```
 
-sunnah.com API anahtarı (K-024) gelince her kullanıcı kendi hesabına tanımlar; anahtar depoya, betiklere veya ortak klasöre yazılmaz:
-
-```powershell
-[Environment]::SetEnvironmentVariable("SUNNAH_API_KEY", "<anahtar>", "User")
-```
-
 ### 3.3 Klasör düzeni
 
 ```
 D:\nizam\
 ├── veri\                  ← ortak ham veri (git'e girmez)
-│   ├── korpus\            ← korpus kaydındaki kaynaklar (araclar\korpus_indir.py; K-022)
-│   │   ├── tanzil-uthmani\    ← kendiliğinden iner
-│   │   └── qac-morfoloji\     ← Quranic Arabic Corpus: bir kez elle indirilip konur
-│   ├── risale\            ← Külliyat metni
-│   ├── pdf\               ← tefsirler, makaleler
+│   ├── pdf\               ← makaleler, kitaplar
 │   └── uretilen\          ← sunucu işlerinin büyük çıktıları
 ├── danisman\sanattaki-intizam\ ← danışmanın sunucudaki kopyası
 └── ogrenci\sanattaki-intizam\  ← öğrencinin sunucudaki kopyası
@@ -165,9 +151,9 @@ D:\nizam\
 ### 3.4 Sunucuda iş çalıştırma
 
 1. Uzak masaüstüyle bağlanın; kendi sunucu kopyanızda `git pull` yapın (ilk seferde `git clone`).
-2. İşi çalıştırın (ör. korpustan yemin yapılarını çıkaran betik).
+2. İşi çalıştırın (ör. olgularla yasalar arasında anlam benzerliği).
 3. Çıktıya göre:
-   - **Küçük ve kartları besleyen** çıktılar (ör. aday ayet listesi, CSV) → depoya bir dal üzerinden gönderin; bilgisayarınızda `git pull` ile alırsınız.
+   - **Küçük ve kartları besleyen** çıktılar (ör. aday bağ listesi, CSV) → depoya bir dal üzerinden gönderin; bilgisayarınızda `git pull` ile alırsınız.
    - **Büyük** çıktılar (model dosyaları, vektör indeksleri) → `D:\nizam\veri\uretilen\` altında kalır.
 4. Oturumu kapatın.
 
@@ -214,7 +200,6 @@ VS Code'a **Remote - SSH** eklentisini kurup bağlanın (platform sorulursa **Wi
 | Türkçe/Arapça karakterler bozuk | `PYTHONUTF8=1` ayarlanmamış (ayardan sonra PowerShell'i yeniden açın) veya dosya UTF-8 kaydedilmemiş |
 | `git status` her dosyayı değişmiş gösteriyor | Satır sonu sorunu; `core.autocrlf false` ve depodaki `.gitattributes` |
 | `git push` reddediliyor ("fetch first") | Diğer kişi aynı dala gönderim yapmış; önce `git pull`, sonra tekrar `git push` |
-| Ayet slaytında "Arapça metin önbellekte yok" | Kartın ayetleri `kaynaklar\kuran-metni.yaml` dosyasında yok; `dogrula.py` uyarısındaki listeyi Claude'a verip quran.ai'dan eklemesini isteyin (bkz. 1.4) |
 | Sunucuya üçüncü kişi bağlanamıyor | İki oturum sınırı. Kapatılmadan bırakılmış oturumlar da yer tutar; yönetici `query session` ile görüp `logoff <ID>` ile kapatabilir |
 | Uzak masaüstünde GPU görünmüyor | `nvidia-smi` çıktısını kontrol edin; sürücüyü güncelleyin, sorun sürerse BT birimine danışın |
 | PowerPoint çıktısında denklem görünmüyor | Denklemler PowerPoint'te görünür; LibreOffice ve Google Slides göstermeyebilir. Asıl tasarım HTML çıktısındadır |

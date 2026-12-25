@@ -1,6 +1,10 @@
 # Bağlantı türleri
 # Bir bağlantının türü, neyin iddia edildiğini açıkça gösterir.
 # Yeni tür eklemek bir karar günlüğü kaydı gerektirir (notlar/karar-gunlugu.md).
+#
+# Bugün yalnız yasalar arasındaki türler tanımlıdır. Manevi kanadın bağları (ayet ve isim → çizge → olgu) ayrı bir
+# bağlantı dosyası istemez; çizgenin düğümlerinde durur (K-076). Olgudan yasaya bağın türü Faz 2'de eklenir
+# (notlar/faz-2-hazirlik.md).
 
 turler:
 
@@ -16,41 +20,7 @@ turler:
     hedef_turleri: [yasa]
     yonlu: true
 
-  dikkat_ceker:
-    aciklama: >-
-      Ayet, hedef yasanın konu edindiği olguya dikkat çeker. Önceden haber verme iddiası içermez.
-    kaynak_turleri: [ayet]
-    hedef_turleri: [yasa]
-    yonlu: true
-
-  ornekler:
-    aciklama: >-
-      Kaynak yasa, hedefteki ilkenin veya hakikatin bir örneği olarak okunabilir.
-      Çoğunlukla ekip yorumudur ve öyle işaretlenmelidir.
-    kaynak_turleri: [yasa]
-    hedef_turleri: [ayet]
-    yonlu: true
-
-  adeti_asar:
-    aciklama: >-
-      Kaynaktaki hârika hâdise (hadis kartının rivayetleri ya da ayetin anlattığı), hedef yasanın
-      alışılmış işleyişini aşar (hârik-ı âdet).
-    kaynak_turleri: [hadis, ayet]
-    hedef_turleri: [yasa]
-    yonlu: true
-
-  anlatir:
-    aciklama: >-
-      Ayet, hedefteki hadis kartının rivayet ettiği hâdiseyi anlatır ya da ona işaret eder. Ayet hâdiseyi
-      açıkça anlatıyorsa kuran: kaynak_metin; ayetin ona işaret ettiğini tefsir söylüyorsa klasik_tefsir
-      (dayanakta eser ve baskı kimliği). Ekip yorumuyla kurulamaz. Hadis kartının kuran_atiflari alanıyla
-      tutarlı olmalı (K-026, K-047).
-    kaynak_turleri: [ayet]
-    hedef_turleri: [hadis]
-    yonlu: true
-    kuran_izinli: [kaynak_metin, klasik_tefsir]
-
-# Bilerek dışarıda bırakılan türler. Doğrulayıcı bunları hata olarak reddeder.
+# Bilerek dışarıda bırakılan türler (K-003). Doğrulayıcı bunları hata olarak reddeder.
 dislanan_turler:
   ispatlar: >-
     Bilimsel bir bulgu metafizik bir iddiayı ispatlamaz; bu tür bağ iddiayı abartır

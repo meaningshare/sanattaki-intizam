@@ -18,7 +18,7 @@ maksad:
   - {maksad: nubuvvet, ifade: "vezâif‑i Nübüvvet", metin_id: sozler/10/mukaddime/isaret-02/c020, dugum: m2}
 dugumler:
   - {id: ihtar, tur: not, etiket: "İhtar: hikâyelerin mânâları sonlarındaki hakikatlerdir", metin_id: sozler/10/c001..c004}
-  - {id: kok, tur: hakikat, etiket: "Haşir ve Âhiret", alt: "Açılış: ölü arzı dirilten ölüleri de diriltir", ayet: "Rûm 50",
+  - {id: kok, tur: hakikat, etiket: "Haşir ve Âhiret", alt: "Açılış: ölü arzı dirilten ölüleri de diriltir", ayet: ["Rûm 50"],
      metin_id: sozler/10/c006..c007}
 
   # Temsil
@@ -171,7 +171,7 @@ dugumler:
      etiket: "Pâdişah'ın fermanları; telefonla görüşen reisler (hâşiyede: enbiyâ ve evliyâ); güneşe gözünü kapayıp kafa feneriyle yol arayan yolcu",
      metin_id: [sozler/10/on-iki-suret/suret-08/c003..c004, sozler/10/on-iki-suret/suret-09/c002..c002/h1/c003, sozler/10/on-iki-hakikat/hakikat-08/c012..c013]}
 
-  - {id: h9, ust: kapilar, tur: hakikat, kisa: "İhyâ ve imâte", etiket: "İhyâ ve imâte", duzen: akis, esma: [Hayy, Kayyûm, Muhyî, Mümît], ayet: "Rûm 50",
+  - {id: h9, ust: kapilar, tur: hakikat, kisa: "İhyâ ve imâte", etiket: "İhyâ ve imâte", duzen: akis, esma: [Hayy, Kayyûm, Muhyî, Mümît], ayet: ["Rûm 50"],
      karsilik: {ad: "Sûret 10", kaynak: hasiye}, metin_id: [sozler/10/on-iki-hakikat/hakikat-09/c001..c006, sozler/10/on-iki-hakikat/hakikat-09/c041]}
   - {id: h9-o1, ust: h9, tur: olgu, olgu: baharda-canlanma, etiket: "Ölmüş arzın dirilmesi; baharda üç yüz binden fazla türün haşri",
      metin_id: sozler/10/on-iki-hakikat/hakikat-09/c007..c008}
@@ -238,7 +238,7 @@ dugumler:
   - {id: hat-mertebe, ust: hatime, tur: olgu, olgu: sicaklik-dereceleri, etiket: "Harâretin dereceleri soğuğun karışmasıdır; zâtî olanda mertebe yok",
      metin_id: sozler/10/hatime/c020..c027}
   - {id: hat-zati, ust: hatime, tur: hakikat, etiket: "Kudret zâtî: bahar bir çiçek kadar, bütün insanlar bir nefis kadar kolay; esbâba verilse bir çiçek bir bahar kadar ağır",
-     ayet: "Lokmân 28", metin_id: [sozler/10/hatime/c005..c006, sozler/10/hatime/c028..c033]}
+     ayet: ["Lokmân 28"], metin_id: [sozler/10/hatime/c005..c006, sozler/10/hatime/c028..c033]}
   - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen", duzen: ic, alt: "Kur'an'ı dinleyip \"âmennâ ve saddaknâ\" demek", metin_id: sozler/10/hatime/c034..c045}
   - {id: akil, ust: vazife, tur: hakikat, etiket: "Haşre akıl tek başına gidemez; İsm-i A'zam'ın büyük fiilleriyle bahar gibi kolay ispat edilir",
      metin_id: [sozler/10/hatime/c049..c055, sozler/10/hatime/c059..c061]}

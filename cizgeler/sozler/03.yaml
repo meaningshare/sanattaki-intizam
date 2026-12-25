@@ -11,7 +11,7 @@ maksad:
   - {maksad: adalet-ibadet, ifade: "İbâdet, ne büyük bir ticâret ve saâdet", metin_id: sozler/3/c003, dugum: kok}
 dugumler:
   - {id: kok, tur: hakikat, etiket: "İbâdet büyük bir ticaret ve saâdet; fısk ve sefâhet büyük bir hasâret ve helâket",
-     alt: "Açılış: insanlara ibâdet emri", ayet: "Bakara 21", metin_id: sozler/3/c002..c003}
+     alt: "Açılış: insanlara ibâdet emri", ayet: ["Bakara 21"], metin_id: sozler/3/c002..c003}
 
   # Temsil
   - {id: t, ust: kok, tur: temsil, etiket: "Uzak şehre giden iki asker, ikiye ayrılan yol", duzen: sutunlar,

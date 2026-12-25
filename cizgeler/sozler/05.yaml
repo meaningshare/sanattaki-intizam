@@ -11,7 +11,7 @@ maksad:
   - {maksad: adalet-ibadet, ifade: "insan ibâdet için halk olunduğunu", metin_id: sozler/5/c052, dugum: fitrat}
 dugumler:
   - {id: kok, tur: hakikat, etiket: "Namaz kılmak ve büyük günahları işlememek hakiki bir insanlık vazifesi ve yaratılışın fıtrî neticesi",
-     alt: "Açılış: Allah takvâ ve ihsan ehliyle beraberdir", ayet: "Nahl 128", metin_id: sozler/5/c002..c003}
+     alt: "Açılış: Allah takvâ ve ihsan ehliyle beraberdir", ayet: ["Nahl 128"], metin_id: sozler/5/c002..c003}
 
   # Temsil
   - {id: t, ust: kok, tur: temsil, etiket: "Seferberlikte bir taburda iki asker", duzen: sutunlar, metin_id: sozler/5/c004}

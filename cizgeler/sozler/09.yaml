@@ -19,7 +19,7 @@ nazarlar:
 dugumler:
   - {id: kok, tur: hakikat, etiket: "Namaz neden beş vakitte? Her vakit büyük bir değişimin başı, büyük bir İlâhî tasarrufun aynası, külli ihsanların yansıması",
      alt: "O vakitlerde Kadîr-i Zülcelâl'i tesbih ve tazim, iki vakit arasında toplanan nimetlere şükür olan namaz emredilmiştir. Açılış: akşam ve sabah, ikindi ve öğle tesbih",
-     ayet: "Rûm 17-18", esma: [Kadîr, Celîl], metin_id: sozler/9/c002..c007}
+     ayet: ["Rûm 17-18"], esma: [Kadîr, Celîl], metin_id: sozler/9/c002..c007}
 
   # Birinci ve İkinci Nükte
   - {id: n1, ust: kok, tur: hakikat, baslik: "Birinci Nükte", etiket: "Namazın mânâsı: Allah'ı tesbih, tazim ve şükür", duzen: ic,
@@ -167,7 +167,7 @@ dugumler:
      ozellik: "vedâ ile batış", metin_id: sozler/9/nukte-05/c019..c022}
   - {id: aksam-2, ust: aksam, tur: vazife,
      etiket: "Cemâl-i Bâkî'ye ayna olan rûh, fânîlerin üstünde Allâhu Ekber deyip el çeker; hamd, iyyâke na'büdü, rükû ve secdeyle ubûdiyetini ilan eder; teşehhüdde Sâni'-i Zülcelâl'in vahdâniyetine ve Muhammed'in (asm) risaletine şehâdet eder",
-     ayet: "Fâtiha 5", metin_id: sozler/9/nukte-05/c023..c026}
+     ayet: ["Fâtiha 5"], metin_id: sozler/9/nukte-05/c023..c026}
   - {id: yatsi, ust: n5, tur: hakikat, kisa: "Yatsı", etiket: "Yatsı namazı", duzen: akis, esma: [Mukallib, Müsahhir, Kadîr, Hakîm, Hâlık], metin_id: sozler/9/nukte-05/c027..c039}
   - {id: yatsi-1, ust: yatsi, tur: olgu, olgu: [gece-gunduz, mevsimler],
      etiket: "Gündüzün kalan izleri de kaybolur, gece kâinatı kaplar: gece ile gündüzü çeviren Kadîr-i Zülcelâl beyaz sahifeyi siyaha, Güneş'i ve Ay'ı emre bağlayan Hakîm-i Zülkemâl yazın yeşil sahifesini kışın beyazına çevirir",
@@ -177,10 +177,10 @@ dugumler:
      metin_id: sozler/9/nukte-05/c029..c031}
   - {id: yatsi-3, ust: yatsi, tur: vazife,
      etiket: "Âciz, fakir, karanlık istikbale dalan rûh İbrahim gibi 'batanları sevmem' deyip Bâkî-i Sermedî ile münâcât eder; Fâtiha, iyyâke na'büdü, ihdinâ ile doğru yola hidayet ister",
-     ayet: "En'âm 76, Fâtiha 5-6", esma: [Rahmân, Rahîm, Hafîz, Kerîm], metin_id: sozler/9/nukte-05/c032..c036}
+     ayet: ["En'âm 76", "Fâtiha 5-6"], esma: [Rahmân, Rahîm, Hafîz, Kerîm], metin_id: sozler/9/nukte-05/c032..c036}
   - {id: yatsi-4, ust: yatsi, tur: olgu, olgu: [yildizlar, baharda-canlanma],
      etiket: "Uyuyan bitkiler ve hayvanlar, gizlenen güneşler, uyanık yıldızlar emre musahhar nefer; mahlûkat her devirde terhis edilip batış seccadesinde secde eder, baharda kalkar; insan onlara uyup secdeye gider: bir nevi mi'rac",
-     ozellik: "emre musahhar; terhis edilir, baharda kalkar", ayet: "Bakara 117", esma: [Rahmân, Rahîm, Celîl], metin_id: sozler/9/nukte-05/c037..c039}
+     ozellik: "emre musahhar; terhis edilir, baharda kalkar", ayet: ["Bakara 117"], esma: [Rahmân, Rahîm, Celîl], metin_id: sozler/9/nukte-05/c037..c039}
 
   - {id: netice, ust: kok, tur: netice,
      etiket: "Beş vaktin her biri büyük bir değişimin işareti, Rabbânî icraatın emaresi, külli nimetlerin alameti olduğundan farz namazın o vakitlere tahsisi tam hikmettir",

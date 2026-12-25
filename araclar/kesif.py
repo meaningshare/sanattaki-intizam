@@ -48,7 +48,7 @@ def _cift(c: Cizge, yontem: str, x: str, y: str, skor: float, kanit: dict,
           tur_onerisi: str | None = None, yalniz_ekip_yorumu: bool = False) -> Aday | None:
     """Kart çiftinden aday kurar; aralarında kurulabilecek bir tür yoksa None.
     yalniz_ekip_yorumu: yöntemin kanıtı (ortak kavram, benzer kelimeler) ancak bir ekip yorumuna dayanak
-    olabilir; yalnız metinle ya da tefsirle kurulabilen türler (anlatir) önerilmez (K-037)."""
+    olabilir; yalnız metinle kurulabilen türler önerilmez (K-037)."""
     a, b = sorted((x, y))
     olasi = c.olasi_turler(a, b)
     if yalniz_ekip_yorumu:
@@ -88,28 +88,7 @@ def ortak_kavram(c: Cizge) -> list[Aday]:
     return sonuc
 
 
-# --- Yöntem 2: ortak ayet ---------------------------------------------------
-
-def ortak_ayet(c: Cizge) -> list[Aday]:
-    """Aynı ayetleri anan kartlar (ör. hadis kartının Kur'an atfı ile o ayetin kartı).
-    Skor: ortak ayet sayısı / küçük kartın ayet sayısı. Ayet → hadis çiftinde 'anlatir' önerilir;
-    dayanağı (metin mi, tefsir mi) inceleyen belirler."""
-    ayetler = {k: {(s, a) for s, a, _ in v} for k, v in c.kart_ayet.items()}
-    sonuc = []
-    for x, y in combinations(sorted(ayetler), 2):
-        ortak = ayetler[x] & ayetler[y]
-        if not ortak:
-            continue
-        turler = {c.kartlar[x].tur, c.kartlar[y].tur}
-        tur = "anlatir" if turler == {"ayet", "hadis"} else None
-        skor = len(ortak) / min(len(ayetler[x]), len(ayetler[y]))
-        aday = _cift(c, "ortak_ayet", x, y, skor, {"ortak_ayetler": [f"{s}:{a}" for s, a in sorted(ortak)]}, tur)
-        if aday:
-            sonuc.append(aday)
-    return sonuc
-
-
-# --- Yöntem 3: metin benzerliği (TF-IDF) ------------------------------------
+# --- Yöntem 2: metin benzerliği (TF-IDF) ------------------------------------
 
 _DURAK = set("""
 ve veya ile ki de da bir bu şu o onu onun ona için gibi kadar daha en çok her hiç ne
@@ -180,7 +159,6 @@ def metin_benzerligi(c: Cizge, en_az: float = 0.12, komsu: int = 3) -> list[Aday
 
 YONTEMLER = {
     "ortak_kavram": ortak_kavram,
-    "ortak_ayet": ortak_ayet,
     "metin_benzerligi": metin_benzerligi,
 }
 

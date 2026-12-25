@@ -1,4 +1,4 @@
-"""Doğrulayıcının yeni kuralları (kavram, aday) ve veritabanı derlemesi."""
+"""Doğrulayıcının kuralları, veritabanı derlemesi ve sitenin üretimi."""
 from __future__ import annotations
 
 import html
@@ -11,7 +11,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from yardimci import KOK, gecici_depo, ozetsiz_kayit, sentetik_tanzil
+from yardimci import KOK, gecici_depo
 
 import dogrula
 import ortak
@@ -46,127 +46,28 @@ class DogrulaTesti(unittest.TestCase):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("boyle_kalip_yok" in h for h in hatalar), hatalar)
 
-    def test_hadis_vecheleri(self):
-        # K-038, K-047: hadis tema kartının veçheleri şemaya uyar; kimlikler tekil, her veçhenin en az bir yeri var
-        self.assertEqual(dogrula.dogrula().hatalar, [])
-        def bozuk(k):
-            yol = k / "kartlar/hadis/agaclar.yaml"
-            t = yol.read_text(encoding="utf-8").replace("- id: emre-uyup-hareket-etmesi", "- id: konusmasi")
-            yol.write_text(t, encoding="utf-8")
-        with gecici_depo(bozuk):
-            hatalar = dogrula.dogrula().hatalar
-        self.assertTrue(any("konusmasi" in h and "tekrarlanmış" in h for h in hatalar), hatalar)
-        def yersiz(k):
-            yol = k / "kartlar/hadis/agaclar.yaml"
-            t = yol.read_text(encoding="utf-8")
-            i = t.index("    yerler:\n", t.index("- id: konusmasi"))
-            j = t.index("kavramlar:", i)
-            yol.write_text(t[:i] + "    yerler: []\n\n" + t[j:], encoding="utf-8")
-        with gecici_depo(yersiz):
-            hatalar = dogrula.dogrula().hatalar
-        self.assertTrue(any("agaclar" in h for h in hatalar), hatalar)
-
-    def test_derleme_ayet_karti(self):
-        # K-047: derleme kartı (Mucizeler) ayetlerini veçhelerinde taşır; kendi aralığı olmaz,
-        # vurgular veçhenin ayetlerinde denetlenir, incelemeden önce her veçhenin Risale notu dolu olmalı
-        kart = next(k for k in dogrula.dogrula().kartlar if k.id == "ayet.mucizeler")
-        self.assertTrue(ortak.derleme_mi(kart.veri))
-        self.assertIn((34, 12), [c for p in ortak.ayet_parcalari(kart.veri) for c in ortak.parca_ayetleri(p)])
-        yol = "kartlar/ayet/mucizeler.yaml"
-        def aralikli(k):
-            p = k / yol
-            p.write_text(p.read_text(encoding="utf-8").replace("konu: [peygamberler]",
-                         "konu: [peygamberler]\nsure: {numara: 34, ad: Sebe}"), encoding="utf-8")
-        def yanlis_vurgu(k):
-            p = k / yol
-            p.write_text(p.read_text(encoding="utf-8").replace("'34:12:1-6'", "'34:13:1'"), encoding="utf-8")
-        def notsuz(k):
-            p = k / yol
-            t = p.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede")
-            i = t.index("        not: >-"); j = t.index("        metin_id:", i)
-            p.write_text(t[:i] + "        not: null\n" + t[j:], encoding="utf-8")
-        for bozuk, beklenen in ((aralikli, "mucizeler"), (yanlis_vurgu, "34:13:1"), (notsuz, "suleyman-ruzgar")):
-            with gecici_depo(bozuk):
-                hatalar = dogrula.dogrula().hatalar
-            self.assertTrue(any(beklenen in h for h in hatalar), (bozuk.__name__, hatalar))
-
     def test_olgular(self):
-        # K-049: olgu atıfları sözlükte olmalı; ayetteki kelimeler kartın ayetlerinde; kullanılmayan olgu uyarı
+        # K-049: kullanılmayan olgu uyarı verir
         r = dogrula.dogrula()
         self.assertTrue(r.olgular and not any("olgu" in u for u in r.uyarilar), r.uyarilar)
-        def bilinmeyen(k):
-            p = k / "kartlar/ayet/kaf.6.yaml"
-            p.write_text(p.read_text(encoding="utf-8").replace("{olgu: gok,", "{olgu: boyle-olgu-yok,"), encoding="utf-8")
-        def disarida(k):
-            p = k / "kartlar/ayet/kaf.6.yaml"
-            p.write_text(p.read_text(encoding="utf-8").replace("'50:6:4-5']", "'50:7:1']"), encoding="utf-8")
-        def kullanilmayan(k):
-            p = k / "olgular/olgular.yaml"
-            p.write_text(p.read_text(encoding="utf-8") + "\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n"
-                         "    tanim: Deneme.\n    alan: [mekanik]\n    durum: taslak\n", encoding="utf-8")
-        with gecici_depo(bilinmeyen):
-            self.assertTrue(any("boyle-olgu-yok" in h for h in dogrula.dogrula().hatalar))
-        with gecici_depo(disarida):
-            self.assertTrue(any("50:7:1" in h for h in dogrula.dogrula().hatalar))
-        with gecici_depo(kullanilmayan):
+        ek = ("\n  - id: deneme-olgu\n    ad: {tr: Deneme, en: Test}\n    tanim: Deneme.\n    alan: [mekanik]\n"
+              "    durum: taslak\n")
+        with gecici_depo(lambda k: _ekle(k / "olgular/olgular.yaml", ek)):
             r = dogrula.dogrula()
-            self.assertEqual(r.hatalar, [])
-            self.assertTrue(any("deneme-olgu" in u for u in r.uyarilar), r.uyarilar)
+        self.assertEqual(r.hatalar, [])
+        self.assertTrue(any("deneme-olgu" in u for u in r.uyarilar), r.uyarilar)
 
-    def test_olgu_rolu(self):
-        # K-051: olgunun rolü dayanak ya da ornek
-        def yanlis_rol(k):
-            p = k / "kartlar/ayet/yasin.38.yaml"
-            t = p.read_text(encoding="utf-8")
-            assert "rol: dayanak" in t
-            p.write_text(t.replace("rol: dayanak", "rol: benzetme"), encoding="utf-8")
-        with gecici_depo(yanlis_rol):
-            self.assertTrue(any("benzetme" in h for h in dogrula.dogrula().hatalar))
-
-    def test_esma(self):
-        # K-053: her olgu atfı bağlamdaki ismi ya da "isim bağlamda anılmıyor" notunu taşır; isim sözlükte olmalı;
-        # ayette meal sözü kartın Diyanet mealinde geçmeli
-        def kart(k, eski, yeni):
-            p = k / "kartlar/ayet/yasin.38.yaml"
-            t = p.read_text(encoding="utf-8")
-            assert eski in t, eski
-            p.write_text(t.replace(eski, yeni), encoding="utf-8")
-        gunes = "esma: [{isimler: [sani, vahid], ifade: \"kâinât Sâni'inin vücûduna ve vahdâniyetine\", metin_id: sozler/33/pencere-21/c002}]"
-        esmasiz = lambda k: kart(k, ", " + gunes, "")  # noqa: E731
-        bilinmeyen = lambda k: kart(k, "isimler: [sani, vahid]", "isimler: [sani, yokisim]")  # noqa: E731
-        yanlis_meal = lambda k: kart(k, gunes, "esma: [{isimler: [alim], meal: \"mealde olmayan söz\", arapca: ['36:38:7-8']}]")  # noqa: E731
-        ikisi = lambda k: kart(k, gunes, gunes + ", esma_notu: isim bağlamda anılmıyor")  # noqa: E731
-        with gecici_depo(esmasiz):   # K-057: Esmâ zorunlu
-            self.assertTrue(any("yasin.38" in h and "esma_notu" in h for h in dogrula.dogrula().hatalar))
-        with gecici_depo(bilinmeyen):
-            self.assertTrue(any("yokisim" in h for h in dogrula.dogrula().hatalar))
-        with gecici_depo(yanlis_meal):
-            self.assertTrue(any("mealde olmayan söz" in h for h in dogrula.dogrula().hatalar))
-        with gecici_depo(ikisi):
-            self.assertTrue(any("yasin.38" in h and "tam olarak biri" in h for h in dogrula.dogrula().hatalar))
-        rolsuz = lambda k: kart(k, ", rol: dayanak", "")  # noqa: E731
-        with gecici_depo(rolsuz):   # K-057: özellik ve rol zorunlu
-            self.assertTrue(any("yasin.38" in h and "'rol'" in h for h in dogrula.dogrula().hatalar))
-
-    def test_hadiste_esma_zorunlu(self):
-        # K-057: hadis kartının olgu atfında da isim ya da not yazılır
-        def esmasiz(k):
-            p = k / "kartlar/hadis/su.yaml"
-            t = p.read_text(encoding="utf-8")
-            eski = ', esma: [{isimler: [hak], ifade: "Cenâb-ı Hak", metin_id: mektubat/19/mucizat-i-ahmediye-asm/isaret-10/c042..c043}]'
-            assert eski in t
-            p.write_text(t.replace(eski, "", 1), encoding="utf-8")
-        with gecici_depo(esmasiz):
-            self.assertTrue(any("su.yaml" in h and "K-057" in h for h in dogrula.dogrula().hatalar))
+    def test_yalniz_yasa_karti(self):
+        # K-076: ayet ve hadis kartı yoktur; kart klasörü yalnız kartlar/yasa
+        def ayet_klasoru(k):
+            (k / "kartlar/ayet").mkdir()
+        with gecici_depo(ayet_klasoru):
+            self.assertTrue(any("tanımsız kart klasörü" in h for h in dogrula.dogrula().hatalar))
 
     def test_metin_araligi(self):
-        # K-073: ayet kartının tefsir notu, cümle aralığı örtüşen çizgeyi gösterir (saklanmaz, çıkarılır)
         self.assertEqual(ortak.metin_araligi("sozler/10/parca-04/c002..c009"), ("sozler/10/parca-04", 2, 9))
         self.assertEqual(ortak.metin_araligi("sozler/10/parca-05/c001/h1/c006"), ("sozler/10/parca-05/c001/h1", 6, 6))
         self.assertIsNone(ortak.metin_araligi("gecersiz"))
-        self.assertTrue(ortak.araliklar_ortusur("sozler/10/parca-04/c002..c009", "sozler/10/parca-04/c007"))
-        self.assertFalse(ortak.araliklar_ortusur("sozler/10/parca-04/c013..c020", "sozler/10/parca-04/c022..c029"))
-        self.assertFalse(ortak.araliklar_ortusur("sozler/10/parca-04/c010", "sozler/9/parca-04/c010"))
 
     def test_maksad(self):
         # K-067: çizge metnin andığı maksada bağlanır; maksat sözlükte olmalı, sözlük iki kattan fazla olmaz
@@ -191,71 +92,9 @@ class DogrulaTesti(unittest.TestCase):
                 hatalar = dogrula.dogrula().hatalar
             self.assertTrue(any(beklenen in h for h in hatalar), (beklenen, hatalar))
 
-    def test_cevsen(self):
-        # K-054: Cevşen yerinde bab cümle kimliğiyle uyuşmalı; olgunun Cevşen ifadesindeki isim sözlükte olmalı
-        self.assertEqual(ortak.cevsen_babi("hizbu-envaril-hakaik/cevsen-ul-kebir/c003"), 1)
-        self.assertEqual(ortak.cevsen_babi("hizbu-envaril-hakaik/cevsen-ul-kebir/c154"), 67)
-        self.assertEqual(ortak.cevsen_babi("hizbu-envaril-hakaik/cevsen-ul-kebir/c229"), 100)
-        self.assertIsNone(ortak.cevsen_babi("hizbu-envaril-hakaik/cevsen-ul-kebir/c230"))
-        self.assertIsNone(ortak.cevsen_babi("sozler/1/c001"))
-
-        def olgu(k, eski, yeni):
-            p = k / "olgular/olgular.yaml"
-            t = p.read_text(encoding="utf-8")
-            assert eski in t, eski
-            p.write_text(t.replace(eski, yeni, 1), encoding="utf-8")
-        yanlis_bab = lambda k: olgu(k, "{isimler: [falik], bab: 20,", "{isimler: [falik], bab: 21,")  # noqa: E731
-        bilinmeyen = lambda k: olgu(k, "{isimler: [falik], bab: 20,", "{isimler: [yokisim], bab: 20,")  # noqa: E731
-        with gecici_depo(yanlis_bab):
-            self.assertTrue(any("20. babda" in h for h in dogrula.dogrula().hatalar))
-        with gecici_depo(bilinmeyen):
-            self.assertTrue(any("yokisim" in h for h in dogrula.dogrula().hatalar))
-
-    def test_fenler(self):
-        # K-061: fendeki isim sözlükte olmalı; alan bilim alanlarından biri olmalı
-        def esma(k, eski, yeni):
-            p = k / "esmalar/esmalar.yaml"
-            t = p.read_text(encoding="utf-8")
-            assert eski in t, eski
-            p.write_text(t.replace(eski, yeni, 1), encoding="utf-8")
-        with gecici_depo(lambda k: esma(k, "{isimler: [hakem], ifade:", "{isimler: [yokisim], ifade:")):
-            self.assertTrue(any("fen" in h and "yokisim" in h for h in dogrula.dogrula().hatalar))
-        with gecici_depo(lambda k: esma(k, "alanlar: [kimya]", "alanlar: [simya]")):
-            self.assertTrue(any("simya" in h for h in dogrula.dogrula().hatalar))
-
-    def test_hadis_karti_ve_risale_tefsiri(self):
-        # K-046: hadis kartı şemaya uyar (sunnah kimliği biçimi); K-044: incelemeden önce Risale tefsir notu
-        def bozuk_hadis(k):
-            yol = k / "kartlar/hadis/su.yaml"
-            yol.write_text(yol.read_text(encoding="utf-8") + "sunnah: 'buhari 12'\n", encoding="utf-8")
-        with gecici_depo(bozuk_hadis):
-            hatalar = dogrula.dogrula().hatalar
-        self.assertTrue(any("su.yaml" in h and "sunnah" in h for h in hatalar), hatalar)
-        def tefsirsiz(k):
-            yol = k / "kartlar/ayet/mulk.3-4.yaml"
-            t = yol.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede")
-            i = t.index("    not: >-"); j = t.index("    metin_id:", i)
-            yol.write_text(t[:i] + "    not: null\n" + t[j:], encoding="utf-8")
-        with gecici_depo(tefsirsiz):
-            hatalar = dogrula.dogrula().hatalar
-        self.assertTrue(any("mulk.3-4" in h and "Risale tefsir notu" in h for h in hatalar), hatalar)
-        def tefsirli(k):
-            yol = k / "kartlar/ayet/fatiha.1.yaml"
-            yol.write_text(yol.read_text(encoding="utf-8").replace("durum: taslak", "durum: incelemede"), encoding="utf-8")
-        with gecici_depo(tefsirli):
-            self.assertEqual(dogrula.dogrula().hatalar, [])
-
-    def test_yer_ozeti(self):
-        # K-039: veçhe yerleri kısa yazılır; sıra sayılı misal/hâdise toplanır, öteki bölümler bir kez geçer
-        import ortak
-        yerler = ["Birinci Misâl", "İkinci Misâl", "Üçüncü Misâl", "Beşinci Misâl",
-                  "Onikinci İşâret › İkinci Misâl", "Onuncu İşâret", "Onuncu İşâret", "Beşinci Hâdise", "Birinci Hâdise"]
-        self.assertEqual(ortak.yer_ozeti(yerler),
-                         "Misâl 1–3, 5, Onikinci İşâret › Misâl 2, Onuncu İşâret, Hâdise 1, 5")
-
     def test_tekrarlanan_kavram(self):
         ek = "\n  - id: rezonans\n    ad: {tr: Rezonans}\n    durum: taslak\n"
-        with gecici_depo(lambda k: _ekle(k / "kavramlar/ayet-konulari.yaml", ek)):
+        with gecici_depo(lambda k: _ekle(k / "kavramlar/kaliplar.yaml", ek)):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("zaten tanımlı" in h for h in hatalar), hatalar)
 
@@ -328,138 +167,120 @@ class CizgeTesti(unittest.TestCase):
         h = self._hatalar(lambda t: t.replace("{id: kudret, ust: acz,", "{id: rahmet, ust: acz,"))
         self.assertTrue(any("'rahmet' 2 kez" in x for x in h), h)
 
-    def test_esma(self):
-        # K-073: düğümdeki metin adları sözlükteki isimlere bağlanır
-        r = dogrula.dogrula()
-        birinci = next(c for _, c in r.cizgeler if c["id"] == "cizge.sozler.01")
-        atiflar = ortak.cizge_esma_atiflari(birinci, r.esmalar)
-        self.assertIn("rahim", {kid for _, kid, _ in atiflar})
+    def test_ayetler(self):
+        # K-076: ayet okunur adıyla yazılır; sure adı ve ayet numarası gerçekten var olmalı
+        self.assertEqual(len(ortak.SURELER), 114)
+        self.assertEqual(sum(ortak.AYET_SAYILARI), 6236)
+        self.assertEqual(ortak.ayet_coz("Rûm 17-18"), (30, 17, 18))
+        self.assertEqual(ortak.ayet_coz("Âl-i İmrân 200"), (3, 200, 200))
+        for yanlis in ("Âl-i İmrân 201", "Rum 17", "Rûm 18-17", "Rûm", "Kevser 0"):
+            self.assertIsNone(ortak.ayet_coz(yanlis), yanlis)
+        for bozuk in ("Bakara 287", "Bakkara 60"):
+            h = self._hatalar(lambda t: t.replace('ayet: ["Bakara 60"]', f'ayet: ["{bozuk}"]')
+                              .replace("Mûsâ'nın asası (Bakara 60)", bozuk))
+            self.assertTrue(any(f"ayet '{bozuk}' yok" in x for x in h), h)
+
+    def test_isimler(self):
+        # K-076: metindeki yazım isimlere çözülür; şapka ayırt edicidir (Hakîm, Hâkim); çözülemeyen yazım hatadır
+        tablo = ortak.isim_tablosu(dogrula.dogrula().esmalar)
+        for yazim, beklenen in (("Sâni'-i Hakîm", ["sani", "hakim"]), ("Hâkim-i Mutlak", ["haakim"]),
+                                ("Kadîr-i Zülcelâl", ["kadir", "celil"]), ("Kàdir-i Mutlak", ["kadir"]),
+                                ("Zât-ı Rahmânürrahîm", ["rahim", "rahman"]), ("Cenâb-ı Hak", ["hak"]),
+                                ("Sultan-ı Ezel ve Ebed", [])):
+            self.assertEqual(sorted(ortak.isimleri_coz(yazim, tablo)), sorted(beklenen), yazim)
+        h = self._hatalar(lambda t: t.replace("esma: [Kadîr], metin_id: sozler/1/c038", "esma: [Yokisim], metin_id: sozler/1/c038"))
+        self.assertTrue(any("isim 'Yokisim' Esmâ listesinde çözülmüyor" in x for x in h), h)
+        with gecici_depo(lambda k: (k / "esmalar/esmalar.yaml").write_text(
+                (k / "esmalar/esmalar.yaml").read_text(encoding="utf-8").replace(
+                    '{id: adl, ad: "Adl"}', '{id: adl, ad: "Adl"}\n  - {id: deneme, ad: "Deneme"}'), encoding="utf-8")):
+            self.assertTrue(any("isim 'deneme' hiçbir çizgede" in u for u in dogrula.dogrula().uyarilar))
 
 
 class VeritabaniTesti(unittest.TestCase):
-    """vt_derle.py'yi ayrı süreçte, sentetik bir Tanzil dosyasıyla çalıştırır."""
-
-    def _derle(self, veri: Path, cikti: Path, *ek: str) -> subprocess.CompletedProcess:
-        ortam = {**os.environ, "NIZAM_VERI": str(veri), "PYTHONUTF8": "1",
-                 "NIZAM_KORPUS_KAYDI": str(ozetsiz_kayit(veri.parent))}
-        ortam.pop("GITHUB_ACTIONS", None)
-        return subprocess.run([sys.executable, str(KOK / "araclar/vt_derle.py"), "--cikti", str(cikti), *ek],
-                              cwd=KOK, env=ortam, capture_output=True, text=True)
-
-    def test_tanzil_yoksa_tam_derleme_durur(self):
-        with tempfile.TemporaryDirectory() as d:
-            sonuc = self._derle(Path(d) / "veri", Path(d) / "c" / "nizam.db", "--tam")
-            self.assertEqual(sonuc.returncode, 1, sonuc.stdout + sonuc.stderr)
-            self.assertFalse((Path(d) / "c" / "nizam.db").exists())
+    """vt_derle.py ve site_uret.py ayrı süreçte."""
 
     def test_derleme(self):
         with tempfile.TemporaryDirectory() as d:
-            veri = Path(d) / "veri"
-            (veri / "korpus/tanzil-uthmani").mkdir(parents=True)
-            (veri / "korpus/tanzil-tr-diyanet").mkdir(parents=True)
-            sentetik_tanzil(veri / "korpus/tanzil-uthmani/quran-uthmani.txt")
-            sentetik_tanzil(veri / "korpus/tanzil-tr-diyanet/tr.diyanet.txt")
             cikti = Path(d) / "c" / "nizam.db"
-            sonuc = self._derle(veri, cikti, "--tam")
-            self.assertEqual(sonuc.returncode, 0, sonuc.stdout + sonuc.stderr)
-            site = subprocess.run([sys.executable, str(KOK / "araclar/site_uret.py"), "--vt", str(cikti)],
-                                  cwd=KOK, capture_output=True, text=True)
-            self.assertEqual(site.returncode, 0, site.stdout + site.stderr)
-            for ad in ("index.html", "manevi.html", "harita.html", "adaylar.html", "durum.html", "veritabani.html",
-                       "site.css", "adaylar.csv"):
-                self.assertTrue((cikti.parent / ad).exists(), ad)
-            # Çizgeler (K-072, K-073): ayrı sekme ve dizin yok; her çizge Manevi'nin altında bir sayfa,
-            # menüde Manevi seçili; Manevi'nin Risale-i Nur bölümü çizgeleri listeler
-            cizgeler = dogrula.dogrula().cizgeler
-            self.assertFalse((cikti.parent / "cizgeler").exists())
-            for _, c in cizgeler:
-                sayfa = (cikti.parent / "manevi" / (c["id"].split(".", 1)[1].replace(".", "-") + ".html")).read_text(encoding="utf-8")
-                self.assertGreaterEqual(sayfa.count('class="cz-k'), 1, c["id"])
-                self.assertIn(html.escape(c["ad"]["tr"]), sayfa)
-                self.assertIn('href="../manevi.html" class="aktif"', sayfa)
-                # Her düğüm sayfada görünür (altında düğüm olan olgu da dalıyla çizilir); okunuşlar da
-                for d in c["dugumler"]:
-                    self.assertIn(html.escape(d["etiket"]), sayfa, (c["id"], d["id"]))
-                    for o in d.get("okunuslar") or []:
-                        self.assertIn(html.escape(o["etiket"]), sayfa, (c["id"], d["id"], o["nazar"]))
-                # İkiden çok nazar tablo olarak çizilir (Dokuzuncu Söz: vakit → yıl, ömür, dünya)
-                if len(c.get("nazarlar") or []) > 2:
-                    self.assertIn('class="cz-karsi cok"', sayfa, c["id"])
-            for sayfa in cikti.parent.glob("*.html"):
-                metin = sayfa.read_text(encoding="utf-8")
-                self.assertIsNone(re.search(r"\böz çizge", metin.lower()), sayfa.name)   # "Söz çizgede" sayılmaz
-                self.assertNotIn("cizgeler/index.html", metin, sayfa.name)
-            # Durum (K-037): kart sayısı ve bütün bağlantılar (hakem onayı bekleyenler) görünür
-            durum = (cikti.parent / "durum.html").read_text(encoding="utf-8")
+            ortam = {**os.environ, "PYTHONUTF8": "1"}
+            ortam.pop("GITHUB_ACTIONS", None)
+            for betik, *ek in (("vt_derle.py", "--cikti", str(cikti)), ("site_uret.py", "--vt", str(cikti))):
+                sonuc = subprocess.run([sys.executable, str(KOK / "araclar" / betik), *ek], cwd=KOK, env=ortam,
+                                       capture_output=True, text=True)
+                self.assertEqual(sonuc.returncode, 0, sonuc.stdout + sonuc.stderr)
             r = dogrula.dogrula()
-            self.assertIn(f"<b>{len(r.kartlar)}</b><span>kart</span>", durum)
-            bekleyen = len(r.baglanti_onay) - sum(1 for v in r.baglanti_onay.values() if v)
-            self.assertEqual(durum.count(" → <a href="), bekleyen)
-            kartlar = dogrula.dogrula().kartlar
-            yasalar = [k for k in kartlar if k.tur == "yasa"]
-            katalog = (cikti.parent / "manevi.html").read_text(encoding="utf-8")
-            # Manevi: ayet, hadis ve çizgeler; yasalar Maddi sayfalarında (K-030, K-031)
-            self.assertEqual(katalog.count('class="kart t-'), len(kartlar) - len(yasalar) + len(cizgeler))
-            for _, c in cizgeler:
-                self.assertIn(f'href="manevi/{c["id"].split(".", 1)[1].replace(".", "-")}.html"', katalog)
-            self.assertNotIn('class="kart t-yasa', katalog)
-            self.assertIn('class="v v1"', katalog)
-            # Slaytlar siteden kalktı (K-030): hiçbir sayfa slaytlar.html'e bağlanmaz
-            for sayfa in cikti.parent.glob("*.html"):
-                self.assertNotIn("slaytlar.html", sayfa.read_text(encoding="utf-8"), sayfa.name)
-            # Bilim: dizin + her yasa için bir sayfa; solda ağaç, görsel varsa betikleri
-            bilim = cikti.parent / "maddi"
-            self.assertTrue((bilim / "index.html").exists())
-            self.assertTrue((cikti.parent / "canli" / "ortak.js").exists())
-            for k in yasalar:
-                sayfa = (bilim / (k.yol.stem + ".html")).read_text(encoding="utf-8")
-                self.assertIn('class="agac"', sayfa)
-                self.assertIn('class="aktif"', sayfa)
-                if (KOK / "gorseller/canli" / (k.yol.stem + ".js")).exists():
-                    self.assertIn(f'src="../canli/{k.yol.stem}.js"', sayfa)
-                    self.assertTrue((cikti.parent / "canli" / (k.yol.stem + ".js")).exists())
-            db = sqlite3.connect(cikti)
-            q = lambda s: db.execute(s).fetchall()  # noqa: E731
-            self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE korpus = 'tanzil-uthmani'"), [(6236,)])
-            self.assertEqual(q("SELECT COUNT(*) FROM ayet WHERE besmele_ofset > 0"), [(112,)])
-            kart_sayisi = len(dogrula.dogrula().kartlar)
-            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur NOT IN ('kavram', 'olgu', 'esma', 'maksad')"), [(kart_sayisi,)])
-            # K-053: her isim bir düğüm; bağlamda yazılan her isim esma_atif'e bir satır
-            esma_sayisi = sum(len(v["esmalar"]) for _, v in ortak.esma_dosyalarini_yukle()[0])
-            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'esma'"), [(esma_sayisi,)])
-            self.assertGreater(q("SELECT COUNT(*) FROM esma_atif")[0][0], 0)
-            self.assertEqual(q("SELECT COUNT(*) FROM esma_atif WHERE esma NOT IN (SELECT id FROM dugum)"), [(0,)])
-            # K-054: Cevşen yeri yazılı her isim bir satır (olgu boş); olgu satırları sözlükteki olgulara gider
-            cevsenli = sum(1 for _, v in ortak.esma_dosyalarini_yukle()[0] for x in v["esmalar"] if x.get("cevsen"))
-            self.assertEqual(q("SELECT COUNT(*) FROM esma_cevsen WHERE olgu IS NULL"), [(cevsenli,)])
-            self.assertEqual(q("SELECT COUNT(*) FROM esma_cevsen WHERE olgu IS NOT NULL AND olgu NOT IN (SELECT id FROM dugum)"), [(0,)])
-            # K-061: fen yerleri isimlere, fenler bilim alanlarına
-            self.assertGreater(q("SELECT COUNT(*) FROM esma_fen")[0][0], 0)
-            self.assertEqual(q("SELECT COUNT(*) FROM esma_fen WHERE esma NOT IN (SELECT id FROM dugum)"), [(0,)])
-            self.assertGreater(q("SELECT COUNT(*) FROM fen_alan")[0][0], 0)
-            # Olgular (K-049): sözlükteki her olgu bir düğüm; atıflar dugum_olgu'da
-            r = dogrula.dogrula()
-            self.assertEqual(q("SELECT COUNT(*) FROM dugum WHERE tur = 'olgu'"), [(len(r.olgular),)])
-            atif = sum(len(ortak.kart_olgu_atiflari(k.veri)) for k in r.kartlar)
-            self.assertEqual(q("SELECT COUNT(*) FROM dugum_olgu"), [(atif,)])
-            self.assertEqual(q("SELECT COUNT(*) FROM kenar"), [(len(dogrula.dogrula().baglantilar),)])
-            self.assertEqual(q("SELECT COUNT(*) FROM cizge"), [(len(cizgeler),)])
-            self.assertEqual(q("SELECT COUNT(*) FROM cizge_dugum"), [(sum(len(c["dugumler"]) for _, c in cizgeler),)])
-            olgulu = sum(len(d["olgu"]) if isinstance(d["olgu"], list) else 1
-                         for _, c in cizgeler for d in c["dugumler"] if d.get("olgu"))
-            self.assertEqual(q("SELECT COUNT(*) FROM cizge_olgu"), [(olgulu,)])
-            self.assertEqual(q("SELECT COUNT(*) FROM cizge_maksad"), [(sum(len(c.get("maksad") or []) for _, c in cizgeler),)])
-            self.assertGreater(q("SELECT COUNT(*) FROM cizge_esma")[0][0], 0)
-            self.assertTrue(q("SELECT * FROM iliski WHERE a = 'cizge.sozler.10' AND b = 'maksad.hasir'"))
-            self.assertEqual(q("SELECT ad FROM korpus ORDER BY ad"), [
-                ("quran-ai-diyanet",), ("quran-ai-onbellek",), ("sunnah-com-secki",), ("tanzil-tr-diyanet",),
-                ("tanzil-uthmani",)])
-            # Sentetik Tanzil gerçek metinle eşleşmez: çapraz denetim farkları kaydeder ama derlemeyi durdurmaz
-            self.assertEqual(q("SELECT COUNT(*) FROM capraz_denetim WHERE esit = 0 AND tur = 'kuran_metni'")[0][0],
-                             q("SELECT COUNT(*) FROM ayet WHERE korpus = 'quran-ai-onbellek'")[0][0])
-            self.assertTrue(q("SELECT * FROM yontem_basarisi"))
-            self.assertEqual(q("PRAGMA foreign_key_check"), [])
-            db.close()
+            self._veritabani(cikti, r)
+            self._site(cikti.parent, r)
+
+    def _veritabani(self, yol: Path, r) -> None:
+        db = sqlite3.connect(yol)
+        q = lambda s: db.execute(s).fetchall()  # noqa: E731
+        dugumler = [(c, d) for _, c in r.cizgeler for d in c["dugumler"]]
+        for tur, sayi in (("yasa", len(r.kartlar)), ("olgu", len(r.olgular)), ("esma", len(r.esmalar)),
+                          ("maksad", len(r.maksadlar)), ("kavram", len(r.kavramlar))):
+            self.assertEqual(q(f"SELECT COUNT(*) FROM dugum WHERE tur = '{tur}'"), [(sayi,)], tur)
+        self.assertEqual(q("SELECT COUNT(*) FROM cizge"), [(len(r.cizgeler),)])
+        self.assertEqual(q("SELECT COUNT(*) FROM cizge_dugum"), [(len(dugumler),)])
+        self.assertEqual(q("SELECT COUNT(*) FROM cizge_olgu"), [(sum(len(ortak.metin_idleri(d.get("olgu"))) for _, d in dugumler),)])
+        self.assertEqual(q("SELECT COUNT(*) FROM cizge_ayet"), [(sum(len(d.get("ayet") or []) for _, d in dugumler),)])
+        self.assertEqual(q("SELECT COUNT(*) FROM cizge_maksad"), [(sum(len(c.get("maksad") or []) for _, c in r.cizgeler),)])
+        # Listedeki her isim en az bir çizgede; metindeki yazımla
+        self.assertEqual(q("SELECT COUNT(DISTINCT esma) FROM cizge_esma"), [(len(r.esmalar),)])
+        self.assertTrue(q("SELECT * FROM cizge_esma WHERE ad LIKE '%Zülcelâl%' AND esma = 'esma.celil'"))
+        self.assertTrue(q("SELECT * FROM iliski WHERE a = 'cizge.sozler.10' AND b = 'maksad.hasir'"))
+        self.assertTrue(q("SELECT * FROM iliski WHERE a = 'Rûm 50' AND b = 'cizge.sozler.10'"))
+        self.assertEqual(q("SELECT COUNT(*) FROM kenar"), [(len(r.baglantilar),)])
+        self.assertTrue(q("SELECT * FROM yontem_basarisi"))
+        self.assertEqual(q("PRAGMA foreign_key_check"), [])
+        db.close()
+
+    def _site(self, dizin: Path, r) -> None:
+        oku = lambda *p: dizin.joinpath(*p).read_text(encoding="utf-8")  # noqa: E731
+        dosya = lambda c: c["id"].split(".", 1)[1].replace(".", "-") + ".html"  # noqa: E731
+        for ad in ("index.html", "manevi.html", "olgular.html", "harita.html", "adaylar.html", "durum.html",
+                   "veritabani.html", "site.css", "adaylar.csv"):
+            self.assertTrue((dizin / ad).exists(), ad)
+        # Eski sayfalar (K-076) ve ayrı çizge sekmesi (K-073) yok; hiçbir sayfa onlara ya da slaytlara bağlanmaz (K-030)
+        for sayfa in dizin.rglob("*.html"):
+            metin = sayfa.read_text(encoding="utf-8")
+            for eski in ("esma.html", "maksad.html", "cizgeler/index.html", "slaytlar.html"):
+                self.assertNotIn(eski, metin, (sayfa.name, eski))
+            self.assertIsNone(re.search(r"\böz çizge", metin.lower()), sayfa.name)   # "Söz çizgede" sayılmaz
+        # Çizge sayfası: menüde Manevi seçili, her düğüm ve okunuş görünür; solda çizgenin bütün ayet ve isimleri
+        for _, c in r.cizgeler:
+            sayfa = oku("manevi", dosya(c))
+            self.assertIn('href="../manevi.html" class="aktif"', sayfa)
+            for d in c["dugumler"]:
+                self.assertIn(html.escape(d["etiket"]), sayfa, (c["id"], d["id"]))
+                for o in d.get("okunuslar") or []:
+                    self.assertIn(html.escape(o["etiket"]), sayfa, (c["id"], d["id"], o["nazar"]))
+            if len(c.get("nazarlar") or []) > 2:   # ikiden çok nazar tablo olur (Dokuzuncu Söz)
+                self.assertIn('class="cz-karsi cok"', sayfa, c["id"])
+            sol, cizge = re.fullmatch(r'(?s).*<aside class="sol"(.*?)</aside>(.*)', sayfa).groups()
+            soldaki = set(re.findall(r'data-b="([^"]+)"', sol))
+            cizgedeki = {k for x in re.findall(r'data-b="([^"]*)"', cizge) for k in x.split()}
+            self.assertEqual(soldaki, cizgedeki, c["id"])   # soldan seçilen her bağın çizgede yeri var ve tersi
+            ayetler = {a for d in c["dugumler"] for a in d.get("ayet") or []}
+            self.assertEqual(sum(1 for k in soldaki if k.startswith("a")), len(ayetler), c["id"])
+        # Manevi: bütün çizgeler, bütün ayetler ve isimler; ayet metni sitede tutulmaz (K-076)
+        manevi = oku("manevi.html")
+        self.assertEqual(manevi.count('class="cz-satir"'), len(r.cizgeler))
+        for _, c in r.cizgeler:
+            self.assertIn(f'href="manevi/{dosya(c)}"', manevi)
+        self.assertEqual(manevi.count('class="isim" data-b="e-'), len(r.esmalar))
+        self.assertIn('data-oku="https://quran.com/tr/30/17-18"', manevi)
+        # Durum (K-037)
+        self.assertIn(f"<b>{len(r.kartlar)}</b><span>yasa kartı</span>", oku("durum.html"))
+        # Maddi: dizin ve her yasa için bir sayfa; solda ağaç, görsel varsa betikleri
+        self.assertTrue((dizin / "maddi" / "index.html").exists())
+        self.assertTrue((dizin / "canli" / "ortak.js").exists())
+        for k in r.kartlar:
+            sayfa = oku("maddi", k.yol.stem + ".html")
+            self.assertIn('class="agac"', sayfa)
+            self.assertIn('class="aktif"', sayfa)
+            if (KOK / "gorseller/canli" / (k.yol.stem + ".js")).exists():
+                self.assertIn(f'src="../canli/{k.yol.stem}.js"', sayfa)
+                self.assertTrue((dizin / "canli" / (k.yol.stem + ".js")).exists())
 
 
 if __name__ == "__main__":

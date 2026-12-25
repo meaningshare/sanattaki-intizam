@@ -13,7 +13,7 @@ nazarlar:
   - {id: iman, ad: "Hâlık'ı tanıyan mü'min nazarında", esma: [Hâlık], metin_id: sozler/2/c041..c042}
 dugumler:
   - {id: kok, tur: hakikat, etiket: "Îmânda büyük saâdet, ni'met, lezzet ve rahat var",
-     alt: "Açılış: gayba îmân edenler", ayet: "Bakara 3", metin_id: sozler/2/c002..c003}
+     alt: "Açılış: gayba îmân edenler", ayet: ["Bakara 3"], metin_id: sozler/2/c002..c003}
   - {id: yolcu, ust: kok, tur: temsil, etiket: "İki yolcu, iki nazar", duzen: ic,
      alt: "Biri bir tarafa, öbürü öbür tarafa gider; her biri nazarında bir memlekete düşer", metin_id: sozler/2/c004..c005}
   - {id: hodbin, ust: yolcu, tur: temsil, etiket: "Hodbîn: bütün memleket mâtemhâne; zorbalar, cenazeler, yetimler; herkes düşman; sarhoşlukla unutmaya çalışır, vicdanı azapta",

@@ -19,14 +19,14 @@ nazarlar:
   - {id: nubuvvet, ad: "Nübüvvet silsilesi", metin_id: [sozler/30/maksad-01/hakikat/c002, sozler/30/maksad-01/hakikat/nubuvvet-vechi/c001]}
   - {id: felsefe, ad: "Dine uymayan felsefe", metin_id: [sozler/30/maksad-01/hakikat/c002, sozler/30/maksad-01/hakikat/c006, sozler/30/maksad-01/hakikat/felsefe-vechi/vecih-02/c001]}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Ahzâb 72, Sebe' 3",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Ahzâb 72", "Sebe 3"],
      etiket: "Kâinatın tılsımını açan bir 'Elif' ile bir 'Nokta': ene ve zerre. İlk altı kapı ene'nin mahiyeti ve neticesi (Birinci Maksad), son altısı zerrenin hareketi ve vazifesi (İkinci Maksad)",
      metin_id: [sozler/30/maksad-01/c002..c008, sozler/30/maksad-01/mukaddime/c001..c066, sozler/30/maksad-01/hakikat/c001..c008, sozler/30/maksad-01/hakikat/c008/h1/c001..c002, sozler/30/maksad-01/hakikat/c009..c013, sozler/30/maksad-01/hakikat/nubuvvet-vechi/c001..c015, sozler/30/maksad-01/hakikat/felsefe-vechi/vecih-02/c001..c021, sozler/30/maksad-01/hakikat/felsefe-vechi/vecih-02/c021/h1/c001, sozler/30/maksad-01/hakikat/felsefe-vechi/vecih-02/c022..c024, sozler/30/maksad-01/hakikat/felsefe-vechi/vecih-02/c024/h1/c001, sozler/30/maksad-01/hakikat/felsefe-vechi/vecih-02/c025..c027, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-01/c001..c004, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-02/c001..c003, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-03/c001..c005, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c001..c006, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c006/h1/c001..c002, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c007..c051, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c051/h1/c001..c006, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c052..c093, sozler/30/maksad-02/c002..c004, sozler/30/maksad-02/mukaddime/c001..c007, sozler/30/maksad-02/mukaddime/c007/h1/c001..c029, sozler/30/maksad-02/nokta-01/mebhas-01/c001..c021, sozler/30/maksad-02/nokta-01/mebhas-02/c001..c031, sozler/30/maksad-02/nokta-02/c001..c008, sozler/30/maksad-02/nokta-02/c008/h1/c001, sozler/30/maksad-02/nokta-02/c009..c017, sozler/30/maksad-02/nokta-03/c001..c038, sozler/30/maksad-02/nokta-03/c038/h1/c001..c004, sozler/30/maksad-02/nokta-03/c039..c042, sozler/30/maksad-02/nokta-03/c042/h1/c001, sozler/30/maksad-02/nokta-03/c043..c045, sozler/30/maksad-02/nokta-03/c045/h1/c001..c004, sozler/30/maksad-02/nokta-03/c046..c057]}
 
   # Birinci Maksad, Mukaddime: ene nedir
   - {id: a, ust: kok, tur: hakikat, kisa: "Ene: ölçü birimi", etiket: "Birinci Maksad, Mukaddime: ene İlâhî isimlerin ve kâinatın anahtarı",
      metin_id: [sozler/30/maksad-01/c005..c008, sozler/30/maksad-01/mukaddime/c001..c039]}
-  - {id: a-emanet, ust: a, tur: hakikat, ayet: "Ahzâb 72",
+  - {id: a-emanet, ust: a, tur: hakikat, ayet: ["Ahzâb 72"],
      etiket: "Göğün, yerin ve dağların yüklenmekten çekindiği emanetin birçok vechinden biri ene'dir: Âdem zamanından beri insanlık âleminde dal budak salan nuranî bir Tûbâ ağacının da müthiş bir zakkum ağacının da çekirdeği",
      metin_id: sozler/30/maksad-01/c005..c008}
   - {id: a-anahtar, ust: a, tur: temsil, esma: [Cenâb-ı Hak, Hallâk-ı kâinât],
@@ -63,10 +63,10 @@ dugumler:
   # Birinci Maksad, Mukaddime: emanet ya da hıyanet
   - {id: b, ust: kok, tur: hakikat, kisa: "Emanet ya da hıyanet", etiket: "Mukaddime: ene mahiyetini bilirse emaneti eda eder, kendini mâlik sanırsa hıyanet eder",
      metin_id: sozler/30/maksad-01/mukaddime/c040..c066}
-  - {id: b-eda, ust: b, tur: hakikat, ayet: "Şems 9", baslik: "Mahiyetini bilirse",
+  - {id: b-eda, ust: b, tur: hakikat, ayet: ["Şems 9"], baslik: "Mahiyetini bilirse",
      etiket: "Emaneti hakkıyla eda eder; ene'nin dürbünüyle kâinatın ne olduğunu, ne vazife gördüğünü görür. Dışarıdan gelen bilgiler nefsinde bir tasdikçi bulur; nur ve hikmet olarak kalır. Vazifesi bitince vehmî rubûbiyetini, farazî mâlikiyetini bırakıp mülkü sahibine verir, hakiki ubûdiyetini takınır, ahsen-i takvim makamına çıkar",
      metin_id: sozler/30/maksad-01/mukaddime/c040..c045}
-  - {id: b-hiyanet, ust: b, tur: hakikat, ayet: "Şems 10", baslik: "Kendini mâlik sanırsa",
+  - {id: b-hiyanet, ust: b, tur: hakikat, ayet: ["Şems 10"], baslik: "Kendini mâlik sanırsa",
      etiket: "Yaratılış hikmetini unutur, kendine mana-yı ismiyle bakar, emanete hıyanet eder. Göklerin, yerin ve dağların dehşete düştüğü, bütün şirkleri, şerleri ve dalaletleri doğuran cihet budur: farazî bir şirkten korkmuşlar",
      metin_id: sozler/30/maksad-01/mukaddime/c046..c047}
   - {id: b-buyume, ust: b-hiyanet, tur: temsil, duzen: akis, etiket: "Mahiyeti bilinmeyen ene büyür",
@@ -74,7 +74,7 @@ dugumler:
   - {id: bb-elif, ust: b-buyume, tur: temsil, etiket: "İnce bir elif, bir tel, farazî bir çizgiyken örtü toprağı altında gelişip kalınlaşır", metin_id: sozler/30/maksad-01/mukaddime/c048}
   - {id: bb-ejder, ust: b-buyume, tur: temsil, etiket: "Bütün varlığa yayılır, koca bir ejderha gibi insanı yutar; insan bütün latifeleriyle âdeta ene olur", metin_id: sozler/30/maksad-01/mukaddime/c049..c051}
   - {id: bb-nev, ust: b-buyume, tur: hakikat, etiket: "Türün enâniyetine, milliyet asabiyetine dayanıp Sâni'-i Zülcelâl'in emirlerine şeytan gibi karşı durur", esma: [Sâni'-i Zülcelâl], metin_id: sozler/30/maksad-01/mukaddime/c052}
-  - {id: bb-sirk, ust: b-buyume, tur: hakikat, ayet: "Lokmân 13", etiket: "Herkesi, her şeyi kendine kıyas edip Cenâb-ı Hakk'ın mülkünü onlara ve sebeplere bölüştürür: büyük bir şirk", metin_id: sozler/30/maksad-01/mukaddime/c053..c054}
+  - {id: bb-sirk, ust: b-buyume, tur: hakikat, ayet: ["Lokmân 13"], etiket: "Herkesi, her şeyi kendine kıyas edip Cenâb-ı Hakk'ın mülkünü onlara ve sebeplere bölüştürür: büyük bir şirk", metin_id: sozler/30/maksad-01/mukaddime/c053..c054}
   - {id: b-hazine, ust: b-hiyanet, tur: temsil,
      etiket: "Hazine malından kırk para çalan, hazır arkadaşlarının da birer dirhem almasını kabul ederek ancak hazmedebilir; 'Kendime mâlikim' diyen de 'Her şey kendine mâliktir' demeye mecburdur",
      metin_id: sozler/30/maksad-01/mukaddime/c055..c056}
@@ -175,7 +175,7 @@ dugumler:
   - {id: eh-don, ust: e-hal, tur: temsil, etiket: "Gaflet ve inkârla donar", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c012}
   - {id: eh-bulan, ust: e-hal, tur: temsil, etiket: "İsyanla bulanır, şeffaflığını kaybeder", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c013}
   - {id: eh-yut, ust: e-hal, tur: temsil, etiket: "Gittikçe kalınlaşıp sahibini yutar, insanlığın fikirleriyle şişer", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c014..c015}
-  - {id: e-firavun, ust: e-hal, tur: netice, konum: alt, ayet: "Yâsîn 78", esma: [Hàlık-ı Zülcelâl, Kadîr-i Mutlak],
+  - {id: e-firavun, ust: e-hal, tur: netice, konum: alt, ayet: ["Yâsîn 78"], esma: [Hàlık-ı Zülcelâl, Kadîr-i Mutlak],
      etiket: "Öteki insanları, hattâ sebepleri kendine kıyas edip kabul etmedikleri hâlde onlara birer firavunluk verir; Hàlık-ı Zülcelâl'in emirlerine karşı durur, Kadîr-i Mutlak'ı aczle itham eder, vasıflarına karışıp hoşuna gitmeyeni reddeder, inkâr ya da tahrif eder",
      metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c016..c021}
   - {id: e-misal, ust: e, tur: hakikat, duzen: ic, etiket: "Bu inkârın dört misali (ötekiler kıyas edilsin)",
@@ -184,12 +184,12 @@ dugumler:
   - {id: em-ilim, ust: e-misal, tur: hakikat, etiket: "İlâhî ilmin cüzî şeylere taalluk etmediğini söyleyip kuşatıcılığını inkâr", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c026}
   - {id: em-tabiat, ust: e-misal, tur: hakikat, esma: [Hàlık-ı Külli Şey], etiket: "Sebeplere tesir, tabiata icad vermek (Yirmiikinci Söz): her şeydeki parlak sikkeyi görmeyip âciz, şuursuz, kör tabiata mal etmek", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c027..c028}
   - {id: em-hasir, ust: e-misal, tur: hakikat, esma: [Cenâb-ı Hak], etiket: "Bütün isimlerin, kâinatın, nebîlerin ve semavî kitapların gösterdiği haşir kapısını bulamayıp haşri inkâr, ruhlara ezeliyet vermek (Onuncu Söz)", metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c029}
-  - {id: e-tagut, ust: e, tur: netice, ayet: "Bakara 256",
+  - {id: e-tagut, ust: e, tur: netice, ayet: ["Bakara 256"],
      etiket: "Şeytanlar sanki ene'nin gaga ve pençesiyle dinsiz feylesofların akıllarını havaya kaldırıp dalalet derelerine dağıtmış. Küçük âlemde ene, büyük âlemde tabiat gibi tâğutlardandır",
      metin_id: sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c031..c033}
 
   # Birinci Maksad: hayalî seyahat
-  - {id: f, ust: kok, tur: hakikat, kisa: "Üç yol", etiket: "Hayalî bir seyahat: Fâtiha'nın sonundaki üç yol", ayet: "Fâtiha 7",
+  - {id: f, ust: kok, tur: hakikat, kisa: "Üç yol", etiket: "Hayalî bir seyahat: Fâtiha'nın sonundaki üç yol", ayet: ["Fâtiha 7"],
      metin_id: [sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c034..c051, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c051/h1/c001..c006, sozler/30/maksad-01/hakikat/hakikati-tenvir-icin-misaller/misal-04/c052..c093]}
   - {id: f-giris, ust: f, tur: not,
      etiket: "Risalenin telifinden sekiz sene önce, İstanbul'da Ramazan'da, Eski Said'in Yeni Said'e döneceği bir zamanda, üç mesleği düşünürken görülen rüyaya benzer bir olay (meali Lemeât'tan)",
@@ -279,7 +279,7 @@ dugumler:
   - {id: j-maddi, ust: j, tur: hakikat,
      etiket: "Akılları gözlerine inmiş maddeciler zerrelerin hareketini tesadüfe bağlayıp bütün düsturlarına temel yapmış; nihayetsiz hikmetlerle süslü masnuatı hikmetsiz, karmakarışık bir şeye vermenin akla aykırılığı açık",
      metin_id: sozler/30/maksad-02/nokta-01/mebhas-02/c001..c003}
-  - {id: j-bes, ust: j, tur: hakikat, duzen: sutunlar, ayet: "İsrâ 44",
+  - {id: j-bes, ust: j, tur: hakikat, duzen: sutunlar, ayet: ["İsrâ 44"],
      etiket: "Kur'an'ın hikmetine göre ise pek çok gayeleri ve vazifeleri var; beş nümune:",
      metin_id: sozler/30/maksad-02/nokta-01/mebhas-02/c004..c025}
   - {id: jb-1, ust: j-bes, tur: hakikat, etiket: "1. Tazelemek", esma: [Vâcibü'l-Vücûd, Fâtır-ı Zülcelâl], olgu: bedenin-yenilenmesi, ozellik: "her canlıya her sene taze bir ceset giydirilmesi",
@@ -375,7 +375,7 @@ dugumler:
   - {id: l4, ust: l-yedi, tur: hakikat, etiket: "Kanun-u Rahmet", esma: [Fâtır-ı Kerîm],
      alt: "Fâtır-ı Kerîm verdiği makamı ve kemali ömür bitince geri almaz: meyvelerini, neticelerini, manasını, ruhluysa ruhunu bâkî kılar. Şükreden mü'minin yediği geçici meyvelerin hamdini cisimleşmiş bir Cennet meyvesi olarak geri verir",
      metin_id: sozler/30/maksad-02/nokta-03/c022..c026}
-  - {id: l5, ust: l-yedi, tur: hakikat, etiket: "Kanun-u Hikmet", esma: [Hallâk-ı Bî-misâl], ayet: "İbrâhîm 48, Ankebût 64", olgu: [maddenin-dongusu, mevsimler], ozellik: "güzün ölen mahlûkların maddesinin baharda yeni canlıların yapısında kullanılması",
+  - {id: l5, ust: l-yedi, tur: hakikat, etiket: "Kanun-u Hikmet", esma: [Hallâk-ı Bî-misâl], ayet: ["İbrâhîm 48", "Ankebût 64"], olgu: [maddenin-dongusu, mevsimler], ozellik: "güzün ölen mahlûkların maddesinin baharda yeni canlıların yapısında kullanılması",
      alt: "Hallâk-ı Bî-misâl israf etmez: güzün ölenlerin maddi enkazını baharın binalarında kullanır. Harap olmuş dünyanın zerrelerini bırakmak ya da yokluğa atmak israftır; taşı, ağacı hayatlı âhiretin bazı binalarında kullanılmaları hikmetin gereği",
      metin_id: sozler/30/maksad-02/nokta-03/c027..c031}
   - {id: l6, ust: l-yedi, tur: hakikat, etiket: "Kanun-u Adl",
@@ -390,12 +390,12 @@ dugumler:
   - {id: l-kayyum, ust: l-n, tur: hakikat, baslik: "Hâşiye: Kanun-u Kayyûmiyet", esma: [Kayyûm], olgu: curuyen-maddede-canlilar, ozellik: "en değersiz, kokuşmuş maddelerde bile çokça taze hayatın belirmesi",
      etiket: "En değersiz, kokuşmuş maddelerde bile çokça taze hayat nuru parlatılması, bu kesif âlemin latif, yüce, hayatlı bir âlem hesabına zerrelerin hareketiyle cilalandığına işaret eder. İnsanların haşrini akla sığdıramayanlar Kur'an'ın nuruyla baksa, bütün zerreleri bir ordu gibi haşredecek kadar kuşatıcı bir kanun görürler",
      metin_id: sozler/30/maksad-02/nokta-03/c045/h1/c001..c004}
-  - {id: l-bism, ust: l, tur: hakikat, baslik: "Elhâsıl", ayet: "Fâtiha 1", esma: [Allah],
+  - {id: l-bism, ust: l, tur: hakikat, baslik: "Elhâsıl", ayet: ["Fâtiha 1"], esma: [Allah],
      etiket: "Birinci Söz'de denildiği gibi her şey 'Bismillâh' der: her zerre, zerrelerin her taifesi harekete başlarken hâl diliyle Allah'ın namıyla, izniyle, kuvvetiyle hareket ettiğini söyler",
      metin_id: sozler/30/maksad-02/nokta-03/c048..c051}
-  - {id: l-hamd, ust: l-bism, tur: temsil, ayet: "Fâtiha 2", olgu: ses, ozellik: "fonoğraf iğnesinin dönen plağı konuşturması",
+  - {id: l-hamd, ust: l-bism, tur: temsil, ayet: ["Fâtiha 2"], olgu: ses, ozellik: "fonoğraf iğnesinin dönen plağı konuşturması",
      etiket: "Hareketinin sonunda hamd eder; sanatlı bir mahlûkun nakşında kudretin küçük bir kalem ucu gibidir, belki sayısız başlı, muazzam, Rabbânî bir fonoğrafın plakları hükmündeki masnuların üstünde dönüp onlara hamd ve tesbih kasideleri okutan bir iğne başı",
      metin_id: sozler/30/maksad-02/nokta-03/c052..c053}
-  - {id: l-dua, ust: l, tur: not, ayet: "Yûnus 10, Bakara 32, Âl-i İmrân 8", etiket: "Kapanış: Arapça âyetler ve salavat",
+  - {id: l-dua, ust: l, tur: not, ayet: ["Yûnus 10", "Bakara 32", "Âl-i İmrân 8"], etiket: "Kapanış: Arapça âyetler ve salavat",
      metin_id: sozler/30/maksad-02/nokta-03/c054..c057}
 dogrulama_notlari: []

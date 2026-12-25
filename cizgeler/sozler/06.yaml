@@ -12,7 +12,7 @@ maksad:
   - {maksad: nubuvvet, ifade: "Resûl-i Kerîm’dir", metin_id: sozler/6/c048, dugum: cozum-yaver}
 dugumler:
   - {id: kok, tur: hakikat, etiket: "Nefsi ve malı Allah'a satmak, O'na kul ve asker olmak çok kârlı bir ticaret ve şerefli bir rütbedir",
-     alt: "Açılış: Allah mü'minlerden canlarını ve mallarını Cennet karşılığında satın almıştır", ayet: "Tevbe 111",
+     alt: "Açılış: Allah mü'minlerden canlarını ve mallarını Cennet karşılığında satın almıştır", ayet: ["Tevbe 111"],
      esma: [Hak], metin_id: sozler/6/c002..c003}
 
   # Temsil
@@ -38,7 +38,7 @@ dugumler:
      etiket: "Çiftlik, makineler, âletler, teraziler: hayat dairendeki malın, cismin, rûhun, kalbin; göz, dil, akıl, hayal gibi dış ve iç duyuların",
      metin_id: sozler/6/c047}
   - {id: cozum-yaver, ust: cozum, tur: cozum, etiket: "Yâver: Resûl-i Kerîm", metin_id: sozler/6/c048}
-  - {id: cozum-ferman, ust: cozum, tur: cozum, etiket: "Ferman: bu büyük ticareti âyetle ilan eden Kur'ân-ı Hakîm", ayet: "Tevbe 111", metin_id: sozler/6/c049}
+  - {id: cozum-ferman, ust: cozum, tur: cozum, etiket: "Ferman: bu büyük ticareti âyetle ilan eden Kur'ân-ı Hakîm", ayet: ["Tevbe 111"], metin_id: sozler/6/c049}
   - {id: o-dunya, ust: kok, tur: olgu, olgu: degisip-gecme,
      etiket: "Harp meydanı: fırtınalı dünya yüzü; durmaz, döner, bozulur; her akla 'her şey elden çıkacak, bâkîye çevirmenin çaresi yok mu?' diye düşündürür",
      ozellik: "durmadan döner, bozulur, elden çıkar", metin_id: sozler/6/c050}

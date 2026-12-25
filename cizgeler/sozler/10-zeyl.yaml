@@ -14,7 +14,7 @@ maksad:
   - {maksad: tevhid, ifade: "vücûduna ve vahdetine şehâdet eden", metin_id: sozler/10/parca-01/nokta-02/c043, dugum: r-allah}
 dugumler:
   - {id: kok, tur: hakikat, etiket: "Rûm Sûresi'nin âyetleri îmânın bir kutbunu gösterir ve haşri isbat eder", duzen: secmeli,
-     ayet: "Rûm 17-27", metin_id: sozler/10/parca-01/c002..c003}
+     ayet: ["Rûm 17-27"], metin_id: sozler/10/parca-01/c002..c003}
 
   # Birinci Parça: haşrin hayata lüzumu ve rükünlerin şehadeti (Dokuzuncu Şuâ'nın Mukaddimesi)
   - {id: p1, ust: kok, tur: hakikat, kisa: "Birinci Parça",
@@ -22,7 +22,7 @@ dugumler:
      metin_id: [sozler/10/parca-01/c004..c010, sozler/10/parca-01/mukaddime/c001, sozler/10/parca-01/nokta-01/c001..c008, sozler/10/parca-01/nokta-01/delil-02/c001..c004, sozler/10/parca-01/nokta-01/delil-03/c001..c003, sozler/10/parca-01/nokta-01/delil-04/c001..c018, sozler/10/parca-01/nokta-02/c001..c103]}
   - {id: p1-not, ust: p1, tur: not,
      etiket: "Eski Said'in Muhâkemât'ın sonunda yazamadığı iki âyetin tefsiri: birincisi (Rûm 50) Onuncu ve Yirmidokuzuncu Söz, ikincisi bu risale: Dokuzuncu Şuâ'nın Dokuz Makamı ve Mukaddimesi",
-     ayet: "Rûm 50", esma: [Hâlık, Rahîm], metin_id: sozler/10/parca-01/c004..c010}
+     ayet: ["Rûm 50"], esma: [Hâlık, Rahîm], metin_id: sozler/10/parca-01/c004..c010}
   - {id: n1, ust: p1, tur: hakikat, baslik: "Birinci Nokta", etiket: "Âhiret inancı şahsî ve içtimaî hayatın temelidir; yüzlerce delilinden dördü",
      duzen: sutunlar, metin_id: [sozler/10/parca-01/mukaddime/c001, sozler/10/parca-01/nokta-01/c001]}
   - {id: d-cocuk, ust: n1, tur: hakikat, etiket: "Çocuklar",
@@ -47,7 +47,7 @@ dugumler:
      metin_id: sozler/10/parca-01/nokta-02/c003..c005}
   - {id: r-kitap, ust: n2, tur: hakikat, baslik: "Kitaplar",
      etiket: "Kur'an'ın hakkaniyet delilleri haşre şehadet eder: Kur'an'ın üçte biri haşirdir; kısa surelerinin başları kuvvetli haşir âyetleridir",
-     ayet: "Tekvîr 1, Hac 1, Zilzâl 1, İnfitâr 1, İnşikâk 1, Nebe 1, Gâşiye 1", metin_id: sozler/10/parca-01/nokta-02/c006..c014}
+     ayet: ["Tekvîr 1", "Hac 1", "Zilzâl 1", "İnfitâr 1", "İnşikâk 1", "Nebe 1", "Gâşiye 1"], metin_id: sozler/10/parca-01/nokta-02/c006..c014}
   - {id: r-kitap-sultan, ust: r-kitap, tur: temsil,
      etiket: "Bir sultanın tek işareti yalan çıkmasın diye ordu harekete geçer; on üç asır hükmeden manevî Sultan'ın binlerce tasrihini tanımayana Cehennem ayn-ı adalettir",
      metin_id: sozler/10/parca-01/nokta-02/c015..c018}
@@ -76,7 +76,7 @@ dugumler:
      esma: [Vâhid, Ehad], metin_id: sozler/10/parca-01/nokta-02/c072..c076}
   - {id: r-zincir, ust: n2, tur: olgu, olgu: yer, baslik: "Arz, insan ve Habîb", duzen: akis, ozellik: "küçüklüğüyle göklere denk tutulan merkez",
      etiket: "Arz, canlıların meskeni ve mahşeri olarak kâinatın kalbi, merkezi; küçüklüğüyle göklere denk tutulur",
-     ayet: "Ra'd 16", metin_id: sozler/10/parca-01/nokta-02/c054..c055}
+     ayet: ["Ra'd 16"], metin_id: sozler/10/parca-01/nokta-02/c054..c055}
   - {id: r-zincir-1, ust: r-zincir, tur: hakikat, etiket: "İnsan arzın halifesi: fen ve san'atlarıyla Sâni'in mucizeli san'atlarını teşhir eder; bu hizmeti için isyanına rağmen dünyada bırakılır",
      esma: [Sâni'], metin_id: sozler/10/parca-01/nokta-02/c056}
   - {id: r-zincir-2, ust: r-zincir, tur: olgu, olgu: yer, ozellik: "insan için maden mahzeni, yiyecek ambarı, dükkân",
@@ -106,7 +106,7 @@ dugumler:
   # İkinci Parça: hayat ve îmânın rükünleri
   - {id: p2, ust: kok, tur: hakikat, kisa: "İkinci Parça", etiket: "Hayat îmânın altı rüknüne bakar ve onları isbat eder",
      metin_id: [sozler/10/parca-02/c001..c002, sozler/10/parca-02/remiz-04/c001..c070]}
-  - {id: p2-not, ust: p2, tur: not, ayet: "Rûm 17-19",
+  - {id: p2-not, ust: p2, tur: not, ayet: ["Rûm 17-19"],
      etiket: "Rûm 17-19'daki haşir fermanının Birinci Makamı henüz yazılmamış; hayat meselesi haşre münasebeti için buraya girmiş, sonundaki kader işareti ince ve derindir",
      metin_id: [sozler/10/parca-02/c001..c002, sozler/10/parca-02/c002/h1/c001, sozler/10/parca-02/remiz-04/h1/c001..c002]}
   - {id: h-ahiret, ust: p2, tur: hakikat, baslik: "Âhiret", etiket: "Kâinatın en mühim neticesi hayattır; bu kısa ve elemli dünya hayatına münhasır değil, meyvesi ebedî hayattır",
@@ -155,11 +155,11 @@ dugumler:
 
   # Üçüncü Parça: haşir bir anda
   - {id: p3, ust: kok, tur: soru, kisa: "Üçüncü Parça", etiket: "Kur'an haşrin bir anda olacağını söyler; dar akıl görülen bir misal ister",
-     ayet: "Yâsîn 29, Nahl 77", metin_id: [sozler/10/parca-03/c001..c003, sozler/10/parca-03/mesele-01/c001..c003, sozler/10/parca-03/mesele-02/c001..c002, sozler/10/parca-03/mesele-03/c001..c006, sozler/10/parca-03/mesele-04/c001..c002]}
+     ayet: ["Yâsîn 29", "Nahl 77"], metin_id: [sozler/10/parca-03/c001..c003, sozler/10/parca-03/mesele-01/c001..c003, sozler/10/parca-03/mesele-02/c001..c002, sozler/10/parca-03/mesele-03/c001..c006, sozler/10/parca-03/mesele-04/c001..c002]}
   - {id: p3-cevap, ust: p3, tur: hakikat, etiket: "Haşirde rûhların cesetlere gelmesi, cesetlerin diriltilmesi ve inşası var", duzen: sutunlar, metin_id: sozler/10/parca-03/c004..c007}
   - {id: m1, ust: p3-cevap, tur: temsil, etiket: "Rûhların cesede gelmesi",
      alt: "Dağılmış muntazam bir ordu yüksek bir borazanla toplanır; Elest hitabına 'Belâ' diyen rûhlar ondan çok daha itaatlidir; zerreler de bir ordudur",
-     ayet: "A'râf 172", metin_id: sozler/10/parca-03/mesele-01/c001..c003}
+     ayet: ["A'râf 172"], metin_id: sozler/10/parca-03/mesele-01/c001..c003}
   - {id: m2, ust: p3-cevap, tur: olgu, olgu: elektrik-lambalari, etiket: "Cesetlerin diriltilmesi", ozellik: "bir merkezden bir anda yanar",
      alt: "Şenlik gecesinde bir merkezden yüz bin lamba bir anda yanar; Hakk'ın bir hizmetkârı elektrik bunu yaparsa büyük haşir göz açıp kapayıncaya kadar olur",
      esma: [Hak, Hâlık], metin_id: sozler/10/parca-03/mesele-02/c001..c002}
@@ -171,49 +171,49 @@ dugumler:
      metin_id: sozler/10/parca-03/mesele-04/c001..c002}
   - {id: p3-hikmet, ust: p3, tur: hakikat,
      etiket: "Dünya hikmet yurdu: Hakîm, Mürettib, Müdebbir, Mürebbî isimleriyle işler tedricîdir; âhiret kudret yurdu: madde ve zaman beklemeden bir anda inşa edilir",
-     ayet: "Nahl 77", esma: [Hakîm, Mürettib, Müdebbir, Mürebbî], metin_id: sozler/10/parca-03/mesele-03/c002..c004}
+     ayet: ["Nahl 77"], esma: [Hakîm, Mürettib, Müdebbir, Mürebbî], metin_id: sozler/10/parca-03/mesele-03/c002..c004}
   - {id: p3-not, ust: p3, tur: not, etiket: "Haşrin gelişini gelecek baharın gelişi gibi kesin anlamak istersen Onuncu ve Yirmidokuzuncu Söz'e bak",
      metin_id: sozler/10/parca-03/mesele-03/c005..c006}
 
   # Dördüncü Parça: Yâsîn'in sonu ve Tekvîr
   - {id: p4, ust: kok, tur: hakikat, kisa: "Dördüncü Parça", etiket: "Çürümüş kemikleri kim diriltecek? İlk defa yaratan diriltecek",
-     ayet: "Yâsîn 78-79", metin_id: sozler/10/parca-04/c001..c060}
+     ayet: ["Yâsîn 78-79"], metin_id: sozler/10/parca-04/c001..c060}
   - {id: p4-ordu, ust: p4, tur: temsil, etiket: "Gözümüz önünde bir günde koca bir ordu kuran, dağılmış bir taburu boruyla toplayamaz mı? İnanmamak dîvâneliktir",
      metin_id: sozler/10/parca-04/c004..c006}
   - {id: p4-bahar, ust: p4, tur: olgu, olgu: baharda-canlanma, ozellik: "yüz binlerce ordu gibi canlı yoktan kurulur",
      etiket: "Her baharda yeryüzünde yüz binlerce ordu gibi canlıyı yoktan, zerrelerini 'Ol' emriyle yerleştirerek kuran Zât'a cesetleri toplamak uzak görülür mü?",
-     ayet: "Bakara 117", metin_id: sozler/10/parca-04/c007..c009}
+     ayet: ["Bakara 117"], metin_id: sozler/10/parca-04/c007..c009}
   - {id: p4-uslup, ust: p4, tur: hakikat, duzen: ic,
      etiket: "Kur'an âhiretteki harika fiilleri dünyadaki nazireleriyle kabul ettirir; Yâsîn'in sonunda haşri yedi-sekiz tarzla isbat eder",
-     ayet: "Yâsîn 77", metin_id: sozler/10/parca-04/c010..c013}
+     ayet: ["Yâsîn 77"], metin_id: sozler/10/parca-04/c010..c013}
   - {id: u-nutfe, ust: p4-uslup, tur: olgu, olgu: insanin-sekillenmesi, ozellik: "nutfeden insana aşama aşama",
      etiket: "İlk yaratılış: nutfeden alakaya, mudğaya, insana kadar görüyorsunuz; ikinciyi nasıl inkâr edersiniz? O daha kolaydır", metin_id: sozler/10/parca-04/c014..c016}
   - {id: u-ates, ust: p4-uslup, tur: olgu, olgu: yanma, ozellik: "yeşil ağaçtan ateş çıkar",
-     etiket: "Yeşil ağaçtan ateş çıkaran ihsan sahibi sizi başıboş bırakmaz", ayet: "Yâsîn 80", metin_id: sozler/10/parca-04/c017}
+     etiket: "Yeşil ağaçtan ateş çıkaran ihsan sahibi sizi başıboş bırakmaz", ayet: ["Yâsîn 80"], metin_id: sozler/10/parca-04/c017}
   - {id: u-agac, ust: p4-uslup, tur: olgu, olgu: baharda-canlanma, ozellik: "kuru ağaç yeniden yeşerir",
      etiket: "Ölmüş ağaçların dirilip yeşillendiğini görürsünüz de odun gibi kemiklerin dirilmesini uzak görürsünüz", metin_id: sozler/10/parca-04/c018}
   - {id: u-meyve, ust: p4-uslup, tur: hakikat, olgu: agacin-meyveye-yonelmesi, ozellik: "ağacın neticesi meyvesidir", etiket: "Gökleri ve yeri yaratan onların meyvesi insanın dirilişinden âciz kalır mı? Koca ağacı idare eden meyvesini başkasına bırakır mı?",
      metin_id: sozler/10/parca-04/c019..c021}
   - {id: u-kolay, ust: p4-uslup, tur: hakikat, etiket: "Bütün kâinat O'nun emirber neferi; bir baharı yaratmak bir çiçek, bütün hayvanları yaratmak bir sinek kadar kolaydır",
-     ayet: "Bakara 117", metin_id: sozler/10/parca-04/c022..c026}
+     ayet: ["Bakara 117"], metin_id: sozler/10/parca-04/c022..c026}
   - {id: u-sahife, ust: p4-uslup, tur: olgu, olgu: [gece-gunduz, mevsimler], ozellik: "kitap sahifesi gibi kolayca çevrilir",
      etiket: "Her şeyin dizgini elinde: gece ve gündüzü, kış ve yazı kitap sahifesi gibi çevirir, dünya ve âhireti iki menzil gibi kapar ve açar; O'na döndürüleceksiniz",
-     ayet: "Yâsîn 83", esma: [Kadîr, Celîl], metin_id: sozler/10/parca-04/c027..c029}
+     ayet: ["Yâsîn 83"], esma: [Kadîr, Celîl], metin_id: sozler/10/parca-04/c027..c029}
   - {id: u-hazir, ust: p4-uslup, tur: netice, etiket: "Bu âyetler dünyadaki nazirelerini göstererek zihni ve kalbi haşri kabule hazırladı", metin_id: sozler/10/parca-04/c030..c032}
   - {id: p4-nazir, ust: p4, tur: hakikat, duzen: sutunlar,
      etiket: "Kur'an âhiret fiillerini dünyadaki nazirelerini hissettirerek anlatır: Tekvîr, İnfitâr ve İnşikâk'taki büyük inkılaplar güzde ve baharda görülen nazireleriyle kolayca kabul edilir",
-     ayet: "Tekvîr 1, İnfitâr 1, İnşikâk 1", metin_id: sozler/10/parca-04/c033..c040}
+     ayet: ["Tekvîr 1", "İnfitâr 1", "İnşikâk 1"], metin_id: sozler/10/parca-04/c033..c040}
   - {id: o-suhuf, ust: p4-nazir, tur: olgu, olgu: tohumun-agaci-tasimasi, etiket: "Sahifeler açıldığında", ozellik: "amelleri çekirdeğe yazılır, baharda neşredilir",
      alt: "Her meyveli ağacın ve çiçekli otun amelleri hayat tarihiyle çekirdeklerine yazılır; başka bir baharda dal, yaprak, çiçek ve meyveyle amel sahifesini neşreder",
-     ayet: "Tekvîr 10", esma: [Hakîm, Hafîz, Müdebbir, Mürebbî, Latîf], metin_id: sozler/10/parca-04/c041..c048}
+     ayet: ["Tekvîr 10"], esma: [Hakîm, Hafîz, Müdebbir, Mürebbî, Latîf], metin_id: sozler/10/parca-04/c041..c048}
   - {id: o-tekvir, ust: p4-nazir, tur: olgu, olgu: [gunes, gunes-lekeleri, gece-gunduz, bulut-ve-yagmur, ay], etiket: "Güneş dürüldüğünde", ozellik: "ışığını yayar ve toplar; yüzündeki lekeler büyüyebilir",
      alt: "Dünyayı aydınlatan pırlanta gibi lamba perdelerine sarılıp kaldırılacak; ışık metaını yayan bir memur gibi bulut ve Ay perde olur; yüzündeki büyüyen iki lekeyle ışığını geri sarıp memuriyetinden azledilir",
-     ayet: "Tekvîr 1", metin_id: sozler/10/parca-04/c049..c060}
+     ayet: ["Tekvîr 1"], metin_id: sozler/10/parca-04/c049..c060}
 
   # Beşinci Parça: âhiretin kesinliği
   - {id: p5, ust: kok, tur: hakikat, kisa: "Beşinci Parça", olgu: [baharda-canlanma, canli-turleri, zayif-canlilarin-beslenmesi], ozellik: "her baharda üç yüz bin nevi haşredilir; muhtaçlar beslenir",
      etiket: "Peygamberlerin ve velîlerin ittifakı, isimlerin cilveleri, bahardaki haşir numuneleri, her canlıyı besleyen rahmet ve insandaki bekâ aşkıyla âhiret dünyanın varlığı kadar kesindir",
-     ayet: "Bakara 117", esma: [Hâlık, Sâni', Hakîm], metin_id: [sozler/10/parca-05/c001..c003, sozler/10/parca-05/c001/h1/c001..c009]}
+     ayet: ["Bakara 117"], esma: [Hâlık, Sâni', Hakîm], metin_id: [sozler/10/parca-05/c001..c003, sozler/10/parca-05/c001/h1/c001..c009]}
   - {id: p5-bahce, ust: p5, tur: temsil,
      etiket: "Var demek kolay, yok demek zordur: süt konservesi meyveli bir bahçe var diyen bir yerini göstermekle isbat eder, inkâr eden bütün yeryüzünü gezmeli; Cenneti inkâr eden hadsiz kâinatı ve zamanı görmeli",
      metin_id: sozler/10/parca-05/c001/h1/c001..c006}

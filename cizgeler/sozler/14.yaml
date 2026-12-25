@@ -15,13 +15,13 @@ nazarlar:
   - {id: sual, ad: "Suâl", metin_id: sozler/14/zeyl/c005}
   - {id: cevap, ad: "Cevap", metin_id: sozler/14/zeyl/c005}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Hûd 1",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Hûd 1"],
      etiket: "Kur'an'ın ve onun hakiki müfessiri Hadis'in yüksek hakikatlerine, teslimi eksik kalplere basamak olacak nazîreleri: haşrinkiler Onuncu Söz'de; burada beş mesele, sonunda bir ibret dersi",
      metin_id: sozler/14/c002..c005}
 
   # Birinci Mes'ele
   - {id: m-1, ust: kok, tur: hakikat, kisa: "Altı gün", etiket: "Birinci: gökler ve yer altı günde yaratıldı", metin_id: sozler/14/bes-mesele/c001..c003}
-  - {id: m1-ayet, ust: m-1, tur: hakikat, ayet: "A'râf 54", esma: [Fâtır, Celîl],
+  - {id: m1-ayet, ust: m-1, tur: hakikat, ayet: ["A'râf 54"], esma: [Fâtır, Celîl],
      etiket: "Uzun Kur'anî günlerle insan ve hayvan âlemi de altı günde yaşar; buna kanaat için her asırda, her senede, her günde Fâtır-ı Zülcelâl'in yarattığı akıcı âlemleri, gelip geçen dünyaları gösteriyoruz",
      metin_id: sozler/14/bes-mesele/c001}
   - {id: m1-olgu, ust: m-1, tur: olgu, olgu: [mevsimler, degisip-gecme], ozellik: "her mevsimde âlem dolar, boşalır", esma: [Celîl],
@@ -30,7 +30,7 @@ dugumler:
   # İkinci Mes'ele
   - {id: m-2, ust: kok, tur: hakikat, kisa: "Kitab-ı Mübîn", etiket: "İkinci: her şey apaçık bir kitapta yazılıdır", metin_id: sozler/14/bes-mesele/c004..c008}
   - {id: m2-tohum, ust: m-2, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "hayat tarihçesi ve hareket düsturları tohumda yazılır ve korunur",
-     ayet: "En'âm 59, Yâsîn 12, Sebe 3",
+     ayet: ["En'âm 59", "Yâsîn 12", "Sebe 3"],
      etiket: "Her şey varlığa gelmeden önce, geldikten ve gittikten sonra yazılıdır: Nakkaş-ı Zülcelâl her baharda değiştirdiği mahlukatın fihristini, hayat tarihçesini, hareket düsturlarını çekirdeklerine, tohumlarına, köklerine yazar ve korur",
      esma: [Celîl], metin_id: sozler/14/bes-mesele/c004}
   - {id: m2-bahar, ust: m-2, tur: olgu, olgu: baharda-canlanma, ozellik: "bir tek çiçek gibi düzenle takılıp koparılır", esma: [Cemîl, Celîl],
@@ -41,7 +41,7 @@ dugumler:
 
   # Üçüncü Mes'ele
   - {id: m-3, ust: kok, tur: hakikat, kisa: "Melekler", etiket: "Üçüncü: kırk bin başlı, her başında kırk bin dille tesbih eden melekler", metin_id: sozler/14/bes-mesele/c009..c015}
-  - {id: m3-ayet, ust: m-3, tur: hakikat, ayet: "İsrâ 44, Sâd 18, Ahzâb 72",
+  - {id: m3-ayet, ust: m-3, tur: hakikat, ayet: ["İsrâ 44", "Sâd 18", "Ahzâb 72"],
      etiket: "Muhbir-i Sâdık'ın tasvir ettiği meleklerin geniş ubûdiyetine çıkmak için: Kur'an mevcudatın en büyüğünün ve küllîsinin de kendi azametince tesbih ettiğini söyler ve öyle görünür",
      metin_id: sozler/14/bes-mesele/c009}
   - {id: m3-tesbih, ust: m-3, tur: olgu, olgu: [gunes, ay, yildizlar, canli-turleri], ozellik: "göğün tesbih kelimeleri, yerin hamd kelimeleri",
@@ -50,17 +50,17 @@ dugumler:
   - {id: m3-melek, ust: m-3, tur: hakikat,
      etiket: "Binlerce başlı yerin tesbihlerini âlem-i misalde ve ruhlar âleminde temsil edecek bir müekkel meleği vardır: çok şey bir cemaat olunca manevi bir şahsiyeti, birleşince onu temsil eden bir meleği olur",
      metin_id: sozler/14/bes-mesele/c012..c014}
-  - {id: m3-cinar, ust: m-3, tur: olgu, olgu: [agacin-dallanmasi, tohumlarin-yayilmasi], ozellik: "dal dilleri, meyve kelimeleri, kanatlı tohum harfleri", ayet: "Bakara 117",
+  - {id: m3-cinar, ust: m-3, tur: olgu, olgu: [agacin-dallanmasi, tohumlarin-yayilmasi], ozellik: "dal dilleri, meyve kelimeleri, kanatlı tohum harfleri", ayet: ["Bakara 117"],
      etiket: "Barla'da odamızın önündeki çınar: üç başında yüzlerce dal dili, her dilde yüzlerce meyve kelimesi, her meyvede yüzlerce kanatlı tohum harfi Sâni'-i Zülcelâl'i tesbih eder; müekkel meleği de âlem-i manada çok dille temsil eder",
      esma: [Sâni', Celîl], metin_id: sozler/14/bes-mesele/c015}
 
   # Dördüncü Mes'ele
   - {id: m-4, ust: kok, tur: hakikat, kisa: "Bir emirle", etiket: "Dördüncü: eşya bir emirle icad ediliyor gibi", metin_id: sozler/14/bes-mesele/c016..c033}
-  - {id: m4-ayet, ust: m-4, tur: hakikat, ayet: "Yâsîn 82, Nahl 77, Kâf 16, Meâric 4",
+  - {id: m4-ayet, ust: m-4, tur: hakikat, ayet: ["Yâsîn 82", "Nahl 77", "Kâf 16", "Meâric 4"],
      etiket: "Kâdir-i Mutlak eşyayı öyle kolay, hızlı, uğraşsız yaratır ki bir emirle icad eder gibi görünür; masnuata nihayetsiz yakın, onlar O'ndan nihayetsiz uzak; nihayetsiz kibriyasıyla en cüz'î işleri de güzel san'attan hariç bırakmaz",
      esma: [Kadîr, Sâni'], metin_id: sozler/14/bes-mesele/c016..c018}
   - {id: m4-sahit, ust: m-4, tur: sahit, etiket: "Mevcudattaki mutlak kolaylık içinde en mükemmel intizam buna şahittir; gelecek temsil hikmetini gösterir", metin_id: sozler/14/bes-mesele/c019}
-  - {id: m4-gunes, ust: m-4, tur: olgu, olgu: gunes, ozellik: "Nur isminin kesif bir aynası", duzen: ic, ayet: "Nahl 60",
+  - {id: m4-gunes, ust: m-4, tur: olgu, olgu: gunes, ozellik: "Nur isminin kesif bir aynası", duzen: ic, ayet: ["Nahl 60"],
      etiket: "Sâni'-i Zülcelâl'in Nur isminin kesif bir aynası olan güneşin Rabbânî emirle gördüğü vazifeler bu hakikati anlayışa yaklaştırır",
      esma: [Nûr, Sâni', Celîl], metin_id: sozler/14/bes-mesele/c020..c021}
   - {id: g-1, ust: m4-gunes, tur: olgu, olgu: gunesin-aksi, ozellik: "her şeffaf zerrede aksiyle hazır ve nazır gibi",
@@ -78,7 +78,7 @@ dugumler:
   # Beşinci Mes'ele
   - {id: m-5, ust: kok, tur: hakikat, kisa: "Şikâyet ve tehdit", etiket: "Beşinci: Kur'an'ın âciz insana şiddetli şikâyeti ve tehdidi",
      metin_id: [sozler/14/bes-mesele/c034, sozler/14/bes-mesele/temsil-01/c001..c007, sozler/14/bes-mesele/temsil-02/c001..c013]}
-  - {id: m5-soru, ust: m-5, tur: soru, duzen: sutunlar, ayet: "Zümer 67, Enfâl 24, Zümer 62, Bakara 77, Hadîd 4, Sâffât 96, Kehf 39, İnsan 30",
+  - {id: m5-soru, ust: m-5, tur: soru, duzen: sutunlar, ayet: ["Zümer 67", "Enfâl 24", "Zümer 62", "Bakara 77", "Hadîd 4", "Sâffât 96", "Kehf 39", "İnsan 30"],
      etiket: "Rubûbiyet'in azameti ve Ulûhiyet'in kibriyası ezelden ebede uzanan Sultan'ın, cüz'î bir iradesi olan âciz, fakir insana karşı şiddetli şikâyetleri ve dehşetli tehditleri ne hikmete dayanır? İki temsile bak",
      esma: [Rab, Allah], metin_id: sozler/14/bes-mesele/c034}
   - {id: m5-bag, ust: m5-soru, tur: temsil, etiket: "Bağ",
@@ -96,7 +96,7 @@ dugumler:
 
   # Hâtime
   - {id: hatime, ust: kok, tur: hakikat, kisa: "Hâtime", etiket: "Hâtime: gafil kafaya bir tokmak, bir ibret dersi", metin_id: sozler/14/hatime/c001..c051}
-  - {id: h-devekusu, ust: hatime, tur: temsil, ayet: "Âl-i İmrân 185",
+  - {id: h-devekusu, ust: hatime, tur: temsil, ayet: ["Âl-i İmrân 185"],
      etiket: "Dünya hayatı aldatıcı bir metadır. Dünyaya talip nefsim, devekuşuna benzersin: avcıyı görünce başını kuma sokar, koca gövdesi dışarıda kalır; avcı görür, yalnız o görmez",
      metin_id: sozler/14/hatime/c003..c010}
   - {id: h-iki, ust: hatime, tur: temsil, duzen: sutunlar, etiket: "Dünyaya hasr-ı nazar aziz bir lezzeti elîm bir eleme çevirir: Barla'da iki adam", metin_id: sozler/14/hatime/c011..c013}
@@ -124,7 +124,7 @@ dugumler:
   # Zeyl: zelzele
   - {id: zeyl, ust: kok, tur: hakikat, kisa: "Zelzele", etiket: "Zeyl: zelzele münasebetiyle yedi suâl",
      metin_id: [sozler/14/zeyl/c002..c007, sozler/14/zeyl/sual-01/c001..c002, sozler/14/zeyl/sual-02/c001..c002, sozler/14/zeyl/sual-02/c002/h1/c001, sozler/14/zeyl/sual-03/c001..c002, sozler/14/zeyl/sual-04/c001..c011, sozler/14/zeyl/sual-05/c001..c009, sozler/14/zeyl/sual-06/c001..c029, sozler/14/zeyl/sual-07/c001..c007]}
-  - {id: z-ayet, ust: zeyl, tur: olgu, olgu: sarsinti, ozellik: "emir altında deprenir, bazen titrer", ayet: "Zilzâl 1-5",
+  - {id: z-ayet, ust: zeyl, tur: olgu, olgu: sarsinti, ozellik: "emir altında deprenir, bazen titrer", ayet: ["Zilzâl 1-5"],
      etiket: "Zilzâl Sûresi kat'iyen ifade eder: yerküre hareketinde ve zelzelesinde vahiy ve ilhama mazhar olarak emir altında depreniyor, bazen de titriyor", metin_id: sozler/14/zeyl/c002..c004}
   - {id: z-sualler, ust: zeyl, tur: hakikat, duzen: karsilastirma, kisa: "Mesele",
      etiket: "Manevi bir canipten gelen altı-yedi cüz'î suâle, manevi ihtarla kalbe gelen kısa cevaplar", metin_id: sozler/14/zeyl/c005..c007}
@@ -138,7 +138,7 @@ dugumler:
   - {id: s-3, ust: z-sualler, tur: hakikat, etiket: "Umumî musibet", metin_id: sozler/14/zeyl/sual-03/c001..c002,
      okunuslar: [{nazar: sual, etiket: "Bazı kişilerin hatasından gelen musibet neden umumi olur?", metin_id: sozler/14/zeyl/sual-03/c001},
                  {nazar: cevap, etiket: "Halkın çoğu o zalimlerin hareketlerine fiilen, destekle ya da katılarak taraftar olup manen ortak olur", metin_id: sozler/14/zeyl/sual-03/c002}]}
-  - {id: s-4, ust: z-sualler, tur: hakikat, etiket: "Masumlar", ayet: "Enfâl 25", metin_id: sozler/14/zeyl/sual-04/c001..c011,
+  - {id: s-4, ust: z-sualler, tur: hakikat, etiket: "Masumlar", ayet: ["Enfâl 25"], metin_id: sozler/14/zeyl/sual-04/c001..c011,
      okunuslar: [{nazar: sual, etiket: "Musibet hataların kefaretiyse masumlar neden yanıyor; adâlet nasıl izin verir? Mazlumların rahmetten payı ne?", metin_id: [sozler/14/zeyl/sual-04/c001..c003, sozler/14/zeyl/sual-04/c008..c009]},
                  {nazar: cevap, etiket: "Bir fitneden sakının ki yalnız zalimlere dokunmaz: dünya imtihan yurdu, hakikatler perdeli kalmalı ki Ebû Bekirler yükselsin, Ebû Cehiller düşsün. Masumların fâni malları sadaka, fâni hayatları bir nevi şehadet olur: gadap içinde rahmet",
                   metin_id: [sozler/14/zeyl/sual-04/c004..c007, sozler/14/zeyl/sual-04/c010..c011]}]}
@@ -151,7 +151,7 @@ dugumler:
      okunuslar: [{nazar: sual, etiket: "Gafiller zelzeleyi yerin içindeki madenî değişimlerin tesadüfi neticesi diye gösterir; bunun bir hakikati var mı?", metin_id: sozler/14/zeyl/sual-06/c001..c003},
                  {nazar: cevap, etiket: "Dalâletten başka hakikati yok: bir sineğin kanadı başıboş bırakılmazken yerkürenin işleri irade dışında olmaz; Kadîr-i Mutlak zâhirî sebepleri perde eder, bazen bir madeni ateşlendirir. Vuranı unutup barutun tutuşmasına bakmak, çamı çekirdeğe vermek, bilinmez bir hakikate fennî bir ad takmak, Âdetullah denen fıtrî kanunlara havale edip iradeden koparmak ahmaklıktır",
                   esma: [Kadîr, Celîl, Hâlık, Rab], metin_id: sozler/14/zeyl/sual-06/c004..c029}]}
-  - {id: s-7, ust: z-sualler, tur: hakikat, etiket: "Neden burası", ayet: "Bakara 32", metin_id: sozler/14/zeyl/sual-07/c001..c007,
+  - {id: s-7, ust: z-sualler, tur: hakikat, etiket: "Neden burası", ayet: ["Bakara 32"], metin_id: sozler/14/zeyl/sual-07/c001..c007,
      okunuslar: [{nazar: sual, etiket: "Bu hâdisenin memleketin Müslüman halkını hedef aldığı nereden anlaşılır; neden Erzincan ve İzmir'e daha çok?", metin_id: sozler/14/zeyl/sual-07/c001},
                  {nazar: cevap, etiket: "Kışta, karanlık gecede, Ramazan'ın hürmetini tutmayan bu memlekete mahsus olması ve sürmesi: ehl-i îmânı namaza ve niyaza uyandırmak için sarsar, kendisi de titrer. Erzincan gibi yerlerde ya hataları az olduğu için temizlemek, ya îmân muhafızları az olduğu için. Gaybı Allah bilir",
                   metin_id: sozler/14/zeyl/sual-07/c002..c007}]}
