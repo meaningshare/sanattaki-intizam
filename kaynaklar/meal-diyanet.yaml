@@ -76,7 +76,6 @@ ayetler:
   '16:67': "Hurma ağaçlarının meyvelerinden ve üzümlerden şerbet, şıra (içecek) ve güzel rızık elde edersiniz. Düşünen millet için bunda ibret vardır."
   '16:68': &c1668 "Rabbin bal arısına: \"Dağlarda, ağaçlarda ve hazırlanmış kovanlarda yuva edin; sonra her çeşit üründen ye; sonra da Rabbinin işlemen için gösterdiği yollardan yürü\" diye öğretti. Karınlarından insanlara şifa olan çeşitli renklerde bal çıkar. Düşünen bir millet için bunda ibret vardır."
   '16:69': *c1668
-  '16:77': "Göklerin ve yerin gaybı Allah'a aittir, kıyamet saatinin kopuşu bir göz kırpması kadar veya daha çabuk bir zaman içinde olur. Şüphesiz Allah her şeye Kadir'dir."
   '17:1': "Kulunu (Muhammed'i) bir gece Mescidi Haram'dan (Mekke'den), kendisine bir kısım ayetlerimizi göstermek için, çevresini mübarek kıldığımız Mescidi Aksa'ya (Kudüs'e) götüren Allah'ın şanı yücedir. Doğrusu O, işitir ve görür."
   '17:23': "Rabbin, yalnız Kendisine tapmanızı ve ana babaya iyilik etmeyi buyurmuştur. Eğer ikisinden biri veya her ikisi, senin yanında iken ihtiyarlayacak olursa, onlara karşı \"Öf\" bile demeyesin, onları azarlamayasın. İkisine de hep tatlı söz söyleyesin."
   '17:42': "De ki: \"Eğer dedikleri gibi Allah'la beraber tanrılar bulunsaydı, o takdirde hepsi arşın sahibiyle savaşmaya bir yol ararlardı.\""
@@ -111,7 +110,6 @@ ayetler:
   '30:27': "Önce yaratan, ölümünden sonra tekrar dirilten O'dur. Bu, O'nun için daha kolaydır. Göklerde ve yerde olan en üstün sıfatlar O'nundur. O, güçlüdür, Hakim'dir."
   '31:28': "Ey insanlar! Sizin yaratılmanız ve tekrar dirilmeniz tek bir nefsin yaratılması ve tekrar diriltilmesi gibidir. Şüphesiz Allah işitendir, görendir."
   '32:7': "Yarattığı her şeyi güzel yaratan, insanı başlangıçta çamurdan yaratan, sonra onun soyunu, bayağı bir suyun özünden yapan, sonra onu şekillendirip ruhundan ona üfleyen Allah'tır. Size kulaklar, gözler, kalbler verilmiştir. Öyleyken, pek az şükrediyorsunuz."
-  '32:27': "Kuru yerlere suyu gönderip onunla hayvanlarının ve kendilerinin yedikleri ekinleri çıkardığımızı görmezler mi? Görmüyorlar mı?"
   '33:40': "Muhammed içinizden herhangi bir adamın babası değil, Allah'ın elçisi ve peygamberlerin sonuncusudur. Allah her şeyi bilendir."
   '33:72': "Doğrusu Biz, sorumluluğu (emaneti) göklere, yere, dağlara sunmuşuzdur da onlar bunu yüklenmekten çekinmişler ve ondan korkup titremişlerdir; onu insan yüklendi. Doğrusu o çok zalim ve çok cahildir. (kabulüne rağmen emanete hıyanet etmektedir)"
   '34:3': "İnkar edenler: \"Kıyamet bize gelmeyecektir\" dediler. De ki: \"Hayır, öyle değil; görülmeyeni bilen Rabbim'e and olsun ki, o saat size muhakkak gelecektir. Göklerde ve yerde zerre kadar olanlar bile O'nun ilminin dışında değildir. Bundan daha küçüğü ve daha büyüğü de şüphesiz apaçık Kitap'tadır.\""
@@ -161,9 +159,6 @@ ayetler:
   '51:4': *s51a
   '51:5': *s51a
   '51:6': *s51a
-  '51:7': &s51b "İçinde yörüngeler bulunan göğe and olsun ki, ey inkarcılar, siz, şüphesiz aykırı görüştesiniz."
-  '51:8': *s51b
-  '51:9': "Bundan, dönebilecek kimseler döndürülür."
   '51:20': &c5120 "Kesin olarak inananlara, yeryüzünde ve kendi içinizde Allah'ın varlığına nice deliller vardır; görmez misiniz?"
   '51:21': *c5120
   '52:1': &s52 "Tura, yayılmış ince deri üzerine satır satır dizilmiş Kitap'a, mamur bir ev olan Kabe'ye, yükseltilmiş tavan gibi göğe, kaynayacak denize and olsun ki, Rabbinin azabı hiç şüphesiz gelecektir. Onu savacak yoktur."
@@ -229,10 +224,6 @@ ayetler:
   '67:5': "And olsun ki, yakın göğü kandillerle donattık, onları şeytanlar için taşlamalar yaptık ve şeytanlara çılgın alev azabını hazırladık."
   '71:14': "\"Oysa sizi merhalelerden geçirerek O yaratmıştır.\""
   '71:16': "\"Aralarında aya aydınlık vermiş ve güneşin ışık saçmasını sağlamıştır.\""
-  '74:32': &s74 "Hayır, hayır öğüt almazlar. Aya, dönüp gelen geceye, ağarmakta olan sabaha and olsun ki, içinizden öne geçmek veya geri kalmak isteyen kimseye, insanoğlunu uyarıcı olarak anlatılan cehennem büyük olaylardan biridir."
-  '74:33': *s74
-  '74:34': *s74
-  '74:35': *s74
   '77:15': "O gün yalanlamış olanların vay haline!"
   '78:6': &c786 "Biz yeryüzünü bir beşik, dağları da onun için birer direk kılmadık mı?"
   '78:7': *c786
@@ -266,23 +257,11 @@ ayetler:
   '84:3': &c843 "Yer düzeltilip, içinde olanları dışarı atarak boşaldığı zaman ve yer Rabbine boyun eğdiği zaman, ki yer boyun eğecektir"
   '84:4': *c843
   '84:5': *c843
-  '84:16': "Akşamın alaca karanlığına and olsun;"
-  '84:17': "Geceye ve gecenin içinde olan şeylere and olsun;"
-  '84:18': "Dolunay halindeki aya and olsun ki:"
-  '84:19': "Şüphesiz siz bir durumdan diğerine uğratılacaksınız. (tabakadan tabakaya bineceksiniz)"
   '85:1': "İçinde burçları bulunan göğe and olsun;"
   '85:2': "Söz verilen kıyamet gününe and olsun;"
   '85:3': "Şahitlik edene ve edilene and olsun ki, insanlar öldükten sonra diriltileceklerdir."
   '85:4': "Hazırladıkları hendekleri, tutuşturulmuş ateşle doldurarak onun çevresinde oturup, inanmış kimselere dinlerinden dönmeleri için yaptıkları işkenceleri seyredenler kahrolmuştur!"
   '85:11': "Şüphesiz inanıp yararlı işler işleyenlere, onlara, içlerinden ırmaklar akan cennetler vardır. Bu, büyük kurtuluştur."
-  '86:1': "Göğe ve Tarık'a and olsun;"
-  '86:2': "Tarık'ın ne olduğunu sen bilir misin?"
-  '86:3': "O, (ışığıyla karanlığı) delen yıldızdır."
-  '86:4': "Üzerinde gözetici olmayan kimse yoktur."
-  '86:11': &s86 "Dönüşlü göğe ve yarılan yeryüzüne and olsun ki,"
-  '86:12': *s86
-  '86:13': "Doğrusu bu Kuran kesin bir sözdür."
-  '86:14': "O, eğlence için değildir."
   '87:1': "Yüce Rabbinin adını tesbih et."
   '87:2': "O, yaratıp şekil vermiştir."
   '87:3': "O, her şeyi ölçüyle yapıp doğru yolu göstermiştir."
@@ -295,10 +274,6 @@ ayetler:
   '89:3': "Herşeyin çiftine de, tekine de and olsun;"
   '89:4': &s89 "Gelip geçen geceye and olsun ki, bunların her biri akıl sahibi için birer yemine değmez mi?"
   '89:5': *s89
-  '90:1': &s90 "Bu şehre (Mekke'ye) yemin ederim; ki sen bu şehirde oturmuşsun."
-  '90:2': *s90
-  '90:3': "Doğurana ve doğurduğuna and olsun ki;"
-  '90:4': "İnsanoğlunu, zorluklara katlanacak şekilde yarattık."
   '91:1': "Güneşe ve onun ışığına,"
   '91:2': "Ardından gelmekte olan aya,"
   '91:3': "Onu ortaya koyan gündüze,"
@@ -313,9 +288,6 @@ ayetler:
   '92:2': "Açılıp aydınlattığı zaman gündüze and olsun."
   '92:3': "Erkeği ve dişiyi yaratana and olsun ki:"
   '92:4': "Doğrusu sizin çalışmalarınız çeşitlidir."
-  '93:1': "Kuşluk vaktine and olsun;"
-  '93:2': "Sükun erdiği zaman geceye and olsun ki,"
-  '93:3': "Rabbin seni ne bıraktı ve ne de sana darıldı."
   '95:1': "İncir ve zeytine and olsun,"
   '95:2': "And olsun Sina dağına,"
   '95:3': "And olsun bu güvenli Mekke şehrine ki:"
@@ -325,12 +297,6 @@ ayetler:
   '99:3': *z99a
   '99:4': &z99b "İşte o gün, yer, Rabbinin ona vahyetmesiyle kendi haberlerini anlatır."
   '99:5': *z99b
-  '100:1': "And olsun Allah yolunda koştukça koşanlara;"
-  '100:2': "And olsun kıvılcımlar saçanlara;"
-  '100:3': "Sabah sabah akına çıkanlara;"
-  '100:4': "Ve tozu dumana katanlara;"
-  '100:5': "Düşman topluluğunun içine dalanlara ki:"
-  '100:6': "İnsan gerçekten Rabbine karşı pek nankördür."
   '103:1': "İkindi vaktine (Asra; çağa) and olsun ki,"
   '103:2': "İnsan hiç şüphesiz hüsran içindedir."
   '103:3': "Ancak inanıp yararlı iş işleyenler, birbirlerine gerçeği tavsiye edenler ve sabırlı olmayı tavsiye edenler bunun dışındadır."

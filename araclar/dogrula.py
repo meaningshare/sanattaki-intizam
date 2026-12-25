@@ -27,6 +27,7 @@ import re
 import sys
 from collections import Counter
 from dataclasses import dataclass, field
+from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
@@ -797,7 +798,7 @@ def raporu_yazdir(rapor: Rapor) -> None:
     print("Sanattaki İntizam — doğrulama raporu")
     print("=" * 40)
     print(f"Kartlar      : {len(rapor.kartlar)}  (" + ", ".join(f"{t} {tur_say.get(t, 0)}" for t in ortak.KART_TURLERI) + ")")
-    print(f"Durum        : " + ", ".join(f"{d} {durum_say.get(d, 0)}" for d in ortak.DURUM_SIRASI))
+    print("Durum        : " + ", ".join(f"{d} {durum_say.get(d, 0)}" for d in ortak.DURUM_SIRASI))
     print(f"Açık not     : {rapor.acik_not}")
     print(f"Bağlantılar  : {len(rapor.baglantilar)}  (hakem onayı tamam {onayli_bag}, bekleyen {len(rapor.baglanti_onay) - onayli_bag})")
     etiketli = sum(1 for k in rapor.kartlar if k.veri.get("kavramlar"))

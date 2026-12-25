@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import io
-import json
 import os
 import re
 import sqlite3
@@ -138,12 +137,12 @@ class AnlatirTesti(unittest.TestCase):
            "  kuran: {kuran}\n  dayanak: {dayanak}\n  guven: orta\n  onaylar: []\n")
 
     def test_ekip_yorumu_olmaz(self):
-        with gecici_depo(lambda k: _ekle(k / "baglantilar/pilot-mr.yaml", self.BAG.format(kuran="ekip_yorumu", dayanak="null"))):
+        with gecici_depo(lambda k: _ekle(k / "baglantilar/kopruler.yaml", self.BAG.format(kuran="ekip_yorumu", dayanak="null"))):
             hatalar = dogrula.dogrula().hatalar
         self.assertTrue(any("anlatir" in h and "klasik_tefsir" in h for h in hatalar), hatalar)
 
     def test_atif_tutarliligi(self):
-        with gecici_depo(lambda k: _ekle(k / "baglantilar/pilot-mr.yaml",
+        with gecici_depo(lambda k: _ekle(k / "baglantilar/kopruler.yaml",
                                          self.BAG.format(kuran="klasik_tefsir", dayanak="deneme"))):
             r = dogrula.dogrula()
         self.assertEqual(r.hatalar, [])
@@ -178,7 +177,7 @@ class VeritabaniTesti(unittest.TestCase):
                 self.assertEqual(db.execute("SELECT COUNT(*) FROM meal").fetchone()[0], meal_satiri)
                 self.assertEqual(db.execute(
                     "SELECT COUNT(*), SUM(esit) FROM capraz_denetim WHERE tur = 'meal'").fetchone(), (n, n - 1))
-                self.assertEqual(db.execute("SELECT COUNT(*) FROM meal_ara WHERE meal_ara MATCH 'yörüngeler'"
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM meal_ara WHERE meal_ara MATCH 'dağları'"
                                             ).fetchone()[0] >= 2, True)
                 db.close()
 

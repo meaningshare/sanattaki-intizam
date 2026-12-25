@@ -461,7 +461,6 @@ def main() -> int:
         "    include-after-body:",
         "      - menu.html",
         "      - sigdir.html",
-        "      - ana-sayfa.html",
         "    menu:",
         "      sticky: true",
         "    slide-number: true",
@@ -487,7 +486,7 @@ def main() -> int:
     cikti = Path(args.cikti)
     cikti.parent.mkdir(parents=True, exist_ok=True)
     cikti.write_text("\n".join(satirlar), encoding="utf-8")
-    for ad in ("stil.css", "menu.html", "sigdir.html", "ana-sayfa.html"):
+    for ad in ("stil.css", "menu.html", "sigdir.html"):
         shutil.copyfile(ortak.KOK / "sablonlar" / ad, cikti.parent / ad)
 
     print(f"✓ {len(secilen)} kart, {len(baglantilar)} bağlantı → {ortak.goreli(cikti)}")

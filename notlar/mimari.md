@@ -102,7 +102,7 @@ Her şeyin değişmeyen bir kimliği vardır; bağlantılar ve kararlar bu kimli
 | `iliski` | Bağlantılar, kavram bağları ve bekleyen adaylar tek görünümde |
 
 Örnek sorgu: "lâ uksimu" yeminlerini bulmak için 75:1'in ikinci kelimesinin harf iskeleti
-`ayet_ara` tablosunda aranır; sonuç, `notlar/ayet-derlemesi.md`'deki 8 adayın aynısıdır
+`ayet_ara` tablosunda aranır; sekiz yer çıkar
 (56:75, 69:38, 70:40, 75:1, 75:2, 81:15, 84:16, 90:1).
 
 Veritabanına bakmak için: Windows'ta **DB Browser for SQLite**, ya da `pip install datasette` ve
@@ -188,14 +188,12 @@ ve aday sayfası slaytlarla birlikte yayınlanır.
 
 1. **Kavram etiketleme:** kartlara `kavramlar` alanı ve alanlar arası kavramlar (ör. bir kalıp
    kavramının ayet karşılıkları). Ekip yorumu olduğu için inceleme sürecinden geçer.
-2. **Hadis kartları:** korpus ve atıf altyapısı kuruldu (K-024); seçilmiş hadislerin Türkçe çevirisi,
-   şerh notları ve başka kartlarla bağlantısı için ayrı bir `hadis` kart türü (şema kararı gerekiyor).
-3. **Sunum veritabanından okusun:** site (K-028) okuyor; slaytlar da `nizam.db`'den okumalı.
-4. **Anlamsal yöntem:** sunucuda çok dilli gömme modeli; adaylar sunucuda üretilip depoya bir
+2. **Sunum veritabanından okusun:** site (K-028) okuyor; slaytlar da `nizam.db`'den okumalı.
+3. **Anlamsal yöntem:** sunucuda çok dilli gömme modeli; adaylar sunucuda üretilip depoya bir
    dosya olarak işlenir (yöntem ve model sürümüyle).
-5. **Hakem uyumu:** bağlantılara iki hakemin bağımsız kararları; Cohen's kappa veritabanında
+4. **Hakem uyumu:** bağlantılara iki hakemin bağımsız kararları; Cohen's kappa veritabanında
    bir görünüm olarak.
-6. **Ölçek:** tek kişilik yazma yükü artarsa PostgreSQL ve bir web arayüzü. Şema buna göre
+5. **Ölçek:** tek kişilik yazma yükü artarsa PostgreSQL ve bir web arayüzü. Şema buna göre
    kuruldu (kimlikler kararlı, tablolar ilişkisel); YAML + git akışı değişmeden kalabilir.
 
 ## Kararlar ve açık sorular

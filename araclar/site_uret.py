@@ -127,7 +127,7 @@ def cizge_dugum_adresi(veri: "Veri", cizge_id: str, dugum_id: str, kok: str = ""
     """Çizge sayfası; düğüm seçmeli bir kapının içindeyse o kapının paneline (ör. Onuncu Söz'ün kapıları)."""
     c = next(x for x in veri.cizgeler if x["id"] == cizge_id)
     dugumler = {d["id"]: d for d in c["v"]["dugumler"]}
-    x, onceki = dugumler.get(dugum_id), None
+    x = dugumler.get(dugum_id)
     while x:
         ust = dugumler.get(x.get("ust"))
         if ust and ust.get("duzen") == "secmeli":
@@ -229,7 +229,6 @@ a.maksad { display:inline-block; color:var(--maksad); border:1px solid #b8c6d8; 
 .ar-kisa { font-family:"Amiri","Scheherazade New","Traditional Arabic",serif; font-size:1.2rem; direction:rtl; unicode-bidi:isolate; }
 .cevsen { color:var(--esma); }
 .kopru .ok { align-self:center; font-size:1.8rem; color:var(--olgu); }
-.cizge-sayilar h2 { font-size:1rem; letter-spacing:.04em; text-transform:uppercase; color:var(--soluk); margin:0; }
 @media (max-width: 820px) { .kopru { grid-template-columns:minmax(0,1fr); } .kopru .ok { justify-self:center; transform:rotate(90deg); line-height:1; } }
 .sayi b { display:block; font-size:1.7rem; line-height:1.1; } .sayi span { color:var(--soluk); font-size:.85rem; }
 .olgular a { color:var(--olgu); }
@@ -242,13 +241,9 @@ a.maksad { display:inline-block; color:var(--maksad); border:1px solid #b8c6d8; 
 .kart { background:var(--kagit); border:1px solid var(--cizgi); border-left:5px solid var(--kavram); border-radius:8px;
   padding:1rem 1.2rem; margin:1rem 0; scroll-margin-top:110px; }
 .kart.t-ayet { border-left-color:var(--ayet); } .kart.t-hadis { border-left-color:var(--hadis); }
-.kart.t-risale { border-left-color:var(--risale); } .kart.t-yasa { border-left-color:var(--yasa); }
+.kart.t-risale { border-left-color:var(--risale); }
 .isimler { margin:.3rem 0 0; } a.isim { display:inline-block; font-size:.8rem; padding:.02rem .5rem; margin:.1rem .25rem .1rem 0;
   border-radius:999px; background:#f7e8ee; color:var(--esma); text-decoration:none; }
-details.kisim { margin:.35rem 0; } details.kisim > summary { cursor:pointer; font-weight:600; color:#3b3428; padding:.45rem .7rem;
-  background:var(--kagit); border:1px solid var(--cizgi); border-left:5px solid var(--risale); border-radius:8px; }
-details.kisim > summary span { color:var(--soluk); font-weight:400; font-size:.85rem; margin-left:.3rem; }
-details.kisim[open] > summary { margin-bottom:.2rem; } details.kisim > .kart { margin-left:1rem; }
 .kart h3 { margin:0 0 .2rem; font-size:1.15rem; } .kart .kunye { color:var(--soluk); font-size:.85rem; margin-bottom:.5rem; }
 .rozet { display:inline-block; font-size:.75rem; padding:.05rem .5rem; border-radius:999px; background:#efe7d4; color:#5b4f36; margin-right:.3rem; }
 .arapca { font-family:"Amiri","Scheherazade New","Traditional Arabic",serif; font-size:1.65rem; line-height:2.1; direction:rtl; text-align:right; margin:.3rem 0 .6rem; }
@@ -257,7 +252,6 @@ details.kisim[open] > summary { margin-bottom:.2rem; } details.kisim > .kart { m
 .v { font-weight:700; }
 .v1{color:#c0392b}.v2{color:#1f6fd1}.v3{color:#1e8449}.v4{color:#b9770e}.v5{color:#7d3c98}.v6{color:#117a8b}.v7{color:#c2185b}.v8{color:#8a8a00}
 .etiketler span { display:inline-block; font-size:.78rem; padding:.05rem .45rem; margin:.15rem .2rem 0 0; border:1px solid var(--cizgi); border-radius:4px; color:#5b5345; }
-.baglar { margin:.5rem 0 0; padding-left:1.1rem; font-size:.9rem; }
 blockquote { margin:.5rem 0; padding:.4rem .9rem; border-left:3px solid var(--risale); background:#f7f3fd; }
 table { border-collapse:collapse; width:100%; margin:.6rem 0 1.4rem; font-size:.9rem; background:var(--kagit); }
 th,td { border-bottom:1px solid var(--cizgi); padding:.4rem .55rem; text-align:left; vertical-align:top; }
@@ -638,9 +632,7 @@ document.querySelectorAll('article.kart').forEach(function(k){
 var g=(!tur||k.dataset.tur===tur)&&(!q||k.dataset.ara.indexOf(q)>=0);k.style.display=g?'':'none';});
 document.querySelectorAll('section[data-bolum]').forEach(function(s){
 s.style.display=s.querySelector('article.kart:not([style*="none"])')?'':'none';});
-document.querySelectorAll('details.kisim').forEach(function(x){
-var g=x.querySelector('article.kart:not([style*="none"])');x.style.display=g?'':'none';
-if(q){x.open=!!g;}else if(x.dataset.aranan){x.open=false;}x.dataset.aranan=q?'1':'';});}
+}
 ara.addEventListener('input',suz);
 document.querySelectorAll('.suzgec button').forEach(function(b){b.addEventListener('click',function(){
 document.querySelectorAll('.suzgec button').forEach(function(x){x.classList.remove('secili');});
@@ -1026,7 +1018,6 @@ def maksad_sayfasi(veri: Veri) -> str:
         if ust:
             alt_html += f'<p><b>Bağlı olduğu maksat:</b> <a href="#maksad.{e(ust)}">{e(veri.ad("maksad." + ust))}</a> (ikinci kat)</p>'
 
-        kaynak = d["v"].get("kaynak") or {}
         not_html = f'<p class="soluk">{e(d["v"]["not"])}</p>' if d["v"].get("not") else ""
         bolumler.append(
             f'<article class="kart t-maksad{" alt-kat" if d["v"].get("ust") else ""}" id="{e(d["id"])}"><h3>{e(d["ad_tr"])}</h3>'
@@ -1212,7 +1203,7 @@ def durum(veri: Veri) -> str:
              + "</ul></details>"]
     govde = f"""<h1>Durum</h1>
 <p class="alt">Kartların, bağlantıların ve açık işlerin güncel durumu. Her birleştirmede kartlardan yeniden üretilir;
-ayrıntı: <a href="{DOSYA_URL}notlar/sistem-incelemesi.md">sistem incelemesi</a>.</p>
+ayrıntı: <a href="{DOSYA_URL}notlar/faz-2-hazirlik.md">Faz 2 hazırlık denetimi</a>.</p>
 <div class="sayilar">{sayi_html}</div>
 <h2>Risale-i Nur çizgeleri</h2>{cizge_bolumu}
 <h2>Kartlar</h2>{tablo}

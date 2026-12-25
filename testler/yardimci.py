@@ -50,8 +50,7 @@ def gecici_depo(degistir=None):
     yolları bu kopyaya çevrilir. 'degistir(kok)' kopyada değişiklik yapar."""
     eski = {ad: getattr(ortak, ad) for ad in (
         "KOK", "SEMA_DIZINI", "KART_DIZINI", "BAGLANTI_DIZINI", "KAYNAKCA", "BAGLANTI_TURLERI",
-        "KAVRAM_DIZINI", "OLGU_DIZINI", "ESMA_DIZINI", "MAKSAD_DIZINI", "ADAY_KARARLARI", "KURAN_METNI", "MEAL_DIYANET", "HADIS_METNI", "CANLI_DIZINI", "CIZGE_DIZINI",
-        "ERISALE_ADRESLERI")}
+        "KAVRAM_DIZINI", "OLGU_DIZINI", "ESMA_DIZINI", "MAKSAD_DIZINI", "ADAY_KARARLARI", "KURAN_METNI", "MEAL_DIYANET", "HADIS_METNI", "CANLI_DIZINI", "CIZGE_DIZINI")}
     with tempfile.TemporaryDirectory() as d:
         kok = Path(d)
         for klasor in ("sema", "kartlar", "baglantilar", "kavramlar", "olgular", "esmalar", "maksadlar", "adaylar", "kaynaklar",
@@ -75,7 +74,6 @@ def gecici_depo(degistir=None):
         ortak.HADIS_METNI = kok / "kaynaklar" / "hadis-metni.yaml"
         ortak.CANLI_DIZINI = kok / "gorseller" / "canli"
         ortak.CIZGE_DIZINI = kok / "cizgeler"
-        ortak.ERISALE_ADRESLERI = kok / "kaynaklar" / "erisale-adresleri.yaml"
         try:
             yield kok
         finally:

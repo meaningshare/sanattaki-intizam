@@ -49,7 +49,7 @@ Her alan kendi ölçütüyle derlenir; alanlar arası ilişkiler **türü belli 
 ```
 sema/                 # JSON şemaları (ortak, yasa, ayet, hadis, baglanti, kavram, olgu, esma, maksad, cizge) + baglanti_turleri.yaml
 kartlar/<tur>/        # her kart ayrı YAML; tur ∈ {yasa, ayet, hadis}
-baglantilar/          # bağlantı listeleri (ilişkiler kartlarda DEĞİL, burada): yasalar.yaml (yasa-yasa), pilot-mr.yaml ve kopruler.yaml (alanlar arası); Faz 2'ye kadar boş (K-040)
+baglantilar/          # bağlantı listeleri (ilişkiler kartlarda DEĞİL, burada): yasalar.yaml (yasa-yasa), kopruler.yaml (alanlar arası); Faz 2'ye kadar boş (K-040)
 kavramlar/            # kavram sözlüğü (kaliplar.yaml, ayet-konulari.yaml); K-023
 olgular/              # olgu sözlüğü (olgular.yaml): hakikat ile yasa arasında köprü düğümleri; K-049
 esmalar/              # isim sözlüğü (esmalar.yaml): temel katman, olguların dayandığı isimler ve Risale'nin isme dayandırdığı fenler; K-053
@@ -62,7 +62,7 @@ sablonlar/            # yeni kart şablonları (yeni-*.yaml) ve slayt stili (sti
 araclar/              # ortak, dogrula, slayt_uret, ayet_cikar; korpus, korpus_indir, hadis_al, cizge, kesif, vt_derle (+ vt_sema.sql), site_uret
 gorseller/canli/      # bilim sayfalarının canlı görselleri: <yasa-dosya-adı>.js + ortak.js (K-030)
 testler/              # unittest; her istekte GitHub'da çalışır
-notlar/               # karar-gunlugu.md, risale-taramasi.md (Sözler'in çizge kaydı), ayet-derlemesi.md, mimari.md (veri mimarisi), sistem-incelemesi.md (K-037)
+notlar/               # karar-gunlugu.md, risale-taramasi.md (Sözler'in çizge kaydı), mimari.md (veri mimarisi), baglanti-onerileri.md ve faz-2-hazirlik.md (Faz 2)
 ciktilar/             # üretilen dosyalar (git'e girmez): site (index, manevi, olgular, maddi/, canli/, harita, adaylar, durum, veritabani), nizam.db; yerelde slaytlar
 veri/                 # ham veri (git'e girmez): veri/korpus/<ad>/ (korpus_indir.py), PDF'ler
 ```
@@ -102,7 +102,7 @@ python -m unittest discover -s testler        # araç testleri
 ## Ekip ve iş bölümü
 
 - **Öğrenci** (GitHub: `melikemervetemel`): bilimsel yasalar: `kartlar/yasa/`, yasa-yasa bağlantıları `baglantilar/yasalar.yaml`.
-- **Danışman** (GitHub: `meaningshare`): ağırlıkla Kur'an, hadis ve Risale: `kartlar/ayet/`, `hadis/`, `cizgeler/`, alanlar arası bağlantılar `baglantilar/pilot-mr.yaml`. Zaman zaman bilimsel kısımda da çalışır: yasa kartı yazar, yasa-yasa bağlantısı ekler veya öğrencinin kartlarını gözden geçirir (K-011).
+- **Danışman** (GitHub: `meaningshare`): ağırlıkla Kur'an, hadis ve Risale: `kartlar/ayet/`, `hadis/`, `cizgeler/`, alanlar arası bağlantılar `baglantilar/kopruler.yaml`. Zaman zaman bilimsel kısımda da çalışır: yasa kartı yazar, yasa-yasa bağlantısı ekler veya öğrencinin kartlarını gözden geçirir (K-011).
 - **Hakemler (K-041):** bilim alanında öğrenci; ilahiyat, Risale ve bilim alanlarında danışman. Kartların ve (Faz 2'de) bağlantıların hakem onayı bunlardan gelir.
 - Kartın `sorumlu` alanı işi kimin yürüttüğünü gösterir: `doktora-ogrencisi` veya `danisman`. Yeni kartta kullanıcıya göre doldur (git kullanıcısı `meaningshare` ise `danisman`); yasa kartı olsa bile danışmanın yazdığı kart `danisman` olur.
 - Danışman yasa alanında çalışırken öğrencinin üzerinde çalıştığı bir kartı doğrudan değiştirmek yerine önerisini birleştirme isteğinde yorum olarak bırakır; yeni bir yasa kartına başlamadan öğrencinin aynı yasaya başlamadığı kontrol edilir.
@@ -131,8 +131,8 @@ python -m unittest discover -s testler        # araç testleri
 **Türe özgü:**
 
 - **Ayet:** Arapça metin karta **asla elle yazılmaz**; quran.ai'dan (`fetch_quran`, `ar-uthmani-hafs`) alınıp `kaynaklar/kuran-metni.yaml` önbelleğine olduğu gibi aktarılır, slaytlar oradan çeker (K-017). Yeni ayet kartından sonra `dogrula.py` eksikleri fetch_quran biçiminde listeler; onları al ve ekle. Tek meal Diyanet'tir: kartta yalnız `meal: {kaynak: tr-diyanet}`; metni önbellekten gelir (K-027). Tefsir yalnız **Risale-i Nur**'dur (K-044): incelemeye gönderilmeden en az bir Risale tefsir notu dolu olmalı (`kaynak: Risale-i Nur (e-Risale)`, kısa `not`, ayetin anlatıldığı yerin `metin_id`'si; eklentide `find_ayah` → bağlamında oku → `cite`). Risale ayeti birkaç yerde anlatıyorsa her yer ayrı not olur; ayete değinmiyorsa not bunu söyler. Klasik tefsir (`fetch_tafsir`) kullanılmaz.
-  - Grup `konu` etiketinden gelir: `tefekkür`, `akıl`, `nazar` veya `kasem` (bkz. K-012; kalıp taraması K-069 ile bırakıldı, etiketler gruplama için kalır); bunlara girmeyen ayetler "RisoNur" grubundadır. Yemin kartında `anahtar_kelimeler` yalnız yemin edilen şeyleri içerir; yemin edilenin kategorisi ek `konu` etiketidir (adlar `notlar/ayet-derlemesi.md` içinde).
-  - Allah'ın yemini ve Peygamber'e "de ki" diye emredilen yemin alınır; kıssada aktarılan kişilerin yeminleri alınmaz (`notlar/ayet-derlemesi.md`).
+  - Grup `konu` etiketinden gelir: `tefekkür`, `akıl`, `nazar` veya `kasem` (bkz. K-012; kalıp taraması K-069 ile bırakıldı, etiketler gruplama için kalır); bunlara girmeyen ayetler "RisoNur" grubundadır. Yemin kartında `anahtar_kelimeler` yalnız yemin edilen şeyleri içerir; yemin edilenin kategorisi ek `konu` etiketidir (gök ve gök cisimleri; zaman; yer ve mekân; bitki ve canlılar; insan ve nefs; kitap ve yazı; melekler ve rüzgârlar; ahiret; görünen ve görünmeyen âlem; Rab).
+  - Allah'ın yemini ve Peygamber'e "de ki" diye emredilen yemin alınır; kıssada aktarılan kişilerin yeminleri alınmaz (K-012).
   - `vurgu`: yemin edilen veya bakılması istenen şeyler (K-013, K-027). Her öğe `meal` (Diyanet mealinde aynen geçen ifade) ve `arapca` (aynı şeyi anlatan Arapça kelimeler: `sure:ayet:kelime` veya `sure:ayet:ilk-son`; kelime sırası `kaynaklar/kuran-metni.yaml` metninde boşluklardan bölünerek, harfsiz durak/secde işaretleri sayılmadan) taşır; ikisi aynı renkte gösterilir. Kelimeleri bulmak için `ortak.arapca_kelimeler` ile ayetin kelimelerini numaralı yazdır; Arapça metni karta yazma. Emin olmadığın eşlemede `fetch_word_morphology` ile kelimenin anlamına bak. Yeni ayet kartında doldur.
   - Kullanıcı bir ayeti çıkarmak isterse kartını `ayet_cikar.py` ile sil; çıkarılanlar için liste veya kayıt tutulmaz.
   - **Ayet kartı ölçütü (K-069, K-070):** Risale'nin bir bölümü ayetle açılıyorsa ya da ayeti açıkça tefsir ediyorsa ayet kartı açılır (tefsir notu o yerdir); geçerken, bir suâlin ya da delilin içinde anılan ayet için açılmaz. Aynı ayet birçok yerde anlatılıyorsa kart tektir, Risale notları çoğalır. Hafif kart (K-070): tefsir notu ve vurgu; olgular Risale'nin o yerinin çizgesindedir, ayet kartında tekrar edilmez (site o çizgeyi tefsir notunun cümle aralığından bulup "Çizgesi" diye gösterir).
@@ -195,8 +195,8 @@ Sayılar ve tam listeler Durum sayfasındadır; bu bölüm her taramada güncell
 Mevcut kartlar (`ayet.fatiha.1` onaylı, ötekiler `taslak`) ve çizgeler:
 
 - Yasa (19): MR pilotu `yasa.larmor`, `yasa.boltzmann-dagilimi`, `yasa.manyetik-rezonans`, `yasa.bloch-denklemleri`, `yasa.faraday-induksiyon`, `yasa.maxwell-denklemleri` (öğrenci); `yasa.suyun-donarken-genlesmesi` (danışman; itaat sırrının temsili); fiziğin temel yasaları (K-036, danışman açtı, öğrenci gözden geçirecek): Newton'un üç yasası, evrensel kütle çekimi, enerjinin korunumu, termodinamiğin ikinci yasası, Coulomb, Ohm, Snell, Hooke, Arşimet, Kepler. Her birinin sade canlı görseli var.
-- Ayet (K-069 ile Risale'nin anmadığı dokuz kart çıktı): hiç bakmaz mısınız ve üzerine yemin edilenlerden Risale'nin açıkladıkları, Risale'nin tefsir ettiği ayetler ("RisoNur" grubu: Yâsîn 38, Rahmân 7-9; Birinci Söz'den Fâtiha 1 (onaylı), Rûm 22; Dokuzuncu Söz'den Rûm 17-18; Onuncu Söz'den Rûm 50, nazar grubunda; Onuncu Söz'ün Zeyli'nden Yâsîn 77-83, Tekvîr 1, Tekvîr 10) ve derleme kartı `ayet.mucizeler` ("Mucizeler"; bir veçhe: Hz. Süleyman'ın rüzgârla yolculuğu, Sebe 12; K-047). Meal Diyanet; vurgular mealde ve Arapçada aynı renkte (K-027); Risale tefsir notu (K-044, K-064): her kartta Risale'nin ayeti anlattığı yer yazılı, Mucizeler kartında veçhelerde. Risale'nin anmadığı dokuz kart (Âdiyât, Beled, Duhâ, İnşikâk, Müddessir, Secde 27, Târık ×2, Zâriyât 7-9) K-069 ile çıkarıldı.
-- Hadis (9): Mu'cizât-ı Ahmediye'nin tema kartları (K-038, K-039, K-047): `agaclar` (Dokuzuncu ve Onuncu İşâret), `bereket`, `su`, `taslar-ve-daglar`, `sifa`, `dua`, `hayvanlar`, `korunma`, `irhasat` (Gaybî haberler ile Ölüler-cinler-melekler K-050 ile silindi).
+- Ayet: Risale'nin açıkladığı ayetler (K-069) ve derleme kartı `ayet.mucizeler` (K-047). Meal Diyanet; vurgular mealde ve Arapçada aynı renkte (K-027); Risale tefsir notu her kartta, Mucizeler kartında veçhelerde (K-044, K-064).
+- Hadis: Mu'cizât-ı Ahmediye'nin dokuz tema kartı (K-038, K-039, K-047) ve Sözler'in açıkladığı hadisler.
 - Risale-i Nur: Sözler'in 35 çizgesi (33 Söz, Onuncu Söz'ün Zeyli, Birinci Söz'ün Lem'a kısmı); kayıt `notlar/risale-taramasi.md`.
 
 Hadis, meal, yeni tür (K-024..K-026): hadis kaynağı sunnah.com (kimlikler anahtarsız yazıldı, K-062: dokuz tema kartında 66 tekil kimlik; metin önbelleği boş, API anahtarı bekleniyor), Diyanet meali kart ayetleri için hazır ve slaytlarda/sitede tek meal, `anlatir` türü (K-047'den beri ayet → hadis) ve `ortak_ayet` keşif yöntemi eklendi; henüz `anlatir` bağlantısı yok.
@@ -215,22 +215,18 @@ Faz 1'de sıradakiler:
 - **Kudret sırları:** eserler sırları farklı sayıyor: Nokta ve Yirmidokuzuncu Söz şeffafiyet, mukabele, muvazene, intizam, tecerrüd, itaat; Onuncu Söz Hâtimesi nurâniyet, şeffafiyet, intizam, imtisal, muvazene; Yirminci Mektup nurâniyet, şeffafiyet, mukabele, muvazene, intizam, itaat. Adlandırmada "itaat" esas (K-015).
 - **Ayet (K-069):** yeni ayet kartı yalnız Risale'nin açıkladığı ayet için açılır. Asr ve Bürûc'u Risale açıklıyor; kart olarak kalırlar. Kalıp taraması bırakıldı.
 - **Mucizeler kartı (`ayet.mucizeler`):** Yirminci Söz'ün İkinci Makamı ✓ (dokuz veçhe: Hz. Süleyman, Mûsâ, Îsâ, Dâvud, Belkıs'ın tahtı, dağların tesbihi, kuş dili, İbrahim, ta'lim-i esmâ); cin teshiri ve temessül maddi olgu taşımadığından alınmadı.
-- **Araç:** Kalıp taraması ve Quranic Arabic Corpus denetimi K-069 ile bırakıldı (`notlar/ayet-derlemesi.md` tarihî kayıt). Ayetin Risale'de anıldığı yerler eklentideki `find_ayah` ile bulunur.
+- **Araç:** Ayetin Risale'de anıldığı yerler eklentideki `find_ayah` ile bulunur; kalıp taraması bırakıldı (K-069).
 
 - **Veri:** sunnah.com API anahtarı (kullanıcı ister; hadis kartlarının `sunnah` kimlikleri), anlamsal keşif yöntemi (sunucuda), slaytların veritabanından okuması.
 
-**Faz 2 (sonra): bağlantılar.** Olgu → yasa bağları (K-049; tür adı o zaman kararlaştırılacak; bağ olgunun vurgulanan özelliği üzerinden kurulur, önce `dayanak` olanlar, K-051); yasa-yasa `turetilir` ve `ayni_kalip`; sırlar arası ve sır → yasa (ör. muvazene → terazi/denge, intizam → şeriat-ı fıtriye); `notlar/baglanti-onerileri.md` A–D (A ve B bir kez eklenip K-040 ile kaldırıldı; C yeni yasa kartları: kaldıraç, yansıma, genetik kod; D yasa-yasa, öğrenci); çizgeden kurulacak bağların türü (K-074); `anlatir` bağlantıları.
-
-**Sistem incelemesi (2026-12-08, K-037):** `notlar/sistem-incelemesi.md`. Karara bağlananlar: hakemler (K-041), tefsir (K-042, K-044: yalnız Risale-i Nur), Risale'de yer bilgisi (K-043). Bekleyenler: ikinci göz kuralı, iş takibi, Manevi kart sayfaları.
+**Faz 2 (sonra): bağlantılar.** Hazırlık denetimi, eksikler, karar bekleyenler ve önerilen sıra: `notlar/faz-2-hazirlik.md` (K-075). Olgu → yasa bağları (K-049; tür adı kararlaştırılacak; bağ olgunun vurgulanan özelliği üzerinden kurulur, önce `dayanak` olanlar, K-051); yasa-yasa `turetilir` ve `ayni_kalip`; `notlar/baglanti-onerileri.md` A–D; çizgeden kurulacak bağların türü (K-074); `anlatir` bağlantıları.
 
 Sonraki fazlar: sistematik derleme (dört alan paralel), bağlantıların iki hakemle doğrulanması ve hakemler arası uyumun ölçülmesi (Cohen's kappa), üç katmanlı slaytlar (bilim / temsil / mana), web atlası, yayınlar.
 
 ## Ayrıntı için
 
-- `README.md`: kurallar ve çalışma akışı
 - `KURULUM.md`: kurulum (kendi bilgisayar, GitHub, sunucu)
 - `notlar/karar-gunlugu.md`: bütün kararlar ve gerekçeleri
-- `notlar/ayet-derlemesi.md`: ayet taramasının yöntemi, sayıları, alma/dışlama kuralı
 - `notlar/mimari.md`: veri mimarisi, veritabanı tabloları, korpuslar ve lisanslar, keşif döngüsü, açık sorular
-- `notlar/sistem-incelemesi.md`: sistem incelemesi, öneriler, karar bekleyenler (K-037)
+- `notlar/faz-2-hazirlik.md`: Faz 2'ye hazırlık denetimi, eksikler, karar bekleyenler (K-075)
 - `notlar/baglanti-onerileri.md`: dört alan arası bağlantı önerileri (Risale'nin kendi kurduğu köprüler: Lokmân 28, câzibe kanunu, Kâf 6, Tekvîr 15-16, Rahmân 7-9); Faz 2'de kullanılacak (K-040)

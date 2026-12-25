@@ -46,31 +46,13 @@ Ayarlardan sonra PowerShell ve VS Code'u kapatıp yeniden açın.
 
 ### 1.3 Depoyu kurun
 
-**İlk kurulumu bir kişi yapar:**
-
-1. GitHub'da **özel (private)** bir depo açın: `sanattaki-intizam`. *Settings → Collaborators* bölümünden diğer kişiyi ekleyin.
-2. Başlangıç paketini (zip) bilgisayarınızda bir çalışma klasörüne açın, ör. `C:\Calisma\sanattaki-intizam`.
-3. PowerShell'de:
-
-```powershell
-cd C:\Calisma\sanattaki-intizam
-git init -b main
-git add .
-git commit -m "Başlangıç: şemalar, örnek kartlar, araçlar"
-git remote add origin https://github.com/<kullanici>/sanattaki-intizam.git
-git push -u origin main      # ilk seferde GitHub girişi için tarayıcı açılır
-```
-
-**Diğer kişi** daveti e-postadan kabul edip klonlar:
-
 ```powershell
 cd C:\Calisma
-git clone https://github.com/<kullanici>/sanattaki-intizam.git
+git clone https://github.com/meaningshare/sanattaki-intizam.git
 ```
 
-> Depo eskiden `nizam-atlasi` adını taşıyordu (K-029). Eski adla klonlanmış bir kopyada (kendi
-> bilgisayarınızda veya sunucuda) adresi bir kez güncelleyin; klasörün adı değişmese de olur:
-> `git remote set-url origin https://github.com/meaningshare/sanattaki-intizam`
+> Deponun geçmişi 2026-12-24'te sıfırlandı. O tarihten önce alınmış bir kopyayı kullanmayın ve ondan gönderim
+> yapmayın: göndermediğiniz bir çalışma varsa önce ayrı bir yere kopyalayın, sonra depoyu yeniden klonlayın.
 
 **Python ortamı** (ikiniz de, bir kez; "Miniforge Prompt" içinde):
 
@@ -108,7 +90,7 @@ git commit -m "Gâşiye 17-20 kartı"
 git push -u origin kart/gasiye-17-20
 ```
 
-Ardından GitHub'da *Compare & pull request* düğmesiyle birleştirme isteği açın. Diğer kişi web sayfasında satır satır yorum yapar; onaylanınca birleştirilir. Ayrıntılar README'de.
+Ardından GitHub'da *Compare & pull request* düğmesiyle birleştirme isteği açın. Diğer kişi web sayfasında satır satır yorum yapar; onaylanınca birleştirilir. Kart kuralları `CLAUDE.md` içindedir.
 
 Slayt üretmek için:
 

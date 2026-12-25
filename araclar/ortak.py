@@ -25,7 +25,6 @@ OLGU_DIZINI = KOK / "olgular"         # olgu sözlüğü: manevi hakikat ile yas
 ESMA_DIZINI = KOK / "esmalar"         # Esmâ sözlüğü: olguların dayandığı isimler, temel katman (K-053)
 MAKSAD_DIZINI = KOK / "maksadlar"     # maksad sözlüğü: manevi çekirdekler (K-067)
 CIZGE_DIZINI = KOK / "cizgeler"       # çizgeler: Risale bölümünün mana, temsil ve olguları (K-072)
-ERISALE_ADRESLERI = KOK / "kaynaklar" / "erisale-adresleri.yaml"   # bölüm yolu → e-Risale sayfası
 ADAY_KARARLARI = KOK / "adaylar" / "kararlar.yaml"
 CANLI_DIZINI = KOK / "gorseller" / "canli"   # yasa sayfalarının canlı görselleri (K-030)
 
@@ -241,30 +240,6 @@ def cizge_esma_atiflari(cizge: dict, esmalar: dict[str, dict]) -> list[tuple[dic
             if kid:
                 sonuc.append(({"id": "nazar-" + n["id"]}, kid, ad))
     return sonuc
-
-
-_ERISALE_ONBELLEK: dict[str, dict[str, str]] = {}
-
-
-def erisale_adresleri() -> dict[str, str]:
-    """Eklentideki bölüm yolu → e-Risale sayfası (kaynaklar/erisale-adresleri.yaml)."""
-    yol = ERISALE_ADRESLERI
-    if str(yol) not in _ERISALE_ONBELLEK:
-        veri = yaml.safe_load(yol.read_text(encoding="utf-8")) if yol.exists() else None
-        _ERISALE_ONBELLEK[str(yol)] = {str(k): str(v) for k, v in (veri or {}).items()}
-    return _ERISALE_ONBELLEK[str(yol)]
-
-
-def erisale_adresi(yol: str | None) -> str | None:
-    """Bölüm yolunun ya da cümle kimliğinin e-Risale'deki sayfası (en uzun eşleşen kayıtlı bölüm yolu); yoksa None."""
-    if not yol:
-        return None
-    ar = metin_araligi(yol)
-    yol = ar[0] if ar else yol
-    adresler = erisale_adresleri()
-    while yol and yol not in adresler:
-        yol = yol.rpartition("/")[0]
-    return adresler.get(yol) if yol else None
 
 
 _BUYUK = str.maketrans({"İ": "i", "I": "ı"})

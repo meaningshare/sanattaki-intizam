@@ -51,7 +51,7 @@ Gerekçe: Her dosyanın bir asıl sahibi olunca iki kişinin aynı dosyada çak�
 Kim: danışman
 
 **K-012 · 2026-12-04 · Ayet derlemesi: davet ve yemin grupları**
-"Hiç düşünmez / akletmez / bakmaz mısınız" soruları ile yemin ayetleri Tanzil metni üzerinde `araclar/ayet_tara.py` ile tarandı; 104 adaydan 95'i 65 yeni karta girdi (ayrıntı: `notlar/ayet-derlemesi.md`). Kurallar:
+"Hiç düşünmez / akletmez / bakmaz mısınız" soruları ile yemin ayetleri Tanzil metni üzerinde `araclar/ayet_tara.py` ile tarandı; 104 adaydan 95'i 65 yeni karta girdi. Kurallar:
 
 - Ayet kartının grubu `konu` etiketinden belirlenir: `tefekkür`, `akıl`, `nazar`, `kasem` (çakışırsa öncelik kasem > tefekkür > akıl > nazar). Slaytta kartlar grup sırasıyla, grup içinde mushaf sırasıyla dizilir.
 - Yemin kartlarında `anahtar_kelimeler` yalnız yemin edilen şeyleri içerir; yemin edilenin kategorisi ek `konu` etiketiyle verilir (gök ve gök cisimleri, zaman, insan ve nefs...).
@@ -92,7 +92,7 @@ Gerekçe: Slaytların Quarto kurulu olmayan her bilgisayardan görülebilmesi.
 Kim: danışman
 
 **K-019 · 2026-12-06 · Tanzil projeden çıkarıldı; Arapça metnin tek kaynağı quran.ai**
-Tanzil metnine bağlı her şey depodan kaldırıldı: Tanzil metnini tarayan `araclar/ayet_tara.py`; `araclar/ortak.py` içindeki `tanzil_yolu`, `tanzil_yukle` ve yalnız Tanzil metni için gereken `arapca_sade`, `besmeleyi_ayir` (quran.ai metninde 1. ayete besmele eklenmez); kaynakçadaki `tanzil` girdisi (yerine `quran_ai`); kartlarda, şablonda, şemada ve belgelerde Tanzil'e yapılan atıflar. Ayetlerin Arapça metninin tek kaynağı quran.ai'dır (`fetch_quran`, `ar-uthmani-hafs`; önbellek `kaynaklar/kuran-metni.yaml`, K-017). Ayet taraması Claude oturumunda quran.ai'ın `search_quran` ve `fetch_word_concordance` araçlarıyla yapılır; kalıplar ve vav-ı kasem kuralları `notlar/ayet-derlemesi.md` içinde eksiksiz duruyor. `AYET_SAYILARI` tablosu quran.ai'ın sure bilgisiyle (114 sure, toplam 6236) karşılaştırıldı; fark yok.
+Tanzil metnine bağlı her şey depodan kaldırıldı: Tanzil metnini tarayan `araclar/ayet_tara.py`; `araclar/ortak.py` içindeki `tanzil_yolu`, `tanzil_yukle` ve yalnız Tanzil metni için gereken `arapca_sade`, `besmeleyi_ayir` (quran.ai metninde 1. ayete besmele eklenmez); kaynakçadaki `tanzil` girdisi (yerine `quran_ai`); kartlarda, şablonda, şemada ve belgelerde Tanzil'e yapılan atıflar. Ayetlerin Arapça metninin tek kaynağı quran.ai'dır (`fetch_quran`, `ar-uthmani-hafs`; önbellek `kaynaklar/kuran-metni.yaml`, K-017). Ayet taraması Claude oturumunda quran.ai'ın `search_quran` ve `fetch_word_concordance` araçlarıyla yapılır. `AYET_SAYILARI` tablosu quran.ai'ın sure bilgisiyle (114 sure, toplam 6236) karşılaştırıldı; fark yok.
 Gerekçe: Tek kaynak; Arapça metin her ortamda (kendi bilgisayar, bulut, GitHub) aynı ve kaynağı belli.
 Kim: danışman
 
@@ -173,7 +173,7 @@ Gerekçe: Danışmanın isteği: önce bilim kartları genişletilsin, temel yas
 Kim: danışman
 
 **K-037 · 2026-12-08 · Sistem incelemesi ve ilk iyileştirmeler**
-Sistemin bütünü incelendi; bulgular, öneriler ve karar bekleyen konular `notlar/sistem-incelemesi.md` dosyasında. Hemen yapılanlar: (1) Kanıtı ancak ekip yorumuna dayanak olabilen keşif yöntemleri (ortak kavram, metin benzerliği) yalnız metinle ya da tefsirle kurulabilen türleri (`anlatir`) artık önermiyor; aday tablosu bir türün ekip yorumuyla kurulup kurulamayacağını `kuran_izinli`yi de okuyarak gösteriyor (`ekip_yorumu_olur`). Bu, "canlılar" kavramından doğan 16 anlamsız ayet → mucize adayını kaldırdı. (2) `dogrula.py` görseli olmayan yasa kartını ve kartı olmayan görseli uyarıyor (K-030'un denetimi); GitHub görsellerin JavaScript sözdizimini her istekte sınıyor. (3) Maxwell denklemlerinin canlı görseli yazıldı. (4) Sitede **Durum** sayfası (`durum.html`): kart ve bağlantı sayıları, tekrar eden doğrulama işleri, hakem bekleyen bağlantılar, eksikler; kart sayıları için tek kaynak. (5) Mobil düzeltmeler: Manevi'de taşma; Maddi'de dar ekranda önce içerik; canlı görsellerde tuvale sığmayan yazı küçülür.
+Sistemin bütünü incelendi; kararı bekleyen konular `notlar/faz-2-hazirlik.md` içinde (K-075). Hemen yapılanlar: (1) Kanıtı ancak ekip yorumuna dayanak olabilen keşif yöntemleri (ortak kavram, metin benzerliği) yalnız metinle ya da tefsirle kurulabilen türleri (`anlatir`) artık önermiyor; aday tablosu bir türün ekip yorumuyla kurulup kurulamayacağını `kuran_izinli`yi de okuyarak gösteriyor (`ekip_yorumu_olur`). Bu, "canlılar" kavramından doğan 16 anlamsız ayet → mucize adayını kaldırdı. (2) `dogrula.py` görseli olmayan yasa kartını ve kartı olmayan görseli uyarıyor (K-030'un denetimi); GitHub görsellerin JavaScript sözdizimini her istekte sınıyor. (3) Maxwell denklemlerinin canlı görseli yazıldı. (4) Sitede **Durum** sayfası (`durum.html`): kart ve bağlantı sayıları, tekrar eden doğrulama işleri, hakem bekleyen bağlantılar, eksikler; kart sayıları için tek kaynak. (5) Mobil düzeltmeler: Manevi'de taşma; Maddi'de dar ekranda önce içerik; canlı görsellerde tuvale sığmayan yazı küçülür.
 Gerekçe: Danışmanın isteği: sistemin tasarımsal ve organizasyonel eksikleri çıkarılsın, rapora dayanarak iyileştirmeler başlatılsın. Karar gerektiren öneriler (şema, süreç, iş bölümü) ayrıca soruldu.
 Kim: danışman (Claude ile)
 
@@ -342,7 +342,7 @@ Risale kanadının asıl kaydı bölüm başına bir **çizge** olur: bölümün
 4. **Olgu Faz 2'nin kapısıdır.** Olgu düğümü metnin vurguladığı özelliği (`ozellik`, K-051) ve varsa olgu sözlüğündeki kimliği (`olgu`) taşır; yasaya bağ olgu düğümünden kurulacak. Hâşiyeler de okunur: Onuncu Söz'de rızık, şefkat, diken, elma ve harâret olguları hâşiyelerden geldi.
 5. **Gösterim:** `duzen` yalnız gösterimi seçer: `sutunlar` (yan yana kollar), `secmeli` (iki katlı: düğmeyle açılan kapılar), `akis` (yatay akış; `konum: alt` olanlar altta), `karsilastirma` (aynı olgunun nazarlara göre okunuşu; İkinci Söz), `ic` (kutunun içinde satırlar). `karsilik` bir düğümün metindeki karşılığını ve eşlemeyi kimin kurduğunu tutar (Onuncu Söz'de Sûret 5 ve 12 metnin kendisi, 7, 9, 10 hâşiye, ötekiler ekip); sitede yalnız ad görünür.
 6. **Çalışma düzeni:** bölüm baştan sona okunur; çizge önce danışmana gösterilir, onaydan sonra dosyaya yazılır; bütün kimlikler eklentiyle denetlenir (ilk üç çizgede 220 kimlik, hepsi bulundu).
-Doğrulayıcı: şema; dosya adı = kimlik; düğüm kimlikleri tekil; üst, girdi, grup, nazar ve olgu tanımlı; ağaçta döngü yok; bütün cümle kimlikleri çizgenin bölümünde; maksat ifadesi anış sözünü içerir. Veritabanı ve site: K-073. Sayfa bölümün e-Risale adresine bağlanır (`kaynaklar/erisale-adresleri.yaml`; Onuncu Söz'ün adresi henüz denetlenemedi).
+Doğrulayıcı: şema; dosya adı = kimlik; düğüm kimlikleri tekil; üst, girdi, grup, nazar ve olgu tanımlı; ağaçta döngü yok; bütün cümle kimlikleri çizgenin bölümünde; maksat ifadesi anış sözünü içerir. Veritabanı ve site: K-073.
 Gerekçe: Danışmanın gözlemi: öz mana dağılmamalı; tekrar ve gereksiz büyüme güzelliği kaybettirir. Metnin kendi düzeniyle çizilen çizge sezgisel algıyı daha iyi kuruyor ("Çizge hakika olmuş"). Faz 2'de olgu düğümlerinden yasalara bağ kurulacak.
 Kim: danışman (karar, okuma ölçüleri, üç çizgenin onayı), okuma ve uygulama Claude
 
@@ -358,5 +358,10 @@ Kim: danışman (karar), uygulama Claude
 Sözler'in çizgeleri tamamlandı (33 Söz, Onuncu Söz'ün Zeyli, Birinci Söz'ün Lem'a kısmı). K-073'te kararlaştırıldığı gibi Risale-i Nur'un çizgelerden önceki kart sistemi bütünüyle kaldırıldı: kart dosyaları, şeması, şablonu, doğrulayıcı, veritabanı, site, slayt ve test kodları, olgu sözlüğündeki `yerler` alanı, notlardaki kayıtları. Kart türleri artık yasa, ayet ve hadistir. Yalnız o karttan kurulabilen iki bağlantı türü (`temsil_olarak_kullanir`, `tefsir_eder`) de kalktı; çizgeden kurulacak bağların türü Faz 2'de kararlaştırılır. Bu günlükte yalnız o kartlara ait kayıtlar silindi (K-032, K-035, K-045, K-065, K-066, K-071), ötekilerin kart kısımları çıkarıldı; numaralar yeniden kullanılmaz. Çizgeleme Sözler'le sınırlıdır: başka kitaba (Mektubat, Lem'alar…) geçilmez.
 Gerekçe: Danışmanın isteği: Risale-i Nur'un tek kaydı çizge olsun, eski yapıdan iz kalmasın.
 Kim: danışman (karar), uygulama Claude
+
+**K-075 · 2026-12-25 · Yapı denetimi: gereksiz dosyalar kaldırıldı, Faz 2 hazırlığı ölçüldü**
+Kaldırılanlar: (1) `notlar/ayet-derlemesi.md` (kalıp taraması K-069 ile bırakılmıştı; kalan kurallar K-012'de). (2) `notlar/sistem-incelemesi.md` (2026-12-08 tarihli; kararı bekleyen maddeleri `notlar/faz-2-hazirlik.md`'ye taşındı). (3) `baglantilar/pilot-mr.yaml` (pilot bitti; alanlar arası bütün bağlantılar `kopruler.yaml`'da). (4) `kaynaklar/erisale-adresleri.yaml` ve kodu (hiçbir sayfa kullanmıyordu). (5) `sablonlar/ana-sayfa.html` (slaytlardan siteye dönüş düğmesi; slaytlar K-030'dan beri sitede değil). (6) Kuran metni ve meal önbelleğinde kartı kalmayan 34 ayet. (7) Kullanılmayan kod ve stiller. Silinen notların son hâli `edc5a87` commit'inde duruyor. Faz 2 hazırlık denetimi, eksikler ve karar bekleyenler `notlar/faz-2-hazirlik.md` içinde.
+Gerekçe: Danışmanın isteği: yapı denetlensin, gereksiz dosyalar silinsin, sonraki faza hazırlık yeniden kontrol edilsin.
+Kim: danışman (istek), uygulama Claude
 
 <!-- Yeni kayıtları buraya ekleyin -->
