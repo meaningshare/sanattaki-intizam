@@ -17,9 +17,7 @@ karar bekleyenleri toplar. Sayıların güncel hâli Durum sayfasındadır.
 **1. Olgu düğümleri tamam.** 336 olgu düğümünün hepsi sözlükteki bir olguya bağlı ve özelliği yazılı. Onuncu Söz'de âsi
 kavimlere gelen azaplar (`h2-o7`), metin tabiî bir hâdise anmadığı için danışman kararıyla `sahit` oldu.
 
-**2. Onuncu Söz'de isimler yalnız kapı düzeyinde.** Öteki çizgelerde metnin gövdesindeki isimler de düğümlerde yazılı;
-Onuncu Söz'de kapıların unvanındaki isimler var, gövdede anılanlar (ör. Dokuzuncu Hakikat'in başındaki Kadîr-i Rahîm,
-Alîm-i Hakîm) yok.
+**2. İsim ve ayetler tamam.** Onuncu Söz'ün gövdesinde anılan isimler ve ayetler de düğümlere yazıldı.
 
 **3. Onay.** 35 çizgenin hepsi taslak.
 
@@ -69,9 +67,8 @@ Einstein difüzyon bağıntısı. Kudret sırlarının temsilleri için kaldıra
 
 ## Önerilen sıra
 
-1. Manevi kanatta kalan 2: Onuncu Söz'ün gövdesindeki isimler tamamlanır (öneri sohbette, danışman onayından sonra dosyaya).
-2. Çizgelerin danışman okuması ve onayı.
-3. Bilim kanadı: yukarıdaki yedi yasa kartı (öğrenci).
-4. Kararlar 1–3, ardından şema ve araçlar.
-5. İlk bağlar yasası hazır olgulardan: `notlar/baglanti-onerileri.md` A. Küçük bir grup iki kişiyle gözden geçirilir, usul
+1. Çizgelerin danışman okuması ve onayı.
+2. Bilim kanadı: yukarıdaki yedi yasa kartı (öğrenci).
+3. Kararlar 1–3, ardından şema ve araçlar.
+4. İlk bağlar yasası hazır olgulardan: `notlar/baglanti-onerileri.md` A. Küçük bir grup iki kişiyle gözden geçirilir, usul
    oturunca genişletilir.

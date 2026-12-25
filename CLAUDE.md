@@ -160,7 +160,6 @@ Sayılar ve tam listeler Durum sayfasındadır; bu bölümde yalnız sıradaki i
 
 **Faz 1 (şimdi): önce manevi kanat.** Sözler'in 35 çizgesi tamam (33 Söz, Onuncu Söz'ün Zeyli, Birinci Söz'ün Lem'a kısmı: `cizge.sozler.01-makam-02`); kayıt `notlar/risale-taramasi.md`. Kalanlar:
 
-- Onuncu Söz'ün çizgesi: gövdede anılan isimler düğümlerde yok. Öneri önce sohbette, danışman onayından sonra dosyaya.
 - Çizgelerin danışman okuması ve onayı (hepsi taslak).
 
 **Sonra bilim kanadı.** 19 yasa kartı var (6'sı MR pilotu, 13'ünü danışman açtı; öğrenci gözden geçirecek). En çok olguyu karşılayacak yedi yeni kart ve MR listesinde kalanlar (süperiletkenlik, Biot-Savart, Fourier dönüşümü, Nyquist-Shannon, Fick ve Einstein bağıntısı): `notlar/faz-2-hazirlik.md`.

@@ -102,6 +102,7 @@ esmalar:
   - {id: safi, ad: "Şâfî", yazimlar: ["Şâfi"]}
   - {id: samed, ad: "Samed"}
   - {id: sani, ad: "Sâni'"}
+  - {id: sefik, ad: "Şefîk"}
   - {id: semi, ad: "Semî'"}
   - {id: tevvab, ad: "Tevvâb"}
   - {id: vacib-ul-vucud, ad: "Vâcibü'l-Vücûd"}
