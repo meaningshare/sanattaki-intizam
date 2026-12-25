@@ -16,7 +16,7 @@ nazarlar:
   - {id: misal, ad: "Misal", metin_id: sozler/13/makam-02/mesele-06/c003}
   - {id: kainat, ad: "Kâinatta", metin_id: sozler/13/makam-02/mesele-06/c003}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "İsrâ 82, Yâsîn 69",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["İsrâ 82", "Yâsîn 69"],
      etiket: "Kur'an'dan mü'minlere şifa ve rahmet olanı indiririz; Peygamber'e şiir öğretilmedi, O'na yakışmaz da", metin_id: sozler/13/makam-01/c002..c003}
 
   # Birinci Makam
@@ -39,10 +39,10 @@ dugumler:
      etiket: "Gökteki yıldızlar gibi: düzensiz görünür, her biri kayıt altına girmeyip ötekilere bakan bir merkez olur; düzensizlik içinde tam düzen", metin_id: sozler/13/makam-01/c019..c021}
   - {id: m1-hayal, ust: m1-siir, tur: hakikat,
      etiket: "Şiir küçük hakikatleri büyük hayallerle süsler; Kur'an'ın hakikatleri öyle büyüktür ki en büyük hayal yanında küçük kalır: göğün dürülmesi, gecenin gündüzü kovalaması, bir sayha ile herkesin toplanması",
-     ayet: "Yâsîn 69, Enbiyâ 104, A'râf 54, Yâsîn 53", metin_id: sozler/13/makam-01/c022..c025}
+     ayet: ["Yâsîn 69", "Enbiyâ 104", "A'râf 54", "Yâsîn 53"], metin_id: sozler/13/makam-01/c022..c025}
   - {id: m1-tesbih, ust: m1, tur: hakikat, olgu: yildizlar, ozellik: "karanlık gökte câmid ateş parçaları tesbih kelimelerine döner",
      etiket: "Cahiliyet karanlığında 'yusebbihu' sesiyle ölü ya da uyur sanılan mevcudat dirilip zikreder: gökyüzü bir ağız, yıldızlar hikmetli kelimeler, yer bir baş, kara ve deniz birer dil, bitki ve hayvan tesbih kelimeleri olur",
-     ayet: "Cum'a 1, İsrâ 44", metin_id: sozler/13/makam-01/c026..c030}
+     ayet: ["Cum'a 1", "İsrâ 44"], metin_id: sozler/13/makam-01/c026..c030}
   - {id: m1-agac, ust: m1, tur: temsil, olgu: uzuvlarin-tenasubu, ozellik: "ağacın her parçası bütünün mahiyetine göre şekil alır",
      etiket: "Gayb perdesi altında gizli, yüksek ve yayılmış bir ağaç: dalı, yaprağı, meyvesi arasında tenasüp lazım; görünmeyen bu ağacın her uzvunu uygun resmeden, onu gaybı bilen bir nazarla görmüştür",
      metin_id: sozler/13/makam-01/c031..c036}
@@ -51,10 +51,10 @@ dugumler:
      metin_id: sozler/13/makam-01/c037}
   - {id: m1-tuba, ust: m1-agac, tur: cozum,
      etiket: "Ezelden ebede uzanan nurânî bir Tûbâ ağacı gibi isimleri, sıfatları ve fiilleri de, kalple kişi arasına girmekten göklerin dürülmesine kadar, öyle tenasüple anlatır ki ehl-i keşif 'Sübhânallah' der",
-     ayet: "Nahl 60, Enfâl 24, En'âm 95, Âl-i İmrân 6, Zümer 67, A'râf 54, Ra'd 2", metin_id: sozler/13/makam-01/c038..c040}
+     ayet: ["Nahl 60", "Enfâl 24", "En'âm 95", "Âl-i İmrân 6", "Zümer 67", "A'râf 54", "Ra'd 2"], metin_id: sozler/13/makam-01/c038..c040}
   - {id: m1-iman, ust: m1-agac, tur: cozum, etiket: "Îmânın altı rüknü ve İslâm'ın beş rüknü en ince dallarına kadar tenasüple anlatılır; İslâm şeriatının intizamı buna şahittir",
      metin_id: sozler/13/makam-01/c041..c042}
-  - {id: m1-netice, ust: m1, tur: netice, ayet: "Kehf 1",
+  - {id: m1-netice, ust: m1, tur: netice, ayet: ["Kehf 1"],
      etiket: "Kur'an'ın beyanı bir ümmînin cüz'î ilmine dayanamaz; her şeyi birden gören, ezel ve ebed arasındaki bütün hakikatleri bir anda müşahede eden bir Zât'ın kelâmıdır",
      metin_id: sozler/13/makam-01/c043..c046}
 
@@ -152,7 +152,7 @@ dugumler:
      metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-02/c001..c018}
   - {id: hu-3, ust: hu, tur: hakikat, etiket: "Üçüncü Nokta", alt: "Mahpuslara şefkatle yardım edip rızıklarını vermek, gardiyanların ve çalışanların defterine sadaka olarak yazılır; şartı farz namaz ve minnetsiz, sevinçle yardım",
      metin_id: sozler/13/makam-02/hasiye/hapis-musibetine-dusenlere-ve-oradaki/nokta-03/c001..c006}
-  - {id: sulh, ust: mahpus, tur: hakikat, duzen: ic, ayet: "İsrâ 44", etiket: "Dünya ve âhiret azabından kurtaracak bir hakikat: hakikat ve maslahat sulhtur",
+  - {id: sulh, ust: mahpus, tur: hakikat, duzen: ic, ayet: ["İsrâ 44"], etiket: "Dünya ve âhiret azabından kurtaracak bir hakikat: hakikat ve maslahat sulhtur",
      metin_id: [sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c002..c006, sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c012]}
   - {id: su-1, ust: sulh, tur: hakikat, etiket: "Bir dakikalık intikamla işlenen katl milyonlarca dakika kalp sıkıntısı ve hapis azabı çektirir; maktulün yakınları da intikam endişesiyle hayatın lezzetini kaybeder",
      metin_id: sozler/13/makam-02/hasiye/hakikat-ve-maslahat-sulhtur/c007..c010}
@@ -205,18 +205,18 @@ dugumler:
      okunuslar: [{nazar: misal, etiket: "Bir satırında bir kitap, her kelimesinde bir sûre yazılmış harika bir kitap, kâtibini ve müellifini tanıttırır", metin_id: sozler/13/makam-02/mesele-06/c019..c020},
                  {nazar: kainat, etiket: "Tek sahifesi yeryüzü, tek forması bahar olan kâinat kitabında üç yüz bin bitki ve hayvan taifesi birbiri içinde hatasız yazılır; ağaçta bir kaside, çekirdekte bir kitabın fihristi: Nakkaş'ını, Kâtib'ini tanıttırır",
                   metin_id: sozler/13/makam-02/mesele-06/c021}]}
-  - {id: f-netice, ust: fen, tur: netice, ayet: "Ra'd 16, Hadîd 4",
+  - {id: f-netice, ust: fen, tur: netice, ayet: ["Ra'd 16", "Hadîd 4"],
      etiket: "Yüzlerce fennin her biri kendi ölçüsü ve aynasıyla kâinatın Hâlık-ı Zülcelâl'ini isimleriyle bildirir; Kur'an bu vahdaniyet bürhanını ders vermek için 'göklerin ve yerin Rabbi', 'gökleri ve yeri yarattı' âyetlerini çok tekrar eder",
      esma: [Hâlık, Celîl, Rab], metin_id: sozler/13/makam-02/mesele-06/c022..c023}
   - {id: f-intisab, ust: fen, tur: hakikat, olgu: olum, ozellik: "ecelin idam ilanı terhis tezkeresine döner",
      etiket: "Gençler kabul edip şükretti. Binlerce elemle müteellim, âciz ve fakir, zeval tokatları yiyen insan îmân ve ubûdiyetle Kadîr ve Rahîm bir Pâdişah'a intisap edip ecelin idam ilanını terhis tezkeresine çevirse ne kadar iftihar eder",
      esma: [Kadîr, Rahîm], metin_id: sozler/13/makam-02/mesele-06/c024..c027}
-  - {id: f-mahpus, ust: fen, tur: netice, ayet: "Bakara 32",
+  - {id: f-mahpus, ust: fen, tur: netice, ayet: ["Bakara 32"],
      etiket: "O'nu tanıyan zindanda da bahtiyar, unutan sarayda da zindandadır: bir mazlum idam olunurken 'ben terhisle saadete gidiyorum, sizi ebedî idama mahkûm görüyorum' deyip kelime-i tevhidle ruhunu teslim eder",
      metin_id: sozler/13/makam-02/mesele-06/c028..c033}
 
   # Hüve Nüktesi
-  - {id: huve, ust: kok, tur: hakikat, kisa: "Hüve Nüktesi", ayet: "İsrâ 44, Âl-i İmrân 18, Tevbe 129, Hûd 14, İhlâs 1",
+  - {id: huve, ust: kok, tur: hakikat, kisa: "Hüve Nüktesi", ayet: ["İsrâ 44", "Âl-i İmrân 18", "Tevbe 129", "Hûd 14", "İhlâs 1"],
      etiket: "'Hû' lafzında, hava sahifesinin mütalaasında görünen bir tevhid nüktesi: îmân yolu son derece kolay, şirk ve dalâlet yolu binlerce muhal",
      metin_id: sozler/13/makam-02/huve-nuktesi/c002..c037}
   - {id: hv-giris, ust: huve, tur: hakikat, etiket: "Îmân yolu vücub derecesinde kolay, şirk ve dalâlet yolu binlerce muhaldir", metin_id: sozler/13/makam-02/huve-nuktesi/c002..c006}

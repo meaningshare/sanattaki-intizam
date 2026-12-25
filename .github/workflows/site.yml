@@ -2,12 +2,9 @@ name: Site
 
 # Veritabanını ve web sitesini derler, GitHub Pages'te yayınlar (K-020, K-021, K-028, K-030).
 #   * main'e her birleştirmede ve elle ("Run workflow"): derlenir ve yayınlanır.
-#     Ana sayfa: https://meaningshare.github.io/sanattaki-intizam/  (manevi.html, maddi/, harita.html,
-#     adaylar.html, veritabani.html, nizam.db)
+#     https://meaningshare.github.io/sanattaki-intizam/
 #   * Birleştirme isteklerinde: yalnız derlenir (yayınlanmaz); sonuç "site" dosyası olarak indirilebilir.
 # Slaytlar siteye konmaz (K-030); gerekince yerelde slayt_uret.py ve Quarto ile üretilir.
-# Arapça metin kaynaklar/kuran-metni.yaml önbelleğinden gelir (K-017); Tanzil'in tam metni korpus
-# kaydından indirilir (K-022) ve önbellek onunla karşılaştırılır.
 
 on:
   push:
@@ -38,24 +35,13 @@ jobs:
       - name: Python paketleri
         run: pip install -r requirements.txt
 
-      - name: Kartları denetle
+      - name: Çizgeleri ve kartları denetle
         run: python araclar/dogrula.py
 
-      # Korpuslar (kaynaklar/korpuslar.yaml) kayıt değişmedikçe önbellekten gelir;
-      # tanzil.net her derlemede yeniden yorulmaz.
-      - name: Korpus önbelleği
-        uses: actions/cache@v4
-        with:
-          path: veri/korpus
-          key: korpus-${{ hashFiles('kaynaklar/korpuslar.yaml') }}
-
-      - name: Korpusları indir ve doğrula
-        run: python araclar/korpus_indir.py --yayin
-
       - name: Veritabanını derle
-        run: python araclar/vt_derle.py --tam --yayin
+        run: python araclar/vt_derle.py
 
-      - name: Web sitesini üret (ana sayfa, katalog, bilim, harita, adaylar, veritabanı)
+      - name: Web sitesini üret
         run: python araclar/site_uret.py
 
       # Birleştirme isteği: indirilebilir önizleme
@@ -86,7 +72,7 @@ jobs:
       - name: Özet
         run: |
           {
-            echo "## Slaytlar yayında"
+            echo "## Site yayında"
             echo
             echo "${{ steps.yayin.outputs.page_url }}"
           } >> "$GITHUB_STEP_SUMMARY"

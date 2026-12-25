@@ -13,7 +13,7 @@ maksad:
   - {maksad: hasir, ifade: "haşir ve kıyâmet gayet sehl", metin_id: sozler/16/sua-02/c032, dugum: s2-netice}
   - {maksad: namaz, ifade: "namazın hakikati", metin_id: sozler/16/sua-04/c002, dugum: s4-namaz}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Yâsîn 82-83",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Yâsîn 82-83"],
      etiket: "Bir şeyi dilediğinde O'nun işi yalnız 'Ol' demektir, o da oluverir; her şeyin melekûtu elinde olan Zât münezzehtir: bu âyetin nurundan dört şuâ, kör nefse basiret vermek için",
      metin_id: sozler/16/c002..c003}
 
@@ -43,7 +43,7 @@ dugumler:
 
   # İkinci Şuâ
   - {id: s2, ust: kok, tur: hakikat, kisa: "Bir emirle", etiket: "İkinci Şuâ: hem bir emirle hem san'atla", metin_id: sozler/16/sua-02/c001..c035}
-  - {id: s2-soru, ust: s2, tur: soru, ayet: "Yâsîn 82, Yâsîn 53, Neml 88, Secde 7",
+  - {id: s2-soru, ust: s2, tur: soru, ayet: ["Yâsîn 82", "Yâsîn 53", "Neml 88", "Secde 7"],
      etiket: "Bir kısım âyetler eşyanın sırf bir emirle ve birden var olduğunu, bir kısmı ilim içinde büyük kudretle, hikmet içinde ince san'atla tedricen olduğunu gösteriyor; nasıl uzlaşır?",
      metin_id: sozler/16/sua-02/c001..c003}
   - {id: s2-cevap, ust: s2, tur: hakikat, duzen: sutunlar,
@@ -64,22 +64,22 @@ dugumler:
   - {id: c-bahar, ust: s2-cozum, tur: olgu, olgu: [baharda-canlanma, mevsimler], ozellik: "her baharda her ağaca taze bir çarşaf ve yıldız gibi meyveler",
      etiket: "Mevsim mevsim her bağda taze mucizeler: yeni bir hikmet kitabı, taze bir rahmet mutfağı; her baharda her ağaca ipek gibi bir çarşaf giydirir, inci gibi süsler, yıldız gibi rahmet hediyeleriyle ellerini doldurur",
      metin_id: sozler/16/sua-02/c022..c028}
-  - {id: s2-netice, ust: s2, tur: netice, ayet: "Yâsîn 82, Nahl 77", esma: [Kadîr, Hakîm, Basîr, Alîm, Celîl],
+  - {id: s2-netice, ust: s2, tur: netice, ayet: ["Yâsîn 82", "Nahl 77"], esma: [Kadîr, Hakîm, Basîr, Alîm, Celîl],
      etiket: "Zaman ipine takılı gezici âlemleri tam intizamla değiştiren Zât elbette Kadîr, Hakîm, Basîr, Alîm'dir; tesadüf karışamaz. 'Ol der, olur' ve 'kıyamet göz açıp kapayıncaya kadar' diyerek kudretini ve haşrin O'na kolaylığını ilan eder: eşya emrine musahhar, mübaşeretsiz yarattığı için sırf bir emirle iş görür",
      metin_id: sozler/16/sua-02/c029..c033}
 
   # Üçüncü Şuâ
   - {id: s3, ust: kok, tur: hakikat, kisa: "Yakınlık ve uzaklık", etiket: "Üçüncü Şuâ: O bize yakın, biz O'ndan uzak", metin_id: sozler/16/sua-03/c001..c031}
-  - {id: s3-soru, ust: s3, tur: soru, ayet: "Yâsîn 83, Hûd 56, Kâf 16, Meâric 4",
+  - {id: s3-soru, ust: s3, tur: soru, ayet: ["Yâsîn 83", "Hûd 56", "Kâf 16", "Meâric 4"],
      etiket: "Bir kısım âyetler nihayet yakınlığı gösterir, şahdamarından yakınız der; bir kısmı ve hadisteki yetmiş bin perde ve mi'rac nihayet uzaklığımızı gösterir: bu derin sırrı anlamaya yaklaştıran bir izah",
      metin_id: sozler/16/sua-03/c001..c005}
   - {id: s3-gunes, ust: s3, tur: olgu, olgu: [gunes, gunesin-aksi, isigin-renkleri], ozellik: "yalnız akisleri, renkleri ve şualarıyla görüşülür", esma: [Celîl, Cemîl, Vâcibü'l-Vücûd, Mûcid],
      etiket: "Güneş kayıtsız nuruyla sana göz bebeğinden yakın, sen ondan uzaksın: yalnız akisleriyle, renk ve şualarıyla görüşebilirsin; zatıyla görüşmek için yer kadar büyüyüp hava gibi yayılıp ay kadar yükselmek gerekir. Öyle de O Celîl-i Pür-kemâl, Cemîl-i Bî-misâl, Vâcibü'l-Vücûd sana senden yakın, sen O'ndan nihayetsiz uzaksın",
      metin_id: sozler/16/sua-03/c006..c013}
-  - {id: s3-kumandan, ust: s3, tur: temsil, ayet: "Nahl 60",
+  - {id: s3-kumandan, ust: s3, tur: temsil, ayet: ["Nahl 60"],
      etiket: "Pâdişahın 'Kumandan' ismi seraskerlikten onbaşılığa iç içe dairelerde görünür; nefer onbaşıdaki cüz'î cilveyle temas eder, asıl ismiyle görüşmek için seraskerliğe çıkmalı. Pâdişah ismiyle, kanunuyla, ilmiyle, telefonuyla nefere yakın; nefer binlerce mertebe ötede. Bazen merhamet edip bir neferi huzuruna alır",
      metin_id: sozler/16/sua-03/c014..c022}
-  - {id: s3-cozum, ust: s3-kumandan, tur: cozum, olgu: [gunes, yildizlar], ozellik: "emir neferi gibi musahhar güneşler ve yıldızlar", ayet: "Bakara 117", esma: [Hâlık, Celîl],
+  - {id: s3-cozum, ust: s3-kumandan, tur: cozum, olgu: [gunes, yildizlar], ozellik: "emir neferi gibi musahhar güneşler ve yıldızlar", ayet: ["Bakara 117"], esma: [Hâlık, Celîl],
      etiket: "Öyle de 'Ol' emrine malik, güneşler ve yıldızlar emir neferi olan Zât her şeye yakın, her şey O'ndan uzak: perdesiz huzura girmek için yetmiş bin perdeden geçmek gerekir. Hâlık ismiyle yanaşmak isteyen 'senin', 'bütün insanların', 'bütün canlıların', 'bütün mevcudatın Hâlık'ı' unvanlarından geçmeli; yoksa gölgede kalır",
      metin_id: sozler/16/sua-03/c023..c026}
   - {id: s3-ihtar, ust: s3, tur: hakikat, baslik: "İhtar", esma: [Kadîr, Rab],
@@ -88,7 +88,7 @@ dugumler:
 
   # Dördüncü Şuâ
   - {id: s4, ust: kok, tur: hakikat, kisa: "Namaz ve Hac", etiket: "Dördüncü Şuâ: bir nev'i mi'rac olan namaz", metin_id: sozler/16/sua-04/c001..c020}
-  - {id: s4-namaz, ust: s4, tur: hakikat, ayet: "Fâtiha 5", esma: [Celîl, Cemîl],
+  - {id: s4-namaz, ust: s4, tur: hakikat, ayet: ["Fâtiha 5"], esma: [Celîl, Cemîl],
      etiket: "Namazın hakikati, temsildeki neferin lütufla huzura alınması gibi, rahmetle Ma'bûd-u Cemîl'in huzuruna kabuldür: 'Allâhu Ekber' deyip iki cihandan geçmek, küllî bir ubûdiyet mertebesine çıkıp 'yalnız Sana kulluk ederiz' hitabına mazhar olmak; her tekbir bir mi'rac basamağı",
      metin_id: sozler/16/sua-04/c001..c006}
   - {id: s4-hac, ust: s4, tur: hakikat, esma: [Rab, Allah],
@@ -96,7 +96,7 @@ dugumler:
      metin_id: sozler/16/sua-04/c007..c012}
   - {id: s4-sear, ust: s4, tur: netice, etiket: "Bu mana bayram, yağmur, husuf ve küsuf namazlarında ve cemaatle kılınan namazda da bulunur: şeâir-i İslâmiye'nin, sünnet de olsa, ehemmiyeti bu sırdandır",
      metin_id: sozler/16/sua-04/c013..c014}
-  - {id: s4-dua, ust: s4, tur: vazife, ayet: "Yâsîn 83, Bakara 32, Bakara 286, Âl-i İmrân 8", etiket: "Tesbih, tenzih, istiğfar duaları ve salavat",
+  - {id: s4-dua, ust: s4, tur: vazife, ayet: ["Yâsîn 83", "Bakara 32", "Bakara 286", "Âl-i İmrân 8"], etiket: "Tesbih, tenzih, istiğfar duaları ve salavat",
      metin_id: sozler/16/sua-04/c015..c020}
 
   # Küçük Bir Zeyl

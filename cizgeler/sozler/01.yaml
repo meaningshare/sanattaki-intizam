@@ -19,6 +19,7 @@ dugumler:
     etiket: "Bismillâh her hayrın başıdır"
     alt: "İslâm nişanı; bütün mevcûdâtın lisân-ı hâl ile virdi"
     duzen: sutunlar
+    ayet: ["Fâtiha 1"]
     metin_id: [sozler/1/c012..c013, sozler/1/c015]
 
   # Kol 1: tükenmez kuvvet, bitmez bereket
@@ -44,15 +45,15 @@ dugumler:
   - {id: o-tohum, ust: mevcudat, tur: olgu, grup: gucunu-asan, olgu: tohumun-agaci-tasimasi,
      etiket: "Zerre gibi tohum ve çekirdek koca ağacı taşır", ozellik: "kendinden büyük yükü kaldırır", metin_id: sozler/1/c049}
   - {id: o-kok, ust: mevcudat, tur: olgu, grup: gucunu-asan, olgu: koklerin-tasi-delmesi,
-     etiket: "İpek gibi kök sert taşı deler, yer altında yemiş verir", ozellik: "yumuşak olan serte galebe eder",
-     esma: [Allah, Rahmân], ayet: "Mûsâ'nın asası (Bakara 60)", metin_id: sozler/1/c054..c058}
+     etiket: "İpek gibi kök sert taşı deler, yer altında yemiş verir", ozellik: "Mûsâ'nın asası gibi: yumuşak olan serte galebe eder",
+     esma: [Allah, Rahmân], ayet: ["Bakara 60"], metin_id: sozler/1/c054..c058}
   - {id: o-yaprak, ust: mevcudat, tur: olgu, grup: gucunu-asan, olgu: yapraklarin-yas-kalmasi,
-     etiket: "İnce yaprak harârete karşı aylarca yaş kalır", ozellik: "harârete dayanır",
-     ayet: "İbrahim'in uzuvları (Enbiyâ 69)", metin_id: sozler/1/c056..c059}
+     etiket: "İnce yaprak harârete karşı aylarca yaş kalır", ozellik: "İbrahim'in uzuvları gibi: harârete dayanır",
+     ayet: ["Enbiyâ 69"], metin_id: sozler/1/c056..c059}
   - {id: emir, ust: mevcudat, tur: hakikat, grup: gucunu-asan, etiket: "Salâbet ve harâret de emir altında", metin_id: sozler/1/c056..c058}
-  - {id: o-agac, ust: mevcudat, tur: olgu, grup: nimet,
+  - {id: o-agac, ust: mevcudat, tur: olgu, grup: nimet, olgu: agacin-meyveye-yonelmesi,
      etiket: "Ağaç rahmet hazinesinden meyve sunar", ozellik: "nimeti getirip sunar", metin_id: sozler/1/c050}
-  - {id: o-bostan, ust: mevcudat, tur: olgu, grup: nimet,
+  - {id: o-bostan, ust: mevcudat, tur: olgu, grup: nimet, olgu: topraktan-bitkiler,
      etiket: "Bostan çeşit çeşit yemeği bir arada pişirir", ozellik: "çeşitli gıdayı bir arada hazırlar", metin_id: sozler/1/c051}
   - {id: o-sut, ust: mevcudat, tur: olgu, grup: nimet, olgu: sut,
      etiket: "İnek, deve, koyun, keçi süt çeşmesi olur", ozellik: "en latif gıdayı sunar", esma: [Rezzâk], metin_id: sozler/1/c052..c053}

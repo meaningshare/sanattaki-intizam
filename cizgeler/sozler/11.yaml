@@ -16,7 +16,7 @@ nazarlar:
   - {id: mukabele, ad: "Kulun mukâbelesi", metin_id: sozler/11/c101}
 dugumler:
   - {id: kok, tur: hakikat, etiket: "Âlemin hikmetinin tılsımı, insanın yaratılışının muammâsı ve namazın hakikatinin remizleri bir temsille açılır",
-     ayet: "Şems 1-7", metin_id: sozler/11/c002..c004}
+     ayet: ["Şems 1-7"], metin_id: sozler/11/c002..c004}
 
   # Temsil: sultanın sarayı
   - {id: t, ust: kok, tur: temsil,
@@ -81,7 +81,7 @@ dugumler:
   - {id: h-marifet, ust: hazir, tur: hakikat, etiket: "Mârifet", metin_id: sozler/11/c101..c102,
      okunuslar: [{nazar: tecelli, etiket: "San'atının mucizeleriyle kendini tanıttırır", esma: [Hâlık, Celîl], metin_id: sozler/11/c101},
                  {nazar: mukabele, etiket: "Hayret içinde bir mârifetle: Seni hakkıyla tanıyamadık", metin_id: sozler/11/c101..c102}]}
-  - {id: h-muhabbet, ust: hazir, tur: hakikat, etiket: "Muhabbet", ayet: "Fâtiha 5", metin_id: sozler/11/c103,
+  - {id: h-muhabbet, ust: hazir, tur: hakikat, etiket: "Muhabbet", ayet: ["Fâtiha 5"], metin_id: sozler/11/c103,
      okunuslar: [{nazar: tecelli, etiket: "Rahmetinin güzel meyveleriyle kendini sevdirir", esma: [Rahmân], metin_id: sozler/11/c103},
                  {nazar: mukabele, etiket: "Muhabbet ve aşkla: yalnız Sana kulluk ederiz", metin_id: sozler/11/c103}]}
   - {id: h-sukur, ust: hazir, tur: hakikat, etiket: "Şükür", metin_id: sozler/11/c104..c107,
@@ -90,13 +90,13 @@ dugumler:
   - {id: h-tazim, ust: hazir, tur: hakikat, etiket: "Ta'zîm", metin_id: sozler/11/c108,
      okunuslar: [{nazar: tecelli, etiket: "Değişen mevcudat aynalarında cemâl, celâl, kemâl ve kibriyâsını gösterir", metin_id: sozler/11/c108},
                  {nazar: mukabele, etiket: "Allâhu ekber deyip aczle rükû, muhabbet ve hayretle secde", metin_id: sozler/11/c108}]}
-  - {id: h-dua, ust: hazir, tur: hakikat, etiket: "Duâ", ayet: "Fâtiha 5", metin_id: sozler/11/c109,
+  - {id: h-dua, ust: hazir, tur: hakikat, etiket: "Duâ", ayet: ["Fâtiha 5"], metin_id: sozler/11/c109,
      okunuslar: [{nazar: tecelli, etiket: "Servetinin çokluğunu, rahmetinin genişliğini gösterir", esma: [Ganî], metin_id: sozler/11/c109},
                  {nazar: mukabele, etiket: "Fakr ve ihtiyacını bildirip istemek: yalnız Senden yardım dileriz", metin_id: sozler/11/c109}]}
   - {id: h-istihsan, ust: hazir, tur: hakikat, etiket: "İstihsân", metin_id: sozler/11/c110,
      okunuslar: [{nazar: tecelli, etiket: "San'atının harikalarını sergilerde teşhir eder", esma: [Sâni', Celîl], metin_id: sozler/11/c110},
                  {nazar: mukabele, etiket: "Mâşâallah, bârekallah, âmennâ deyip hayranlıkla herkesi şahit tutmak", metin_id: sozler/11/c110}]}
-  - {id: h-tevhid, ust: hazir, tur: hakikat, etiket: "Tevhid", ayet: "Bakara 285", metin_id: sozler/11/c111,
+  - {id: h-tevhid, ust: hazir, tur: hakikat, etiket: "Tevhid", ayet: ["Bakara 285"], metin_id: sozler/11/c111,
      okunuslar: [{nazar: tecelli, etiket: "Kâinatın her yanında Rubûbiyet saltanatını ilan eder, Vahdâniyet'ini gösterir", esma: [Rab], metin_id: sozler/11/c111},
                  {nazar: mukabele, etiket: "Tevhid ve tasdik: işittik ve itaat ettik", metin_id: sozler/11/c111}]}
   - {id: h-ubudiyet, ust: hazir, tur: hakikat, etiket: "Ubûdiyet", metin_id: sozler/11/c112,
@@ -161,4 +161,4 @@ dugumler:
 
   - {id: vazife, ust: kok, tur: vazife, etiket: "Bize düşen",
      alt: "Bu yüce gayelere yönelmiş, bu hazineleri toplamış hayatı geçici nefis lezzetlerine harcayıp zayi etme; Şems Sûresi'ndeki yemini ve cevabını düşünüp amel et",
-     ayet: "Şems 1-10", metin_id: sozler/11/c175..c178}
+     ayet: ["Şems 1-10"], metin_id: sozler/11/c175..c178}

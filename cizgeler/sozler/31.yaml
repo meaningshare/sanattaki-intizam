@@ -19,7 +19,7 @@ nazarlar:
   - {id: dalalet, ad: "Dalâlet nazarıyla", metin_id: [sozler/31/esas-04/meyve-05/c014, sozler/31/esas-04/meyve-05/temsil-02/c006]}
   - {id: mirac, ad: "Mi'rac'ın getirdiği nurla", metin_id: [sozler/31/esas-04/meyve-05/c015, sozler/31/esas-04/meyve-05/temsil-02/c009]}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "İsrâ 1, Necm 4-18",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["İsrâ 1", "Necm 4-18"],
      etiket: "Mi'rac'ın dört esası: niçin lâzım, hakikati nedir, hikmeti nedir, meyveleri ve faydası nedir. Zeyl: Ay'ın yarılması mucizesi",
      metin_id: [sozler/31/c001..c008, sozler/31/c010..c028, sozler/31/esas-01/c001..c008, sozler/31/esas-01/temsil-01/c001..c007, sozler/31/esas-01/temsil-02/c001..c029, sozler/31/esas-02/c001..c035, sozler/31/esas-02/temsil-02/c001..c135, sozler/31/esas-03/c001..c019, sozler/31/esas-03/temsil-01/c001..c025, sozler/31/esas-03/temsil-02/c001..c092, sozler/31/esas-04/c001..c002, sozler/31/esas-04/meyve-01/c001..c004, sozler/31/esas-04/meyve-02/c001..c015, sozler/31/esas-04/meyve-03/c001..c004, sozler/31/esas-04/meyve-04/c001..c006, sozler/31/esas-04/meyve-05/c001..c016, sozler/31/esas-04/meyve-05/temsil-02/c001..c018, sozler/31/zeyl/c002..c005, sozler/31/zeyl/nokta-01/c001..c009, sozler/31/zeyl/nokta-02/c001..c007, sozler/31/zeyl/nokta-03/c001..c008, sozler/31/zeyl/nokta-04/c001..c009, sozler/31/zeyl/nokta-05/c001..c013, sozler/31/zeyl/nokta-05/c013/h1/c001..c002, sozler/31/zeyl/nokta-05/c014..c030]}
 
@@ -29,7 +29,7 @@ dugumler:
   - {id: a-ihtar, ust: a, tur: not,
      etiket: "İhtar: Mi'rac îmân rükünlerinden sonra gelen bir netice, onların nurundan medet alan bir nurdur; Allah'ı, Peygamber'i, melekleri, gökleri kabul etmeyene doğrudan ispat edilmez, önce o rükünler ispat edilir. Muhatap, Mi'rac'ı uzak görüp vesveseye düşen bir mü'min; ara sıra dinleyen mülhide de dönülür. Başka Sözlerdeki ayrı parçalar burada aslıyla birleştirildi",
      metin_id: sozler/31/c001..c008}
-  - {id: a-zamir, ust: a, tur: hakikat, ayet: "İsrâ 1", duzen: sutunlar,
+  - {id: a-zamir, ust: a, tur: hakikat, ayet: ["İsrâ 1"], duzen: sutunlar,
      etiket: "Kur'an Mescid-i Haram'dan Mescid-i Aksâ'ya yolculuğu anlattıktan sonraki sözüyle Necm sûresinin işaret ettiği Mi'rac'ın sonuna da remzeder. O sözün başındaki zamir Peygamber'e de Cenâb-ı Hakk'a da dönebilir",
      metin_id: sozler/31/c012..c017}
   - {id: a-peygamber, ust: a-zamir, tur: hakikat, etiket: "Peygamber'e dönerse",
@@ -45,7 +45,7 @@ dugumler:
   # Birinci Esâs
   - {id: b, ust: kok, tur: hakikat, kisa: "Niçin lâzım?", etiket: "Birinci Esâs: Mi'rac'ın lüzum sırrı",
      metin_id: [sozler/31/esas-01/c001..c008, sozler/31/esas-01/temsil-01/c001..c007, sozler/31/esas-01/temsil-02/c001..c029]}
-  - {id: b-sual, ust: b, tur: soru, ayet: "Kâf 16",
+  - {id: b-sual, ust: b, tur: soru, ayet: ["Kâf 16"],
      etiket: "Cenâb-ı Hak her şeye her şeyden yakın, cisimden ve mekândan münezzeh; her velî kalbinde O'nunla görüşebilir. Velâyet-i Ahmediye (asm) her velînin kalbinde eriştiği münâcâta niçin Mi'rac gibi uzun bir yolculuktan sonra erişiyor? (Cevap Onikinci Söz'ün iki temsiliyle)",
      metin_id: sozler/31/esas-01/c001..c008}
   - {id: b-sultan, ust: b, tur: temsil, duzen: sutunlar, etiket: "Bir sultanın iki çeşit konuşması, iki tarz iltifatı var",
@@ -54,7 +54,7 @@ dugumler:
      metin_id: sozler/31/esas-01/temsil-01/c003}
   - {id: b-ferman, ust: b-sultan, tur: temsil, baslik: "Küllî ve umumi", etiket: "Büyük saltanat ve halifelik namıyla, emirlerini her yana duyurmak için bir elçisiyle, haşmetini gösteren yüce bir fermanla konuşmak",
      metin_id: sozler/31/esas-01/temsil-01/c004}
-  - {id: b-sultan-c, ust: b, tur: cozum, ayet: "Nahl 60", esma: [Hàlık, Mâlikü'l-Mülk ve'l-Melekût, Hâkim-i Ezel ve Ebed, Rab],
+  - {id: b-sultan-c, ust: b, tur: cozum, ayet: ["Nahl 60"], esma: [Hàlık, Mâlikü'l-Mülk ve'l-Melekût, Hâkim-i Ezel ve Ebed, Rab],
      etiket: "Kâinatın Hàlık'ının da biri cüzî ve has, biri küllî ve umumi iki tarz konuşması var. Mi'rac, velâyet-i Ahmediye'nin bütün velâyetler üstünde bir külliyetle görünmesidir: bütün kâinatın Rabbi ismiyle, bütün varlıkların Hàlık'ı unvanıyla sohbete ve münâcâta erişmek",
      metin_id: sozler/31/esas-01/temsil-01/c005..c007}
   - {id: b-ayna, ust: b, tur: temsil, duzen: sutunlar, etiket: "İki adamın güneşle görüşmesi",
@@ -161,7 +161,7 @@ dugumler:
   - {id: e2-kat, ust: e2, tur: hakikat, baslik: "Gökler çok",
      etiket: "Yüce âlemde ayrı düzenler, ayrı hükümler görünür; öyleyse kaynakları olan gökler de ayrı ayrı. İnsanda cisimden başka akıl, kalp, ruh, hayal, hafıza bulunduğu gibi büyük insan olan âlemde de cismanî âlemden başka âlemler var; yerden Cennet'e kadar her birinin bir göğü bulunur",
      metin_id: sozler/31/esas-02/temsil-02/c084..c086}
-  - {id: e2-melek, ust: e2, tur: hakikat, baslik: "Göklerin sakinleri var", ayet: "Bakara 29", olgu: canli-turleri, ozellik: "küçük ve kesif yerin sayısız hayat ve şuur sahibiyle dolu olması",
+  - {id: e2-melek, ust: e2, tur: hakikat, baslik: "Göklerin sakinleri var", ayet: ["Bakara 29"], olgu: canli-turleri, ozellik: "küçük ve kesif yerin sayısız hayat ve şuur sahibiyle dolu olması",
      etiket: "Gezegenler içinde orta, yıldızlar içinde küçük ve kesif olan yer hesapsız hayat ve şuurla dolu. Ona göre süslü saraylar gibi olan yıldızlar ve denizleri olan gökler meleklerin ve ruhanîlerin meskenidir (İşârâtü'l-İ'câz ve Yirmidokuzuncu Söz'de)",
      metin_id: sozler/31/esas-02/temsil-02/c087..c089}
   - {id: e2-n, ust: e2, tur: netice, baslik: "Elhâsıl", olgu: [gok, cekim-kuvvetleri], ozellik: "ışığın, ısının, elektriğin ve çekimin yayıldığı, gezegenlerin ve yıldızların içinde hareket ettiği feza",
@@ -227,7 +227,7 @@ dugumler:
   - {id: f-saray, ust: f, tur: temsil,
      etiket: "Hazineleri, sanatları, ilimleri çok bir sultan kemalini hem kendi nazarıyla hem başkasının nazarıyla görmek için bir sergi açar: muhteşem bir saray yapıp süsler, her taifeye lâyık sofralar serer, halkını davet eder. Birini yâver-i ekrem yapıp daireden daireye gezdirir; tezgâhlarını, mahzenlerini gösterir, huzuruna alır, sonra sarayın sahibini, nakışlarının remizlerini, seyrin âdâbını öğretecek rehber olarak gönderir (Onbirinci Söz)",
      metin_id: sozler/31/esas-03/temsil-01/c001..c015}
-  - {id: f-saray-c, ust: f-saray, tur: cozum, ayet: "Nahl 60", esma: [Sâni'-i Zülcelâl, Celîl-i Zülcemâl, Cemîl-i Zülcelâl, Sâni'-i Zülkemâl],
+  - {id: f-saray-c, ust: f-saray, tur: cozum, ayet: ["Nahl 60"], esma: [Sâni'-i Zülcelâl, Celîl-i Zülcemâl, Cemîl-i Zülcelâl, Sâni'-i Zülkemâl],
      etiket: "Sâni'-i Zülcelâl âlem sarayını öyle yapmış ki her varlık çok dillerle kemalini zikreder, çok işaretlerle cemalini gösterir; bütün fenler bu kitabı Âdem zamanından beri okuyor, manalarının yüzde birini okuyamamış. Hikmeti, âyetlerinin manasını birine bildirmeyi, onu harikaların kaynaklarında gezdirip huzuruna almayı; kullarına muallim, saltanatına dellâl, tekvinî âyetlerine müfessir yapıp mucizelerle ve Kur'an gibi bir fermanla göndermeyi gerektirir",
      metin_id: sozler/31/esas-03/temsil-01/c016..c025}
   - {id: f-kitap, ust: f, tur: temsil,
@@ -248,7 +248,7 @@ dugumler:
   - {id: gf-1, ust: g-fihrist, tur: sahit, baslik: "Evvelâ: eski kitaplar", etiket: "Tahrif edildikleri hâlde Tevrat, İncil, Zebur gibi kitaplardan Hüseyin-i Cisrî yüz on dört işaret çıkarmış (Risale-i Hamîdiye)", metin_id: sozler/31/esas-03/temsil-02/c030}
   - {id: gf-2, ust: g-fihrist, tur: sahit, baslik: "Sâniyen: kâhinler", etiket: "Şıkk ve Satîh gibi meşhur kâhinlerin nübüvvetten az önceki haberleri tarihçe nakledilmiş", metin_id: sozler/31/esas-03/temsil-02/c031}
   - {id: gf-3, ust: g-fihrist, tur: sahit, baslik: "Sâlisen: irhâsat", etiket: "Doğduğu gece Kâbe'deki putların düşmesi, Kisrâ'nın meşhur sarayının yarılması gibi yüzlerce harika", metin_id: sozler/31/esas-03/temsil-02/c032}
-  - {id: gf-4, ust: g-fihrist, tur: sahit, baslik: "Râbian: mucizeler", ayet: "Kamer 1", etiket: "Parmağından akan suyla bir orduya su içirmesi, kuru direğin cemaat huzurunda ağlaması, Ay'ın yarılması gibi, muhakkiklerin tesbitiyle bin kadar", metin_id: sozler/31/esas-03/temsil-02/c033}
+  - {id: gf-4, ust: g-fihrist, tur: sahit, baslik: "Râbian: mucizeler", ayet: ["Kamer 1"], etiket: "Parmağından akan suyla bir orduya su içirmesi, kuru direğin cemaat huzurunda ağlaması, Ay'ın yarılması gibi, muhakkiklerin tesbitiyle bin kadar", metin_id: sozler/31/esas-03/temsil-02/c033}
   - {id: gf-5, ust: g-fihrist, tur: sahit, baslik: "Hâmisen: ahlak", etiket: "Dost ve düşmanın ittifakıyla şahsında, vazifesinde ve şeriatında en yüksek derecede", metin_id: sozler/31/esas-03/temsil-02/c034}
   - {id: g-sadis, ust: g, tur: hakikat, baslik: "Sâdisen", duzen: ic, etiket: "Hikmetin istediğine en büyük derecede karşılık veren O'dur (Onuncu Söz, İkinci İşaret)",
      metin_id: sozler/31/esas-03/temsil-02/c035..c046}
@@ -341,20 +341,20 @@ dugumler:
   - {id: i-hamd, ust: i, tur: netice, baslik: "Dinleyen zat",
      etiket: "'İlhaddan kurtuldum, tevhide girdim, tamamıyla inandım' der. Cevap: tebrik ve Resûl-i Ekrem'in (asm) şefaatine mazhar olma duası",
      metin_id: sozler/31/esas-04/meyve-05/temsil-02/c010..c014}
-  - {id: i-dua, ust: i, tur: not, ayet: "Bakara 32, Bakara 127, Bakara 286, Âl-i İmrân 8, Tahrîm 8, Yûnus 10", etiket: "Kapanış: Arapça salavat ve dua âyetleri",
+  - {id: i-dua, ust: i, tur: not, ayet: ["Bakara 32", "Bakara 127", "Bakara 286", "Âl-i İmrân 8", "Tahrîm 8", "Yûnus 10"], etiket: "Kapanış: Arapça salavat ve dua âyetleri",
      metin_id: sozler/31/esas-04/meyve-05/temsil-02/c015..c018}
 
   # Zeyl
   - {id: j, ust: kok, tur: hakikat, kisa: "Zeyl: Ay'ın yarılması", etiket: "Ondokuzuncu ve Otuzbirinci Söz'lerin Zeyli: Şakk-ı Kamer mucizesi",
      metin_id: [sozler/31/zeyl/c002..c005, sozler/31/zeyl/nokta-01/c001..c009, sozler/31/zeyl/nokta-02/c001..c007, sozler/31/zeyl/nokta-03/c001..c008, sozler/31/zeyl/nokta-04/c001..c009, sozler/31/zeyl/nokta-05/c001..c013, sozler/31/zeyl/nokta-05/c013/h1/c001..c002, sozler/31/zeyl/nokta-05/c014..c030]}
-  - {id: j-sual, ust: j, tur: soru, ayet: "Kamer 1-2", etiket: "Feylesoflar ve onları düşünmeden taklit edenler: 'Ay yarılsaydı bütün âlem bilirdi, bütün insanlık tarihinin nakletmesi gerekirdi'",
+  - {id: j-sual, ust: j, tur: soru, ayet: ["Kamer 1-2"], etiket: "Feylesoflar ve onları düşünmeden taklit edenler: 'Ay yarılsaydı bütün âlem bilirdi, bütün insanlık tarihinin nakletmesi gerekirdi'",
      metin_id: sozler/31/zeyl/c002..c003}
   - {id: j-cevap, ust: j, tur: hakikat, baslik: "Cevap", olgu: [ay, bulut-ve-yagmur], ozellik: "Ay'ın doğuş yerlerinin farkı, sis ve bulut yüzünden aynı anda her yerden görülmemesi",
      etiket: "Nübüvvet davasına delil olarak, o davayı işitip inkâr eden hazır bir cemaate, gece, gaflet vaktinde, aniden gösterildi. Ufukların farkı, sis ve bulut görmeye engeldi; medeniyet yayılmamış, gökyüzünü gözleyen pek azdı. Her yerde görülmesi, bütün tarihlere geçmesi elbette lâzım değildir",
      metin_id: sozler/31/zeyl/c004..c005}
   - {id: j-bes, ust: j, tur: hakikat, duzen: sutunlar, etiket: "Evham bulutlarını dağıtan beş nokta",
      metin_id: [sozler/31/zeyl/nokta-01/c001..c009, sozler/31/zeyl/nokta-02/c001..c007, sozler/31/zeyl/nokta-03/c001..c008, sozler/31/zeyl/nokta-04/c001..c009, sozler/31/zeyl/nokta-05/c001..c010]}
-  - {id: j1, ust: j-bes, tur: hakikat, etiket: "1. İnatçı inkârcılar bile yalanlamadı", ayet: "Kamer 1-2",
+  - {id: j1, ust: j-bes, tur: hakikat, etiket: "1. İnatçı inkârcılar bile yalanlamadı", ayet: ["Kamer 1-2"],
      alt: "Kur'an olayı bütün âleme ilan ettiği hâlde o inkârcılardan hiçbiri olmadığını söylememiş; tarihin naklettiği yalnız 'sihir' demeleri. 'Başka yerlerdeki kafileler de görmüşse hakikattir' dediler; sabah Yemen'den ve başka yerlerden gelen kafileler gördüklerini haber verdi",
      metin_id: sozler/31/zeyl/nokta-01/c001..c009}
   - {id: j2, ust: j-bes, tur: hakikat, etiket: "2. Tevatürle sabit, mümkün", olgu: [kuyruklu-yildiz, yerin-ici-ates], ozellik: "bir dağın volkanla yarılması; bin sene önce çıkmış meşhur kuyruklu yıldızın tevatürle bilinmesi",
@@ -380,5 +380,5 @@ dugumler:
   - {id: j-kanat, ust: j, tur: hakikat, baslik: "Hakikat namına",
      etiket: "Mi'rac ile yerli bir cisim göklerde gezdirilip gök ehline üstünlüğü ve velâyeti; göğe asılı Ay bir yerlinin işaretiyle ikiye ayrılıp yer ehline risaleti gösterildi. O (asm), Ay'ın açılmış iki nurlu kanadı gibi risalet ve velâyet kanatlarıyla kemalin zirvesine, Kàb-ı Kavseyn'e uçmuş (Arapça salât)",
      metin_id: sozler/31/zeyl/nokta-05/c021..c028}
-  - {id: j-dua, ust: j, tur: not, ayet: "Bakara 32", etiket: "Kapanış: Arapça âyet ve dua", metin_id: sozler/31/zeyl/nokta-05/c029..c030}
+  - {id: j-dua, ust: j, tur: not, ayet: ["Bakara 32"], etiket: "Kapanış: Arapça âyet ve dua", metin_id: sozler/31/zeyl/nokta-05/c029..c030}
 dogrulama_notlari: []

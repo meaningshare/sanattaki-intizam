@@ -3,7 +3,6 @@
 # Kavramlar bilgi çizgesinin ortak düğümleridir. Yasa kartının 'etiketler.kalip' değeri, aşağıdaki
 # 'eslesme' satırıyla kendiliğinden bu kavrama bağlanır; kartın 'kavramlar' alanıyla da bağ kurulur.
 # Aynı kalıbı paylaşan iki yasa, keşif katmanında 'ayni_kalip' adayı olarak önerilir.
-# Bir kartın birden çok alandan aynı kavrama bağlanması, alanlar arası ilişki adaylarını doğurur.
 #
 # Kimlik: küçük harf, rakam ve '-'. Tanım tek cümle. Durum akışı kartlardaki gibidir.
 

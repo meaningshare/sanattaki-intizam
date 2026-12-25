@@ -25,7 +25,7 @@
   "$defs": {
     "aday_kimligi": {
       "type": "string",
-      "pattern": "^[a-z_]+:(yasa|ayet|hadis)\\.[a-z0-9.-]+~(yasa|ayet|hadis)\\.[a-z0-9.-]+$",
+      "pattern": "^[a-z_]+:yasa\\.[a-z0-9.-]+~yasa\\.[a-z0-9.-]+$",
       "description": "yontem:kart1~kart2 (kartlar alfabetik sırada). Ör. ortak_kavram:yasa.larmor~yasa.manyetik-rezonans"
     }
   }

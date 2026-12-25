@@ -13,7 +13,7 @@ nazarlar:
   - {id: iman, ad: "Hâlık'ı tanıyan mü'min nazarında", esma: [Hâlık], metin_id: sozler/2/c041..c042}
 dugumler:
   - {id: kok, tur: hakikat, etiket: "Îmânda büyük saâdet, ni'met, lezzet ve rahat var",
-     alt: "Açılış: gayba îmân edenler", ayet: "Bakara 3", metin_id: sozler/2/c002..c003}
+     alt: "Açılış: gayba îmân edenler", ayet: ["Bakara 3"], metin_id: sozler/2/c002..c003}
   - {id: yolcu, ust: kok, tur: temsil, etiket: "İki yolcu, iki nazar", duzen: ic,
      alt: "Biri bir tarafa, öbürü öbür tarafa gider; her biri nazarında bir memlekete düşer", metin_id: sozler/2/c004..c005}
   - {id: hodbin, ust: yolcu, tur: temsil, etiket: "Hodbîn: bütün memleket mâtemhâne; zorbalar, cenazeler, yetimler; herkes düşman; sarhoşlukla unutmaya çalışır, vicdanı azapta",
@@ -26,6 +26,8 @@ dugumler:
   - id: o-dunya
     ust: iki-nazar
     tur: olgu
+    olgu: yer
+    ozellik: "aynı yeryüzü, bir nazarda matemhane, öbüründe zikirhane ve talimgâh"
     etiket: "Dünya"
     okunuslar:
       - {nazar: kufur, etiket: "Mâtemhâne-i umumî", metin_id: sozler/2/c036}
@@ -35,6 +37,7 @@ dugumler:
     ust: iki-nazar
     tur: olgu
     olgu: olum
+    ozellik: "vazifesini bitirenin gidip yeni gelene yer açması"
     etiket: "Ölüm"
     okunuslar:
       - {nazar: kufur, etiket: "Hayvan ve insan ecel pençesiyle parçalanan kimsesiz başıbozuklar", metin_id: sozler/2/c038}
@@ -44,6 +47,7 @@ dugumler:
     ust: iki-nazar
     tur: olgu
     olgu: dogum-ve-nesil
+    ozellik: "yeni canlının vazife başına gelmesi"
     etiket: "Doğum"
     okunuslar:
       - {nazar: iman, etiket: "Askere alınma, vazife başına gelme", metin_id: sozler/2/c047}
@@ -51,6 +55,8 @@ dugumler:
   - id: o-canli
     ust: iki-nazar
     tur: olgu
+    olgu: canli-turleri
+    ozellik: "aynı canlılar, bir nazarda ağlayan yetim, öbüründe vazifeli memnun asker"
     etiket: "Canlılar"
     okunuslar:
       - {nazar: kufur, etiket: "Firâk ve zevâl sillesiyle ağlayan yetimler", metin_id: sozler/2/c037}
@@ -59,6 +65,8 @@ dugumler:
   - id: o-ses
     ust: iki-nazar
     tur: olgu
+    olgu: [ses, hayvan-davranisi]
+    ozellik: "canlıların seslerinin tesbih, şükür ya da işlemek neş'esinden doğan nağme olması"
     etiket: "Canlıların sesleri"
     okunuslar:
       - {nazar: iman, etiket: "Vazife başında zikir ve tesbih, paydosta şükür, çalışma neşesi", metin_id: sozler/2/c049}
@@ -66,6 +74,8 @@ dugumler:
   - id: o-varlik
     ust: iki-nazar
     tur: olgu
+    olgu: [daglar, deniz]
+    ozellik: "dağ ve deniz gibi büyük varlıklar, bir nazarda ruhsuz cenaze, öbüründe munis hizmetkâr"
     etiket: "Varlıklar"
     okunuslar:
       - {nazar: kufur, etiket: "Dağlar, denizler gibi büyükleri rûhsuz, müdhiş cenazeler", metin_id: sozler/2/c039}

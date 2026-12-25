@@ -19,7 +19,7 @@ nazarlar:
   - {id: nefis, ad: "Nefsin hâli", metin_id: sozler/26/zeyl/hatve-01-2/c002}
   - {id: tezkiye, ad: "Tezkiyesi", metin_id: sozler/26/zeyl/hatve-01-2/c010}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Hicr 21, Yâsîn 12",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Hicr 21", "Yâsîn 12"],
      etiket: "Kader ile cüz'-i ihtiyarî iki mühim mesele; birkaç sırrı dört mebhasta açılır. Hâtime nefsi susturan beş fıkra, Zeyl Kur'an'dan alınan kısa bir yolun dört hatvesi",
      metin_id: [sozler/26/c002..c005, sozler/26/mebhas-01/c001..c071, sozler/26/mebhas-02/c001..c046, sozler/26/mebhas-02/c046/h1/c001, sozler/26/mebhas-02/c047..c063, sozler/26/mebhas-02/c063/h1/c001, sozler/26/mebhas-02/c064..c088, sozler/26/mebhas-03/c001..c004, sozler/26/mebhas-03/mukaddime/c001..c026, sozler/26/mebhas-03/netice-i-meram/c001..c036, sozler/26/mebhas-04/c001..c020, sozler/26/hatime/fikra-01/c001..c005, sozler/26/hatime/fikra-02/c001..c004, sozler/26/hatime/fikra-03/c001..c004, sozler/26/hatime/fikra-04/c001..c016, sozler/26/hatime/fikra-05/c001..c006, sozler/26/zeyl/c002..c017, sozler/26/zeyl/hatve-01/c001, sozler/26/zeyl/hatve-02/c001, sozler/26/zeyl/hatve-03/c001, sozler/26/zeyl/hatve-04/c001..c002, sozler/26/zeyl/hatve-01-2/c001..c010, sozler/26/zeyl/hatve-02-2/c001..c007, sozler/26/zeyl/hatve-03-2/c001..c003, sozler/26/zeyl/hatve-04-2/c001..c012, sozler/26/zeyl/hatime/c001..c015]}
 
@@ -175,7 +175,7 @@ dugumler:
   # Üçüncü Mebhas
   - {id: m3, ust: kok, tur: hakikat, kisa: "Her şey yazılı", etiket: "Üçüncü Mebhas: kadere îmân îmânın rükünlerinden; her şey Cenâb-ı Hakk'ın takdiriyle",
      metin_id: [sozler/26/mebhas-03/c001..c004, sozler/26/mebhas-03/mukaddime/c001..c026, sozler/26/mebhas-03/netice-i-meram/c001..c036]}
-  - {id: m3-yazi, ust: m3, tur: hakikat, ayet: "En'âm 59", duzen: sutunlar,
+  - {id: m3-yazi, ust: m3, tur: hakikat, ayet: ["En'âm 59"], duzen: sutunlar,
      etiket: "Kaderin delilleri hesaba gelmez; burada basit ve açık bir tarzda gösterilir. Her şeyin varlığından önce ve sonra yazıldığını Kur'an'ın pek çok âyeti açıkça söyler; kudretin büyük Kur'an'ı olan kâinatın âyetleri de nizam, mîzan, intizam, tasvir, süs ve imtiyazla tasdik eder",
      metin_id: [sozler/26/mebhas-03/c001..c004, sozler/26/mebhas-03/mukaddime/c001..c003]}
   - {id: once, ust: m3-yazi, tur: hakikat,
@@ -321,28 +321,28 @@ dugumler:
      metin_id: sozler/26/zeyl/c016..c017}
   - {id: z-tablo, ust: z, tur: hakikat, duzen: karsilastirma, kisa: "Hatve", etiket: "Dört hatve: her birine bir âyet işaret eder",
      metin_id: [sozler/26/zeyl/hatve-01/c001, sozler/26/zeyl/hatve-02/c001, sozler/26/zeyl/hatve-03/c001, sozler/26/zeyl/hatve-04/c001..c002, sozler/26/zeyl/hatve-01-2/c001..c010, sozler/26/zeyl/hatve-02-2/c001..c007, sozler/26/zeyl/hatve-03-2/c001..c003, sozler/26/zeyl/hatve-04-2/c001..c012]}
-  - {id: r1, ust: z-tablo, tur: hakikat, ayet: "Necm 32, Furkân 43",
+  - {id: r1, ust: z-tablo, tur: hakikat, ayet: ["Necm 32", "Furkân 43"],
      etiket: "1. Nefsini temize çıkarma (Necm 32)",
      metin_id: [sozler/26/zeyl/hatve-01/c001, sozler/26/zeyl/hatve-01-2/c001..c010],
      okunuslar: [{nazar: nefis, metin_id: sozler/26/zeyl/hatve-01-2/c002..c009,
                   etiket: "İnsan yaratılışı gereği nefsini, önce ve bizzat yalnız onu sever, başka her şeyi ona feda eder. Mabud'a lâyık tarzda över, ayıplardan tenzih eder, kusuru ona yakıştırmaz, tapar gibi savunur; Mabud-u Hakiki'nin hamd ve tesbihi için verilen cihaz ve istidadı kendine harcar (Furkân 43): kendini görür, kendine güvenir, kendini beğenir"},
                  {nazar: tezkiye, metin_id: sozler/26/zeyl/hatve-01-2/c010,
                   etiket: "Onu temize çıkarmamak"}]}
-  - {id: r2, ust: z-tablo, tur: hakikat, ayet: "Haşr 19",
+  - {id: r2, ust: z-tablo, tur: hakikat, ayet: ["Haşr 19"],
      etiket: "2. Allah'ı unutup kendini unutanlar gibi olma (Haşr 19)",
      metin_id: [sozler/26/zeyl/hatve-02/c001, sozler/26/zeyl/hatve-02-2/c001..c007],
      okunuslar: [{nazar: nefis, metin_id: sozler/26/zeyl/hatve-02-2/c001..c004,
                   etiket: "Kendini unutmuş, kendinden habersiz: ölümü düşünse başkasına verir, fena ve zevali görse kendine almaz; külfet ve hizmette nefsini unutur, ücret ve lezzette düşünüp şiddetle sahiplenir"},
                  {nazar: tezkiye, metin_id: sozler/26/zeyl/hatve-02-2/c005..c007,
                   etiket: "Bu hâlin tersi: lezzette ve hırsta unutmak, ölümde ve hizmette düşünmek"}]}
-  - {id: r3, ust: z-tablo, tur: hakikat, ayet: "Nisâ 79, Şems 9",
+  - {id: r3, ust: z-tablo, tur: hakikat, ayet: ["Nisâ 79", "Şems 9"],
      etiket: "3. İyilik Allah'tan, kötülük nefisten (Nisâ 79)",
      metin_id: [sozler/26/zeyl/hatve-03/c001, sozler/26/zeyl/hatve-03-2/c001..c003],
      okunuslar: [{nazar: nefis, metin_id: sozler/26/zeyl/hatve-03-2/c001,
                   etiket: "Daima iyiliği kendinden bilip övünür, ucba girer"},
                  {nazar: tezkiye, metin_id: sozler/26/zeyl/hatve-03-2/c002..c003, esma: [Fâtır-ı Zülcelâl],
                   etiket: "Nefsinde yalnız kusur, noksan, acz ve fakr görmek; bütün güzellik ve kemalatını Fâtır-ı Zülcelâl'in ihsan ettiği nimetler bilip övünmek yerine şükretmek, kendini övmek yerine hamdetmek. Kemalini kemalsizlikte, kudretini aczde, zenginliğini fakrda bilmek (Şems 9)"}]}
-  - {id: r4, ust: z-tablo, tur: hakikat, ayet: "Kasas 88", olgu: atesbocegi-isigi, ozellik: "yıldız böceğinin küçük şahsi ışığının nihayetsiz karanlık içinde boğulması",
+  - {id: r4, ust: z-tablo, tur: hakikat, ayet: ["Kasas 88"], olgu: atesbocegi-isigi, ozellik: "yıldız böceğinin küçük şahsi ışığının nihayetsiz karanlık içinde boğulması",
      etiket: "4. O'na bakan yüzden başka her şey yok olur (Kasas 88)",
      metin_id: [sozler/26/zeyl/hatve-04/c001..c002, sozler/26/zeyl/hatve-04-2/c001..c012],
      okunuslar: [{nazar: nefis, metin_id: sozler/26/zeyl/hatve-04-2/c001..c003,

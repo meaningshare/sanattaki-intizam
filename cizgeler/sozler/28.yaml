@@ -17,7 +17,7 @@ nazarlar:
   - {id: dunya, ad: "Şu dünyada", metin_id: [sozler/28/2/c005, sozler/28/4/c004]}
   - {id: cennet, ad: "Cennet'te", metin_id: [sozler/28/2/c007, sozler/28/4/c005]}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Bakara 25",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Bakara 25"],
      etiket: "Cennet bütün manevi lezzetlere medar olduğu gibi bütün cismanî lezzetlere de medardır. Kur'an'ın beyanları kimseye söz bırakmamış; o yüksek âyetleri anlayışa yaklaştırmak için beş suâl ve cevapla birkaç nükte (varlığının ispatı Onuncu Söz'de)",
      metin_id: [sozler/28/c001..c004, sozler/28/c006..c011, sozler/28/1/c001..c013, sozler/28/2/c001..c008, sozler/28/2/c008/h1/c001..c004, sozler/28/2/c009..c017, sozler/28/3/c001..c020, sozler/28/4/c001..c010, sozler/28/5/c001..c008, sozler/28/5/c008/h1/c001, sozler/28/5/c009..c020, sozler/28/zeyl/c001..c009]}
 
@@ -69,7 +69,7 @@ dugumler:
                   etiket: "İhtiyaçtan gelir, bir vazifeye gider; ama o vazifeye peşin ücret olarak içlerine öteki lezzetlere üstün gelen, çeşit çeşit lezzetler bırakılmış"},
                  {nazar: cennet, metin_id: sozler/28/2/c011,
                   etiket: "Elem yurdunda bu kadar lezzete medar iseler, lezzet yurdunda o lezzetler ulvî bir suret alır; dünyadaki vazifenin uhrevî ücreti ve ihtiyacın yerine hoş bir iştiha da katılır, ebediyete münasip en câmi' lezzet madeni olurlar"}]}
-  - {id: b-tas, ust: b, tur: hakikat, ayet: "Ankebût 64",
+  - {id: b-tas, ust: b, tur: hakikat, ayet: ["Ankebût 64"],
      etiket: "Burada cansız, şuursuz maddeler orada şuurlu ve hayatlı: ağaçlar buradaki insanlar, taşlar buradaki hayvanlar gibi emri anlar ve yapar. Ağaca 'filan meyveyi getir' desen getirir, taşa 'gel' desen gelir",
      metin_id: sozler/28/2/c012..c015}
   - {id: b-netice, ust: b-tas, tur: netice,
@@ -125,7 +125,7 @@ dugumler:
                   etiket: "En basit canlı olan ağaçlar bile çok beslendikleri hâlde atıksız; en yüksek hayat tabakası olan Cennet ehli neden atıksız olmasın?"},
                  {nazar: cennet, metin_id: sozler/28/4/c009,
                   etiket: "Lüzumsuz, kabuklu, fazla maddeler olmadığından Cennet ehlinin yeme ve içmeden sonra atığı olmadığını hadis bildirir"}]}
-  - {id: d-isaret, ust: d, tur: hakikat, ayet: "Zuhruf 71",
+  - {id: d-isaret, ust: d, tur: hakikat, ayet: ["Zuhruf 71"],
      etiket: "Hadisin işareti: hûriler, insanın güzelliğe ve süse düşkün ne kadar duygusu, kuvvesi ve latifesi varsa hepsini ayrı ayrı memnun edecek maddi ve manevi her çeşit süsü ve güzelliği toplar. Cennet süslerinin yetmiş tarzını birbirini örtmeyecek surette giyer, kendi vücutlarında da yetmişten fazla güzellik mertebesi gösterirler",
      metin_id: sozler/28/4/c007..c008}
 
@@ -159,7 +159,7 @@ dugumler:
   - {id: e-terazi, ust: e, tur: hakikat, olgu: terazi-ve-denge, ozellik: "küçük terazinin büyük ağırlığı çekememesi",
      etiket: "Bununla beraber bu küçücük aklın terazisi o muazzam hakikatleri tartamaz; o kadar ağırlığı çekmez",
      metin_id: sozler/28/5/c017}
-  - {id: e-son, ust: e, tur: not, ayet: "Bakara 32, Bakara 286",
+  - {id: e-son, ust: e, tur: not, ayet: ["Bakara 32", "Bakara 286"],
      etiket: "Söz, Arapça âyetler, salavat ve Cennet duasıyla biter",
      metin_id: sozler/28/5/c018..c020}
 
@@ -180,7 +180,7 @@ dugumler:
   - {id: z-cozum, ust: z-hakim, tur: cozum, esma: [Kadîr],
      etiket: "Kâfir Cehennem'i inkârla nihayetsiz izzet, gayret ve celal sahibi, nihayetsiz Kadîr bir Zât'ı yalancılıkla ve aczle itham eder; izzetine, gayretine ve celaline ilişir. Farz-ı muhal Cehennem'in başka hiçbir sebebi bulunmasa bile bu derece tekzip için bir Cehennem yaratılır, o kâfir içine atılır",
      metin_id: sozler/28/zeyl/c007..c008}
-  - {id: z-son, ust: z, tur: not, ayet: "Âl-i İmrân 191",
+  - {id: z-son, ust: z, tur: not, ayet: ["Âl-i İmrân 191"],
      etiket: "Zeyl, ateş azabından korunma duası olan âyetle biter",
      metin_id: sozler/28/zeyl/c009}
 dogrulama_notlari: []

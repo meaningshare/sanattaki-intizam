@@ -24,7 +24,7 @@ dugumler:
   # Birinci Makam
   - {id: p1, ust: kok, tur: hakikat, kisa: "Beş îkaz", etiket: "Birinci Makam: namazdan usanan nefse beş îkaz",
      metin_id: [sozler/21/makam-01/c001..c014, sozler/21/makam-01/ikaz-01/c001..c007, sozler/21/makam-01/ikaz-02/c001..c008, sozler/21/makam-01/ikaz-03/c001..c022, sozler/21/makam-01/ikaz-04/c001..c010, sozler/21/makam-01/ikaz-05/c001..c018, sozler/21/makam-01/ikaz-05/maden-01/c001, sozler/21/makam-01/ikaz-05/maden-01/c001/h1/c001, sozler/21/makam-01/ikaz-05/maden-02/c001..c041]}
-  - {id: m1-giris, ust: p1, tur: soru, ayet: "Nisâ 103",
+  - {id: m1-giris, ust: p1, tur: soru, ayet: ["Nisâ 103"],
      etiket: "Şüphesiz namaz mü'minlere vakitleri belli bir farzdır. Yaşça, bedence ve rütbece büyük bir adam dedi: Namaz iyi, ama her gün beş defa kılmak çok, bitmediği için usanç veriyor. Zaman geçince nefsimi dinledim, aynı sözü söylüyor, tembellik kulağıyla şeytandan aynı dersi alıyordu: o zât o sözü bütün emmâre nefisler namına söylemiş. Nefsini ıslah etmeyen başkasını ıslah edemez; nefsimden başlarım: cehl-i mürekkep, tembellik döşeği ve gaflet uykusundaki bu söze karşı beş îkaz",
      metin_id: sozler/21/makam-01/c002..c014}
   - {id: i1, ust: p1, tur: hakikat,
@@ -89,7 +89,7 @@ dugumler:
   - {id: i5-ayna-cozum, ust: i5-ayna, tur: cozum,
      etiket: "Öyle de sen kalbinle, aklınla, amelinle, gönlünle kendi âleminin şeklini değiştirirsin; onu ya aleyhinde ya lehinde şahitlik ettirebilirsin",
      metin_id: sozler/21/makam-01/ikaz-05/maden-02/c027..c028}
-  - {id: i5-nur, ust: p1, tur: hakikat, ayet: "Nûr 35", olgu: elektrik-lambalari, ozellik: "düğmeye dokununca karanlığı dağıtan lamba", esma: [Sâni', Celîl],
+  - {id: i5-nur, ust: p1, tur: hakikat, ayet: ["Nûr 35"], olgu: elektrik-lambalari, ozellik: "düğmeye dokununca karanlığı dağıtan lamba", esma: [Sâni', Celîl],
      etiket: "Namaz kılıp o âlemin Sâni'-i Zülcelâl'ine yönelirsen sana bakan âlemin birden aydınlanır: namaz bir elektrik lambası, niyet onun düğmesine dokunmak gibi o âlemin karanlığını dağıtır; dünyanın karmakarışık değişme ve hareketlerinin hikmetli bir intizam, manidar bir kudret yazısı olduğunu gösterir; 'Allah göklerin ve yerin nurudur' âyetinden bir nuru kalbine serpip o günkü âlemini ışıklandırır, lehinde nuraniyetle şahitlik ettirir",
      metin_id: sozler/21/makam-01/ikaz-05/maden-02/c029..c034}
   - {id: i5-hurma, ust: p1, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "hurma çekirdeği ağacını icmalen taşır; çekirdekten ağaca nice mertebe",
@@ -102,7 +102,7 @@ dugumler:
   # İkinci Makam
   - {id: p2, ust: kok, tur: hakikat, kisa: "Beş yara", etiket: "İkinci Makam: kalbin beş yarasına beş merhem",
      metin_id: [sozler/21/makam-02/c001..c013, sozler/21/makam-02/vecih-01/c001..c023, sozler/21/makam-02/vecih-02/c001..c017, sozler/21/makam-02/vecih-03/c001..c027, sozler/21/makam-02/vecih-04/c001..c007, sozler/21/makam-02/vecih-04/merhem-01/c001..c019, sozler/21/makam-02/vecih-04/merhem-02/c001..c011, sozler/21/makam-02/vecih-05/c001..c041]}
-  - {id: m2-giris, ust: p2, tur: hakikat, ayet: "Mü'minûn 97-98",
+  - {id: m2-giris, ust: p2, tur: hakikat, ayet: ["Mü'minûn 97-98"],
      etiket: "Ey vesvese hastası: vesvesen musibete benzer: ehemmiyet verdikçe şişer, vermezsen söner; büyük görürsen büyür, küçük görürsen küçülür; korkarsan ağırlaşır, korkmazsan hafifler; mahiyetini bilmezsen yerleşir, bilirsen gider. Cehil onu çağırır, ilim kovar: pek çok kısmından en sık görülen beş vechi anlatılır, belki şifa olur",
      metin_id: sozler/21/makam-02/c002..c013}
   - {id: m2-tablo, ust: p2, tur: hakikat, duzen: karsilastirma, kisa: "Vecih", etiket: "Beş vecih",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Esmâ sözlüğü",
-  "description": "esmalar/*.yaml dosyaları (K-053). Esmâ temel katmandır: her olgu bir ya da birkaç isme dayanır (Sözler, Otuzikinci Söz, Üçüncü Mevkıf, Birinci Mebhas). Olgu atıfları 'esma' alanıyla buradaki kimliklere atıf yapar. 'cevsen': ismin Cevşenü'l-Kebîr'deki yeri (K-054). 'fenler': Risale'nin adını andığı fenler, dayandırdığı ya da tanıttırdığı isimler ve karşılık gelen bilim alanları (K-061).",
+  "title": "Esmâ listesi",
+  "description": "esmalar/*.yaml (K-053, K-076): çizgelerde anılan isimlerin sade listesi. İsmin yeri çizgenin düğümüdür; liste yalnız metindeki yazımı isme çözer.",
   "type": "object",
   "properties": {
     "esmalar": {
@@ -14,93 +14,35 @@
             "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           },
           "ad": {
-            "$ref": "ortak.schema.json#/$defs/iki_dil"
+            "type": "string",
+            "minLength": 1
           },
-          "durum": {
-            "$ref": "ortak.schema.json#/$defs/durum"
-          },
-          "not": {
-            "type": "string"
-          },
-          "cevsen": {
-            "$ref": "ortak.schema.json#/$defs/cevsen_yeri",
-            "description": "İsmin Cevşenü'l-Kebîr'deki yeri (K-054): ismin geçtiği ifade; Cevşen ismi fiille anıyorsa o fiilin geçtiği ifade."
+          "yazimlar": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "İsmin metindeki öteki yazımları ve türevleri (ör. Zülcelâl → Celîl); tek kelime."
           }
         },
         "required": [
           "id",
-          "ad",
-          "durum"
+          "ad"
         ],
         "additionalProperties": false
       }
     },
-    "fenler": {
+    "unvanlar": {
       "type": "array",
-      "description": "Risale'nin adını andığı fenler (K-061): her fen için metnin o fenni bir isme dayandırdığı ya da o fennin bir ismi tanıttırdığı yerler (isimler, birebir ifade, cümle kimliği) ve fennin karşılık geldiği bilim alanları. Fen-isim bağı metnindir; fen-alan eşlemesi ekip okumasıdır ve yalnız Risale'nin adını andığı fenler için yapılır.",
+      "uniqueItems": true,
       "items": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string",
-            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
-          },
-          "ad": {
-            "$ref": "ortak.schema.json#/$defs/iki_dil"
-          },
-          "alanlar": {
-            "type": "array",
-            "uniqueItems": true,
-            "items": {
-              "$ref": "ortak.schema.json#/$defs/bilim_alani"
-            }
-          },
-          "yerler": {
-            "type": "array",
-            "minItems": 1,
-            "items": {
-              "type": "object",
-              "properties": {
-                "isimler": {
-                  "type": "array",
-                  "minItems": 1,
-                  "items": {
-                    "type": "string",
-                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
-                  }
-                },
-                "ifade": {
-                  "type": "string",
-                  "minLength": 1
-                },
-                "metin_id": {
-                  "$ref": "ortak.schema.json#/$defs/metin_id"
-                }
-              },
-              "required": [
-                "isimler",
-                "ifade",
-                "metin_id"
-              ],
-              "additionalProperties": false
-            }
-          },
-          "not": {
-            "type": "string"
-          },
-          "durum": {
-            "$ref": "ortak.schema.json#/$defs/durum"
-          }
-        },
-        "required": [
-          "id",
-          "ad",
-          "alanlar",
-          "yerler",
-          "durum"
-        ],
-        "additionalProperties": false
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Metnin isim yerine kullandığı, isim olarak sayılmayan sözler (ör. Sultan)."
     }
   },
   "required": [

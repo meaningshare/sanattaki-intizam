@@ -18,7 +18,7 @@ nazarlar:
   - {id: selef, ad: "Şeriat, sahâbe ve selef", metin_id: [sozler/27/ucuncusu/c005, sozler/27/besincisi/c014]}
   - {id: zaman, ad: "Şu zaman", metin_id: [sozler/27/ucuncusu/c012, sozler/27/besincisi/c013]}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Nisâ 83",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Nisâ 83"],
      etiket: "İctihad kapısı açık; ama şu zamanda oraya girmeye altı mâni var. Hâtime mezheplerin niçin çok ve hak olduğunu, Zeyl sahâbelere niçin yetişilemediğini anlatır",
      metin_id: [sozler/27/c001, sozler/27/c003..c005, sozler/27/birincisi/c001..c003, sozler/27/ikincisi/c001..c004, sozler/27/ucuncusu/c001..c020, sozler/27/dorduncusu/c001..c005, sozler/27/besincisi/c001..c033, sozler/27/besincisi/sebeb-02/c001..c002, sozler/27/besincisi/sebeb-02/c002/h1/c001, sozler/27/besincisi/sebeb-02/c003..c007, sozler/27/altincisi/c001..c013, sozler/27/hatime/c001..c045, sozler/27/zeyl/c001..c007, sozler/27/zeyl/c009..c016, sozler/27/zeyl/hikmet-01/c001..c013, sozler/27/zeyl/sebeb-02/c001..c026, sozler/27/zeyl/sebeb-03/c001..c004, sozler/27/zeyl/sebeb-03/vecih-01/c001..c011, sozler/27/zeyl/sebeb-03/vecih-02/c001..c005, sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c001..c015, sozler/27/zeyl/sebeb-03/vecih-03/c001..c014, sozler/27/zeyl/sualler/sual-01/c001..c015, sozler/27/zeyl/sualler/sual-02/c001..c010, sozler/27/zeyl/sualler/sual-03/c001..c009, sozler/27/zeyl/sualler/sual-04/c001..c027]}
 
@@ -183,20 +183,20 @@ dugumler:
   - {id: d-a-hanefi, ust: d-abdest, tur: hakikat, etiket: "Hanefî: temas abdesti bozmaz, bir dirhem kadar necasete fetva var",
      alt: "Uyanların çoğu toplum hayatına girmiş, yarı medenî: âdetleri ve temizlik anlayışı gereği temasa ve kirli şeylere o kadar maruz değil. Şeriat ona azimeti değil ruhsatı gösterir, vesveseden kurtarır",
      metin_id: [sozler/27/hatime/c030, sozler/27/hatime/c035..c039]}
-  - {id: d-son, ust: d, tur: not, ayet: "Bakara 32",
+  - {id: d-son, ust: d, tur: not, ayet: ["Bakara 32"],
      etiket: "Denizden iki katre; ötekilerini bunlara kıyas et, Mîzan-ı Şa'rânî ölçüsüyle tartabilirsen tart. Hâtime Arapça âyet ve salavatla biter",
      metin_id: sozler/27/hatime/c040..c045}
 
   # Zeyl: üç sebep
   - {id: z, ust: kok, tur: hakikat, kisa: "Sahâbeler", etiket: "Zeyl: sahâbelere niçin yetişilemez?",
      metin_id: [sozler/27/zeyl/c001..c007, sozler/27/zeyl/c009..c016, sozler/27/zeyl/hikmet-01/c001..c013, sozler/27/zeyl/sebeb-02/c001..c026, sozler/27/zeyl/sebeb-03/c001..c004, sozler/27/zeyl/sebeb-03/vecih-01/c001..c011, sozler/27/zeyl/sebeb-03/vecih-02/c001..c005, sozler/27/zeyl/sebeb-03/vecih-02/suret-02/c001..c015, sozler/27/zeyl/sebeb-03/vecih-03/c001..c014]}
-  - {id: z-acilis, ust: z, tur: not, ayet: "İsrâ 44, Fetih 29",
+  - {id: z-acilis, ust: z, tur: not, ayet: ["İsrâ 44", "Fetih 29"],
      etiket: "Zeyl, Mevlâna Câmî'nin sahâbelere dair Fârisî mısralarıyla ve âyetlerle açılır",
      metin_id: [sozler/27/zeyl/c001..c007, sozler/27/zeyl/c009]}
   - {id: z-soru, ust: z, tur: soru,
      etiket: "Bid'aların revaç bulduğu zamanda bir kısım salih mü'minlerin sahâbe derecesinde, hatta daha faziletli olabileceğine dair rivayetler sahih mi, hakikatleri nedir?",
      metin_id: sozler/27/zeyl/c010..c012}
-  - {id: z-cevap, ust: z-soru, tur: hakikat, baslik: "Cevap", ayet: "Fetih 29",
+  - {id: z-cevap, ust: z-soru, tur: hakikat, baslik: "Cevap", ayet: ["Fetih 29"],
      etiket: "Peygamberlerden sonra insanların en faziletlisi sahâbedir: Ehl-i Sünnet ve Cemaat'in icmâı kat'î bir hüccet. O rivayetlerin sahih kısmı cüz'î fazilet hakkında: hususi bir kemalde geride olan öne geçebilir. Ama Fetih sûresinin sonunda, Tevrat, İncil ve Kur'an'da övülen sahâbelere küllî fazilette yetişilemez; pek çok sebebinden üçü:",
      metin_id: sozler/27/zeyl/c013..c016}
   - {id: z1, ust: z, tur: hakikat,
@@ -285,7 +285,7 @@ dugumler:
   - {id: v3-kok-cozum, ust: v3-kok, tur: cozum,
      etiket: "Aynen öyle: sahâbeler İslâmiyet'in nurani ağacının köklerinden, binasının nurani çizgilerinin başlangıcında, cemaatinin imamlarından ve ilk sayılarından, Nübüvvet Güneşi'nin merkezine yakın; az amelleri çok, küçük hizmetleri büyük. Yetişmek için hakiki sahâbe olmak lazım",
      metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c011..c012}
-  - {id: z-son, ust: z, tur: not, ayet: "Bakara 32",
+  - {id: z-son, ust: z, tur: not, ayet: ["Bakara 32"],
      etiket: "Bu kısım, sahâbeler hakkındaki hadisleri anan Arapça bir salavat ve âyetle biter",
      metin_id: sozler/27/zeyl/sebeb-03/vecih-03/c013..c014}
 
@@ -344,7 +344,7 @@ dugumler:
   - {id: q4-netice, ust: q4, tur: netice,
      etiket: "Değil böyleleri, hakiki insanların en kâmilleri olan büyük velîler bile sahâbenin küçüklerine eşitlik davasını kazanamaz",
      metin_id: sozler/27/zeyl/sualler/sual-04/c024..c025}
-  - {id: q-son, ust: q, tur: not, ayet: "Bakara 32",
+  - {id: q-son, ust: q, tur: not, ayet: ["Bakara 32"],
      etiket: "Söz, ashab hakkındaki hadisi anan Arapça bir salavat ve âyetle biter",
      metin_id: sozler/27/zeyl/sualler/sual-04/c026..c027}
 dogrulama_notlari: []

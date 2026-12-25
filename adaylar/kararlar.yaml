@@ -12,7 +12,7 @@
 # 'yontem_basarisi' görünümü).
 #
 # Örnek:
-#   - aday: metin_benzerligi:ayet.mulk.3-4~yasa.larmor
+#   - aday: metin_benzerligi:yasa.hooke-yasasi~yasa.larmor
 #     karar: reddedildi          # reddedildi | ertelendi
 #     gerekce: Benzerlik yalnız ortak genel kelimelerden geliyor.
 #     karar_veren: danisman

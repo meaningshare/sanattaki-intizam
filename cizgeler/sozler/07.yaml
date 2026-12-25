@@ -55,7 +55,7 @@ dugumler:
   - {id: sabir, ust: ilac, tur: hakikat, etiket: "Sabır ile tevekkül: Hâlık'ın kudretine dayanmak, hikmetine güvenmek", esma: [Hâlık], metin_id: sozler/7/c075}
   - {id: sabir-dayanak, ust: sabir, tur: hakikat,
      etiket: "'Kün feyekûn' emrine mâlik Sultan'a acz belgesiyle dayanan korkmaz; en müdhiş musîbette 'innâ lillâh' deyip Rabb-i Rahîm'ine güvenir",
-     ayet: "Bakara 117, Bakara 156", esma: [Rab, Rahîm], metin_id: sozler/7/c076..c078}
+     ayet: ["Bakara 117", "Bakara 156"], esma: [Rab, Rahîm], metin_id: sozler/7/c076..c078}
   - {id: o-anne, ust: sabir, tur: olgu, olgu: annelerin-sefkati,
      etiket: "Allah'ı bilen acz ve korkudan lezzet alır: akıllı bir bebek, annesinin tatlı tokadından korkup yine onun şefkatli göğsüne sığındığı hâli en tatlı hâl der; bütün annelerin şefkati rahmetin bir parıltısıdır",
      ozellik: "korkulan yine sığınılan; rahmetin bir parıltısı", metin_id: sozler/7/c079..c083}

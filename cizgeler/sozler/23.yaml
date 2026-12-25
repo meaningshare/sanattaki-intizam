@@ -19,7 +19,7 @@ nazarlar:
   - {id: sukut, ad: "Sukût", metin_id: sozler/23/mebhas-02/c001}
   - {id: suud, ad: "Suûd", metin_id: sozler/23/mebhas-02/c001}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Tîn 4-6",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Tîn 4-6"],
      etiket: "İki mebhastır: Birinci Mebhas'ta îmânın güzelliklerinden beşi; İkinci Mebhas'ta ahsen-i takvîmde yaratılan insanın saadet ve bedbahtlığına medar beş nükte",
      metin_id: [sozler/23/c002, sozler/23/mebhas-01/c001, sozler/23/mebhas-01/nokta-01/c001..c037, sozler/23/mebhas-01/nokta-02/c001..c049, sozler/23/mebhas-01/nokta-03/c001..c036, sozler/23/mebhas-01/nokta-04/c001..c039, sozler/23/mebhas-01/nokta-05/c001..c052, sozler/23/mebhas-01/nokta-05/kisim-02/c001..c011, sozler/23/mebhas-02/c001..c002, sozler/23/mebhas-02/nukte-01/c001..c039, sozler/23/mebhas-02/nukte-02/c001..c061, sozler/23/mebhas-02/nukte-03/c001..c123, sozler/23/mebhas-02/nukte-04/c001..c029, sozler/23/mebhas-02/nukte-05/c001..c007, sozler/23/mebhas-02/nukte-05/vecih-01/c001..c005, sozler/23/mebhas-02/nukte-05/vecih-02/c001..c024, sozler/23/mebhas-02/nukte-05/levha-01/c001, sozler/23/mebhas-02/nukte-05/levha-02/c001..c007]}
 
@@ -37,18 +37,18 @@ dugumler:
      etiket: "İnsan Cenâb-ı Hakk'ın böyle antika bir sanatı: bütün isimlerinin cilvesine mazhar, kâinatın küçük bir misali. Îmân nuru girerse üstündeki manalı nakışlar okunur; kendini Sâni'-i Zülcelâl'in eseri ve rahmetine mazhar bilir, kıymeti bu sanata ve Samed'in aynası oluşuna göre olur, Cennet'e lâyık bir misafir olur. Küfür girerse nakışlar karanlığa düşer, görünen kısmı sebeplere, tabiata ve tesadüfe verilir; parlak elmaslar sönük şişe olur, kıymeti kısa ömürlü, âciz bir hayvan hayatına iner: küfür insan mahiyetini elmastan kömüre çevirir",
      metin_id: sozler/23/mebhas-01/nokta-01/c018..c037}
 
-  - {id: n2, ust: p1, tur: hakikat, ayet: "Bakara 257",
+  - {id: n2, ust: p1, tur: hakikat, ayet: ["Bakara 257"],
      etiket: "İkinci Nokta: îmân bir nurdur; insanı aydınlatıp üstündeki Samedânî mektupları okuttuğu gibi kâinatı da aydınlatır, geçmişi ve geleceği karanlıktan kurtarır. Bu sır, Bakara 257'nin bir sırrına dair görülen bir vâkıayla anlatılır",
      metin_id: sozler/23/mebhas-01/nokta-02/c001..c004}
   - {id: n2-temsil, ust: n2, tur: temsil,
      etiket: "Hayalî bir vâkıada iki yüksek dağ arasında dehşetli bir köprü, altında derin bir dere; dünya karanlık. Sağda nihayetsiz karanlık içinde büyük bir mezar, solda fırtınalar ve felaketler, altta uçurum. Sönük bir cep feneriyle baktıkça köprü başında ejderhalar, aslanlar göründü; feneri yere çarpıp kırınca sanki büyük bir elektrik lambası yandı: köprü düz bir ovada cadde, sağdaki mezar nurani insanların riyasetinde ibadet, hizmet ve zikir meclisleri olan yeşil bahçeler, soldaki uçurumlar sevimli dağların ardında bir ziyafetgâh, canavarlar evcil deve, öküz, koyun ve keçi. Îmân nuruna hamd edip âyeti okuyarak ayıldı",
      metin_id: sozler/23/mebhas-01/nokta-02/c005..c029}
-  - {id: n2-cozum, ust: n2-temsil, tur: cozum, ayet: "Bakara 257, Nûr 35", esma: [Hakîm-i Rahîm],
+  - {id: n2-cozum, ust: n2-temsil, tur: cozum, ayet: ["Bakara 257", "Nûr 35"], esma: [Hakîm-i Rahîm],
      olgu: [ruzgar, sarsinti, bulut-ve-yagmur, olum], ozellik: "fırtına, zelzele ve salgın birer musahhar memur; bahar fırtınası ve yağmur suretçe sert, manaca latif hikmetli; ölüm ebedî hayatın mukaddimesi",
      etiket: "İki dağ hayatın başı ve sonu, yani dünya ve berzah; köprü hayat yolu; sağ geçmiş, sol gelecek; cep feneri vahyi dinlemeyip bildiğine güvenen insan enâniyeti; canavarlar âlemin hâdiseleri. Enâniyetine güvenen gafil geçmişi büyük bir mezar, geleceği tesadüfe bağlı bir vahşetgâh, Hakîm-i Rahîm'in memurlarını canavar görür. Îmân kalbine girip nefsin firavunluğu kırılsa kâinat gündüz gibi aydınlanır: geçmiş, her asrı bir nebî ya da velinin riyasetinde ubudiyet vazifesini bitirip yükselen ruhlar; gelecek, berzah ve âhiret inkılaplarının ardında Cennet'te Rahmânî bir ziyafet; fırtına, zelzele ve salgın birer musahhar memur, bahar fırtınası ve yağmur suretçe sert, manaca latif; ölüm ebedî hayatın mukaddimesi, kabir ebedî saadetin kapısı",
      metin_id: sozler/23/mebhas-01/nokta-02/c030..c049}
 
-  - {id: n3, ust: p1, tur: hakikat, ayet: "Hûd 56", esma: [Kadîr-i Mutlak],
+  - {id: n3, ust: p1, tur: hakikat, ayet: ["Hûd 56"], esma: [Kadîr-i Mutlak],
      etiket: "Üçüncü Nokta: îmân hem nur hem kuvvet. Hakiki îmân sahibi kâinata meydan okur; Allah'a tevekkül edip hayat gemisinde hâdiselerin dağ gibi dalgaları içinde emniyetle gezer, yüklerini Kadîr-i Mutlak'a emanet eder, berzahta dinlenir, Cennet'e uçar; tevekkülsüzü dünyanın ağırlıkları aşağı çeker. Îmân tevhidi, tevhid teslimi, teslim tevekkülü, tevekkül iki cihan saadetini ister. Tevekkül esbabı reddetmek değil: esbabı kudretin perdesi bilip riayet etmek, esbaba teşebbüsü fiilî bir dua saymak, neticeyi yalnız O'ndan bekleyip O'na minnettar olmak",
      metin_id: sozler/23/mebhas-01/nokta-03/c001..c011}
   - {id: n3-temsil, ust: n3, tur: temsil,
@@ -75,7 +75,7 @@ dugumler:
      etiket: "Öyle de insan canlılar âleminde nazlı bir çocuk: Rahmânürrahîm'in kapısında zaafıyla ağlamalı, fakrıyla dua etmeli ki maksatları ona teshir edilsin ya da teshirin şükrünü ödesin. Yoksa bir sinekten feryat eden ahmak bir çocuk gibi 'bunları kuvvetimle ve tedbirimle teshir ediyorum' deyip nimete nankörlük etmek fıtratına zıt ve azaba sebep",
      metin_id: sozler/23/mebhas-01/nokta-04/c035..c039}
 
-  - {id: n5, ust: p1, tur: hakikat, ayet: "Furkân 77, Mü'min 60",
+  - {id: n5, ust: p1, tur: hakikat, ayet: ["Furkân 77", "Mü'min 60"],
      etiket: "Beşinci Nokta: îmân duayı kesin bir vesile olarak ister, fıtrat onu şiddetle ister; Cenâb-ı Hak dua olmazsa ehemmiyetiniz olmadığını bildirir ve dua edin, icabet edeyim buyurur",
      metin_id: sozler/23/mebhas-01/nokta-05/c001..c002}
   - {id: n5-soru, ust: n5, tur: soru,
@@ -95,7 +95,7 @@ dugumler:
      olgu: [buyumede-bicimlenme, zayif-canlilarin-beslenmesi], ozellik: "bitkilerin istidat diliyle suret, canlıların fıtrî ihtiyaç diliyle rızık istemesi",
      etiket: "Bütün kâinattan İlâhî dergâha giden bir dua: istidat diliyle bitkilerin Feyyâz-ı Mutlak'tan suret istemesi; fıtrî ihtiyaç diliyle canlıların Cevvâd-ı Mutlak'tan hayatlarını sürdürecek rızık istemesi; çaresiz kalan her canlının ıztırar duası. Bu üçü bir mani olmazsa daima makbul. Dördüncüsü bizim duamız: fiilî ve hâlî olanı (esbaba teşebbüs; çift sürmek rahmet hazinesinin kapısını çalmak, çoğunlukla kabul) ile kalbî ve sözlü olanı; en tatlı meyvesi, kalbinin geçirdiğini işiten, her şeye eli yetişen, aczine merhamet edip fakrına yardım eden birinin var olduğunu anlamak",
      metin_id: [sozler/23/mebhas-01/nokta-05/c040..c052, sozler/23/mebhas-01/nokta-05/kisim-02/c001..c006]}
-  - {id: n5-vazife, ust: n5, tur: vazife, ayet: "Fâtiha 5",
+  - {id: n5-vazife, ust: n5, tur: vazife, ayet: ["Fâtiha 5"],
      etiket: "Ey âciz ve fakir insan: rahmet hazinesinin anahtarı, tükenmez bir kuvvetin vesilesi olan duayı bırakma; ona yapışıp insanlığın en yüksek makamına çık, bir sultan gibi bütün kâinatın dualarını kendi duana kat, küllî bir kul ve umumi bir vekil gibi 'yalnız Senden yardım dileriz' de, kâinatın güzel bir takvimi ol",
      metin_id: sozler/23/mebhas-01/nokta-05/kisim-02/c007..c011}
 
@@ -108,7 +108,7 @@ dugumler:
   - {id: p2-tablo, ust: p2, tur: hakikat, duzen: karsilastirma, kisa: "Nükte", etiket: "Beş nükte: sukût ve suûd",
      metin_id: [sozler/23/mebhas-02/nukte-01/c001..c039, sozler/23/mebhas-02/nukte-02/c001..c061, sozler/23/mebhas-02/nukte-03/c001..c123, sozler/23/mebhas-02/nukte-04/c001..c029, sozler/23/mebhas-02/nukte-05/c001..c007, sozler/23/mebhas-02/nukte-05/vecih-01/c001..c005, sozler/23/mebhas-02/nukte-05/vecih-02/c001..c024, sozler/23/mebhas-02/nukte-05/levha-01/c001, sozler/23/mebhas-02/nukte-05/levha-02/c001..c003]}
 
-  - {id: r1, ust: p2-tablo, tur: hakikat, ayet: "Furkân 70",
+  - {id: r1, ust: p2-tablo, tur: hakikat, ayet: ["Furkân 70"],
      etiket: "1. İhtiyacı kâinata yayılmış, arzusu ebede uzanmış insana ma'bûd ancak dünyayı kaldırıp âhireti kuracak Kadîr-i Zülcelâl olabilir",
      olgu: [bozmanin-kolayligi, hayvan-davranisi], ozellik: "bir haneyi bir günde yıkıp yüz günde yapamamak: varlık bütün şartlara, yokluk tek şartın kalkmasına bağlı; iyilik ve icatta insanın arıdan, karıncadan, serçeden aşağı kalması",
      metin_id: [sozler/23/mebhas-02/nukte-01/c001..c039],
@@ -117,7 +117,7 @@ dugumler:
                  {nazar: suud, metin_id: [sozler/23/mebhas-02/nukte-01/c010..c011, sozler/23/mebhas-02/nukte-01/c033..c039], esma: [Kadîr-i Zülcelâl, Rahîm-i Zülcemâl, Hakîm-i Zülkemâl],
                   etiket: "Yalnız O'na kul olursa bütün mahlûkat üstünde bir mevki kazanır. Enâniyeti bırakıp hayrı ve varlığı İlâhî tevfikten istese, şerden ve nefsine güvenmekten vazgeçip istiğfarla tam bir kul olsa kötülükleri iyiliğe döner (Furkân 70): sonsuz şer kabiliyeti sonsuz hayır kabiliyetine çevrilir, ahsen-i takvîm kıymetini alıp a'lâ-yı illiyîne çıkar. Kötülük bir yazılır, iyilik on, yetmiş, yedi yüz, yedi bin; Cehennem amelin cezası ve adl, Cennet sırf fazl"}]}
 
-  - {id: r2, ust: p2-tablo, tur: hakikat, ayet: "En'âm 95",
+  - {id: r2, ust: p2-tablo, tur: hakikat, ayet: ["En'âm 95"],
      etiket: "2. İnsanda iki vecih: enâniyetle dünya hayatına, ubûdiyetle ebedî hayata bakar; insan bir çekirdeğe benzer",
      olgu: tohumun-curuyup-filizlenmesi, ozellik: "çekirdek cihazını zararlı maddelere harcarsa toprak altında çürür, tekvînî emre uyup iyi kullanırsa meyveli bir ağaç olur",
      metin_id: [sozler/23/mebhas-02/nukte-02/c001..c061],
@@ -135,7 +135,7 @@ dugumler:
                  {nazar: suud, metin_id: [sozler/23/mebhas-02/nukte-03/c011..c013, sozler/23/mebhas-02/nukte-03/c037..c038, sozler/23/mebhas-02/nukte-03/c050..c051, sozler/23/mebhas-02/nukte-03/c098..c106, sozler/23/mebhas-02/nukte-03/c119..c122], esma: [Kerîm],
                   etiket: "Kendini misafir bilip ömrünü Kerîm Zât'ın izni dairesinde harcarsa geniş bir dairede ebedî hayat için çalışır, a'lâ-yı illiyîne gider; cihazları âhirette lehine şahit olur. Bin altın bir elbise için değil, mühim bir ticaret için verilmiş: asıl vazifesi acz, fakr ve kusurunu ubudiyetle ilan etmek, mevcudatın tesbihlerini görüp şehadet etmek, nimetlerde Rahmânî yardımı görüp şükretmek, sanatlarda kudretin mucizelerini seyredip ibretle tefekkür etmek. Vâkıada nasihatçinin sesi gelir: tevbe et, tevekkül et; 'ettim' der, Eski Said kaybolur, Yeni Said olur. Helal emekle meşru dairedeki lezzetler yeter, harama girmeye ihtiyaç bırakmaz"}]}
 
-  - {id: r4, ust: p2-tablo, tur: hakikat, ayet: "Kasas 78, Âl-i İmrân 173",
+  - {id: r4, ust: p2-tablo, tur: hakikat, ayet: ["Kasas 78", "Âl-i İmrân 173"],
      etiket: "4. İnsan kâinatta nazlı bir çocuk: zaafında büyük bir kuvvet (tavuğu yavrusu için aslana saldırtan, aç aslanı yavrusuna musahhar eden kuvvet)",
      olgu: [annelerin-sefkati, hayvan-davranisi, bal-arisi], ozellik: "yavrunun zaafının anneyi ona musahhar etmesi; küçük bir kurttan ipek, zehirli bir böcekten bal",
      metin_id: [sozler/23/mebhas-02/nukte-04/c001..c029],
@@ -153,6 +153,6 @@ dugumler:
                   esma: [Fâtır-ı Zülcemâl, Sâni'-i Zülcelâl, Rabb-i Rahîm, Mün'im-i Kerîm, Celîl-i Cemîl, Ganiyy-i Mutlak, Vâhid-i Ehad],
                   etiket: "Gâibâne ubudiyet, yani tefekkür: kâinatta görünen Rubûbiyet saltanatını itaatle tasdik edip hayranlıkla seyretmek; İlâhî isimlerin nakışları olan sanatları birbirine gösterip dellâllık etmek; isimlerin cevherlerini idrak terazisiyle tartıp kıymet vermek; arz ve sema sayfalarını hayretle okumak; süslere bakıp Fâtır-ı Zülcemâl'i tanımaya muhabbet, huzuruna çıkmaya iştiyak. Hâzırâne ubudiyet, yani münâcât: eserden Müessir'e geçer; kendini tanıttırmak isteyen Sâni'-i Zülcelâl'e îmân ve marifetle, sevdirmek isteyen Rabb-i Rahîm'e muhabbet ve ibadetle, nimetlendiren Mün'im-i Kerîm'e şükür ve hamdle, kibriya ve cemalini gösteren Celîl-i Cemîl'e tekbir, tesbih ve secdeyle, servetini gösteren Ganiyy-i Mutlak'a iftikar ve istekle, yeryüzünü sergi yapan Fâtır'a takdir ve hayretle, her şeye vahdet damgası koyan Vâhid-i Ehad'e tasdik, tevhid ve şehadetle mukabele eder. Böylece hakiki insan olur, ahsen-i takvîmde olduğunu gösterir, emanete lâyık bir halife-i arz olur. İkinci levha hidayet ehlinin dünyasını gösterir"}]}
 
-  - {id: p2-son, ust: p2, tur: not, ayet: "Bakara 32, Tâhâ 25-28, Yûnus 10",
+  - {id: p2-son, ust: p2, tur: not, ayet: ["Bakara 32", "Tâhâ 25-28", "Yûnus 10"],
      etiket: "Söz, Arapça âyetler, dua ve salavatla biter",
      metin_id: sozler/23/mebhas-02/nukte-05/levha-02/c004..c007}

@@ -15,7 +15,7 @@ nazarlar:
   - {id: felsefe, ad: "Hikmet-i felsefe", metin_id: sozler/12/c003}
   - {id: kuran, ad: "Hikmet-i Kur'âniye", metin_id: sozler/12/c003}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Bakara 269",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Bakara 269"],
      etiket: "Kur'an'ın kudsî hikmeti ile felsefe hikmetinin muvâzenesi, Kur'an'ın şahsî ve içtimaî hayata verdiği terbiye ve bütün kelâmlar üstündeki yüceliği: dört esas",
      metin_id: sozler/12/c002..c004}
 
@@ -97,7 +97,7 @@ dugumler:
      alt: "Evinden geniş pencereler açar, gökteki güneşin daimî ziyasıyla konuşur: yeryüzünü yaldızlayan, çiçekleri güldüren güneş, benim evimi ve bahçemi de ısıttın, aydınlattın",
      metin_id: sozler/12/esas-04/temsil-02/c004..c008}
   - {id: e4-bak, ust: esas-4, tur: cozum, etiket: "Bu iki temsilin dürbünüyle Kur'an'a bak: ağaçlar kalem, denizler mürekkep olsa Allah'ın kelimeleri bitmez; bu sonsuz kelimeler içinde en büyük makam Kur'an'ındır",
-     ayet: "Lokmân 27", metin_id: sozler/12/esas-04/temsil-02/c012..c015}
+     ayet: ["Lokmân 27"], metin_id: sozler/12/esas-04/temsil-02/c012..c015}
   - {id: e4-kuran, ust: esas-4, tur: hakikat, duzen: ic, etiket: "Kur'an İsm-i A'zam'dan ve her ismin a'zamlık mertebesinden gelmiştir", metin_id: sozler/12/esas-04/temsil-02/c016}
   - {id: k-1, ust: e4-kuran, tur: hakikat, etiket: "Bütün âlemlerin Rabbi itibarıyla Allah'ın kelâmı", esma: [Rab, Allah], metin_id: sozler/12/esas-04/temsil-02/c017}
   - {id: k-2, ust: e4-kuran, tur: hakikat, etiket: "Bütün mevcudatın İlâhı unvanıyla Allah'ın fermanı", esma: [Allah], metin_id: sozler/12/esas-04/temsil-02/c018}
@@ -124,13 +124,13 @@ dugumler:
      metin_id: sozler/12/esas-04/temsil-02/c040..c043}
   - {id: e4-ayetler, ust: esas-4, tur: sahit,
      etiket: "İsm-i A'zam'dan geldiğini anlamak istersen Âyetü'l-Kürsî gibi âyetlerin küllî ve yüce ifadelerine, hamd ve tesbihle ve mukattaa harfleriyle başlayan surelerin başlarına bak",
-     ayet: "Bakara 255, En'âm 59, Âl-i İmrân 26, A'râf 54, Hûd 44, İsrâ 44, Lokmân 28, Ahzâb 72, Enbiyâ 104, Zümer 67, Haşr 21",
+     ayet: ["Bakara 255", "En'âm 59", "Âl-i İmrân 26", "A'râf 54", "Hûd 44", "İsrâ 44", "Lokmân 28", "Ahzâb 72", "Enbiyâ 104", "Zümer 67", "Haşr 21"],
      metin_id: sozler/12/esas-04/temsil-02/c044..c046}
   - {id: e4-sir, ust: esas-4, tur: netice, duzen: ic, etiket: "Bu esasın sırrını anlarsan anlarsın ki", metin_id: sozler/12/esas-04/temsil-02/c047}
   - {id: s-vahiy, ust: e4-sir, tur: netice, etiket: "Peygamberlere gelen vahyin çoğu melek vasıtasıyla, ilhamın çoğu vasıtasızdır", metin_id: sozler/12/esas-04/temsil-02/c047}
   - {id: s-veli, ust: e4-sir, tur: netice, etiket: "En büyük velî hiçbir nebînin derecesine yetişemez", metin_id: sozler/12/esas-04/temsil-02/c048}
   - {id: s-icaz, ust: e4-sir, tur: netice, etiket: "Kur'an'ın azameti, kudsî izzeti ve i'câzının yüceliği", metin_id: sozler/12/esas-04/temsil-02/c049}
   - {id: s-mirac, ust: e4-sir, tur: netice, etiket: "Mi'rac'ın lüzumu: şahdamarından yakın Zât-ı Zülcelâl ile münâcat için Kâb-ı Kavseyn'e gidip göz açıp kapayıncaya kadar dönmek",
-     ayet: "Kâf 16", esma: [Celîl], metin_id: sozler/12/esas-04/temsil-02/c050}
+     ayet: ["Kâf 16"], esma: [Celîl], metin_id: sozler/12/esas-04/temsil-02/c050}
   - {id: e4-mucize, ust: esas-4, tur: hakikat, etiket: "Şakk-ı Kamer risaletin mucizesidir: nübüvvetini cin ve inse gösterdi; Mi'rac ubûdiyetin mucizesidir: habibliğini ruhlara ve meleklere gösterdi",
      metin_id: sozler/12/esas-04/temsil-02/c051..c053}

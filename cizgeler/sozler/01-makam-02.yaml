@@ -17,7 +17,7 @@ nazarlar:
   - {id: vahidiyet, ad: "Vâhidiyet: bütünü kuşatan", metin_id: [sozler/1/makam-02/sir-02/c001, sozler/1/makam-02/sir-02/c006, sozler/1/makam-02/sir-04/c001]}
   - {id: ehadiyet, ad: "Ehadiyet: her birinde görünen", metin_id: [sozler/1/makam-02/sir-02/c001, sozler/1/makam-02/sir-02/c006, sozler/1/makam-02/sir-04/c004]}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Neml 29-30",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Fâtiha 1", "Neml 29-30"],
      etiket: "Besmele'nin altı sırrı: rahmetin ünvanı, tercümanı ve anahtarı",
      alt: "Nefse hitap eden, akıldan ziyade kalbe, delilden ziyade zevke bakan bir ders: rahmet noktasında uzaktan görünen bir nuru yirmi otuz sırla çevreleme arzusu beş altı sırra inmiş",
      metin_id: [sozler/1/makam-02/c001..c010, sozler/1/makam-02/sir-01/c001..c009, sozler/1/makam-02/sir-02/c001..c007, sozler/1/makam-02/sir-03/c001..c042, sozler/1/makam-02/sir-04/c001..c020, sozler/1/makam-02/sir-05/c001..c014, sozler/1/makam-02/sir-06/c001..c024]}
@@ -40,7 +40,7 @@ dugumler:
   - {id: s2-gunes, ust: s2-tablo, tur: temsil, etiket: "Güneş", olgu: [gunesin-aksi, isigin-renkleri], ozellik: "ışığın, ısının, yedi rengin her şeyi kuşatması; her parlak şeyin Güneş'i aksiyle göstermesi", metin_id: sozler/1/makam-02/sir-02/c002..c005,
      okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-02/c002..c005, etiket: "Işığı, ısısı, yedi rengi karşısındaki her şeyi kuşatır; ama Güneş'in zâtını o bütünde düşünmek çok geniş bir tasavvur ister"},
        {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-02/c003..c005, etiket: "Zâtını unutturmamak için her parlak şeyde aksiyle görünür: her biri kabiliyetince onun cilvesini, ışığını, ısısını gösterir"}]}
-  - {id: s2-cozum, ust: s2-tablo, tur: cozum, etiket: "İlâhî isimler", ayet: "Nahl 60", metin_id: sozler/1/makam-02/sir-02/c006,
+  - {id: s2-cozum, ust: s2-tablo, tur: cozum, etiket: "İlâhî isimler", ayet: ["Nahl 60"], metin_id: sozler/1/makam-02/sir-02/c006,
      okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-02/c006, esma: [Vâhid], etiket: "Varlıklarla alâkalı her bir ismi bütün mevcûdâtı kuşatır"},
        {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-02/c006, esma: [Ehad, Samed], etiket: "Her şeyde, hele canlıda, hele insanın mahiyet âyinesinde bütün isimleriyle bir cilvesi var"}]}
   - {id: s2-son, ust: s2, tur: netice, esma: [Zât-ı Akdes, Ehad], etiket: "Akıllar boğulmasın, kalpler Zât'ı unutmasın diye Vâhidiyet'teki Ehadiyet sikkesi nazara verilir; o sikkenin üç mühim düğümünü gösteren Besmele'dir", metin_id: sozler/1/makam-02/sir-02/c007}
@@ -71,12 +71,12 @@ dugumler:
   - {id: s3-mirac, ust: s3, tur: netice, etiket: "Rahmetin arşına bir mi'rac var: Besmele. Yüz on dört sûrenin, mübarek kitapların ve işlerin başına bak; İmâm-ı Şâfiî gibi müçtehidler, tek bir âyet olduğu hâlde yüz on dört defa indiğini söylemişler", metin_id: sozler/1/makam-02/sir-03/c038..c042}
 
   # Dördüncü Sır
-  - {id: s4, ust: kok, tur: hakikat, kisa: "4 · Doğrudan hitap", etiket: "Dördüncü Sır: çokluk içinde Zât'a doğrudan hitap edebilmek", ayet: "Fâtiha 5", metin_id: sozler/1/makam-02/sir-04/c001..c020}
+  - {id: s4, ust: kok, tur: hakikat, kisa: "4 · Doğrudan hitap", etiket: "Dördüncü Sır: çokluk içinde Zât'a doğrudan hitap edebilmek", ayet: ["Fâtiha 5"], metin_id: sozler/1/makam-02/sir-04/c001..c020}
   - {id: s4-tablo, ust: s4, tur: hakikat, duzen: karsilastirma, kisa: "Nerede", etiket: "\"Ancak Sana\" diyebilmek için Vâhidiyet yetmez, Ehadiyet sikkesi gerekir", metin_id: sozler/1/makam-02/sir-04/c001..c014}
   - {id: s4-hitap, ust: s4-tablo, tur: hakikat, etiket: "Hitap", metin_id: sozler/1/makam-02/sir-04/c001..c004,
      okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-04/c001..c003, etiket: "Herkese yetmez, fikir dağılır: bütündeki birliğin arkasında Zât'ı düşünmeye yeryüzü genişliğinde bir kalp lâzım"},
        {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-04/c004, esma: [Ehad, Rahmân], etiket: "Cüz'îlerde olduğu gibi her türde de, Rahmâniyet mührü içinde gösterilir: herkes her mertebede külfetsiz, doğrudan Zât'a hitap eder"}]}
-  - {id: s4-kuran, ust: s4-tablo, tur: olgu, etiket: "Kur'an'ın bahsi", olgu: [dil-ve-renk, simalarin-farkliligi], ozellik: "göklerin ve yerin yaratılışı yanında insanın sesinin ve sîmâsının inceliklerinden bahsedilmesi", ayet: "Rûm 22", metin_id: sozler/1/makam-02/sir-04/c005..c008,
+  - {id: s4-kuran, ust: s4-tablo, tur: olgu, etiket: "Kur'an'ın bahsi", olgu: [gok, yer, dil-ve-renk, simalarin-farkliligi], ozellik: "göklerin ve yerin yaratılışı yanında insanın sesinin ve sîmâsının inceliklerinden bahsedilmesi", ayet: ["Rûm 22"], metin_id: sozler/1/makam-02/sir-04/c005..c008,
      okunuslar: [{nazar: vahidiyet, metin_id: sozler/1/makam-02/sir-04/c005..c006, etiket: "En büyük daire: göklerin ve yerin yaratılışı"},
        {nazar: ehadiyet, metin_id: sozler/1/makam-02/sir-04/c005..c008, esma: [Ma'bûd], etiket: "Birden en küçük daire: insanın yaratılışı, sesi, sîmâsındaki nimet ve hikmet incelikleri. Fikir dağılmaz, kalp boğulmaz, ruh Ma'bûd'unu doğrudan bulur"}]}
   - {id: s4-sikke, ust: s4-tablo, tur: hakikat, etiket: "Sikkeler", metin_id: sozler/1/makam-02/sir-04/c009..c014,
@@ -90,8 +90,8 @@ dugumler:
   - {id: s5, ust: kok, tur: hakikat, kisa: "5 · Rahmân sûreti", etiket: "Beşinci Sır: insanın Rahmân sûretinde yaratıldığını bildiren hadisin manası", metin_id: sozler/1/makam-02/sir-05/c001..c014}
   - {id: s5-olcu, ust: s5, tur: hakikat, duzen: sutunlar, etiket: "Yanlış anlayış ve ölçü", metin_id: sozler/1/makam-02/sir-05/c001..c009}
   - {id: s5-yanlis, ust: s5-olcu, tur: hakikat, baslik: "Bir kısım tarikat ehli", etiket: "Hadisi îmân akidelerine uymayan bir tarzda tefsir etmiş, insanın manevî sîmâsına Rahmân sûreti diye bakmışlar. Sekr ve istiğrak hâlinde belki mazurlar; aklı başında olan o manayı kabul ederse hata eder", metin_id: sozler/1/makam-02/sir-05/c001..c006}
-  - {id: s5-benzer, ust: s5-olcu, tur: hakikat, etiket: "Zât'ının benzeri yok", ayet: "Şûrâ 11", esma: [Zât-ı Akdes, Semî', Basîr], alt: "Kâinatı bir saray gibi idare eden, yıldızları zerreler gibi kolay çeviren, zerreleri memur gibi çalıştıranın ortağı olmadığı gibi sûreti, misli, benzeri de olamaz", metin_id: sozler/1/makam-02/sir-05/c007}
-  - {id: s5-mesel, ust: s5-olcu, tur: hakikat, etiket: "Şe'nlerine temsille bakılır", ayet: "Rûm 27", esma: [Azîz, Hakîm], alt: "Mesel ve temsil şe'nleri, sıfatları, isimleri bakımından vardır", metin_id: sozler/1/makam-02/sir-05/c008..c009}
+  - {id: s5-benzer, ust: s5-olcu, tur: hakikat, etiket: "Zât'ının benzeri yok", ayet: ["Şûrâ 11"], esma: [Zât-ı Akdes, Semî', Basîr], alt: "Kâinatı bir saray gibi idare eden, yıldızları zerreler gibi kolay çeviren, zerreleri memur gibi çalıştıranın ortağı olmadığı gibi sûreti, misli, benzeri de olamaz", metin_id: sozler/1/makam-02/sir-05/c007}
+  - {id: s5-mesel, ust: s5-olcu, tur: hakikat, etiket: "Şe'nlerine temsille bakılır", ayet: ["Rûm 27"], esma: [Azîz, Hakîm], alt: "Mesel ve temsil şe'nleri, sıfatları, isimleri bakımından vardır", metin_id: sozler/1/makam-02/sir-05/c008..c009}
   - {id: s5-mana, ust: s5, tur: hakikat, duzen: sutunlar, etiket: "Hadisin birçok maksadından", metin_id: sozler/1/makam-02/sir-05/c010..c013}
   - {id: s5-goster, ust: s5-mana, tur: hakikat, etiket: "Rahmân ismini tamamıyla gösterir", esma: [Rahmân], alt: "Kâinatın sîmâsında bin bir ismin şualarından, yerin yüzünde Rubûbiyet'in hadsiz cilvelerinden görünen Rahmân ismi, insanın toplayıcı sûretinde küçük ölçüde en tam cilvesiyle görünür", metin_id: sozler/1/makam-02/sir-05/c010..c011}
   - {id: s5-ayna, ust: s5-mana, tur: temsil, olgu: gunesin-aksi, ozellik: "parlak aynanın Güneş'in aksini açıkça gösterip \"o ayna güneştir\" dedirtmesi", esma: [Zât-ı Rahmânürrahîm, Zât-ı Vâcibü'l-Vücûd], etiket: "Güneş'in aksini tutan aynaya \"o ayna güneştir\" denildiği gibi, delaletinin açıklığına ve münasebetinin kemaline işaret için insanda Rahmân sûreti var denilir. Vahdet-i vücûd ehlinin mutedil kısmı da \"Lâ mevcûde illâ Hû\"yu bu sırla söylemiş", metin_id: sozler/1/makam-02/sir-05/c012..c013}
@@ -111,4 +111,4 @@ dugumler:
   - {id: s6-alt, ust: s6, tur: hakikat, duzen: sutunlar, etiket: "Hazinenin anahtarları", metin_id: sozler/1/makam-02/sir-06/c020..c024}
   - {id: s6-ummet, ust: s6-alt, tur: sahit, etiket: "Bütün ümmetin hadsiz salavatı, rahmetin ne kadar kıymetli bir hediye, dairesinin ne kadar geniş olduğunu isbat eder", metin_id: sozler/1/makam-02/sir-06/c020}
   - {id: s6-anahtar, ust: s6-alt, tur: netice, etiket: "Rahmet hazinesinin en kıymetli pırlantası ve kapıcısı Zât-ı Ahmediye (a.s.m.), birinci anahtarı Besmele, en kolay anahtarı salavat", metin_id: sozler/1/makam-02/sir-06/c021..c022}
-  - {id: s6-dua, ust: s6-alt, tur: not, ayet: "Bakara 32", etiket: "Besmele'nin sırları hakkı için salavat ve başkasının rahmetine muhtaç etmeyen bir rahmet istenen Arapça dua (metinde)", metin_id: sozler/1/makam-02/sir-06/c023..c024}
+  - {id: s6-dua, ust: s6-alt, tur: not, ayet: ["Bakara 32"], etiket: "Besmele'nin sırları hakkı için salavat ve başkasının rahmetine muhtaç etmeyen bir rahmet istenen Arapça dua (metinde)", metin_id: sozler/1/makam-02/sir-06/c023..c024}

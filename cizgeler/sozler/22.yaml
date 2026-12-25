@@ -27,7 +27,7 @@ dugumler:
   # Birinci kapı: hikâyenin çerçevesi
   - {id: p1, ust: kok, tur: temsil, kisa: "Hikâye", etiket: "Birinci Makam: iki adamın acîb bir âlemde ustayı tanıma münazarası",
      metin_id: [sozler/22/makam-01/c002..c039, sozler/22/makam-01/burhan-12/c013..c018]}
-  - {id: p1-ayet, ust: p1, tur: not, ayet: "İbrâhîm 25, Haşr 21",
+  - {id: p1-ayet, ust: p1, tur: not, ayet: ["İbrâhîm 25", "Haşr 21"],
      etiket: "Söz, Allah'ın insanlar düşünüp öğüt alsın diye misaller verdiğini bildiren iki âyetle açılır",
      metin_id: sozler/22/makam-01/c002..c003}
   - {id: p1-alem, ust: p1, tur: temsil,
@@ -49,7 +49,7 @@ dugumler:
   - {id: p2-giris, ust: p2, tur: hakikat,
      etiket: "Hikâyedeki on iki bürhâna karşılık, tevhid-i hakîkînin güneşinden bir mukaddime ve on iki lem'a gösterilir",
      metin_id: sozler/22/makam-01/burhan-12/c019..c020}
-  - {id: p2-mukaddime, ust: p2, tur: not, ayet: "Zümer 62-63, Yâsîn 83, Hicr 21, Hûd 56",
+  - {id: p2-mukaddime, ust: p2, tur: not, ayet: ["Zümer 62-63", "Yâsîn 83", "Hicr 21", "Hûd 56"],
      etiket: "İkinci Makam dört âyetle açılır. Mukaddime: îmân-ı Billâh'ın delilleri Katre Risalesi'nde her mevcudun elli beş dille şehadeti, Nokta Risalesi'nde dört küllî bürhân, on iki kadar Arabî risalede yüzlerce bürhân olarak anlatıldığından burada derin tetkike girilmez; Arabî Risaletü'n-Nur'da kısaca yazılan on iki lem'a gösterilir",
      metin_id: [sozler/22/makam-02/c002..c005, sozler/22/makam-02/mukaddime/c001..c004]}
   - {id: p2-tablo, ust: p2, tur: hakikat, duzen: karsilastirma, kisa: "Delil", etiket: "On iki bürhân, on iki lem'a",
@@ -79,7 +79,7 @@ dugumler:
                  {nazar: lema, metin_id: [sozler/22/makam-02/lema-03/c001..c008], esma: [Hayy-ı Kayyûm, Hàlık-ı Külli Şey, Rabb-i Zülcelâl],
                   etiket: "Zîhayat üstündeki hâtem: insan kâinatın küçük bir misali, yaratılış ağacının meyvesi, âlemin çekirdeği; bütün kâinattan hassas ölçülerle süzülmüş bir katre gibi. Onu yaratıp Rab olmak bütün kâinatı tasarrufta tutmayı ister: bal arısını eşyanın küçük fihristesi yapmak, incir çekirdeğine koca ağacın programını koymak, insan kalbinde bütün isimlerin eserlerini göstermek, mercimek kadar hafızaya bir kütüphane yazmak Hàlık-ı Külli Şey'in hâtemidir. Tek bir hâtem bunu gösterirse hepsine birden bakan Arapça bir tesbihle hayretini söylemez mi?"}]}
 
-  - {id: r4, ust: p2-tablo, tur: hakikat, etiket: "4. Hayat veren", ayet: "İhlâs 1-2",
+  - {id: r4, ust: p2-tablo, tur: hakikat, etiket: "4. Hayat veren", ayet: ["İhlâs 1-2"],
      olgu: [agacin-meyveye-yonelmesi, gunesin-aksi, havanin-zerreleri, topraktan-bitkiler, canlilarin-ortak-elementleri], ozellik: "meyveli ağacın ince dallarında yaprak, çiçek ve meyve dokuması; Güneş'in katre, cam ve kar zerresinde aksi; hava zerresinin her çiçeğe girip işlemesi; aynı dört unsurdan mürekkep tohumların bir kâse topraktan ayrı ayrı bitmesi",
      metin_id: [sozler/22/makam-01/burhan-04/c001..c012, sozler/22/makam-01/burhan-04/c007/h1/c001..c003, sozler/22/makam-01/burhan-04/c010/h1/c001..c004, sozler/22/makam-01/burhan-04/c013..c017, sozler/22/makam-02/lema-04/c001..c017, sozler/22/makam-02/lema-04/pencere-01/c001..c002, sozler/22/makam-02/lema-04/pencere-02/c001..c006, sozler/22/makam-02/lema-04/pencere-03/c001..c029],
      okunuslar: [{nazar: burhan, metin_id: [sozler/22/makam-01/burhan-04/c001..c012, sozler/22/makam-01/burhan-04/c007/h1/c001..c003, sozler/22/makam-01/burhan-04/c010/h1/c001..c004, sozler/22/makam-01/burhan-04/c013..c017],
@@ -95,7 +95,7 @@ dugumler:
                  {nazar: lema, metin_id: [sozler/22/makam-02/lema-05/c001..c016], esma: [Samed, Ehad, Nakkàş-ı Ezelî, Sâni'-i Zülcelâl],
                   etiket: "Yazma kitaba bir kalem yeter; basma kitaba harfleri sayısınca demir harf gerekir, bir harfinde kitabın çoğu ince hatla yazılmışsa (Yâsîn lafzında Yâsîn suresi gibi) bütün küçük harfler o tek harfe lazım. Kâinatı Samed'in kudret kaleminin yazması desen vücub derecesinde kolay ve makul; tabiata ve sebeplere versen her toprak, su ve hava parçasında milyarlarca matbaa ve fabrika ya da her şeyi kuşatan bir ilim ve kuvvet gerekir: hurafecilerin bile utandığı bir hurafe. Her harf kendini bir harf kadar, kâtibini çok cihetle gösterir; kâinat kitabının her harfi Nakkàş-ı Ezelî'nin isimlerini bir kaside kadar tarif eder"}]}
 
-  - {id: r6, ust: p2-tablo, tur: hakikat, etiket: "6. Baharda zeminin yüzü", ayet: "Rûm 50",
+  - {id: r6, ust: p2-tablo, tur: hakikat, etiket: "6. Baharda zeminin yüzü", ayet: ["Rûm 50"],
      olgu: [baharda-canlanma, asmanin-salkimlari], ozellik: "baharda yüz binlerce türün karışıklık içinde hatasız ayrılarak dirilmesi; ince bir asmanın az bir nemle yüzlerce salkımı beslemesi",
      metin_id: [sozler/22/makam-01/burhan-06/c001..c016, sozler/22/makam-01/burhan-06/c001/h1/c001..c005, sozler/22/makam-01/burhan-06/c017..c024, sozler/22/makam-02/lema-06/c001..c029],
      okunuslar: [{nazar: burhan, metin_id: [sozler/22/makam-01/burhan-06/c001..c016, sozler/22/makam-01/burhan-06/c001/h1/c001..c005, sozler/22/makam-01/burhan-06/c017..c024],
@@ -103,7 +103,7 @@ dugumler:
                  {nazar: lema, metin_id: [sozler/22/makam-02/lema-06/c001..c029], esma: [Kadîr-i Zülkemâl, Hakîm-i Zülcemâl, Kerîm-i Rahîm],
                   etiket: "Baharda zeminin yüzünde en az üç yüz bin bitki ve hayvan türünü sonsuz karışıklık içinde hatasız ayırarak haşir ve neşretmek parlak bir tevhid sikkesi (Rûm 50). Birkaç günde üç yüz bin haşir numunesi gösterene insanın haşri kolaydır: dağları bir işaretle kaldırana yolu kapayan taşı kaldırabilir misin denmez. Bu işte mutlak genişlik, hız, kolaylık ve cömertlik içinde mutlak bir intizam: her yerde hazır ve nazır olan Zât'ın hâtemi; zerrelerle yıldızlar O'nun kudretine nispeten eşit. İki parmak kalınlığındaki asmada yüz elli beş salkım, salkımda yüz yirmi tane: dâim ballı su veren bir musluk olsa ancak yeterdi, hâlbuki eline az bir nem geçer"}]}
 
-  - {id: r7, ust: p2-tablo, tur: hakikat, etiket: "7. Kâinâtın yardımlaşması", ayet: "Talâk 3",
+  - {id: r7, ust: p2-tablo, tur: hakikat, etiket: "7. Kâinâtın yardımlaşması", ayet: ["Talâk 3"],
      olgu: [kainatin-yardimlasmasi, gunes, sut], ozellik: "birbirinden uzak şeylerin birbirinin imdadına koşması: bitkilerin rızık taşıması, Güneş'in meyveleri pişirmesi, annelerin memesi",
      metin_id: [sozler/22/makam-01/burhan-07/c001..c014, sozler/22/makam-01/burhan-07/c006/h1/c001, sozler/22/makam-01/burhan-07/c012/h1/c001, sozler/22/makam-01/burhan-07/c012/h2/c001, sozler/22/makam-01/burhan-07/c014/h1/c001, sozler/22/makam-01/burhan-07/c015..c029, sozler/22/makam-02/lema-07/c001..c017],
      okunuslar: [{nazar: burhan, metin_id: [sozler/22/makam-01/burhan-07/c001..c014, sozler/22/makam-01/burhan-07/c006/h1/c001, sozler/22/makam-01/burhan-07/c012/h1/c001, sozler/22/makam-01/burhan-07/c012/h2/c001, sozler/22/makam-01/burhan-07/c014/h1/c001, sozler/22/makam-01/burhan-07/c015..c029],
@@ -127,7 +127,7 @@ dugumler:
                  {nazar: lema, metin_id: [sozler/22/makam-02/lema-09/c001..c016], esma: [Sâni'-i Vâhid, Vâhid-i Ehad],
                   etiket: "Türlerdeki sikkelerden biri: meyveli ağacın meyveleri bir terbiyeyle, bir kanunla, bir merkezden idare edildiğinden tek meyve kadar kolay; merkez çoğalsa her meyve bütün ağaç kadar külfet ister, bir nefere ordunun bütün fabrikaları gerektiği gibi. Türlerde görülen fevkalade kolaylık vahdetten gelir: Cenâb-ı Hakk'a verilse bütün eşya bir şey gibi kolay, sebeplere verilse her şey bütün eşya kadar zor. Bu ucuzluk ve bolluk vahdet sikkesini güneş gibi gösterir; yoksa bütün dünyayı verip bir narı yiyemezdik"}]}
 
-  - {id: r10, ust: p2-tablo, tur: hakikat, etiket: "10. Gelip geçenler", ayet: "Nahl 60, Mülk 3",
+  - {id: r10, ust: p2-tablo, tur: hakikat, etiket: "10. Gelip geçenler", ayet: ["Nahl 60", "Mülk 3"],
      olgu: [gunesin-aksi, degisip-gecme, olum], ozellik: "ırmak kabarcıklarının gidip gelenlerde de Güneş'in aksini sürdürmesi; mevcudatın sebepleriyle beraber değişip ölmesi",
      metin_id: [sozler/22/makam-01/burhan-10/c001..c008, sozler/22/makam-01/burhan-10/c002/h1/c001, sozler/22/makam-01/burhan-10/c009..c013, sozler/22/makam-01/burhan-10/c012/h1/c001..c002, sozler/22/makam-01/burhan-10/c014..c019, sozler/22/makam-02/lema-10/c001..c018],
      okunuslar: [{nazar: burhan, metin_id: [sozler/22/makam-01/burhan-10/c001..c008, sozler/22/makam-01/burhan-10/c002/h1/c001, sozler/22/makam-01/burhan-10/c009..c013, sozler/22/makam-01/burhan-10/c012/h1/c001..c002, sozler/22/makam-01/burhan-10/c014..c019],
@@ -143,7 +143,7 @@ dugumler:
                  {nazar: lema, metin_id: [sozler/22/makam-02/lema-11/c001..c006],
                   etiket: "Ondokuzuncu Söz'de tarif edilen Seyyidimiz Muhammed: kâinat kitabının en büyük âyeti, yaratılış ağacının çekirdeği ve en nurlu meyvesi, Rubûbiyet'in saltanatının dellâlı; bütün peygamberleri gölgesine alan risalet ve bütün İslâm âlemini himayesine alan İslâmiyet kanatlarıyla, bütün enbiya, evliya ve asfiyayı arkasına alıp vahdaniyeti gösterir, ona hiçbir şüphe perde olamaz. Bu delil Ondokuzuncu Söz'de ve Ondokuzuncu Mektûb'da anlatıldığından burada Arapça bir salavatla bitirilir"}]}
 
-  - {id: r12, ust: p2-tablo, tur: hakikat, etiket: "12. Kur'ân", ayet: "Âl-i İmrân 18",
+  - {id: r12, ust: p2-tablo, tur: hakikat, etiket: "12. Kur'ân", ayet: ["Âl-i İmrân 18"],
      olgu: atesbocegi-isigi, ozellik: "ateşböceğinin sönük ışığı",
      metin_id: [sozler/22/makam-01/burhan-12/c001..c005, sozler/22/makam-01/burhan-12/c004/h1/c001, sozler/22/makam-01/burhan-12/c006..c012, sozler/22/makam-02/lema-12/c001..c019, sozler/22/makam-02/lema-12/c011/h1/c001],
      okunuslar: [{nazar: burhan, metin_id: [sozler/22/makam-01/burhan-12/c001..c005, sozler/22/makam-01/burhan-12/c004/h1/c001, sozler/22/makam-01/burhan-12/c006..c012],
@@ -157,6 +157,6 @@ dugumler:
   - {id: h-vazife, ust: p3, tur: vazife,
      etiket: "Bu Söz'ü anladıysan on iki lem'ayı birden eline al; binlerce elektrik kuvvetinde bir hakikat kandiliyle Arş-ı A'zam'dan uzanan Kur'an âyetlerine yapış, tevfik burakına binip hakikat göklerinde yüksel, marifetullah arşına çık; şehadet getirip kelime-i tevhidle bütün mevcudatın başları üstünde, âlemin büyük mescidinde vahdaniyeti ilan et",
      metin_id: sozler/22/hatime/c001..c005}
-  - {id: h-dua, ust: p3, tur: not, ayet: "Bakara 32, Bakara 286, Âl-i İmrân 8-9, Yûnus 10",
+  - {id: h-dua, ust: p3, tur: not, ayet: ["Bakara 32", "Bakara 286", "Âl-i İmrân 8-9", "Yûnus 10"],
      etiket: "Arapça âyetler, dua ve salavatla biter",
      metin_id: sozler/22/hatime/c006..c010}

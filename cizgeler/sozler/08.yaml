@@ -15,7 +15,7 @@ nazarlar:
   - {id: bahtiyar, ad: "Sağ yolun bahtiyar yolcusu", metin_id: sozler/8/c108}
 dugumler:
   - {id: kok, tur: hakikat, etiket: "Din-i Hak olmazsa dünya bir zindan, dinsiz insan en bedbaht mahlûktur; âlemin tılsımını açan ve rûhu karanlıktan kurtaran: Yâ Allah, Lâ ilâhe illallah",
-     alt: "Açılış: Allah'tan başka ilâh yoktur, Hayy ve Kayyûm O'dur; Allah katında din İslâm'dır", ayet: "Bakara 255, Âl-i İmrân 19",
+     alt: "Açılış: Allah'tan başka ilâh yoktur, Hayy ve Kayyûm O'dur; Allah katında din İslâm'dır", ayet: ["Bakara 255", "Âl-i İmrân 19"],
      esma: [Allah, Hayy, Kayyûm], metin_id: sozler/8/c002..c003}
 
   # Temsil
@@ -128,7 +128,7 @@ dugumler:
   - {id: cozum-tek-agac, ust: cozum, tur: cozum, etiket: "Tek ağacın çeşit çeşit meyve vermesi: Samedânî kudretin sikkesi, Rubûbiyet'in mührü, Ulûhiyet saltanatının tuğrası",
      esma: [Samed, Rab, Allah], metin_id: sozler/8/c161}
   - {id: cozum-tilsim, ust: cozum, tur: cozum, etiket: "Tılsım: îmân sırrıyla açılan yaratılış hikmetinin sırrı; anahtar: Yâ Allah, Lâ ilâhe illallah, Allahu lâ ilâhe illâ Hüve'l-Hayyü'l-Kayyûm",
-     ayet: "Bakara 255", esma: [Allah, Hayy, Kayyûm], metin_id: sozler/8/c164..c165}
+     ayet: ["Bakara 255"], esma: [Allah, Hayy, Kayyûm], metin_id: sozler/8/c164..c165}
   - {id: cozum-kapi, ust: cozum, tur: cozum,
      etiket: "Ejderha ağzının bahçe kapısına dönmesi: kabir dalâlet ehline dar bir zindan, îmân ehline dünya zindanından bekâ bostanına, Rahmân'ın rahmetine açılan kapı",
      esma: [Rahmân], metin_id: sozler/8/c166}

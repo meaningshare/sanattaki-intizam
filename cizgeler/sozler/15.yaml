@@ -15,7 +15,7 @@ nazarlar:
   - {id: seytan, ad: "Şeytan", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c001}
   - {id: cevap, ad: "Cevap", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c001}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Mülk 5",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Mülk 5"],
      etiket: "Dünya göğünü kandillerle süsledik, onları şeytanlara atılan mermiler yaptık: kozmoğrafyanın ruhsuz meseleleriyle zihni daralan mektepli efendiye bu âyetin göğüne yedi basamakla çıkış",
      metin_id: sozler/15/c002..c005}
 
@@ -60,7 +60,7 @@ dugumler:
   - {id: b3-meyve, ust: b3, tur: olgu, olgu: [agacin-meyveye-yonelmesi, yer], ozellik: "meyve ağacın en uzak, en cemiyetli, en nazik, en mühim cüzü",
      etiket: "Hikmeti: beşer yaratılış ağacının meyvesidir; meyve ağacın en uzak, en cemiyetli, en nazik cüzüdür. Âlemin meyvesi insanın beşiği yer, göklere nispetle küçükken manen kâinatın kalbi ve merkezi: mucizelerin sergisi, isimlerin tecelli odağı, bitki ve hayvanlarda cömert icadın çarşısı, âhiret âlemlerinin küçük numunesi, ebedî bahçelerin tohumlarının çabuk sümbüllendiği tarla",
      metin_id: sozler/15/basamak-03/c009..c012}
-  - {id: b3-denk, ust: b3, tur: hakikat, ayet: "Ra'd 16", esma: [Rab],
+  - {id: b3-denk, ust: b3, tur: hakikat, ayet: ["Ra'd 16"], esma: [Rab],
      etiket: "Bu manevi azametinden ötürü Kur'an büyük ağacın küçük meyvesi olan yeri bütün göklere denk tutar, bir kefeye yeri, bir kefeye gökleri koyar: göklerin ve yerin Rabbi",
      metin_id: sozler/15/basamak-03/c013..c015}
   - {id: b3-cesme, ust: b3-denk, tur: olgu, olgu: [pinar, degisip-gecme], ozellik: "her sene gömleklerini değiştirip geçmişe boşaltan bir çeşme",
@@ -81,7 +81,7 @@ dugumler:
   - {id: b4-padisah-2, ust: b4-padisah, tur: temsil,
      etiket: "Bütün halk elindeyken âciz bir âsiyi bir emirle idam etmez, Hâkim-i Âdil ismiyle mahkemeye gönderir; liyakatini bildiği memuru hususi telefonla değil, halkı seyre çağırıp yüce bir imtihanın sonunda taltif eder",
      metin_id: sozler/15/basamak-04/c013..c022}
-  - {id: b4-kanun, ust: b4, tur: cozum, olgu: [gece-gunduz, mevsimler, dogum-ve-nesil], ozellik: "umumi kanunlar: tenasül, müsabaka, teavün ve mübareze", ayet: "Nahl 60",
+  - {id: b4-kanun, ust: b4, tur: cozum, olgu: [gece-gunduz, mevsimler, dogum-ve-nesil], ozellik: "umumi kanunlar: tenasül, müsabaka, teavün ve mübareze", ayet: ["Nahl 60"],
      etiket: "Ezel ve Ebed Sultanı'nın celâlî ve cemâlî tecellilerle pek çok unvanı var: nur ve zulmeti, yaz ve kışı, Cennet ve Cehennem'i isteyen isim; tenasül, müsabaka ve teavün kanunları gibi mübareze kanununu da kalp etrafındaki ilham ve vesveselerden göğün ufuklarında melek ve şeytanların mübarezesine kadar genişletir",
      metin_id: sozler/15/basamak-04/c023..c026}
 
@@ -99,13 +99,13 @@ dugumler:
 
   # Altıncı Basamak
   - {id: b6, ust: kok, tur: hakikat, kisa: "Kur'an'ın tehdidi", etiket: "Altıncı Basamak: Kur'an ins ve cinni kâinatı titreten bir belâğatle zecreder", metin_id: sozler/15/basamak-06/c001..c019}
-  - {id: b6-ayet, ust: b6, tur: hakikat, ayet: "Rahmân 33-35, Mülk 5", esma: [Rab],
+  - {id: b6-ayet, ust: b6, tur: hakikat, ayet: ["Rahmân 33-35", "Mülk 5"], esma: [Rab],
      etiket: "İns ve cin nihayetsiz şerre müstait olduğundan nihayetsiz temerrüt eder; Kur'an 'gücünüz yeterse göklerin ve yerin çevresinden çıkın' diye mağrur temerrütlerini kırar, Rubûbiyet saltanatının genişliği nispetinde aczlerini ilan eder",
      metin_id: sozler/15/basamak-06/c001..c007}
   - {id: b6-hitap, ust: b6, tur: olgu, olgu: [yildizlar, ay, gunes], ozellik: "emir neferi gibi itaat eden yıldızlar, aylar, güneşler",
      etiket: "Güya der: Ey mağrur cin ve ins! Yıldızlar, aylar, güneşler emir neferleri gibi itaat eden bir Sultan'a mı karşı geliyorsunuz? Askerleri dağ gibi güllelerle recmedebilir; bağlı oldukları kanun lazım gelse yerinizi yüzünüze çarpar, küreniz gibi yıldızları üstünüze yağdırabilir",
      esma: [Celîl, Mâlik], metin_id: sozler/15/basamak-06/c008..c013}
-  - {id: b6-tahsid, ust: b6, tur: hakikat, ayet: "Tahrîm 4",
+  - {id: b6-tahsid, ust: b6, tur: hakikat, ayet: ["Tahrîm 4"],
      etiket: "Kur'an'daki büyük tahşidat düşmanın kuvvetinden değil, haşmeti izhar ve düşmanın çirkinliğini teşhir içindir; bazen intizamı, adaleti ve hilmi göstermek için en büyük sebepleri en küçük şeyin yanında tutar: Nebî'nin hürmeti ve iki zayıfenin hakkı için Allah, Cebrail, salih mü'minler ve melekler",
      metin_id: sozler/15/basamak-06/c014..c019}
 
@@ -119,12 +119,12 @@ dugumler:
   - {id: m-1, ust: b7-mana, tur: hakikat, etiket: "Mübareze kanunu en geniş dairede de cereyan eder", metin_id: sozler/15/basamak-07/c007}
   - {id: m-2, ust: b7-mana, tur: hakikat, etiket: "Göklerde yerin şerirlerinin karışmasından hoşlanmayan uyanık nöbetçiler, itaatkâr sakinler, Allah'ın askerleri var", metin_id: sozler/15/basamak-07/c008..c009}
   - {id: m-3, ust: b7-mana, tur: hakikat, etiket: "Yerin pisliklerinin temsilcisi casus şeytanları, temiz göğü kirletmesinler diye mancınık ve işaret fişekleri gibi göğün kapılarından kovmak", metin_id: sozler/15/basamak-07/c010}
-  - {id: b7-vazife, ust: b7, tur: vazife, etiket: "Bize düşen", ayet: "Mü'minûn 97, Bakara 32",
+  - {id: b7-vazife, ust: b7, tur: vazife, etiket: "Bize düşen", ayet: ["Mü'minûn 97", "Bakara 32"],
      alt: "Ey kafa fenerine güvenip Kur'an güneşinden gözünü yuman kozmoğrafyacı efendi! Yedi basamağın hakikatlerine birden bak; o âyetin göğünden bir hakikat yıldızı al, başındaki şeytana at. Biz de 'Rabbim, şeytanların vesveselerinden Sana sığınırım' demeliyiz",
      metin_id: sozler/15/basamak-07/c011..c017}
 
   # Zeyl
-  - {id: zeyl, ust: kok, tur: hakikat, kisa: "Zeyl: şeytana hüccet", ayet: "İsrâ 44, Fussilet 36",
+  - {id: zeyl, ust: kok, tur: hakikat, kisa: "Zeyl: şeytana hüccet", ayet: ["İsrâ 44", "Fussilet 36"],
      etiket: "Zeyl: İblisi ilzam eden, şeytanı susturan Birinci Mebhas; tarafsız muhakeme kılığında bir şeytan desisesini reddeden bir vakıa",
      metin_id: [sozler/15/zeyl/c001..c005, sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c001..c143, sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c138/h1/c001, sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c001..c039]}
   - {id: z-vakia, ust: zeyl, tur: olgu, olgu: elektrik-lambalari, ozellik: "düğme çevrilince ortalık kararır",
@@ -142,7 +142,7 @@ dugumler:
      okunuslar: [{nazar: seytan, etiket: "Kur'an beşer konuşması tarzında; Allah'ın kelâmı olsa san'atı gibi her cihetçe harika olurdu", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c047..c051},
                  {nazar: cevap, etiket: "Peygamber (asm) mucizeleri dışında beşeriyette kaldı ki her hâliyle imam olsun; Kur'an da cin ve insin mürşidi, münacatını ve duasını ondan aldıkları için beşer üslubundadır; Tûr'da işitilen tarzda olsaydı beşer tahammül edemezdi",
                   metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c052..c060}]}
-  - {id: i-4, ust: z-itiraz, tur: hakikat, etiket: "Din namına söyleyenler", ayet: "Zümer 32", olgu: isik-kaynagi, ozellik: "yıldız böceği bin sene yıldız görünemez", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c061..c103,
+  - {id: i-4, ust: z-itiraz, tur: hakikat, etiket: "Din namına söyleyenler", ayet: ["Zümer 32"], olgu: isik-kaynagi, ozellik: "yıldız böceği bin sene yıldız görünemez", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c061..c103,
      okunuslar: [{nazar: seytan, etiket: "Çok kimse din namına böyle meseleler söylüyor; bir beşer böyle yapamaz mı?", metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c061..c062},
                  {nazar: cevap, etiket: "Dindar adam Allah'ı kendi keyfine konuşturmaz, Allah'a yalan isnattan titrer. Yakınlar birbirini taklit edebilir, uzaklar edemez: yıldız böceği bin sene yıldız, sinek bir sene tavus görünemez. Ortası yok: Kur'an Kelâmullah olmazsa Arş'tan yere düşer, getiren Zât Resûlullah olmazsa en aşağıya düşer; yüz derece muhal",
                   metin_id: sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c063..c103}]}
@@ -154,7 +154,7 @@ dugumler:
      etiket: "Sebr ve taksimle: Kur'an ya Arş-ı A'zam'dan gelmiş Kelâmullah'tır ya da —hâşâ— yerde bir düzme; ikincisini kimse diyemez, ortası yok: Kur'an Hâlık-ı Kâinat'ın kelâmıdır. Muhammed (asm) ya Resûlullah'tır ya da —hâşâ—; en müfsid feylesoflar bile 'çok akıllı ve güzel ahlaklıydı' der: Resûlullah'tır, resullerin en mükemmeli",
      esma: [Hâlık], metin_id: [sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c126..c143, sozler/15/zeyl/huccetul-kurani-ales-seytani-ve-hizbihi/c138/h1/c001]}
   - {id: z-icaz, ust: zeyl, tur: hakikat, duzen: karsilastirma, kisa: "İtiraz", etiket: "Şeytanın ikinci küçük itirazı", metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c001..c031}
-  - {id: i-6, ust: z-icaz, tur: hakikat, etiket: "Atlamalar", ayet: "Kâf 1, Kâf 18-24, Hûd 44, Şems 11-15, Enbiyâ 87, Yûsuf 46, A'râf 204", metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c001..c031,
+  - {id: i-6, ust: z-icaz, tur: hakikat, etiket: "Atlamalar", ayet: ["Kâf 1", "Kâf 18-24", "Hûd 44", "Şems 11-15", "Enbiyâ 87", "Yûsuf 46", "A'râf 204"], metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c001..c031,
      okunuslar: [{nazar: seytan, etiket: "Kâf Sûresi'nde sekerattan kıyamete, Sûr'dan hesabın sonuna ve Cehennem'e atlıyor; böyle uzak meseleleri birleştirince selaset nerede kalır?", metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c001..c009},
                  {nazar: cevap, etiket: "İ'cazın belâğattan sonra en mühim esası îcazdır: Tûfan'ı, Semûd'u, Yûnus'u, Yûsuf'u birkaç cümleyle, anlamayı bozmadan anlatır. Kâf'taki îcaz en acibi: kâfirin bir günü elli bin sene olan istikbalini şimşek gibi gezdirir, anılmayanı hayale havale eder",
                   metin_id: sozler/15/zeyl/seytanin-ikinci-kucuk-bir-itirazi/c010..c031}]}

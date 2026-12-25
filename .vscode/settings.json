@@ -1,8 +1,9 @@
 {
   "yaml.schemas": {
     "./sema/yasa.schema.json": "kartlar/yasa/*.yaml",
-    "./sema/ayet.schema.json": "kartlar/ayet/*.yaml",
-    "./sema/hadis.schema.json": "kartlar/hadis/*.yaml",
+    "./sema/cizge.schema.json": "cizgeler/*/*.yaml",
+    "./sema/esma.schema.json": "esmalar/*.yaml",
+    "./sema/olgu.schema.json": "olgular/*.yaml",
     "./sema/baglanti.schema.json": "baglantilar/*.yaml"
   },
   "files.encoding": "utf8",

@@ -1,7 +1,9 @@
 -- Sanattaki İntizam veritabanı şeması (K-021)
 --
--- Bu veritabanı DERLENİR: doğruluğun kaynağı git'teki YAML dosyaları ve korpus kaydıdır
--- (kaynaklar/korpuslar.yaml). Veritabanında elle değişiklik yapılmaz; her derlemede baştan kurulur.
+-- Bu veritabanı DERLENİR: doğruluğun kaynağı git'teki YAML dosyalarıdır. Veritabanında elle değişiklik
+-- yapılmaz; her derlemede baştan kurulur.
+--
+-- Yapı (K-076): ayet ve isim → çizge (düğümleriyle) → olgu → yasa (Faz 2).
 -- Derleyen: araclar/vt_derle.py. Okumak için: sqlite3, DB Browser for SQLite veya Datasette.
 
 PRAGMA foreign_keys = ON;
@@ -12,119 +14,12 @@ CREATE TABLE meta (
     deger   TEXT
 );
 
--- Kaynak katmanı ---------------------------------------------------------------
-
--- Okunan her korpus: sürüm, lisans, sha256 (kaynaklar/korpuslar.yaml + indirilen dosya)
-CREATE TABLE korpus (
-    ad         TEXT PRIMARY KEY,
-    baslik     TEXT,
-    tur        TEXT,            -- kuran_metni | kuran_morfoloji | ...
-    surum      TEXT,
-    sha256     TEXT,
-    lisans     TEXT,
-    lisans_url TEXT,
-    atif       TEXT,
-    yayin      TEXT,            -- evet | hayir (yayınlanan veritabanına girer mi)
-    satir_sayisi INTEGER,       -- veritabanına giren kayıt (ayet, kelime parçası...) sayısı
-    lisans_notu TEXT            -- kaynağın kendi lisans notu, olduğu gibi (ör. Tanzil dosyasının sonu)
-);
-
-CREATE TABLE sure (
-    numara      INTEGER PRIMARY KEY,
-    ayet_sayisi INTEGER NOT NULL
-);
-
--- Kur'an metni; aynı ayetin farklı korpuslardaki metni ayrı satırdır.
--- metin: kaynağındaki gibi, değiştirilmeden. iskelet: arama ve karşılaştırma için türetilmiş
--- harf iskeleti (hareke ve işaretler atılmış). besmele_ofset: metin besmeleyle başlıyorsa
--- ayetin asıl başladığı karakter konumu (Tanzil), yoksa 0.
-CREATE TABLE ayet (
-    sure          INTEGER NOT NULL REFERENCES sure(numara),
-    ayet          INTEGER NOT NULL,
-    korpus        TEXT    NOT NULL REFERENCES korpus(ad),
-    metin         TEXT    NOT NULL,
-    besmele_ofset INTEGER NOT NULL DEFAULT 0,
-    iskelet       TEXT    NOT NULL,
-    PRIMARY KEY (sure, ayet, korpus)
-);
-
--- Harf iskeleti üzerinde tam metin arama: SELECT * FROM ayet_ara WHERE ayet_ara MATCH '...'
-CREATE VIRTUAL TABLE ayet_ara USING fts5(
-    iskelet, sure UNINDEXED, ayet UNINDEXED, korpus UNINDEXED
-);
-
--- Mealler; aynı ayetin farklı korpuslardaki meali ayrı satırdır. Bazı baskılar birbirine bağlı
--- ayetleri tek cümleyle çevirip cümleyi her ayete yazar (ör. quran.ai tr-diyanet).
-CREATE TABLE meal (
-    sure   INTEGER NOT NULL REFERENCES sure(numara),
-    ayet   INTEGER NOT NULL,
-    korpus TEXT    NOT NULL REFERENCES korpus(ad),
-    metin  TEXT    NOT NULL,
-    PRIMARY KEY (sure, ayet, korpus)
-);
-CREATE VIRTUAL TABLE meal_ara USING fts5(
-    metin, sure UNINDEXED, ayet UNINDEXED, korpus UNINDEXED, tokenize = 'unicode61 remove_diacritics 2'
-);
-
--- Hadisler (sunnah.com, K-024): metin, bab ve dereceler kaynağındaki gibi
-CREATE TABLE hadis (
-    id         INTEGER PRIMARY KEY,
-    koleksiyon TEXT NOT NULL,
-    numara     TEXT NOT NULL,
-    korpus     TEXT NOT NULL REFERENCES korpus(ad),
-    kitap_no   TEXT,
-    bab_no     TEXT,
-    bab_ar     TEXT,
-    bab_en     TEXT,
-    arapca     TEXT,
-    ingilizce  TEXT,
-    dereceler  TEXT,              -- JSON: [{dil, derecelendiren, derece}]
-    url        TEXT,
-    UNIQUE (korpus, koleksiyon, numara, kitap_no)
-);
-CREATE INDEX hadis_kimlik ON hadis(koleksiyon, numara);
-CREATE VIRTUAL TABLE hadis_ara USING fts5(
-    metin, koleksiyon UNINDEXED, numara UNINDEXED, korpus UNINDEXED, tokenize = 'unicode61 remove_diacritics 2'
-);
-
--- Kelime ve kök (Quranic Arabic Corpus; dosya elle konduysa dolar)
-CREATE TABLE kelime_parcasi (
-    sure       INTEGER NOT NULL,
-    ayet       INTEGER NOT NULL,
-    kelime     INTEGER NOT NULL,
-    parca      INTEGER NOT NULL,
-    bicim_bw   TEXT,             -- Buckwalter harf çevirisi
-    etiket     TEXT,             -- N, V, P, PRON ...
-    tip        TEXT,             -- PREFIX | STEM | SUFFIX
-    pos        TEXT,
-    lemma_bw   TEXT,
-    kok_bw     TEXT,
-    kok        TEXT,             -- kök, Arap harfleriyle
-    ozellikler TEXT,             -- ham özellik dizisi
-    PRIMARY KEY (sure, ayet, kelime, parca)
-);
-CREATE INDEX kelime_parcasi_kok ON kelime_parcasi(kok);
-CREATE INDEX kelime_parcasi_lemma ON kelime_parcasi(lemma_bw);
-
--- Aynı ayetin iki korpustaki metninin karşılaştırılması: Kur'an metni (quran.ai önbelleği ↔ Tanzil,
--- harf iskeletinde) ve meal (quran.ai Diyanet ↔ Tanzil Diyanet, sadeleştirilmiş metinde)
-CREATE TABLE capraz_denetim (
-    sure      INTEGER NOT NULL,
-    ayet      INTEGER NOT NULL,
-    korpus_a  TEXT NOT NULL,
-    korpus_b  TEXT NOT NULL,
-    tur       TEXT NOT NULL,      -- kuran_metni | meal
-    esit      INTEGER NOT NULL,   -- 1: aynı (Kur'an: harf iskeleti; meal: büyük-küçük harf ve boşluk dışında)
-    benzerlik REAL,               -- 0..1 (difflib oranı)
-    PRIMARY KEY (sure, ayet, korpus_a, korpus_b)
-);
-
 -- Bilgi çizgesi ----------------------------------------------------------------
 
--- Düğümler: kartlar (yasa, ayet, hadis), kavramlar ('kavram.<kimlik>') ve olgular ('olgu.<kimlik>', K-049)
+-- Düğümler: yasa kartları ve sözlükler: kavram ('kavram.<kimlik>'), olgu, esma, maksad. Çizgeler kendi tablosunda.
 CREATE TABLE dugum (
     id      TEXT PRIMARY KEY,
-    tur     TEXT NOT NULL,       -- yasa | ayet | hadis | kavram | olgu | esma | maksad
+    tur     TEXT NOT NULL,       -- yasa | kavram | olgu | esma | maksad
     ad_tr   TEXT,
     ad_en   TEXT,
     oz_tr   TEXT,
@@ -156,58 +51,6 @@ CREATE TABLE dugum_kavram (
     nereden TEXT NOT NULL,
     PRIMARY KEY (dugum, kavram, nereden)
 );
-
--- Kartın vurguladığı maddi olgular (K-049): olgu düğümü 'olgu.<kimlik>'; veçhe ve cümle kimliği varsa;
--- metnin olguda vurguladığı özellik ve olgunun hakikatteki rolü: dayanak | ornek (K-051)
-CREATE TABLE dugum_olgu (
-    dugum    TEXT NOT NULL REFERENCES dugum(id),
-    olgu     TEXT NOT NULL REFERENCES dugum(id),
-    vech     TEXT,
-    metin_id TEXT,
-    ozellik  TEXT,
-    rol      TEXT,
-    esma_notu TEXT              -- 'isim bağlamda anılmıyor' (K-053)
-);
-CREATE INDEX dugum_olgu_olgu ON dugum_olgu(olgu);
-
--- Esmâ (K-053): olgunun dayandığı isim, bağlamda metnin andığı sözle; dugum olguyu anan kart,
--- yer_metin_id olgunun geçtiği yer, kaynak ismin anıldığı cümle kimliği ya da ayet kelimeleri
-CREATE TABLE esma_atif (
-    esma         TEXT NOT NULL REFERENCES dugum(id),
-    olgu         TEXT NOT NULL REFERENCES dugum(id),
-    dugum        TEXT REFERENCES dugum(id),
-    vech         TEXT,
-    yer_metin_id TEXT,
-    ifade        TEXT NOT NULL,
-    kaynak       TEXT NOT NULL
-);
-CREATE INDEX esma_atif_esma ON esma_atif(esma);
-CREATE INDEX esma_atif_olgu ON esma_atif(olgu);
-
--- Risale'nin bir isme dayandırdığı fen (K-053; Yirminci Söz'ün İkinci Makamı, Otuzikinci Söz)
--- Fen ile bilim alanı (K-061): Risale'nin adını andığı fen, karşılık geldiği bilim alanı (ekip okuması)
-CREATE TABLE fen_alan (
-    fen  TEXT NOT NULL,   -- fennin adı (esma_fen.fen ile aynı)
-    alan TEXT NOT NULL
-);
-
-CREATE TABLE esma_fen (
-    esma     TEXT NOT NULL REFERENCES dugum(id),
-    fen      TEXT NOT NULL,
-    ifade    TEXT NOT NULL,
-    metin_id TEXT NOT NULL
-);
-
--- Cevşenü'l-Kebîr (K-054): ismin Cevşen'deki yeri (olgu boş) ve Cevşen'in bir olguyu andığı ifade ile çağırdığı isim
-CREATE TABLE esma_cevsen (
-    esma     TEXT NOT NULL REFERENCES dugum(id),
-    olgu     TEXT REFERENCES dugum(id),
-    bab      INTEGER NOT NULL,
-    metin_id TEXT NOT NULL,
-    ifade    TEXT NOT NULL
-);
-CREATE INDEX esma_cevsen_esma ON esma_cevsen(esma);
-CREATE INDEX esma_cevsen_olgu ON esma_cevsen(olgu);
 
 -- Manevi çekirdekler (K-067): maksad sözlüğü (düğümler 'maksad.<kimlik>'); çizgelerin maksatları cizge_maksad'da
 CREATE TABLE maksad_ust (
@@ -246,7 +89,17 @@ CREATE TABLE cizge_olgu (
     ozellik  TEXT
 );
 CREATE INDEX cizge_olgu_olgu ON cizge_olgu(olgu);
--- Çizge düğümünün andığı isimler (sözlükte bulunanlar; metindeki adıyla)
+-- Çizgenin sol tarafı (K-076): düğümün andığı ayetler ve isimler. Ayet: sure numarası, ilk ve son ayet, okunur adı.
+CREATE TABLE cizge_ayet (
+    cizge    TEXT NOT NULL REFERENCES cizge(id),
+    dugum    TEXT NOT NULL,
+    sure     INTEGER NOT NULL,
+    ilk      INTEGER NOT NULL,
+    son      INTEGER NOT NULL,
+    ad       TEXT NOT NULL        -- ör. "Rûm 17-18"
+);
+CREATE INDEX cizge_ayet_yer ON cizge_ayet(sure, ilk);
+-- İsim: Esmâ listesindeki kimlik ve metindeki yazım ("Sâni'-i Hakîm" iki satır: sani, hakim)
 CREATE TABLE cizge_esma (
     cizge    TEXT NOT NULL REFERENCES cizge(id),
     dugum    TEXT NOT NULL,
@@ -264,25 +117,6 @@ CREATE TABLE cizge_maksad (
 );
 CREATE INDEX cizge_maksad_maksad ON cizge_maksad(maksad);
 
--- Kartın andığı hadisler (sunnah.com kimliği; hadis kartının 'sunnah' alanı, rol 'kart')
-CREATE TABLE dugum_hadis (
-    dugum      TEXT NOT NULL REFERENCES dugum(id),
-    koleksiyon TEXT NOT NULL,
-    numara     TEXT NOT NULL,
-    rol        TEXT NOT NULL,
-    PRIMARY KEY (dugum, koleksiyon, numara, rol)
-);
-
--- Kartın andığı ayetler: rol 'kart' (ayet kartının kapsadığı; derleme kartında veçhelerinki) veya 'atif'
--- (hadis kartının kuran_atiflari alanı)
-CREATE TABLE dugum_ayet (
-    dugum TEXT NOT NULL REFERENCES dugum(id),
-    sure  INTEGER NOT NULL,
-    ayet  INTEGER NOT NULL,
-    rol   TEXT NOT NULL,
-    PRIMARY KEY (dugum, sure, ayet, rol)
-);
-
 CREATE TABLE baglanti_turu (
     ad             TEXT PRIMARY KEY,
     aciklama       TEXT,
@@ -298,7 +132,7 @@ CREATE TABLE kenar (
     kaynak      TEXT NOT NULL REFERENCES dugum(id),
     hedef       TEXT NOT NULL REFERENCES dugum(id),
     tur         TEXT NOT NULL REFERENCES baglanti_turu(ad),
-    kuran       TEXT NOT NULL,    -- kaynak_metin | klasik_tefsir | ekip_yorumu
+    kuran       TEXT NOT NULL,    -- kaynak_metin | ekip_yorumu
     dayanak     TEXT,
     guven       TEXT,
     metin_id    TEXT,
@@ -344,17 +178,13 @@ SELECT yontem,
        ROUND(1.0 * SUM(durum = 'kabul') / NULLIF(SUM(durum IN ('kabul', 'reddedildi')), 0), 3) AS isabet
 FROM aday GROUP BY yontem;
 
--- Bütün ilişkiler tek görünümde: incelenmiş bağlantılar, kavram ve olgu bağları, çizgelerin olgu, isim ve maksatları, bekleyen adaylar
+-- Bütün ilişkiler tek görünümde: çizgelerin ayet, isim, maksat ve olguları, kavram bağları, incelenmiş bağlantılar, adaylar
 CREATE VIEW iliski AS
 SELECT kaynak AS a, hedef AS b, tur, 'baglanti' AS katman, kuran AS nereden, guven AS ayrinti FROM kenar
 UNION ALL
 SELECT dugum, kavram, 'kavram', 'kavram', nereden, NULL FROM dugum_kavram
 UNION ALL
-SELECT DISTINCT dugum, olgu, 'olgu', 'olgu', vech, metin_id FROM dugum_olgu
-UNION ALL
-SELECT DISTINCT esma, olgu, 'esma', 'esma', ifade, kaynak FROM esma_atif
-UNION ALL
-SELECT DISTINCT esma, olgu, 'esma', 'cevsen', ifade, metin_id FROM esma_cevsen WHERE olgu IS NOT NULL
+SELECT DISTINCT ad, cizge, 'ayet', 'cizge', dugum, NULL FROM cizge_ayet
 UNION ALL
 SELECT DISTINCT cizge, maksad, 'maksad', 'cizge', ifade, metin_id FROM cizge_maksad
 UNION ALL

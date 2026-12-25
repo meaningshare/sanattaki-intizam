@@ -24,17 +24,14 @@ def cizge(baglantilar=(), kararlar=None) -> Cizge:
         kart("yasa.a", oz={"tr": "Manyetik alanda proton frekansı alanla orantılıdır."}),
         kart("yasa.b", oz={"tr": "Manyetik alanda proton frekansında rezonans soğurma olur."}),
         kart("yasa.c", oz={"tr": "Isı iletimi sıcaklık gradyanıyla orantılıdır."}),
-        kart("ayet.x.1", oz={"tr": "Göğe bakmaya davet."}),
-        kart("ayet.y.2", oz={"tr": "Göğe ve yere bakmaya davet."}),
     ]}
-    c = Cizge(kartlar=kartlar, kavramlar={"rezonans": {}, "gok": {}},
+    c = Cizge(kartlar=kartlar, kavramlar={"rezonans": {}, "akis": {}},
               baglantilar=[Baglanti(Path("baglantilar/t.yaml"), i, v) for i, v in enumerate(baglantilar)],
               turler=TURLER, kararlar=kararlar or {})
     c.kart_kavram = {
         "yasa.a": {"rezonans": {"eslesme:yasa.kalip"}},
         "yasa.b": {"rezonans": {"eslesme:yasa.kalip"}},
-        "ayet.x.1": {"gok": {"eslesme:ayet.konu"}},
-        "ayet.y.2": {"gok": {"eslesme:ayet.konu"}},
+        "yasa.c": {"akis": {"kart"}},
     }
     return c
 
@@ -46,12 +43,11 @@ class KesifTesti(unittest.TestCase):
         self.assertEqual(adaylar[0].tur_onerisi, "ayni_kalip")
         self.assertEqual(adaylar[0].kanit["ortak_kavramlar"], ["rezonans"])
 
-    def test_baglanamaz_cift_onerilmez(self):
-        # İki ayet arasında tanımlı bağlantı türü yok: ortak kavrama rağmen aday çıkmaz.
-        adaylar = kesif.ortak_kavram(cizge())
-        self.assertFalse(any(a.a.startswith("ayet.") and a.b.startswith("ayet.") for a in adaylar))
-        for a in kesif.metin_benzerligi(cizge(), en_az=0.0):
-            self.assertTrue(a.olasi_turler)
+    def test_tur_tanimsizsa_onerilmez(self):
+        # Aralarında tanımlı bir bağlantı türü olmayan kartlar için aday çıkmaz.
+        c = cizge()
+        c.turler = {}
+        self.assertEqual(kesif.adaylari_uret(c), [])
 
     def test_dislanan_turler_onerilmez(self):
         for a in kesif.adaylari_uret(cizge()):
@@ -78,29 +74,11 @@ class KesifTesti(unittest.TestCase):
         self.assertEqual(durum["metin_benzerligi:yasa.a~yasa.b"], "reddedildi")
         self.assertEqual(durum["ortak_kavram:yasa.a~yasa.b"], "bekliyor")
 
-    def test_ortak_ayet_anlatir(self):
+    def test_ortak_kavram_yalniz_ekip_yorumu_turu_onerir(self):
+        # Ortak kavram ancak ekip yorumuna dayanak olabilir (K-037): yalnız metinle kurulabilen tür önerilmez
         c = cizge()
-        c.kartlar["hadis.m"] = kart("hadis.m", oz={"tr": "Deneme hadisi."})
-        c.kart_ayet = {"ayet.x.1": [(34, 12, "kart")], "hadis.m": [(34, 12, "atif"), (21, 81, "atif")],
-                       "ayet.y.2": [(34, 12, "kart")]}
-        adaylar = kesif.ortak_ayet(c)
-        self.assertEqual(sorted(a.kimlik for a in adaylar),
-                         ["ortak_ayet:ayet.x.1~hadis.m", "ortak_ayet:ayet.y.2~hadis.m"])
-        self.assertTrue(all(a.tur_onerisi == "anlatir" for a in adaylar))
-        self.assertEqual(adaylar[0].kanit["ortak_ayetler"], ["34:12"])
-
-    def test_kavram_ortakligi_yalniz_ekip_yorumu_turu_onerir(self):
-        # Ortak kavram, ayet → hadis 'anlatir' bağına dayanak olamaz (yalnız metin ya da tefsir, K-026).
-        # Bu çift kavramdan önerilmez (K-037).
-        c = cizge()
-        c.kartlar["hadis.m"] = kart("hadis.m", oz={"tr": "Göğe bakmaya davet eden hadis."})
-        c.kart_kavram["hadis.m"] = {"gok": {"kart"}}
-        for a in kesif.ortak_kavram(c) + kesif.metin_benzerligi(c, en_az=0.0):
-            self.assertNotEqual({a.a.split(".")[0], a.b.split(".")[0]}, {"ayet", "hadis"}, a.kimlik)
-            self.assertTrue(all(t["ekip_yorumu_olur"] for t in a.olasi_turler), a.kimlik)
-        # Metin kanıtına dayanan ortak_ayet yöntemi 'anlatir'i önermeye devam eder.
-        c.kart_ayet = {"ayet.x.1": [(34, 12, "kart")], "hadis.m": [(34, 12, "atif")]}
-        self.assertEqual([a.tur_onerisi for a in kesif.ortak_ayet(c)], ["anlatir"])
+        c.turler = {"metinle": {"kaynak_turleri": ["yasa"], "hedef_turleri": ["yasa"], "kuran_zorunlu": "kaynak_metin"}}
+        self.assertEqual(kesif.ortak_kavram(c) + kesif.metin_benzerligi(c, en_az=0.0), [])
 
     def test_turkce_terimler(self):
         self.assertEqual(kesif.terimler("IŞIK İstanbul'da â"), ["ışık", "istan"])

@@ -1,8 +1,7 @@
 /* Sanattaki İntizam slayt stili (Quarto revealjs).
    Renk bantları katmanları ayırır:
      mavi   = bilim (kullanım, sınır)
-     yeşil  = mana / hakikat (tefekkür katmanı)
-     gri    = kaynak bilgisi
+     yeşil  = mana (tefekkür katmanı)
 */
 
 :root {
@@ -35,41 +34,11 @@
 .reveal .bant p { margin: 0; }
 .reveal .bant.bilim   { border-color: var(--bilim);  background: var(--bilim-zemin); }
 .reveal .bant.sinir   { border-color: var(--bilim);  background: #fff; }
-.reveal .bant.mana,
-.reveal .bant.hakikat { border-color: var(--mana);   background: var(--mana-zemin); }
-.reveal .bant.kaynak  { border-color: var(--soluk);  background: #f6f7f8; }
+.reveal .bant.mana    { border-color: var(--mana);   background: var(--mana-zemin); }
 
-.reveal .arapca {
-  font-family: "Amiri", "Scheherazade New", "Traditional Arabic", serif;
-  font-size: 1.15em;
-  line-height: 1.9;
-  direction: rtl;
-  text-align: right;
-  margin: 0.2em 0;
-}
-
-.reveal .meal { font-size: 0.75em; line-height: 1.45; }
-
-/* Sözlük (anahtar kelimeler) ve bilimsel yasa bağlantıları: okunur büyüklükte */
-.reveal .kelimeler,
+/* Yasa bağlantıları: okunur büyüklükte */
 .reveal .baglantilar { font-size: 0.8em; line-height: 1.45; margin-top: 0.45em; }
 .reveal .baglantilar p { margin: 0.2em 0; }
-
-/* Ayet kartı: yalnız Arapça ve meal (sonunda sure ve ayet no); başlık yok.
-   Uzun kartlarda .govde yazısı slayta sığana kadar küçültülür (sablonlar/sigdir.html). */
-.reveal .kart-ayet > h2:empty { display: none; }  /* başlıksız slayt; ad yalnız menüde */
-/* Mealde yemin edilen / bakılması istenen şeyler (kartın 'vurgu' alanı, K-013): sırayla ayrı renk */
-.reveal .kart-ayet .vurgu { font-weight: 600; }
-.reveal .kart-ayet .vurgu.v1 { color: #c0392b; }
-.reveal .kart-ayet .vurgu.v2 { color: #1f6fd1; }
-.reveal .kart-ayet .vurgu.v3 { color: #1e8449; }
-.reveal .kart-ayet .vurgu.v4 { color: #b9770e; }
-.reveal .kart-ayet .vurgu.v5 { color: #7d3c98; }
-.reveal .kart-ayet .vurgu.v6 { color: #117a8b; }
-.reveal .kart-ayet .vurgu.v7 { color: #c2185b; }
-.reveal .kart-ayet .vurgu.v8 { color: #8a8a00; }
-.reveal .kart-ayet .arapca { font-size: 1.45em; line-height: 1.85; margin: 0 0 0.25em 0; }
-.reveal .kart-ayet .meal { font-size: 1.05em; line-height: 1.4; margin: 0 0 0.45em 0; }
 
 .reveal .kunye {
   position: absolute;
@@ -96,7 +65,7 @@
 
 .reveal .soluk { color: var(--soluk); font-style: italic; }
 
-/* Bölüm slaytları (Kur'an, Hadisler...) boş görünür; başlık yalnız menüde ad olarak kullanılır */
+/* Bölüm slaytı (Bilim) boş görünür; başlık yalnız menüde ad olarak kullanılır */
 .reveal .slides section.bolum-bos > h1 { visibility: hidden; }
 
 .reveal table { font-size: 0.55em; }

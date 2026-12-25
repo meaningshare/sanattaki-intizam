@@ -82,7 +82,7 @@ dugumler:
   - {id: r9, ust: p3, tur: temsil,
      etiket: "Küçük bir adam küçük bir cemaatte, küçük bir meselede, münazaralı bir davada, düşmanları yanında küçük ama utandırıcı bir yalanı telaş göstermeden söyleyemez",
      metin_id: sozler/19/resha-09/c001}
-  - {id: r9-cozum, ust: r9, tur: cozum, ayet: "Necm 4",
+  - {id: r9-cozum, ust: r9, tur: cozum, ayet: ["Necm 4"],
      etiket: "Bu Zât ise pek büyük bir vazifede, pek büyük cemaat ve husumet karşısında, pek büyük davalarda pervasız, tereddütsüz, telaşsız, samimi ve ciddi konuşuyor: sözlerinde hiç hilaf, hile bulunabilir mi? Asla; o ancak vahyedilen bir vahiydir. Hak aldatmaz, hakikati gören aldanmaz; hak olan mesleği hileden müstağnidir",
      metin_id: sozler/19/resha-09/c002..c007}
   - {id: r10, ust: p3, tur: hakikat,
@@ -92,7 +92,7 @@ dugumler:
      ozellik: "Ay Dünya'nın, Dünya Güneş'in etrafında döner; Güneş binlerce kandilden biri",
      etiket: "Bu Zât ise öyle bir Sultan'ın haberlerini söylüyor ki memleketinde Ay bir sinek gibi bir pervanenin etrafında döner; o pervane olan Dünya bir lambanın etrafında uçar; o lamba olan Güneş, Sultan'ın binlerce menzilinden bir misafirhanesindeki binlerce kandilden biridir",
      metin_id: sozler/19/resha-10/c007..c008}
-  - {id: r10-kiyamet, ust: p3, tur: hakikat, ayet: "Tekvîr 1, İnfitâr 1, Kâria 1",
+  - {id: r10-kiyamet, ust: p3, tur: hakikat, ayet: ["Tekvîr 1", "İnfitâr 1", "Kâria 1"],
      etiket: "Öyle acayip bir âlemden ve öyle bir inkılaptan haber veriyor ki binlerce yerküre bomba olup patlasa o kadar acayip olmaz: Güneş'in dürülmesini, göğün yarılmasını, Kâria'yı anlatan sureleri O'nun dilinden işit. Öyle bir gelecekten haber veriyor ki dünyevi gelecek ona nisbetle bir damla serap; öyle bir saadetten haber veriyor ki bütün dünya saadeti ona nisbetle sönen bir şimşeğin ebedî bir güneşe nisbeti gibi",
      metin_id: sozler/19/resha-10/c009..c013}
   - {id: r11, ust: p3, tur: hakikat, esma: [Allah],
@@ -165,7 +165,7 @@ dugumler:
                  {nazar: felsefe, etiket: "Hususan fen ehline hitap eder", metin_id: sozler/19/resha-14/c043}]}
   - {id: s-delil, ust: k-iki, tur: hakikat, etiket: "Delili", metin_id: sozler/19/resha-14/c044..c047,
      okunuslar: [{nazar: kuran, etiket: "Mevcudatı delil ve bürhan yapar; delil zahirî ve umuma çabuk anlaşılır olmalı. Bütün tabakalara hitap eder, en kalabalığı avamdır: irşat ister ki lüzumsuzu özet bıraksın, inceyi temsille yaklaştırsın, zahirî nazarda bedihî olanı lüzumsuz, belki zararlı biçimde değiştirmesin", metin_id: sozler/19/resha-14/c044..c047}]}
-  - {id: s-gunes, ust: k-iki, tur: hakikat, etiket: "Güneş", ayet: "Yâsîn 38, Nûh 16",
+  - {id: s-gunes, ust: k-iki, tur: hakikat, etiket: "Güneş", ayet: ["Yâsîn 38", "Nûh 16"],
      olgu: [gunes, gece-gunduz, mevsimler, yorungeler, gunes-sisteminin-olusumu],
      ozellik: "Kur'an'da dönen kandil, kış-yaz ve gece-gündüz devri; felsefede ateşli kütle ve ondan ayrılmış gezegenler",
      metin_id: sozler/19/resha-14/c048..c059,

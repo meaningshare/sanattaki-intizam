@@ -20,7 +20,7 @@ nazarlar:
   - {id: vekil, ad: "Dalâletin vekili", metin_id: [sozler/32/mevkif-01/c007, sozler/32/mevkif-03/mebhas-02/c008]}
   - {id: hakikat, ad: "Hakikat ve Kur'an", metin_id: [sozler/32/mevkif-01/c010, sozler/32/mevkif-03/mebhas-02/c009]}
 dugumler:
-  - {id: kok, tur: hakikat, duzen: secmeli, ayet: "Enbiyâ 22, İhlâs 1-2, İsrâ 44",
+  - {id: kok, tur: hakikat, duzen: secmeli, ayet: ["Enbiyâ 22", "İhlâs 1-2", "İsrâ 44"],
      etiket: "Kâinatta zerreden yıldızlara ortağın parmak karıştıracağı yer yoktur: ehl-i dalâletin vekili varlıklara sorar, sonra tevhide suâller açar; en sonda iki yol ve sevginin hakiki sahibi",
      metin_id: [sozler/32/mevkif-01/c002..c013, sozler/32/mevkif-01/c013/h1/c001..c006, sozler/32/mevkif-01/c014..c046, sozler/32/mevkif-01/c046/h1/c001..c030, sozler/32/mevkif-01/c047..c080, sozler/32/mevkif-01/c080/h1/c001..c003, sozler/32/mevkif-01/c081..c085, sozler/32/mevkif-01/c085/h1/c001..c005, sozler/32/mevkif-01/c086..c090, sozler/32/mevkif-01/c090/h1/c001, sozler/32/mevkif-01/c091..c112, sozler/32/mevkif-01/c112/h1/c001..c003, sozler/32/mevkif-01/c113..c114, sozler/32/mevkif-01/c114/h1/c001..c004, sozler/32/mevkif-01/c115..c117, sozler/32/mevkif-01/arabi-fikra/c002..c019, sozler/32/mevkif-01/zeyl/c001..c022, sozler/32/mevkif-01/zeyl/yildizlari-konusturan-bir-yildizname/c001..c014, sozler/32/mevkif-02/c002..c003, sozler/32/mevkif-02/maksad-01/c001, sozler/32/mevkif-02/maksad-01/sual-01/c001..c065, sozler/32/mevkif-02/maksad-02/c001..c012, sozler/32/mevkif-02/maksad-02/temsil-01/c001..c011, sozler/32/mevkif-02/maksad-02/temsil-02/c001..c037, sozler/32/mevkif-02/maksad-02/hatime/c001..c085, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c001, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c001/h1/c001..c002, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c002..c005, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-01/c001..c004, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-02/c001..c004, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c001..c014, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-04/c001..c005, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c001..c009, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/c001, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-01/c001..c011, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-02/c001..c015, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/c001..c003, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-01/c001..c014, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-02/c001, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-03/c001..c005, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-04/c001..c007, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-03/huccet-05/c001..c006, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-04/c001..c037, sozler/32/mevkif-02/maksad-03/ikinci-sik-sual-ve-cevabi/remiz-05/nokta-01/c001..c037, sozler/32/mevkif-03/c002..c004, sozler/32/mevkif-03/mebhas-01/c001..c106, sozler/32/mevkif-03/mebhas-02/c001..c150, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/c001..c012, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-01/c001..c003, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c001..c049, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c049/h1/c001, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c050..c064, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-03/c001..c025, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c001..c037, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c037/h1/c001..c002, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c038..c065, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/c001, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/mukaddime/c001..c019, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-01/c001..c005, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-02/c001..c005, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-03/c001..c002, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-04/c001..c008, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-05/c001, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-06/c001..c002, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-07/c001..c003, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-08/c001..c011, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-09/c001, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-09/c001/h1/c001..c003, sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-09/c002..c006, sozler/32/tenbih/c001..c005, sozler/32/munacat/c001..c016]}
   # Birinci Mevkıf: müddeî ile dokuz varlık
@@ -79,7 +79,7 @@ dugumler:
   - {id: a-zincir, ust: a, tur: netice, baslik: "Elhâsıl (hâşiye)",
      etiket: "Her biri onu bir üstüne havale eder: zerre alyuvara, alyuvar hücreye, hücre bedene, beden insan nev'ine, insan nev'i yerin örtüsüne, örtü yerküreye, yerküre Güneş'e, Güneş bütün yıldızlara. Bütün yıldızlara sözünü geçiremeyen bir tek zerreye rubûbiyetini dinletemez",
      metin_id: sozler/32/mevkif-01/c085/h1/c001..c005}
-  - {id: a-tokat, ust: a, tur: netice, ayet: "Enbiyâ 22",
+  - {id: a-tokat, ust: a, tur: netice, ayet: ["Enbiyâ 22"],
      etiket: "Bir yıldız müddeîye öyle bir tokat vurur ki onu yıldızlardan Cehennem'in dibine atar; tabiat, tesadüf, ortaklar ve din aleyhindeki felsefe de yerlerini bulur. Bütün yıldızlar âyeti okur: sinek kanadından göklerin kandillerine kadar ortağın parmak karıştıracağı bir sinek kanadı kadar yer yoktur",
      metin_id: sozler/32/mevkif-01/c113..c115}
   - {id: a-tabiat, ust: a, tur: hakikat, baslik: "Hâşiye: tabiat tevbe etti", esma: [Kàdir-i Zülcelâl],
@@ -91,19 +91,19 @@ dugumler:
   - {id: a-nefes, ust: a, tur: olgu, olgu: [solunum, bilesiklerin-olusumu, yanma], ozellik: "oksijenin kandaki karbonla birleşip kanı temizlemesi ve birleşmenin beden ısısını doğurması", esma: [Sâni'-i Hakîm],
      etiket: "Aynı hâşiyede nefes: havadaki oksijen kanı kirleten karbonu çekip birleşir, hem beden ısısını sağlar hem kanı temizler. İki zerre bir olunca bir hareket boşta kalır, Sâni'-i Hakîm'in kanunuyla ısıya döner. Nefes girerken hayatın suyunu temizleyip ateşini yakar, çıkarken ağızda kelime meyvelerini verir",
      metin_id: sozler/32/mevkif-01/c046/h1/c012..c030}
-  - {id: a-son, ust: a, tur: not, ayet: "Bakara 32", etiket: "Kapanış: Arapça âyet ve salavat", metin_id: sozler/32/mevkif-01/c116..c117}
+  - {id: a-son, ust: a, tur: not, ayet: ["Bakara 32"], etiket: "Kapanış: Arapça âyet ve salavat", metin_id: sozler/32/mevkif-01/c116..c117}
 
   # Birinci Mevkıf'ın Arabî fıkrası ve Zeyli
   - {id: b, ust: kok, tur: hakikat, kisa: "Bahar ve gök", etiket: "Birinci Mevkıf'ın Arabî fıkrası ve Küçük Zeyli: çiçek açan ağaç ve yıldızlı gök",
      metin_id: [sozler/32/mevkif-01/arabi-fikra/c002..c019, sozler/32/mevkif-01/zeyl/c001..c022, sozler/32/mevkif-01/zeyl/yildizlari-konusturan-bir-yildizname/c001..c014]}
-  - {id: b-bahar, ust: b, tur: hakikat, ayet: "Rûm 50", duzen: sutunlar, olgu: [baharda-canlanma, canlilarin-guzelligi], ozellik: "ağaçların baharda binlerce çiçek açıp yeşillenmesi",
+  - {id: b-bahar, ust: b, tur: hakikat, ayet: ["Rûm 50"], duzen: sutunlar, olgu: [baharda-canlanma, canlilarin-guzelligi], ozellik: "ağaçların baharda binlerce çiçek açıp yeşillenmesi",
      etiket: "Rûm 50'nin ezelî bağından bir çiçek: çiçek açmış her ağaç",
      metin_id: [sozler/32/mevkif-01/arabi-fikra/c002, sozler/32/mevkif-01/arabi-fikra/c015..c019]}
   - {id: b-kaside, ust: b-bahar, tur: temsil, baslik: "Bir kaside", esma: [Fâtır-ı Zülcelâl], etiket: "Güzel yazılmış manzum bir kasidedir; hâl diliyle Fâtır-ı Zülcelâl'i över", metin_id: sozler/32/mevkif-01/arabi-fikra/c016}
   - {id: b-goz, ust: b-bahar, tur: temsil, baslik: "Binlerce göz", esma: [Sâni'-i Zülcelâl], etiket: "Sâni'-i Zülcelâl'in sanat harikalarını seyretmek ve seyrettirmek için gözlerini açmış", metin_id: sozler/32/mevkif-01/arabi-fikra/c017}
   - {id: b-bayram, ust: b-bahar, tur: temsil, baslik: "Bayram geçidi", esma: [Sultan-ı Zülcelâl], etiket: "Bahar bayramında yeşillenmiş uzuvlarını süslemiş: Sultan-ı Zülcelâl'i verdiği hediyeleri görsün, incecik dallarındaki rahmet hazineleri halka gösterilsin, ağacın niçin yaratıldığı ilan edilsin", metin_id: sozler/32/mevkif-01/arabi-fikra/c018..c019}
-  - {id: b-arabi, ust: b, tur: not, ayet: "Kâf 9", etiket: "Bu üç benzetmenin aslı Arapça bir fıkradır; ardından Farsça bir parça ve bir âyet gelir (Farsça parçanın tercümesi metinde yok, burada da yapılmadı)", metin_id: sozler/32/mevkif-01/arabi-fikra/c003..c014}
-  - {id: b-gok, ust: b, tur: hakikat, ayet: "Kâf 6", duzen: sutunlar, etiket: "Âyet dikkati göğün süslü ve güzel yüzüne çevirir (Arapça fıkra ve tercümesi)",
+  - {id: b-arabi, ust: b, tur: not, ayet: ["Kâf 9"], etiket: "Bu üç benzetmenin aslı Arapça bir fıkradır; ardından Farsça bir parça ve bir âyet gelir (Farsça parçanın tercümesi metinde yok, burada da yapılmadı)", metin_id: sozler/32/mevkif-01/arabi-fikra/c003..c014}
+  - {id: b-gok, ust: b, tur: hakikat, ayet: ["Kâf 6"], duzen: sutunlar, etiket: "Âyet dikkati göğün süslü ve güzel yüzüne çevirir (Arapça fıkra ve tercümesi)",
      metin_id: sozler/32/mevkif-01/zeyl/c001..c022}
   - {id: bg-sukut, ust: b-gok, tur: olgu, olgu: [yildizlar, yorungeler], ozellik: "yerden bin kat büyük, gülleden yetmiş kat hızlı cisimlerin sessizce ve çarpışmadan hareket etmesi", esma: [Kadîr-i Mutlak, Sâni'-i Zülcelâl, Kadîr-i Zülkemâl],
      etiket: "Sükûnet içinde sükût: başıboş olsalardı kâinatın kulağını sağır edecek bir gürültü, onu dağıtacak bir karışıklık olurdu; yirmi manda bir arada koşsa ne gürültü çıkarır. Bu sessizlik kudretin ve yıldızların itaatinin derecesini gösterir",
@@ -130,10 +130,10 @@ dugumler:
   - {id: c-sual, ust: c, tur: soru,
      etiket: "Tokadı yiyen vekil şirke yer bulamayınca vesvese vermek ister. İlk suâli: 'Bir hisse çıkaramadım; ama siz nihayetsiz kudret sahibi bir Vâhid-i Ehad'i neyle ispat ediyorsunuz? Neden O'nunla beraber başka ellerin karışmasını mümkün görmüyorsunuz?'",
      metin_id: [sozler/32/mevkif-02/maksad-01/c001, sozler/32/mevkif-02/maksad-01/sual-01/c001..c004]}
-  - {id: c-cevap, ust: c, tur: sahit, baslik: "Cevap", ayet: "Lokmân 25, Rûm 22", esma: [Vâcibü'l-Vücûd, Kàdir-i Mutlak, Hàlık-ı Zülcelâl], olgu: [gok, yer], ozellik: "göklerin ve yerin yaratılışının herkese açık bir delil olması",
+  - {id: c-cevap, ust: c, tur: sahit, baslik: "Cevap", ayet: ["Lokmân 25", "Rûm 22"], esma: [Vâcibü'l-Vücûd, Kàdir-i Mutlak, Hàlık-ı Zülcelâl], olgu: [gok, yer], ozellik: "göklerin ve yerin yaratılışının herkese açık bir delil olması",
      etiket: "Her varlık, her zerre, her yıldız varlığının; kâinattaki her silsile birliğinin delili (Yirmiikinci Söz). Kur'an en açık delili çok zikreder: göklerin ve yerin yaratılışı. Birinci Mevkıf zerreden yıldızlara çıktı, Kur'an yıldızlardan zerrelere iner",
      metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c005..c010}
-  - {id: c-silsile, ust: c, tur: hakikat, duzen: ic, ayet: "Rûm 22", esma: [Kadîr-i Mutlak], etiket: "Mâdem birini elinde tutuyor, ona bağlı olan da elindedir",
+  - {id: c-silsile, ust: c, tur: hakikat, duzen: ic, ayet: ["Rûm 22"], esma: [Kadîr-i Mutlak], etiket: "Mâdem birini elinde tutuyor, ona bağlı olan da elindedir",
      metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c011..c020}
   - {id: cs-1, ust: c-silsile, tur: olgu, olgu: gezegenler, ozellik: "Güneş sisteminin göklerin bir dairesi olması", etiket: "Gökler ve yer → Güneş sistemi", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c011}
   - {id: cs-2, ust: c-silsile, tur: olgu, olgu: [cekim-kuvvetleri, yorungeler, yerkurenin-hareketi], ozellik: "yerkürenin Güneş'e bağlı bir parça olması", etiket: "Güneş ve gezegenleri → Güneş'e bağlı yerküre", metin_id: sozler/32/mevkif-02/maksad-01/sual-01/c012}
@@ -175,7 +175,7 @@ dugumler:
   # İkinci Mevkıf, İkinci Maksad: iki temsil
   - {id: d, ust: kok, tur: hakikat, kisa: "Nasıl her yerde?", etiket: "İkinci Maksad: bir tek Zât nihayetsiz işleri birden nasıl yapar?",
      metin_id: [sozler/32/mevkif-02/maksad-02/c001..c012, sozler/32/mevkif-02/maksad-02/temsil-01/c001..c011, sozler/32/mevkif-02/maksad-02/temsil-02/c001..c037]}
-  - {id: d-sual, ust: d, tur: soru, ayet: "İhlâs 1-2", esma: [Hàlık, Ehad, Samed],
+  - {id: d-sual, ust: d, tur: soru, ayet: ["İhlâs 1-2"], esma: [Hàlık, Ehad, Samed],
      etiket: "Şirki ispattan ümidini kesen vekil tevhidi yıkmaya çalışır: 'Siz Hàlık birdir, Ehad'dir, Samed'dir; her şeyin dizgini doğrudan O'nun elinde, bir iş bir işe mâni olmaz diyorsunuz. Bir tek Zât nihayetsiz yerlerde nihayetsiz işleri külfetsiz yapabilir mi?'",
      metin_id: sozler/32/mevkif-02/maksad-02/c001..c008}
   - {id: d-temsil, ust: d, tur: not, etiket: "Cevap Ehadiyet ve Samediyet'in derin bir sırrıdır; insan fikri ona ancak temsil dürbünüyle bakabilir. Zâtında ve sıfatında benzeri yoktur, şuûnâtına maddi temsillerle işaret edilir",
@@ -251,20 +251,20 @@ dugumler:
   # Üçüncü Maksad, birinci şık: Ahsenü'l-Hâlikîn
   - {id: f, ust: kok, tur: hakikat, kisa: "Yaratanların en güzeli", etiket: "Üçüncü Maksad, birinci şık: 'Yaratanların en güzeli' başka yaratıcı mı gösterir?",
      metin_id: [sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c001, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c001/h1/c001..c002, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c002..c005, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-01/c001..c004, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-02/c001..c004, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c001..c014, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-04/c001..c005, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c001..c009]}
-  - {id: f-sual, ust: f, tur: soru, ayet: "Mü'minûn 14, A'râf 151",
+  - {id: f-sual, ust: f, tur: soru, ayet: ["Mü'minûn 14", "A'râf 151"],
      etiket: "Vekilin üçüncü suâli iki şık: 'Kur'an'ın yaratanların en güzeli, merhametlilerin en merhametlisi sözleri başka yaratıcılar, başka merhametliler bulunduğunu sezdirir. Bir de kemal zıddıyla bilinir; elem olmasa lezzet, karanlık olmasa ışık, ayrılık olmasa kavuşma kemal olmaz' (hâşiye: önceki cevap İkinci Maksad'ın başındaki suâledir)",
      metin_id: [sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c001, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c001/h1/c001..c002, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/c002..c005]}
   - {id: f-bes, ust: f, tur: hakikat, duzen: sutunlar, etiket: "Birinci şıkka beş işaret",
      metin_id: [sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-01/c001..c004, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-02/c001..c004, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c001..c014, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-04/c001..c005, sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c001..c009]}
-  - {id: f1, ust: f-bes, tur: hakikat, etiket: "1. Yaratıcılığın mertebesi", ayet: "Mü'minûn 14", esma: [Hàlık-ı Zülcelâl],
+  - {id: f1, ust: f-bes, tur: hakikat, etiket: "1. Yaratıcılığın mertebesi", ayet: ["Mü'minûn 14"], esma: [Hàlık-ı Zülcelâl],
      alt: "Kur'an baştan başa tevhidi ispat eder. Söz, başka yaratıcıyı değil, yaratıcılık mertebelerinin en güzelinde, en sonunda bir Hàlık-ı Zülcelâl olduğunu söyler", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-01/c001..c004}
-  - {id: f2, ust: f-bes, tur: hakikat, etiket: "2. Yaratılanların çeşidi", ayet: "Secde 7", esma: [Hàlık],
+  - {id: f2, ust: f-bes, tur: hakikat, etiket: "2. Yaratılanların çeşidi", ayet: ["Secde 7"], esma: [Hàlık],
      alt: "Yaratıcıların çokluğuna değil yaratılanların çeşitlerine bakar: her şeyi ona lâyık tarzda, en güzel mertebede yaratır", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-02/c001..c004}
-  - {id: f3, ust: f-bes, tur: hakikat, etiket: "3. Gafilin nazarına göre", ayet: "En'âm 57", esma: [Mün'im-i Hakîki, Cenâb-ı Hak, Hàlık, Muhsin],
+  - {id: f3, ust: f-bes, tur: hakikat, etiket: "3. Gafilin nazarına göre", ayet: ["En'âm 57"], esma: [Mün'im-i Hakîki, Cenâb-ı Hak, Hàlık, Muhsin],
      alt: "Bütün iyilikleri onbaşısından bilen nefere 'Padişah onbaşından büyüktür, ona teşekkür et' denir; bu padişahla onbaşıyı tartmak değildir. Gafil de nimeti sebeplerden bilir; Kur'an 'O daha büyük, daha güzel bir Hàlık, daha iyi bir Muhsin; O'na teşekkür edin' der", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-03/c001..c014}
   - {id: f4, ust: f-bes, tur: hakikat, etiket: "4. Düşünülebilen mertebeler", esma: [Cenâb-ı Hak],
      alt: "Karşılaştırma mümkün, hattâ farazî şeyler arasında da olur. İsim ve sıfatların düşünülebilen bütün mertebelerinin en mükemmelindedir; 'en güzel isimler O'nundur' da bunu anlatır", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-04/c001..c005}
-  - {id: f5, ust: f-bes, tur: hakikat, etiket: "5. İki tecelli", ayet: "Fâtiha 5", olgu: uzaktan-haberlesme, ozellik: "telefonla aracısız konuşmak", esma: [Hàlık-ı Kâinât, Sultan-ı Ezel ve Ebed],
+  - {id: f5, ust: f-bes, tur: hakikat, etiket: "5. İki tecelli", ayet: ["Fâtiha 5"], olgu: uzaktan-haberlesme, ozellik: "telefonla aracısız konuşmak", esma: [Hàlık-ı Kâinât, Sultan-ı Ezel ve Ebed],
      alt: "Vâhidiyet sırrıyla, sebepler perdesinde umumi kanunla; Ehadiyet sırrıyla, perdesiz, hususi teveccühle. Memurlarının eliyle ve doğrudan ihsan eden padişah gibi: ikincisi daha büyük, daha güzel. Kullarının kalbine has bir telefon koymuş, sebepleri geride bırakıp doğrudan kendine çevirir", metin_id: sozler/32/mevkif-02/maksad-03/birinci-sik-sual-ve-cevabi/isaret-05/c001..c009}
 
   # Üçüncü Maksad, ikinci şık: Birinci-Üçüncü Remiz
@@ -349,7 +349,7 @@ dugumler:
   # Üçüncü Mevkıf, Birinci Mebhas
   - {id: i, ust: kok, tur: hakikat, kisa: "Her şey isimlere dayanır", etiket: "Üçüncü Mevkıf, Birinci Mebhas: bütün varlıkların hakikati İlâhî isimlere dayanır",
      metin_id: [sozler/32/mevkif-03/c002..c004, sozler/32/mevkif-03/mebhas-01/c001..c106]}
-  - {id: i-esma, ust: i, tur: hakikat, ayet: "İsrâ 44", esma: [Hakîm, Şâfi, Mukaddir],
+  - {id: i-esma, ust: i, tur: hakikat, ayet: ["İsrâ 44"], esma: [Hakîm, Şâfi, Mukaddir],
      etiket: "Her şeyden Cenâb-ı Hakk'a açılan pencereler var: her şeyin hakikati bir isme ya da çok isme, sıfatları ve sanatları birer isme dayanır. Hikmet fenni Hakîm, tıb Şâfi, hendese Mukaddir isminde son bulur; bütün fenler ve insan kemalleri böyledir. Bir kısım velîler: eşyanın hakikatleri isimlerdir, mahiyetleri onların gölgesi; tek bir canlıda yirmi kadar ismin nakşı görünür",
      metin_id: [sozler/32/mevkif-03/c002..c004, sozler/32/mevkif-03/mebhas-01/c001..c008]}
   - {id: i-heykel, ust: i, tur: temsil,
@@ -381,7 +381,7 @@ dugumler:
   - {id: i-cicek, ust: i, tur: hakikat, esma: [Sâni'-i Zülcemâl], olgu: [baharda-canlanma, isigin-renkleri, yildizlar], ozellik: "yerin, baharın, yıldızlı göğün ve yedi renkli ışığıyla Güneş'in birer çiçek gibi görünmesi",
      etiket: "Cennet de, yeryüzü de, bahar da birer çiçek; gök bir çiçek, yıldızlar yaldızlı nakışı; Güneş bir çiçek, yedi rengi boyaları. Âlem büyük bir insan, insan küçük bir âlem. Her biri hem bütünüyle hem fertleriyle O'nun cemaline ayna ve şahit; bu kemal Vâhidiyet ve Ehadiyet dairesindedir",
      metin_id: sozler/32/mevkif-03/mebhas-01/c090..c102}
-  - {id: i-son, ust: i, tur: netice, ayet: "İsrâ 44, Rûm 27, Yûnus 107, Rûm 54",
+  - {id: i-son, ust: i, tur: netice, ayet: ["İsrâ 44", "Rûm 27", "Yûnus 107", "Rûm 54"],
      etiket: "Eşyanın hakiki hakikatleri isimlerin cilveleridir; her şey çok dillerle Sâni'ini tesbih eder. Âyetlerin sonunda isimlerin tekrar edilmesinin bir sırrı da budur. Bir çiçekte okuyamıyorsan Cennet'e, bahara, yeryüzüne bak",
      metin_id: sozler/32/mevkif-03/mebhas-01/c103..c106}
 
@@ -425,7 +425,7 @@ dugumler:
      metin_id: sozler/32/mevkif-03/mebhas-02/c029..c037}
   - {id: j-icyuz, ust: j, tur: netice, etiket: "Dalâlet ehlinin 'hayat saadeti, insan tekâmülü, medeniyetin güzelliği, hürriyet lezzeti' dediklerinin iç yüzü budur; sefahet ve sarhoşluk yalnız geçici bir perdedir",
      metin_id: sozler/32/mevkif-03/mebhas-02/c060..c062}
-  - {id: j-ayet, ust: j, tur: netice, ayet: "Tîn 4-6, Duhân 29",
+  - {id: j-ayet, ust: j, tur: netice, ayet: ["Tîn 4-6", "Duhân 29"],
      etiket: "Muvâzeneyi iki âyet ifade eder: ilki iki grubun hayat ve vazifesine (Onbirinci Söz'de), ikincisi âkıbetlerine bakar; 'onlara ağlamadılar' sözü, îmân ehline ağladıklarına da delalet eder",
      metin_id: sozler/32/mevkif-03/mebhas-02/c132..c136}
 
@@ -439,7 +439,7 @@ dugumler:
   - {id: k-nasil, ust: k, tur: vazife, baslik: "İkinci Nükte", duzen: ic, etiket: "'Sevme' demiyoruz; Cenâb-ı Hak hesabına, O'nun sevgisi namına sev",
      metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c001..c037}
   - {id: kn-1, ust: k-nasil, tur: vazife, etiket: "Yemek, meyve: Rahmân'ın ihsanı olarak; alâmeti meşru kazanıp düşünerek, şükrederek yemek", esma: [Rahmân, Mün'im], metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c003..c005}
-  - {id: kn-2, ust: k-nasil, tur: vazife, ayet: "İsrâ 23", etiket: "Anne baba: onlara şefkat veren rahmet hesabına; alâmeti ihtiyarlayıp fayda vermez, zahmet verir olduklarında daha çok sevmek (İsrâ 23). Baba yalnız evladının kendinden iyi olmasını ister; evlat ona karşı hak davası edemez", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c006..c017}
+  - {id: kn-2, ust: k-nasil, tur: vazife, ayet: ["İsrâ 23"], etiket: "Anne baba: onlara şefkat veren rahmet hesabına; alâmeti ihtiyarlayıp fayda vermez, zahmet verir olduklarında daha çok sevmek (İsrâ 23). Baba yalnız evladının kendinden iyi olmasını ister; evlat ona karşı hak davası edemez", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c006..c017}
   - {id: kn-3, ust: k-nasil, tur: vazife, etiket: "Evlat: Rahîm-i Kerîm'in hediyesi olarak; alâmeti vefatında sabır ve şükür: 'benim nezâretime verdiği bir memlûküydü, daha iyi bir yere aldı'", esma: [Rahîm, Kerîm, Hàlık], metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c018..c023}
   - {id: kn-4, ust: k-nasil, tur: vazife, etiket: "Dost: îmân ve sâlih amelle Hakk'ın dostuysa", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c024}
   - {id: kn-5, ust: k-nasil, tur: vazife, etiket: "Eş: rahmetin latif hediyesi olarak; çabuk bozulan suret güzelliğine değil, ömrün sonuna kadar artan güzel ahlâkına ve şefkatine bağlanarak", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-02/c025..c031}
@@ -495,9 +495,9 @@ dugumler:
   - {id: l4, ust: l-tablo, tur: hakikat, etiket: "Anne baba", alt: "Hem ibadet hem yüce bir ruh lezzeti: ömürlerinin uzamasına dua edip hürmetle ellerini öpersin. Dünya hesabına olsa ihtiyarlıklarında ölümlerini istemek gibi vahşî bir elem", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c026..c028}
   - {id: l4a, ust: l4, tur: netice, baslik: "Âhirette", esma: [Erhamürrâhimîn], etiket: "Makamları ayrı da olsa bütün aileye ebedî, saf bir sohbet", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-04/c001}
   - {id: l5, ust: l-tablo, tur: hakikat, etiket: "Evlat", esma: [Hàlık, Hakîm, Rahîm], alt: "Emanet edilen sevimli varlıkları sevmek bir nimettir; ölümlerinde ümitsizce feryat etmez, onlar için saadettir dersin, ayrılık eleminden kurtulursun", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c029..c033}
-  - {id: l5a, ust: l5, tur: netice, baslik: "Âhirette", ayet: "Vâkıa 17, İnsan 19", etiket: "Buluğdan önce ölen çocuklar ebedî çocuk olarak anne babalarının kucağına verilir: onlara müjde", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-04/c002..c008}
+  - {id: l5a, ust: l5, tur: netice, baslik: "Âhirette", ayet: ["Vâkıa 17", "İnsan 19"], etiket: "Buluğdan önce ölen çocuklar ebedî çocuk olarak anne babalarının kucağına verilir: onlara müjde", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-04/c002..c008}
   - {id: l6, ust: l-tablo, tur: hakikat, etiket: "Dostlar", alt: "Ayrılık, hattâ ölüm sohbete engel olmaz. Allah için olmazsa bir günlük görüşme yüz günlük ayrılık elemi verir (hâşiye: Allah için bir saniye bir sene, dünya için bir sene bir saniye)", metin_id: [sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c034..c037, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c037/h1/c001..c002]}
-  - {id: l6a, ust: l6, tur: netice, baslik: "Âhirette", ayet: "Hicr 47", etiket: "Karşılıklı Cennet iskemlelerinde ayrılıksız sohbet, dünya hatıralarını anlatma", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-05/c001}
+  - {id: l6a, ust: l6, tur: netice, baslik: "Âhirette", ayet: ["Hicr 47"], etiket: "Karşılıklı Cennet iskemlelerinde ayrılıksız sohbet, dünya hatıralarını anlatma", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-05/c001}
   - {id: l7, ust: l-tablo, tur: hakikat, etiket: "Nebîler ve velîler", alt: "Berzah onların nurlu menzilleri olarak görünür; oraya gitmek korku değil özlem verir. Meşhurlara sevgi gibi olsa mezarda çürüdüklerini düşünüp keder eklersin", metin_id: sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c038..c042}
   - {id: l7a, ust: l7, tur: netice, baslik: "Âhirette", etiket: "Berzahta ve haşirde şefaatleri, makamlarından feyz: 'kişi sevdiğiyle beraberdir' sırrıyla sıradan bir adam yüksek bir makama girebilir", metin_id: sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-06/c001..c002}
   - {id: l8, ust: l-tablo, tur: hakikat, etiket: "Güzel şeyler ve bahar", olgu: [baharda-canlanma, hafiza], ozellik: "baharın geçse de manalarının kalması, hayalin onu sinema şeridi gibi tazelemesi", esma: [Sâni', Zât-ı Zülcelâl], alt: "Lezzetli bir tefekkür: eserden fiillerin, ondan isimlerin, sıfatların, Zât'ın güzelliğine yol açar. Bahar gitse de manaları gitmez; hayal ve zaman sinema şeridi gibi tazeler", metin_id: [sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c043..c047, sozler/32/mevkif-03/mebhas-02/muhim-bir-sual/nukte-04/c055..c058]}
@@ -514,7 +514,7 @@ dugumler:
      metin_id: sozler/32/tenbih/c001..c005}
   - {id: l-munacat, ust: l, tur: temsil, baslik: "Münâcât", esma: [Rab], etiket: "Büyük bir sarayın kapısı açılmayınca kapı, sarayca tanınan makbul bir zatın sesiyle çalınır; ben de rahmet dergâhını Üveyse'l-Karanî'nin (Veysel Karanî) münâcâtıyla çalıyorum",
      metin_id: sozler/32/munacat/c001..c004}
-  - {id: l-dua, ust: l, tur: not, ayet: "Bakara 32, Yûnus 10", etiket: "Dokuzuncu İşaret'in sonundaki Arapça dualar ve Üveyse'l-Karanî'nin Arapça münâcâtı: her ismin karşısında kulun hâli",
+  - {id: l-dua, ust: l, tur: not, ayet: ["Bakara 32", "Yûnus 10"], etiket: "Dokuzuncu İşaret'in sonundaki Arapça dualar ve Üveyse'l-Karanî'nin Arapça münâcâtı: her ismin karşısında kulun hâli",
      esma: [Hàlık, Rezzâk, Mâlik, Azîz, Ganî, Hayy, Bâkî, Kerîm, Muhsin, Gafûr, Azîm, Kavî, Mu'tî, Emîn, Cevvâd, Mücîb, Şâfî],
      metin_id: [sozler/32/mevkif-03/mebhas-02/mesru-muhabbetlerin-dar-i-ahiretteki-neticeleri/isaret-09/c004..c006, sozler/32/munacat/c005..c016]}
 dogrulama_notlari: []
