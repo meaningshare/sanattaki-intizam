@@ -26,6 +26,8 @@ dugumler:
   - id: o-dunya
     ust: iki-nazar
     tur: olgu
+    olgu: yer
+    ozellik: "aynı yeryüzü, bir nazarda matemhane, öbüründe zikirhane ve talimgâh"
     etiket: "Dünya"
     okunuslar:
       - {nazar: kufur, etiket: "Mâtemhâne-i umumî", metin_id: sozler/2/c036}
@@ -51,6 +53,8 @@ dugumler:
   - id: o-canli
     ust: iki-nazar
     tur: olgu
+    olgu: canli-turleri
+    ozellik: "aynı canlılar, bir nazarda ağlayan yetim, öbüründe vazifeli memnun asker"
     etiket: "Canlılar"
     okunuslar:
       - {nazar: kufur, etiket: "Firâk ve zevâl sillesiyle ağlayan yetimler", metin_id: sozler/2/c037}
@@ -59,6 +63,8 @@ dugumler:
   - id: o-ses
     ust: iki-nazar
     tur: olgu
+    olgu: [ses, hayvan-davranisi]
+    ozellik: "canlıların seslerinin tesbih, şükür ya da işlemek neş'esinden doğan nağme olması"
     etiket: "Canlıların sesleri"
     okunuslar:
       - {nazar: iman, etiket: "Vazife başında zikir ve tesbih, paydosta şükür, çalışma neşesi", metin_id: sozler/2/c049}
@@ -66,6 +72,8 @@ dugumler:
   - id: o-varlik
     ust: iki-nazar
     tur: olgu
+    olgu: [daglar, deniz]
+    ozellik: "dağ ve deniz gibi büyük varlıklar, bir nazarda ruhsuz cenaze, öbüründe munis hizmetkâr"
     etiket: "Varlıklar"
     okunuslar:
       - {nazar: kufur, etiket: "Dağlar, denizler gibi büyükleri rûhsuz, müdhiş cenazeler", metin_id: sozler/2/c039}

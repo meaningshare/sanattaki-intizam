@@ -660,6 +660,12 @@ olgular:
     alan: [biyoloji]
     durum: taslak
 
+  - id: insanin-emelleri
+    ad: {tr: "İnsanın hayal ve emellerinin genişliği", en: "The reach of human imagination and desires"}
+    tanim: İnsanın hayalinin ve isteklerinin, gücünün ve ömrünün çok ötesine uzanması.
+    alan: [biyoloji]
+    durum: taslak
+
   - id: olum
     ad: {tr: "Canlıların ölümü", en: "The death of living beings"}
     tanim: Canlıların hayatının sona erip yeryüzünden ayrılması.

@@ -120,6 +120,8 @@ dugumler:
   - id: v-teheccud
     ust: n4-vakitler
     tur: olgu
+    olgu: gece-gunduz
+    ozellik: "kabir gecesini ve berzah karanlığını hatırlatan gece karanlığı"
     etiket: "Teheccüd"
     okunuslar:
       - {nazar: omur, etiket: "Kabir gecesinde ve berzah karanlığında lüzumlu bir ışık", metin_id: sozler/9/nukte-04/c013}

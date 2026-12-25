@@ -62,7 +62,8 @@ dugumler:
 
   - {id: h2, ust: kapilar, tur: hakikat, kisa: "Kerem, rahmet", etiket: "Kerem ve rahmet", duzen: akis, esma: [Kerîm, Rahîm],
      karsilik: {ad: "Sûret 2", kaynak: ekip}, metin_id: sozler/10/on-iki-hakikat/hakikat-02/c001}
-  - {id: h2-o1, ust: h2, tur: olgu, etiket: "Her canlıya lâyık rızık, en zayıfa en iyisi", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002..c003}
+  - {id: h2-o1, ust: h2, tur: olgu, olgu: zayif-canlilarin-beslenmesi, ozellik: "en âcizden en güçlüye her canlıya rızık yetişmesi, en iyisinin en zayıfa gitmesi",
+     etiket: "Her canlıya lâyık rızık, en zayıfa en iyisi", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002..c003}
   - {id: h2-o2, ust: h2, tur: olgu, olgu: zayif-canlilarin-beslenmesi, etiket: "Rızık güçle değil ihtiyaçla gelir: âciz yavru bolluk, güçlü yırtıcı darlık içinde",
      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c002/h1/c001..c003}
   - {id: h2-o3, ust: h2, tur: olgu, olgu: iyilesme, etiket: "Dertliye ummadığı yerden derman", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c004}
@@ -70,7 +71,8 @@ dugumler:
      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c006}
   - {id: h2-o5, ust: h2, tur: olgu, olgu: annelerin-sefkati, etiket: "Anaların şefkati, yavruya süt; aç arslan etini yavrusuna verir",
      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c008..c008/h1/c001}
-  - {id: h2-o6, ust: h2, tur: olgu, etiket: "Güneş, Ay, Arz vazifesinden şaşmaz: celâl ve izzeti gösterir",
+  - {id: h2-o6, ust: h2, tur: olgu, olgu: [gunes, ay, yerkurenin-hareketi, yorungeler], ozellik: "zerrece haddini aşmadan, umumi bir itaatle hareket etmeleri",
+     etiket: "Güneş, Ay, Arz vazifesinden şaşmaz: celâl ve izzeti gösterir",
      metin_id: sozler/10/on-iki-hakikat/hakikat-02/c007}
   - {id: h2-o7, ust: h2, tur: olgu, etiket: "Âsi kavimlere gelen azaplar: insan başıboş değil", metin_id: sozler/10/on-iki-hakikat/hakikat-02/c021..c023}
   - {id: h2-i, ust: h2, tur: ister, etiket: "Kerem ikram, rahmet ihsân, izzet edepsizin terbiyesini ister; tanıttırmaya îmân, sevdirmeye ibadet, nimete şükür karşılığı",
@@ -83,11 +85,16 @@ dugumler:
 
   - {id: h3, ust: kapilar, tur: hakikat, kisa: "Hikmet, adâlet", etiket: "Hikmet ve adâlet", duzen: akis, esma: [Hakîm, Âdil],
      karsilik: {ad: "Sûret 3", kaynak: ekip}, metin_id: sozler/10/on-iki-hakikat/hakikat-03/c001..c002}
-  - {id: h3-o1, ust: h3, tur: olgu, etiket: "Her uzuvda, her hücrede fayda gözetilir", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c009}
-  - {id: h3-o2, ust: h3, tur: olgu, etiket: "Tohumda çiçeğin programı, çekirdekte ağacın tarihçesi", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c011}
-  - {id: h3-o3, ust: h3, tur: olgu, etiket: "İnsan bedeninde kâinatın fihristi", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c013}
-  - {id: h3-o4, ust: h3, tur: olgu, etiket: "Her şeye hassas ölçüyle vücut ve şekil", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016}
-  - {id: h3-o5, ust: h3, tur: olgu, etiket: "İstidat, ihtiyaç ve ıztırar diliyle istenene daima cevap", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c018}
+  - {id: h3-o1, ust: h3, tur: olgu, olgu: [uzuvlarin-tenasubu, hucre], ozellik: "kemikte, damarda, hücrede fayda gözetilmesi; bir uzva ağacın meyveleri kadar fayda takılması",
+     etiket: "Her uzuvda, her hücrede fayda gözetilir", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c009}
+  - {id: h3-o2, ust: h3, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "büyük ağacın cihaz fihristinin küçücük çekirdekte bulunması",
+     etiket: "Tohumda çiçeğin programı, çekirdekte ağacın tarihçesi", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c011}
+  - {id: h3-o3, ust: h3, tur: olgu, olgu: insanin-sekillenmesi, ozellik: "küçücük bedende bütün kâinatın özetinin toplanması",
+     etiket: "İnsan bedeninde kâinatın fihristi", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c013}
+  - {id: h3-o4, ust: h3, tur: olgu, olgu: buyumede-bicimlenme, ozellik: "her şeyin kendine mahsus ölçüyle biçim alıp yerli yerine konması",
+     etiket: "Her şeye hassas ölçüyle vücut ve şekil", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c016}
+  - {id: h3-o5, ust: h3, tur: olgu, olgu: [tohumun-curuyup-filizlenmesi, gunluk-ihtiyaclar], ozellik: "istidadın ve fıtrî ihtiyacın istediğinin daima verilmesi",
+     etiket: "İstidat, ihtiyaç ve ıztırar diliyle istenene daima cevap", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c018}
   - {id: h3-i, ust: h3, tur: ister, etiket: "Sığınana taltif, isyana te'dib; insanın bekâ isteğine cevap", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c019..c021}
   - {id: h3-b, ust: h3, tur: eksik, etiket: "Binden biri icra edilmez; çoğu ceza ya da mükâfat görmeden gider", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c003..c004}
   - {id: h3-d, ust: h3, tur: netice, etiket: "Ebedî Cennet, dâimî Cehennem", metin_id: sozler/10/on-iki-hakikat/hakikat-03/c025..c026}
@@ -96,9 +103,11 @@ dugumler:
 
   - {id: h4, ust: kapilar, tur: hakikat, kisa: "Cûd, cemâl", etiket: "Cûd ve cemâl", duzen: akis, esma: [Cevvâd, Cemîl],
      karsilik: {ad: "Sûret 4", kaynak: ekip}, metin_id: sozler/10/on-iki-hakikat/hakikat-04/c001}
-  - {id: h4-o1, ust: h4, tur: olgu, etiket: "Yeryüzü nimet sofrası, Ay ve Güneş lamba, meyveli ağaçlar kap; her mevsim tazelenir",
+  - {id: h4-o1, ust: h4, tur: olgu, olgu: [yer, gunes, ay, mevsimler], ozellik: "yeryüzünün her mevsim yeniden doldurulan bir sofra, Güneş ve Ay'ın lamba olması",
+     etiket: "Yeryüzü nimet sofrası, Ay ve Güneş lamba, meyveli ağaçlar kap; her mevsim tazelenir",
      metin_id: sozler/10/on-iki-hakikat/hakikat-04/c002}
-  - {id: h4-o2, ust: h4, tur: olgu, etiket: "Kuru dal ucunda süslü çiçek ve meyve", metin_id: sozler/10/on-iki-hakikat/hakikat-04/c015/h1/c001}
+  - {id: h4-o2, ust: h4, tur: olgu, olgu: canlilarin-guzelligi, ozellik: "kemik gibi kuru dalın ucundaki incecik sapta nakışlı çiçek ve meyve",
+     etiket: "Kuru dal ucunda süslü çiçek ve meyve", metin_id: sozler/10/on-iki-hakikat/hakikat-04/c015/h1/c001}
   - {id: h4-o3, ust: h4, tur: olgu, olgu: canlilarin-guzelligi, etiket: "Gelip giden varlıklarda hep aynı güzellik: cemâl onların değil",
      metin_id: sozler/10/on-iki-hakikat/hakikat-04/c025/h1/c001..c002}
   - {id: h4-i, ust: h4, tur: ister, etiket: "Cûd dâimî ziyafet ve ebedî konuk ister, lezzetin zevâli elemdir; cemâl görmek ve görünmek, ebedî seyirci ister",
@@ -110,11 +119,13 @@ dugumler:
 
   - {id: h5, ust: kapilar, tur: hakikat, kisa: "Şefkat, ubûdiyet", etiket: "Şefkat ve ubûdiyet-i Muhammediye", duzen: akis, esma: [Mucîb, Rahîm],
      karsilik: {ad: "Sûret 5", kaynak: metin}, metin_id: [sozler/10/on-iki-hakikat/hakikat-05/c001..c002, sozler/10/on-iki-hakikat/hakikat-05/c007..c009]}
-  - {id: h5-o1, ust: h5, tur: olgu, etiket: "En gizli hâcete, en gizli sese cevap", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c001}
+  - {id: h5-o1, ust: h5, tur: olgu, olgu: gunluk-ihtiyaclar, ozellik: "en küçük canlının en gizli ihtiyacının ummadığı yerden karşılanması",
+     etiket: "En gizli hâcete, en gizli sese cevap", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c001}
   - {id: h5-o2, ust: h5, tur: olgu, olgu: zayif-canlilarin-beslenmesi, etiket: "Zayıf hayvanlara, yavrulara rızık ve terbiye kolaylığı",
      metin_id: sozler/10/on-iki-hakikat/hakikat-05/c003}
   - {id: h5-o3, ust: h5, tur: olgu, olgu: baharda-canlanma, etiket: "Baharda yüz bin haşir nümûnesi", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c040}
-  - {id: h5-o4, ust: h5, tur: olgu, etiket: "Çekirdeğin ağaç olma hareketi bir nevi duadır", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c028/h1/c010}
+  - {id: h5-o4, ust: h5, tur: olgu, olgu: tohumun-curuyup-filizlenmesi, ozellik: "çekirdeğin ağaç olmaya doğru hareketi",
+     etiket: "Çekirdeğin ağaç olma hareketi bir nevi duadır", metin_id: sozler/10/on-iki-hakikat/hakikat-05/c028/h1/c010}
   - {id: h5-h, ust: h5, tur: hakikat, baslik: "Hakikat", etiket: "Resûl-i Ekrem bütün insanlık adına bekâ ve Cennet ister; bütün varlıklar âmin der",
      metin_id: [sozler/10/on-iki-hakikat/hakikat-05/c019..c022, sozler/10/on-iki-hakikat/hakikat-05/c033..c038]}
   - {id: h5-i, ust: h5, tur: ister, etiket: "En küçük isteği yerine getiren şefkat en büyük duayı reddetmez; Cennet ona bir bahar kadar kolay",
@@ -130,9 +141,11 @@ dugumler:
   - {id: h6-o2, ust: h6, tur: olgu, olgu: baharda-canlanma, etiket: "Ölmüş arzın dirilip süslenmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c002}
   - {id: h6-o3, ust: h6, tur: olgu, olgu: dikenler, etiket: "Dikenli bitkiler süngü takmış, çiçek açanlar nişan takmış ordu gibi",
      metin_id: sozler/10/on-iki-suret/suret-06/c002/h1/c002..c003}
-  - {id: h6-o4, ust: h6, tur: olgu, etiket: "Giden çiçek sûretini hafızalarda, mâhiyetini tohumunda bırakır",
+  - {id: h6-o4, ust: h6, tur: olgu, olgu: [hafiza, tohumun-agaci-tasimasi], ozellik: "giden çiçeğin sûretinin hafızalarda, mâhiyetinin tohumunda kalması",
+     etiket: "Giden çiçek sûretini hafızalarda, mâhiyetini tohumunda bırakır",
      metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-05/c006..c011}
-  - {id: h6-o5, ust: h6, tur: olgu, etiket: "Güzün dökülmesi i'dam değil terhis, yeniye yer", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001..c002}
+  - {id: h6-o5, ust: h6, tur: olgu, olgu: [mevsimler, olum], ozellik: "güzün ölümlerin gelecek bahardakilere yer açması",
+     etiket: "Güzün dökülmesi i'dam değil terhis, yeniye yer", metin_id: sozler/10/on-iki-hakikat/hakikat-06/esas-07/c001..c002}
   - {id: h6-i, ust: h6, tur: ister, etiket: "Sermedî saltanat lâyık raiyet ve dâimî saraylar ister; fânîler üstünde durmaz",
      metin_id: [sozler/10/on-iki-hakikat/hakikat-06/c003, sozler/10/on-iki-hakikat/hakikat-06/c015]}
   - {id: h6-b, ust: h6, tur: eksik, etiket: "Misafirhâne dolar boşalır, meydan her saat, meşher her dakika değişir", metin_id: sozler/10/on-iki-hakikat/hakikat-06/c004..c010}
@@ -146,7 +159,8 @@ dugumler:
 
   - {id: h7, ust: kapilar, tur: hakikat, kisa: "Hıfz", etiket: "Hıfz ve hafîziyet", duzen: akis, esma: [Hafîz, Rakîb],
      karsilik: {ad: "Sûret 7", kaynak: hasiye}, metin_id: sozler/10/on-iki-hakikat/hakikat-07/c001..c005}
-  - {id: h7-o1, ust: h7, tur: olgu, etiket: "Her şey nizam ve mîzanla korunur", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c006..c009}
+  - {id: h7-o1, ust: h7, tur: olgu, olgu: buyumede-bicimlenme, ozellik: "varlığın ölçülü yaratılması, ömrü boyunca değişen sûretlerinin de düzenli olması",
+     etiket: "Her şey nizam ve mîzanla korunur", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c006..c009}
   - {id: h7-o2, ust: h7, tur: olgu, olgu: hafiza, etiket: "Gidenin sûreti hafızalarda, tarihçesi çekirdekte", metin_id: sozler/10/on-iki-hakikat/hakikat-07/c010..c012}
   - {id: h7-o3, ust: h7, tur: olgu, olgu: baharda-canlanma, etiket: "Baharın bütün varlıkları tohumcuklarda yazılı, ertesi baharda açılır",
      metin_id: sozler/10/on-iki-hakikat/hakikat-07/c013..c014}
@@ -175,11 +189,13 @@ dugumler:
      karsilik: {ad: "Sûret 10", kaynak: hasiye}, metin_id: [sozler/10/on-iki-hakikat/hakikat-09/c001..c006, sozler/10/on-iki-hakikat/hakikat-09/c041]}
   - {id: h9-o1, ust: h9, tur: olgu, olgu: baharda-canlanma, etiket: "Ölmüş arzın dirilmesi; baharda üç yüz binden fazla türün haşri",
      metin_id: sozler/10/on-iki-hakikat/hakikat-09/c007..c008}
-  - {id: h9-o2, ust: h9, tur: olgu, etiket: "Kökler aynen, ötekiler benzeriyle döner; karışık tohumcuklar şaşırmadan ayrılır",
+  - {id: h9-o2, ust: h9, tur: olgu, olgu: [baharda-canlanma, tohumun-curuyup-filizlenmesi], ozellik: "farkı pek az, karışık tohumcukların birkaç günde şaşırmadan ayrı ayrı canlanması",
+     etiket: "Kökler aynen, ötekiler benzeriyle döner; karışık tohumcuklar şaşırmadan ayrılır",
      metin_id: sozler/10/on-iki-hakikat/hakikat-09/c009..c011}
   - {id: h9-o3, ust: h9, tur: olgu, olgu: tohumun-agaci-tasimasi, etiket: "Çekirdekte ağacın rûh programı", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c034}
   - {id: h9-o4, ust: h9, tur: olgu, olgu: yerkurenin-hareketi, etiket: "Arzın sapan taşı gibi dönmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c035}
-  - {id: h9-o5, ust: h9, tur: olgu, etiket: "Bedenin zerreleri tabur gibi nizama girer", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c036}
+  - {id: h9-o5, ust: h9, tur: olgu, olgu: zerrelerin-dolasimi, ozellik: "bedenin zerrelerinin tam bir intizamla yerli yerine yerleşmesi",
+     etiket: "Bedenin zerreleri tabur gibi nizama girer", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c036}
   - {id: h9-o6, ust: h9, tur: olgu, olgu: [gece-gunduz, bulut-ve-yagmur], etiket: "Gece-gündüz, bulutların gelip gitmesi", metin_id: sozler/10/on-iki-hakikat/hakikat-09/c037}
   - {id: h9-t3, ust: h9, tur: temsil, baslik: "Üç temsil", etiket: "Suya düşen kitabı yeniden yazan kâtip · yoldaki taşı kaldıran sultan · boru sesiyle taburları toplayan kumandan",
      metin_id: sozler/10/on-iki-hakikat/hakikat-09/c016..c026}
@@ -192,10 +208,14 @@ dugumler:
 
   - {id: h10, ust: kapilar, tur: hakikat, kisa: "Hikmet, inâyet", etiket: "Hikmet, inâyet, rahmet, adâlet", duzen: akis, esma: [Hakîm, Kerîm, Âdil, Rahîm],
      karsilik: {ad: "Sûret 11", kaynak: ekip}, metin_id: sozler/10/on-iki-hakikat/hakikat-10/c001}
-  - {id: h10-o1, ust: h10, tur: olgu, etiket: "Çekirdeğe ağaç kadar vazife", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c004}
-  - {id: h10-o2, ust: h10, tur: olgu, etiket: "İnsana saçları kadar vazife, dile nice hikmet", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c013..c015}
-  - {id: h10-o3, ust: h10, tur: olgu, etiket: "Meyvenin rızık olması binlerce hikmetinden biri", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c037}
-  - {id: h10-o4, ust: h10, tur: olgu, etiket: "Geçmişin bütün âlemleri aynı intizamda", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c021..c022}
+  - {id: h10-o1, ust: h10, tur: olgu, olgu: tohumun-agaci-tasimasi, ozellik: "çekirdek kadar küçük varlığa ağaç kadar vazife yüklenmesi",
+     etiket: "Çekirdeğe ağaç kadar vazife", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c004}
+  - {id: h10-o2, ust: h10, tur: olgu, olgu: uzuvlarin-tenasubu, ozellik: "dil gibi tek bir uzva pek çok vazife ve fayda takılması",
+     etiket: "İnsana saçları kadar vazife, dile nice hikmet", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c013..c015}
+  - {id: h10-o3, ust: h10, tur: olgu, olgu: besinin-bedene-donusmesi, ozellik: "meyvenin yenip midede son bulmasının, vazifelerinden yalnız biri olması",
+     etiket: "Meyvenin rızık olması binlerce hikmetinden biri", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c037}
+  - {id: h10-o4, ust: h10, tur: olgu, olgu: degisip-gecme, ozellik: "gelip geçen âlemlerin sûretçe ayrı, intizamca birbirine benzer olması",
+     etiket: "Geçmişin bütün âlemleri aynı intizamda", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c021..c022}
   - {id: h10-i, ust: h10, tur: ister, etiket: "Hikmet, adâlet, inâyet, merhamet ziyâ, hava, su, toprak gibi dört manevî unsur; tam tecellî yeri ister",
      metin_id: sozler/10/on-iki-hakikat/hakikat-10/c025..c026}
   - {id: h10-b, ust: h10, tur: eksik, etiket: "Dağ kadar gaye taşıyana taş kadar dünyevî gaye: nisbetsiz", metin_id: sozler/10/on-iki-hakikat/hakikat-10/c029..c030}
@@ -205,9 +225,11 @@ dugumler:
 
   - {id: h11, ust: kapilar, tur: hakikat, kisa: "İnsaniyet", etiket: "İnsaniyet", duzen: akis, esma: [Hak],
      karsilik: {ad: "Sûret 12 (zâbit)", kaynak: metin}, metin_id: [sozler/10/on-iki-hakikat/hakikat-11/c001, sozler/10/on-iki-hakikat/hakikat-11/c005]}
-  - {id: h11-o1, ust: h11, tur: olgu, etiket: "İnsan esmânın en câmi âyinesi; en muhtaç, fenâdan en çok elem çeken, bekâya en müştak",
+  - {id: h11-o1, ust: h11, tur: olgu, olgu: [insanin-sekillenmesi, gunluk-ihtiyaclar, insanin-emelleri], ozellik: "en güzel kıvamda, en çok ölçü ve âletle yaratılması; canlıların en muhtacı olması",
+     etiket: "İnsan esmânın en câmi âyinesi; en muhtaç, fenâdan en çok elem çeken, bekâya en müştak",
      metin_id: sozler/10/on-iki-hakikat/hakikat-11/c001}
-  - {id: h11-o2, ust: h11, tur: olgu, etiket: "Hayal gücü milyon yıllık saltanata \"Âh\" der; emelleri ebede uzanır", metin_id: sozler/10/on-iki-hakikat/hakikat-11/c007..c010}
+  - {id: h11-o2, ust: h11, tur: olgu, olgu: insanin-emelleri, ozellik: "en büyük fânî şeyin insanın en küçük bir cihazını doyuramaması",
+     etiket: "Hayal gücü milyon yıllık saltanata \"Âh\" der; emelleri ebede uzanır", metin_id: sozler/10/on-iki-hakikat/hakikat-11/c007..c010}
   - {id: h11-i, ust: h11, tur: ister, etiket: "Emanet ve hilâfetin neticesi ebedî saadet ister", metin_id: sozler/10/on-iki-hakikat/hakikat-11/c002}
   - {id: h11-b, ust: h11, tur: eksik, baslik: "Yoksa", etiket: "Akıl nimet değil azap âleti olur", metin_id: sozler/10/on-iki-hakikat/hakikat-11/c003}
   - {id: h11-d, ust: h11, tur: netice, etiket: "İnsan ebed için yaratılmış; dünya bekleme salonu", metin_id: sozler/10/on-iki-hakikat/hakikat-11/c010..c011}
@@ -218,7 +240,8 @@ dugumler:
      karsilik: {ad: "Sûret 12 (ferman)", kaynak: ekip}, metin_id: sozler/10/on-iki-hakikat/hakikat-12/c001}
   - {id: h12-y, ust: h12, tur: sahit, baslik: "Dayanak", etiket: "Resûl-i Ekrem bin mucizesiyle, Kur'an binlerce âyetiyle âhiret yolunu açar",
      metin_id: sozler/10/on-iki-hakikat/hakikat-12/c001}
-  - {id: h12-o, ust: h12, tur: olgu, etiket: "Her şeyin iki yüzü: biri Sâni'i, biri haşri gösterir; insanın güzel yaratılışı ve kısa zamanda zevâli",
+  - {id: h12-o, ust: h12, tur: olgu, olgu: [insanin-sekillenmesi, degisip-gecme], ozellik: "en güzel kıvamda yaratılanın kısa zamanda zevâl bulması; fânî varlıkların az yaşaması",
+     etiket: "Her şeyin iki yüzü: biri Sâni'i, biri haşri gösterir; insanın güzel yaratılışı ve kısa zamanda zevâli",
      metin_id: sozler/10/on-iki-hakikat/hakikat-12/c011..c015}
   - {id: h12-s, ust: h12, tur: sahit, etiket: "Esmâ ve sıfat ister, Resûl tasdik eder, Kur'an ispat eder, kâinat şehadet eder; haşri bütün isimler ister",
      metin_id: [sozler/10/on-iki-hakikat/hakikat-12/c002..c003, sozler/10/on-iki-hakikat/hakikat-12/c008..c009]}
